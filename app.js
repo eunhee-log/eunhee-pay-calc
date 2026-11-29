@@ -1431,6 +1431,17 @@
     if (fillBtn) {
       fillBtn.addEventListener('click', function () {
         function set(id, v) { var el = document.getElementById(id); if (el) el.value = v; }
+        /* 예시에 없는 칸은 비워서 이전 입력이 섞이지 않게 한다 */
+        set('threeMonthTotal', '');
+        set('docAvgDaily', '');
+        if (leaveList) {
+          Array.prototype.slice.call(leaveList.querySelectorAll('.period-row')).forEach(function (row, i) {
+            if (i > 0) row.parentNode.removeChild(row);
+            var age = row.querySelector('.leave-start'), aend = row.querySelector('.leave-end');
+            if (i === 0) { if (age) age.value = ''; if (aend) aend.value = ''; }
+          });
+          reindexLeave();
+        }
         set('hireDate', '2019-03-04');
         set('quitDate', '2026-11-30');
         set('monthlyPay', '3,200,000');
