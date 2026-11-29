@@ -61,11 +61,28 @@
   }
 
   /* ───────── 숫자 ───────── */
-  function toNum(v) {
+  /* 금액·일수는 정수(소수점 무시), 근로시간은 소수 첫째 자리까지(예: 7.5) */
+  function parseNum(v, allowDecimal) {
     if (v === null || v === undefined) return 0;
-    var n = Number(String(v).replace(/[^0-9]/g, ''));
+    var s = String(v).replace(/[,\s]/g, '');
+    if (allowDecimal) {
+      s = s.replace(/[^0-9.]/g, '');
+      var i = s.indexOf('.');
+      if (i >= 0) s = s.slice(0, i + 1) + s.slice(i + 1).replace(/\./g, '');
+    } else {
+      s = s.replace(/[^0-9]/g, '');
+    }
+    var n = Number(s);
     return isFinite(n) ? n : 0;
   }
+  function toNum(v) { return parseNum(v, false); }
+  function toDec(v) { return parseNum(v, true); }
+  /* 7.50 → 7.5, 8.00 → 8 처럼 필요 없는 0을 떼고 보여 줌 */
+  function flexNum(n) {
+    var r = Math.round(n * 100) / 100;
+    return String(r).replace(/\.0+$/, '');
+  }
+  function hoursText(n) { return flexNum(n) + '시간'; }
   function comma(n) {
     var v = String(Math.round(n));
     return v.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
@@ -158,14 +175,40 @@
     return diffDays(s, e) + 1;
   }
 
-  function overlapAll(ranges, start, end) {
-    var s = utc(start), e = utc(end), sum = 0;
-    ranges.forEach(function (r) {
-      var a = Math.max(r.s, s), b = Math.min(r.e, e);
-      if (b >= a) sum += Math.round((b - a) / DAY) + 1;
+  /* 기간 목록을 병합(merge intervals)해 겹치는 구간을 한 번만 잡는다. */
+  function mergeRanges(ranges, lo, hi) {
+    var list = (ranges || [])
+      .filter(function (r) { return r && r.s != null && r.e != null; })
+      .map(function (r) {
+        var s = r.s, e = r.e;
+        if (lo != null && s < lo) s = lo;
+        if (hi != null && e > hi) e = hi;
+        return { s: s, e: e };
+      })
+      .filter(function (r) { return r.e >= r.s; })
+      .sort(function (a, b) { return a.s - b.s; });
+    var out = [];
+    list.forEach(function (r) {
+      var last = out[out.length - 1];
+      if (last && r.s <= last.e + DAY) {
+        if (r.e > last.e) last.e = r.e;
+      } else {
+        out.push({ s: r.s, e: r.e });
+      }
     });
-    return sum;
+    return out;
   }
+
+  /* 기간 목록이 start~end와 겹치는 '서로 다른 날'의 수(중복 없음) */
+  function unionDays(ranges, start, end) {
+    var lo = utc(start), hi = utc(end);
+    if (hi < lo) return 0;
+    return mergeRanges(ranges, lo, hi).reduce(function (sum, r) {
+      return sum + Math.round((r.e - r.s) / DAY) + 1;
+    }, 0);
+  }
+
+  function overlapAll(ranges, start, end) { return unionDays(ranges, start, end); }
 
   function inRanges(u, ranges) {
     for (var i = 0; i < ranges.length; i++) {
@@ -208,9 +251,10 @@
       endU = runStart - DAY;
       if (endU < hireU) break;
     }
+    /* 재직기간 전체가 제외기간(휴직·단축)이라 평균임금을 낼 날이 하나도 없는 경우 */
     return {
-      start: hire, end: quit, days: 1, excludedDays: 0, span: 0,
-      full: false, movedBack: true
+      start: hire, end: quit, days: 0, excludedDays: diffDays(hire, quit) + 1, span: 0,
+      full: false, movedBack: true, none: true
     };
   }
 
@@ -258,8 +302,14 @@
       no: 5,
       title: '실업급여(구직급여) 기초일액',
       law: '고용보험법 제45조 · 제46조',
-      body: '구직급여 1일액은 이직 전 평균임금(통상임금이 더 크면 통상임금)의 60%로 정하고, 최저임금의 80%에 1일 소정근로시간을 곱한 금액과 법정 상한 사이로 맞춥니다. 육아휴직·단축근무 기간은 평균임금에서 빠지므로, 회사가 단축 급여나 단축된 시간으로 이직확인서를 내면 1일액이 낮아질 수 있어요. 어느 기준이 적용되는지는 관할 고용센터가 판단하므로, 아래에 두 경우를 나란히 보여 드립니다.',
-      more: '최저기초일액을 ‘단축 후 1일 소정근로시간’으로 볼지, ‘단축 전 소정근로시간’으로 볼지에 대해서는 해석이 갈립니다. 고용보험법 시행령의 문언은 이직 전 1일 소정근로시간을 기준으로 하고, 일부 노무 해석은 단축 때문에 불이익을 받지 않도록 단축 전 시간을 적용해야 한다고 봅니다. 그래서 이 계산기는 두 경우를 나란히 보여 드립니다. 실제 적용은 관할 고용센터의 판단을 확인하세요. 2026년 이직자는 상한 68,100원·하한 66,048원(1일 8시간), 2025년 이직자는 상한 66,000원·하한 64,192원이고, 상·하한 차이는 하루 2,052원(2025년 1,808원)입니다. 하한은 1일 소정근로시간에 비례하므로(6시간이면 2026년 49,536원), 신고된 시간이 짧을수록 1일액도 낮아집니다.'
+      body: '기초일액은 ① 이직 당시의 평균임금(휴직·단축기간을 빼고 계산)이고, ② 그 금액이 통상임금보다 적으면 통상임금을 씁니다. 여기에 상한을 씌우고, 이직 전 1일 소정근로시간에 최저임금의 80%를 곱한 최저기초일액보다 낮으면 그만큼 올립니다. 구직급여 1일액은 이렇게 정한 기초일액의 60%예요. 육아휴직·단축근무 기간은 평균임금에서 빠지므로, 회사가 단축된 급여·시간으로 이직확인서를 내면 1일액이 낮아질 수 있어요. 어느 기준이 적용되는지는 관할 고용센터가 판단하므로, 아래에 두 경우를 나란히 보여 드립니다.',
+      more: '여기서 말하는 평균임금은 퇴직금용으로 통상임금까지 올린 금액이 아니라, 휴직·단축기간과 그 기간에 받은 임금을 뺀 '+
+        '3개월 평균임금이에요. 다만 통상임금이 그보다 크면 통상임금을 쓰고(같은 법 제45조 제2항), 그래서 월급이 매달 똑같은 근로자는 '+
+        '대개 통상임금 1일액이 기준이 돼요. 최저기초일액을 ‘단축 후 1일 소정근로시간’으로 볼지, ‘단축 전 시간’으로 볼지에 대해서는 해석이 갈립니다. '+
+        '고용보험법 시행령의 문언은 이직 전 1일 소정근로시간을 기준으로 하고, 일부 노무 해석은 단축 때문에 불이익을 받지 않도록 단축 전 시간을 적용해야 한다고 봅니다. '+
+        '그래서 이 계산기는 두 경우를 나란히 보여 드려요. 실제 적용은 관할 고용센터의 판단을 확인하세요. '+
+        '2026년 이직자는 상한 68,100원·하한 66,048원(1일 8시간), 2025년 이직자는 상한 66,000원·하한 64,192원이고, 상·하한 차이는 하루 2,052원(2025년 1,808원)입니다. '+
+        '하한은 1일 소정근로시간에 비례하므로(6시간이면 2026년 49,536원), 신고된 시간이 짧을수록 1일액도 낮아집니다.'
     }
   };
 
@@ -296,11 +346,13 @@
     var pay = toNum(input.monthlyPay);
     if (pay <= 0) errors.push({ field: 'monthlyPay', message: '월 급여(세전)를 입력해 주세요.' });
 
-    var dailyHours = toNum(input.dailyHours) || 8;
+    var dailyHoursRaw = String(input.dailyHours == null ? '' : input.dailyHours).trim();
+    var dailyHours = dailyHoursRaw === '' ? 8 : toDec(dailyHoursRaw);
     if (dailyHours < 1 || dailyHours > 12) {
       errors.push({ field: 'dailyHours', message: '1일 소정근로시간은 1~12시간 사이로 입력해 주세요.' });
     }
-    var weekDays = toNum(input.weekDays) || 5;
+    var weekDaysRaw = String(input.weekDays == null ? '' : input.weekDays).trim();
+    var weekDays = weekDaysRaw === '' ? 5 : toNum(weekDaysRaw);
     if (weekDays < 1 || weekDays > 7) {
       errors.push({ field: 'weekDays', message: '주 소정근로일수는 1~7일 사이로 입력해 주세요.' });
     }
@@ -332,16 +384,21 @@
       }
       leaves.push({ start: s, end: e, days: diffDays(s, e) + 1 });
     });
+    /* 겹치는 휴직 기간은 병합해 실제 일수만 쓴다 */
+    var leaveRanges = leaves.map(function (r) { return { s: utc(r.start), e: utc(r.end) }; });
+    var mergedLeaveRanges = mergeRanges(leaveRanges);
+    var leaveInputDays = leaves.reduce(function (s, r) { return s + r.days; }, 0);
+    var leaveMergeTrimmed = Math.max(0, leaveInputDays - (hire && quit ? unionDays(leaveRanges, hire, quit) : leaveInputDays));
 
     /* 육아기 근로시간 단축 */
     var shiftStart = parseDate(input.shiftStart);
     var shiftEnd = parseDate(input.shiftEnd);
     var shiftHoursRaw = String(input.shiftHours == null ? '' : input.shiftHours).trim();
     var shiftWeekDaysRaw = String(input.shiftWeekDays == null ? '' : input.shiftWeekDays).trim();
-    var shiftHours = shiftHoursRaw === '' ? dailyHours : toNum(shiftHoursRaw);
+    var shiftHours = shiftHoursRaw === '' ? dailyHours : toDec(shiftHoursRaw);
     var shiftWeekDays = shiftWeekDaysRaw === '' ? weekDays : toNum(shiftWeekDaysRaw);
     var shiftPay = toNum(input.shiftPay);
-    var extraHours = toNum(input.extraHours);
+    var extraHours = toDec(input.extraHours);
     var extraPaid = toNum(input.extraPaid);
 
     var hasShiftInput = !!String(input.shiftStart || '').trim() || !!String(input.shiftEnd || '').trim() ||
@@ -387,6 +444,9 @@
 
     /* 연차 */
     var auto = (hire && quit && diffDays(hire, quit) > 0) ? annualLeave(hire, quit) : null;
+    if (auto && dailyHours * weekDays < 15) {
+      auto = { days: 0, years: auto.years, months: auto.months, label: auto.label + ' · 주 15시간 미만이라 적용 대상 아님' };
+    }
     var annualDaysRaw = String(input.annualDays == null ? '' : input.annualDays).trim();
     var annualDays = annualDaysRaw === '' ? (auto ? auto.days : 0) : toNum(annualDaysRaw);
     var annualUsed = toNum(input.annualUsed);
@@ -412,18 +472,30 @@
     var holidayHours = weeklyHolidayHours(dailyHours, weekDays);
     var hasHoliday = holidayHours > 0;
 
-    /* 평균임금 산정기간: 휴직·단축기간 제외 */
-    var exRanges = leaves.map(function (r) { return { s: utc(r.start), e: utc(r.end), kind: 'leave' }; });
-    if (shift) exRanges.push({ s: utc(shift.start), e: utc(shift.end), kind: 'shift' });
-    var win = averageWindow(hire, quit, exRanges, 91);
+    /* 평균임금 산정기간: 휴직·단축기간 제외(겹치는 날은 한 번만) */
+    var exRanges = mergedLeaveRanges.map(function (r) { return { s: r.s, e: r.e }; });
+    if (shift) exRanges.push({ s: utc(shift.start), e: utc(shift.end) });
+    var exMerged = mergeRanges(exRanges);
+    var win = averageWindow(hire, quit, exMerged, 91);
 
     var threeMonth = toNum(input.threeMonthTotal);
-    var avgDaily = threeMonth > 0 ? threeMonth / win.days : pay * 12 / 365;
-    var lawfulDaily = Math.max(avgDaily, base.daily);
+    /* 재직기간 중 제외기간을 빼고 남은 날이 한 달도 안 되면 평균임금을 낼 수 없다 → 통상임금으로 대신 */
+    var nonExcludedTotal = Math.max(0, serviceDays - unionDays(exMerged, hire, quit));
+    var avgFallback = !(win.days > 0) || (win.days < 30 && nonExcludedTotal < 30);
+    var avgDaily;
+    if (!avgFallback) {
+      avgDaily = threeMonth > 0 ? threeMonth / win.days : pay * 12 / 365;
+    } else {
+      avgDaily = base.daily;
+    }
+    var ordinaryDaily = base.daily;                          /* 1일 통상임금(단축 전) */
+    var lawfulDaily = Math.max(avgDaily, ordinaryDaily);      /* 퇴직금·연차용 1일 임금 */
     var severanceTotal = lawfulDaily * 30 * serviceDays / 365;
 
-    var leaveDays = leaves.reduce(function (s, r) { return s + r.days; }, 0);
-
+    /* 휴직·단축 일수는 병합해 실제 날짜만 센다 */
+    var leaveDays = unionDays(mergedLeaveRanges, hire, quit);
+    var shiftLeaveOverlapDays = shift ? unionDays(mergedLeaveRanges, shift.start, shift.end) : 0;
+    var shiftExclusiveDays = shift ? Math.max(0, shift.days - shiftLeaveOverlapDays) : 0;
     var rows = [];
     var below15 = preWeeklyHours < 15;
     var oneYearPlus = addMonths(hire, 12) <= quit;
@@ -434,36 +506,39 @@
     var annualApplicable = unused > 0 && !below15;
     rows.push({
       id: 'annual', group: 'annual', title: '미사용 연차수당',
-      amount: annualApplicable ? Math.round(unused * base.daily) : 0,
+      amount: annualApplicable ? Math.floor(unused * base.daily) : 0,
       applicable: annualApplicable, checked: annualApplicable,
       detail: unused > 0
-        ? '미사용 ' + unused + '일 × 1일 통상임금 ' + won(base.daily) + ' (통상시급 ' + won(base.hourly) + ' × ' + dailyHours + '시간)'
+        ? '미사용 ' + unused + '일 × 1일 통상임금 ' + won(base.daily) + ' (통상시급 ' + won(base.hourly) + ' × ' + hoursText(dailyHours) + ')'
         : '사용한 연차가 발생 연차보다 많거나 같아 미사용 연차가 없어요.'
     });
 
     /* 2. 육아휴직 기간이 근속에서 빠진 경우 */
     var leavePeriodAmount = (leaveDays > 0 && !noSeverance)
-      ? Math.round(lawfulDaily * 30 * leaveDays / 365) : 0;
+      ? Math.floor(lawfulDaily * 30 * leaveDays / 365) : 0;
     rows.push({
       id: 'leavePeriod', group: 'leave',
       title: pensionType === 'dc' ? '육아휴직 기간을 부담금 산정에서 뺐다면' : '육아휴직 기간을 근속에서 뺐다면',
       amount: leavePeriodAmount, applicable: leavePeriodAmount > 0, checked: leavePeriodAmount > 0,
       detail: leaveDays > 0
-        ? '휴직 ' + leaveDays + '일 × 1일 평균임금 ' + won(lawfulDaily) + ' × 30일 ÷ 365일'
+        ? '휴직 ' + leaveDays + '일' + (leaveMergeTrimmed > 0 ? '(겹친 ' + leaveMergeTrimmed + '일은 한 번만 셈)' : '') +
+          ' × 1일 평균임금 ' + won(lawfulDaily) + ' × 30일 ÷ 365일'
         : '육아휴직 기간이 입력되지 않았어요.'
     });
 
-    /* 3. 단축근무 퇴직금 */
+    /* 3. 단축근무 퇴직금 (휴직일은 위 2번에서 계산하므로 빼고 본다) */
     var shiftData = null;
     var shiftAmount = 0;
+    var shiftPayDays = Math.max(0, serviceDays - leaveDays);
     if (shift) {
       var shiftBase = wageBase(shift.pay, shift.hours, shift.weekDays);
       var shiftCompanyDaily = Math.max(shift.pay * 12 / 365, shiftBase.daily);
       var perDay = Math.max(0, lawfulDaily - shiftCompanyDaily);
-      shiftAmount = noSeverance ? 0 : Math.round(perDay * 30 * serviceDays / 365);
+      shiftAmount = noSeverance ? 0 : Math.floor(perDay * 30 * shiftPayDays / 365);
       shiftData = {
         hourly: shiftBase.hourly, daily: shiftBase.daily,
         companyDaily: shiftCompanyDaily, perDay: perDay, days: shift.days,
+        exclusiveDays: shiftExclusiveDays, payDays: shiftPayDays,
         start: shift.start, end: shift.end, hours: shift.hours, weekDays: shift.weekDays,
         pay: shift.pay, weeklyHours: shift.hours * shift.weekDays,
         holidayHours: weeklyHolidayHours(shift.hours, shift.weekDays)
@@ -473,7 +548,8 @@
         title: pensionType === 'dc' ? '단축 급여 기준으로 부담금을 넣었다면' : '단축 급여 기준으로 계산됐다면',
         amount: shiftAmount, applicable: shiftAmount > 0, checked: shiftAmount > 0,
         detail: perDay > 0
-          ? '1일 차이 ' + won(perDay) + ' × 30일 × 재직 ' + serviceDays + '일 ÷ 365일'
+          ? '1일 차이 ' + won(perDay) + ' × 30일 × 재직 ' + shiftPayDays + '일' +
+            (leaveDays > 0 ? '(휴직 ' + leaveDays + '일 제외)' : '') + ' ÷ 365일'
           : '단축 전 기준으로 계산하면 이미 충분히 지급된 것으로 보여요. 다만 회사가 단축 후 급여만으로 평균임금을 내고 통상임금 보정을 하지 않았다면 차액이 생길 수 있으니, 퇴직금 계산서를 확인해 보세요.'
       });
     } else {
@@ -490,34 +566,44 @@
     var extraHourly = shift && shiftData ? shiftData.hourly : base.hourly;
     if (shift && shift.extraHours > 0) {
       extraGross = shift.extraHours * extraHourly * 1.5;
-      extraAmount = Math.max(0, Math.round(extraGross - shift.extraPaid));
+      extraAmount = Math.max(0, Math.floor(extraGross - shift.extraPaid));
     }
     rows.push({
       id: 'extraPay', group: 'extra', title: '초과근무 가산수당 미지급분',
       amount: extraAmount, applicable: extraAmount > 0, checked: extraAmount > 0,
       detail: (shift && shift.extraHours > 0)
-        ? shift.extraHours + '시간 × 단축 중 통상시급 ' + won(extraHourly) + ' × 150%' + (shift.extraPaid > 0 ? ' − 받은 수당 ' + won(shift.extraPaid) : '')
+        ? hoursText(shift.extraHours) + ' × 단축 중 통상시급 ' + won(extraHourly) + ' × 150%' + (shift.extraPaid > 0 ? ' − 받은 수당 ' + won(shift.extraPaid) : '')
         : '초과근무 시간이 입력되지 않았어요.'
     });
 
-    /* 5. 실업급여 */
+    /* 5. 실업급여(구직급여) — 고용보험법 제45조
+       기초일액 = max(평균임금(휴직·단축기간 제외), 통상임금) → 상한 적용 → 최저기초일액
+       · 이직확인서에 적힌 대로(단축 후 시간·급여)와 단축 전 기준을 나란히 계산한다. */
     var docDailyHoursRaw = String(input.docDailyHours == null ? '' : input.docDailyHours).trim();
-    var filedHours = docDailyHoursRaw === '' ? (shift ? shift.hours : dailyHours) : toNum(docDailyHoursRaw);
+    var filedHours = docDailyHoursRaw === '' ? (shift ? shift.hours : dailyHours) : toDec(docDailyHoursRaw);
     if (filedHours < 1 || filedHours > 12) {
       warnings.push({ type: 'info', text: '이직확인서상 1일 소정근로시간이 1~12시간 범위를 벗어나 입력값을 무시했어요.' });
       filedHours = shift ? shift.hours : dailyHours;
     }
-    var reportedPay = toNum(input.uiReportedPay) || (shift ? shift.pay : pay);
-    var reportedHourly = shift && shiftData ? shiftData.hourly : base.hourly;
+    var reportedRaw = String(input.uiReportedPay == null ? '' : input.uiReportedPay).trim();
+    var reportedGiven = toNum(reportedRaw) > 0;
+    var reportedPay = toNum(reportedRaw) || (shift ? shift.pay : pay);
     var docAvgDaily = toNum(input.docAvgDaily);
-    var reportedDaily = docAvgDaily > 0
-      ? docAvgDaily
-      : Math.max(reportedPay * 12 / 365, reportedHourly * filedHours);
+
+    /* 이직확인서의 1일 평균임금: 적혀 있으면 그 값, 없으면 신고된 월 급여에서 추정.
+       단축이 없고 신고 금액도 따로 주지 않았다면, 회사가 정당한 평균임금을 적었다고 본다. */
+    var reportedAvgDaily;
+    if (docAvgDaily > 0) reportedAvgDaily = docAvgDaily;
+    else if (shift) reportedAvgDaily = reportedPay * 12 / 365;
+    else reportedAvgDaily = reportedGiven ? reportedPay * 12 / 365 : avgDaily;
+
+    /* 이직확인서에 적힌 시간·급여 기준 1일 통상임금 */
+    var reportedOrdinaryDaily = wageBase(reportedPay, filedHours, weekDays).daily;
 
     var floorFiled = yr.rule.minWage * 0.8 * filedHours;
     var floorPre = yr.rule.minWage * 0.8 * dailyHours;
-    var baseFiled = Math.min(yr.rule.uiBaseMax, reportedDaily);
-    var basePre = Math.min(yr.rule.uiBaseMax, lawfulDaily);
+    var baseFiled = Math.min(yr.rule.uiBaseMax, Math.max(reportedAvgDaily, reportedOrdinaryDaily));
+    var basePre = Math.min(yr.rule.uiBaseMax, Math.max(avgDaily, ordinaryDaily));
 
     function benefitDaily(baseDaily, floor) {
       var v = Math.max(floor, baseDaily * 0.6);
@@ -530,11 +616,13 @@
 
     rows.push({
       id: 'uiDiff', group: 'unemp',
-      title: shift ? '이직확인서를 단축 전 기준으로 정정했을 때' : '기초일액을 낮게 신고했다면',
-      amount: Math.round(uiDiff), applicable: uiDiff > 0, checked: uiDiff > 0,
+      title: shift ? '이직확인서를 단축 전 기준으로 정정했을 때' : '이직확인서 금액이 실제보다 낮다면',
+      amount: uiDiff, applicable: uiDiff > 0, checked: uiDiff > 0,
       detail: uiDiff > 0
         ? '1일 ' + won(dPre) + ' − 신고 기준 ' + won(dFiled) + ' = ' + won(perDayDiff) + ' × ' + benefitDays + '일'
-        : '이 조건에서는 두 기준의 1일 금액이 같아 차액이 없어요.'
+        : (shift
+          ? '이 조건에서는 두 기준의 1일 금액이 같아 차액이 없어요.'
+          : '이직확인서에 적힌 금액·시간으로 계산한 실업급여가 단축 전 기준과 같아 차액이 없어요. 회사에 청구할 돈이 아니라 고용센터가 지급하는 돈이라, 회사 청구액에는 넣지 않습니다.')
     });
 
     /* ── 계산 중 확인 사항 ── */
@@ -544,22 +632,43 @@
     if (below15) {
       warnings.push({ type: 'warn', text: '주 소정근로시간이 15시간 미만이면 퇴직금과 연차유급휴가 규정이 적용되지 않아요.' });
     }
-    if (win.movedBack) {
+    if (win.movedBack && !avgFallback) {
       warnings.push({
         type: 'warn',
         text: '퇴직 전 3개월이 모두 육아휴직·단축기간이라, 그 기간이 시작되기 전 3개월(' +
           fmtDate(win.start) + '~' + fmtDate(win.end) + ', ' + win.days + '일)을 평균임금 산정기간으로 잡았어요.' +
           (threeMonth > 0 ? ' 임금 총액도 이 기간 기준으로 입력했는지 확인해 주세요.' : '')
       });
-    } else if (win.excludedDays > 0) {
+    } else if (win.excludedDays > 0 && !avgFallback) {
       warnings.push({
         type: 'warn',
         text: '퇴직 전 3개월 중 육아휴직·단축기간 ' + win.excludedDays + '일을 빼고, 남은 ' + win.days + '일로 평균임금을 계산했어요.' +
           (threeMonth > 0 ? ' 임금 총액도 그 기간에 받은 임금을 빼고 입력했는지 확인해 주세요.' : '')
       });
     }
-    if (!win.full) {
+    if (!win.full && !avgFallback) {
       warnings.push({ type: 'info', text: '산정기간이 3개월이 되지 않아(' + win.days + '일), 입사일 이후 기간만으로 평균임금을 계산했어요.' });
+    }
+    if (avgFallback) {
+      warnings.push({
+        type: 'warn',
+        text: '재직기간이 거의 전부 육아휴직·단축기간이라 평균임금을 낼 수 있는 날이 없어요. 이런 때는 1일 통상임금(' +
+          won(base.daily) + ')을 평균임금으로 보고 계산했어요.' +
+          (threeMonth > 0 ? ' 입력한 3개월 임금 총액은 반영하지 않았습니다.' : '') +
+          ' 실제 금액은 회사·고용센터에 확인해 주세요.'
+      });
+    }
+    if (leaveMergeTrimmed > 0) {
+      warnings.push({
+        type: 'info',
+        text: '육아휴직 기간이 서로 겹쳐서, 겹친 ' + leaveMergeTrimmed + '일은 한 번만 계산했어요(실제 휴직 ' + leaveDays + '일).'
+      });
+    }
+    if (shift && shiftLeaveOverlapDays > 0) {
+      warnings.push({
+        type: 'info',
+        text: '단축근무 기간과 육아휴직 기간이 ' + shiftLeaveOverlapDays + '일 겹쳐요. 평균임금 산정에서 뺄 때는 그 날을 한 번만 뺐어요.'
+      });
     }
     leaves.forEach(function (r) {
       if (r.start < parseDate(RULES.leaveAttendanceFrom)) {
@@ -587,15 +696,16 @@
     var summaryBits = [];
     summaryBits.push('재직 ' + serviceText(serviceDays));
     summaryBits.push('1일 통상임금 ' + won(base.daily));
+    summaryBits.push((avgFallback ? '1일 평균임금(통상임금으로 대신) ' : '1일 평균임금 ') + won(avgDaily));
     summaryBits.push('월 소정근로시간 ' + base.monthlyHours + '시간' + (hasHoliday ? '(주휴 ' + holidayHours + '시간 포함)' : ''));
     if (leaveDays > 0) summaryBits.push('육아휴직 ' + leaveDays + '일');
-    if (shift) summaryBits.push('단축근무 ' + shift.days + '일(1일 ' + shift.hours + '시간·주 ' + shift.weekDays + '일)');
+    if (shift) summaryBits.push('단축근무 ' + shift.days + '일(1일 ' + hoursText(shift.hours) + '·주 ' + shift.weekDays + '일)');
 
     /* 이직확인서 4칸 점검 */
     var insuredStart = addMonths(quit, -18);
     if (hire > insuredStart) insuredStart = hire;
-    var leaveRanges = leaves.map(function (r) { return { s: utc(r.start), e: utc(r.end) }; });
-    var insuredEstimate = insuredUnitsFor(insuredStart, quit, weekDays, hasHoliday, leaveRanges);
+    var insuredSpan = diffDays(insuredStart, quit) + 1;
+    var insuredEstimate = insuredUnitsFor(insuredStart, quit, weekDays, hasHoliday, mergedLeaveRanges);
     var docCheck = buildDocCheck({
       docReason: String(input.docReason || ''),
       myReason: String(input.myReason || ''),
@@ -604,7 +714,9 @@
       docDailyHoursRaw: docDailyHoursRaw,
       filedHours: filedHours,
       dailyHours: dailyHours,
-      lawfulDaily: lawfulDaily,
+      avgDaily: avgDaily,
+      ordinaryDaily: ordinaryDaily,
+      insuredSpan: insuredSpan,
       insuredEstimate: insuredEstimate,
       insuredStart: insuredStart,
       shift: !!shift,
@@ -612,7 +724,7 @@
     });
 
     var ctx = {
-      lawfulDaily: lawfulDaily, base: base, serviceDays: serviceDays,
+      lawfulDaily: lawfulDaily, avgDaily: avgDaily, base: base, serviceDays: serviceDays,
       baseFiled: Math.round(baseFiled), basePre: Math.round(basePre),
       dFiled: dFiled, dPre: dPre, benefitDays: benefitDays,
       floorFiled: floorFiled, floorPre: floorPre, filedHours: filedHours,
@@ -630,16 +742,17 @@
         weeklyHours: preWeeklyHours, holidayHours: holidayHours,
         monthlyHours: base.monthlyHours, hourly: base.hourly, dailyOrdinary: base.daily,
         windowStart: win.start, windowEnd: win.end, windowDays: win.days,
-        windowExcluded: win.excludedDays, windowFull: win.full,
+        windowExcluded: win.excludedDays, windowFull: win.full, windowNone: !!win.none,
         threeMonthUsed: threeMonth,
-        avgDaily: avgDaily, lawfulDaily: lawfulDaily,
-        severanceTotal: Math.round(severanceTotal), leaveDays: leaveDays,
+        avgDaily: avgDaily, avgFallback: avgFallback, ordinaryDaily: ordinaryDaily, lawfulDaily: lawfulDaily,
+        reportedAvgDaily: reportedAvgDaily, reportedOrdinaryDaily: reportedOrdinaryDaily,
+        severanceTotal: Math.floor(severanceTotal), leaveDays: leaveDays,
         shiftDays: shift ? shift.days : 0, shiftData: shiftData,
         benefitDays: benefitDays, dFiled: dFiled, dPre: dPre,
         baseFiled: Math.round(baseFiled), basePre: Math.round(basePre),
         floorFiled: floorFiled, floorPre: floorPre, filedHours: filedHours,
         pensionType: pensionType,
-        insuredEstimate: insuredEstimate,
+        insuredEstimate: insuredEstimate, insuredSpan: insuredSpan,
         annual: { days: annualDays, used: annualUsed, unused: unused, auto: auto ? auto.days : 0, label: auto ? auto.label : '' },
         noSeverance: noSeverance
       },
@@ -648,7 +761,9 @@
       cards: buildCards(rows, shiftData, ctx),
       docCheck: docCheck,
       summary: summaryBits.join(' · '),
-      total: total
+      total: total,
+      companyTotal: rows.reduce(function (s, r) { return s + (r.group !== 'unemp' && r.applicable && r.checked ? r.amount : 0); }, 0),
+      unempTotal: rows.reduce(function (s, r) { return s + (r.group === 'unemp' && r.applicable && r.checked ? r.amount : 0); }, 0)
     };
   }
 
@@ -699,7 +814,13 @@
 
     /* ② 피보험단위기간 */
     if (c.docInsuredDays > 0) {
-      if (c.docInsuredDays < 180 && c.insuredEstimate >= 180) {
+      if (c.insuredSpan > 0 && c.docInsuredDays > c.insuredSpan) {
+        items.push({
+          no: 2, title: '피보험단위기간', status: 'warn',
+          actual: c.docInsuredDays + '일', expected: '추정 ' + c.insuredEstimate + '일(18개월 최대 ' + c.insuredSpan + '일)',
+          message: '이직 전 18개월(' + fmtDate(c.insuredStart) + '~' + fmtDate(c.quit) + ')은 모두 ' + c.insuredSpan + '일이라, 그보다 큰 기재는 나올 수 없어요. 기간을 다시 확인하거나 회사에 산정 근거를 요청하세요.'
+        });
+      } else if (c.docInsuredDays < 180 && c.insuredEstimate >= 180) {
         items.push({
           no: 2, title: '피보험단위기간', status: 'risk',
           actual: c.docInsuredDays + '일', expected: '추정 ' + c.insuredEstimate + '일(180일 이상)',
@@ -727,28 +848,31 @@
       });
     }
 
-    /* ③ 평균임금 */
+    /* ③ 평균임금 — 비교 기준은 '휴직·단축기간을 뺀 평균임금'(통상임금 보정 전) */
     if (c.docAvgDaily > 0) {
-      var d = Math.round(c.lawfulDaily - c.docAvgDaily);
+      var d = Math.round(c.avgDaily - c.docAvgDaily);
+      var ordinaryNote = (c.ordinaryDaily > c.avgDaily)
+        ? ' 참고로 통상임금이 더 커서(' + won(c.ordinaryDaily) + ') 실업급여 1일액은 통상임금 기준으로 정해져요.'
+        : '';
       if (d > 1000) {
         items.push({
           no: 3, title: '평균임금(1일)', status: 'warn',
-          actual: won(c.docAvgDaily), expected: won(Math.round(c.lawfulDaily)) + ' (계산값)',
-          message: '기재된 1일 평균임금이 계산값보다 ' + won(d) + ' 낮아요. 휴직·단축기간을 빼지 않았거나, 상여금·연차수당을 넣지 않은 경우가 많습니다.'
+          actual: won(c.docAvgDaily), expected: won(Math.round(c.avgDaily)) + ' (계산한 평균임금)',
+          message: '기재된 1일 평균임금이 계산한 평균임금보다 ' + won(d) + ' 낮아요. 휴직·단축기간을 빼지 않았거나, 상여금·연차수당을 넣지 않은 경우가 많아요.' + ordinaryNote
         });
       } else {
         items.push({
           no: 3, title: '평균임금(1일)', status: 'ok',
-          actual: won(c.docAvgDaily), expected: won(Math.round(c.lawfulDaily)) + ' (계산값)',
-          message: '기재된 금액이 계산값보다 낮지 않아요. 이 항목으로 손해 볼 여지는 크지 않습니다.'
+          actual: won(c.docAvgDaily), expected: won(Math.round(c.avgDaily)) + ' (계산한 평균임금)',
+          message: '기재된 평균임금이 계산값과 비슷해요. 이 항목으로 손해 볼 여지는 크지 않습니다.' + ordinaryNote
         });
       }
     } else {
       items.push({
         no: 3, title: '평균임금(1일)', status: 'unknown',
         actual: '이직확인서 사본에서 확인해 주세요',
-        expected: won(Math.round(c.lawfulDaily)) + ' (계산값)',
-        message: '평균임금은 휴직·단축기간을 빼고, 3개월 안에 지급된 상여금·연차수당을 넣어 계산해요.'
+        expected: won(Math.round(c.avgDaily)) + ' (계산한 평균임금)',
+        message: '평균임금은 휴직·단축기간을 빼고, 3개월 안에 지급된 상여금·연차수당을 넣어 계산해요. 다만 이 금액이 통상임금보다 적으면 실업급여는 통상임금을 기준으로 계산됩니다(같은 법 제45조 제2항).'
       });
     }
 
@@ -757,13 +881,13 @@
       if (c.shift && c.filedHours < c.dailyHours) {
         items.push({
           no: 4, title: '1일 소정근로시간', status: 'warn',
-          actual: c.filedHours + '시간', expected: c.dailyHours + '시간(단축 전)',
-          message: '단축 후 시간으로 적혀 있어요. 이 시간이 최저기초일액(하한)을 낮추는 기준이 되므로, 단축 전 시간으로 볼 여지가 있는지 관할 고용센터에 확인해 보세요.'
+          actual: hoursText(c.filedHours), expected: hoursText(c.dailyHours) + '(단축 전)',
+          message: '단축 후 시간으로 적혀 있어요. 이 시간이 통상임금·최저기초일액(하한)을 낮추는 기준이 되므로, 단축 전 시간으로 볼 여지가 있는지 관할 고용센터에 확인해 보세요.'
         });
       } else {
         items.push({
           no: 4, title: '1일 소정근로시간', status: 'ok',
-          actual: c.filedHours + '시간', expected: c.dailyHours + '시간',
+          actual: hoursText(c.filedHours), expected: hoursText(c.dailyHours),
           message: '적힌 시간이 단축 전 소정근로시간과 같거나 커서, 이 항목으로 하한이 낮아지지는 않아요.'
         });
       }
@@ -771,8 +895,8 @@
       items.push({
         no: 4, title: '1일 소정근로시간', status: 'unknown',
         actual: '이직확인서 사본에서 확인해 주세요',
-        expected: (c.shift ? c.dailyHours + '시간(단축 전) / 단축 후 ' : '') + c.filedHours + '시간',
-        message: '이 시간이 최저기초일액(하한)을 정하는 기준이에요. 단축근무 뒤라면 단축 후 시간으로 적혀 있는지 확인하세요.'
+        expected: (c.shift ? hoursText(c.dailyHours) + '(단축 전) / 단축 후 ' : '') + hoursText(c.filedHours),
+        message: '이 시간이 통상임금·최저기초일액(하한)을 정하는 기준이에요. 단축근무 뒤라면 단축 후 시간으로 적혀 있는지 확인하세요.'
       });
     }
 
@@ -800,13 +924,13 @@
   function compareFor(id, shiftData, ctx) {
     if (id !== 'unemp') return null;
     var a = {
-      tag: '①', label: '이직확인서에 적힌 대로 (1일 ' + ctx.filedHours + '시간)',
+      tag: '①', label: '이직확인서에 적힌 대로 (1일 ' + hoursText(ctx.filedHours) + ')',
       value: won(ctx.dFiled),
       sub: '기초일액 ' + won(ctx.baseFiled) + ' · 하한 ' + won(Math.round(ctx.floorFiled))
     };
     if (ctx.filedHours === ctx.dailyHours) return [a];
     var b = {
-      tag: '②', label: '단축 전 소정근로시간 기준 (1일 ' + ctx.dailyHours + '시간)',
+      tag: '②', label: '단축 전 소정근로시간 기준 (1일 ' + hoursText(ctx.dailyHours) + ')',
       value: won(ctx.dPre),
       sub: '기초일액 ' + won(ctx.basePre) + ' · 하한 ' + won(Math.round(ctx.floorPre))
     };
@@ -816,13 +940,14 @@
   function extraNote(id, shiftData, ctx) {
     if (id === 'unemp') {
       var perDay = ctx.dPre - ctx.dFiled;
-      return '적용 기준: ' + ctx.yearLabel + ' 이직자 · 상한 ' + won(ctx.uiDailyMax) + ' / 하한 ' +
+      return '기초일액은 평균임금(' + won(ctx.avgDaily) + ')과 통상임금 중 큰 금액을 써요 · 적용 기준: ' + ctx.yearLabel + ' 이직자 · 상한 ' + won(ctx.uiDailyMax) + ' / 하한 ' +
         won(ctx.floor8) + '(1일 8시간) · 최저임금 ' + comma(ctx.minWage) + '원' +
         (perDay > 0 ? ' · 두 기준의 차이는 하루 ' + won(perDay) + ', ' + ctx.benefitDays + '일이면 ' + won(perDay * ctx.benefitDays) : '');
     }
     if (id === 'shift' && shiftData) {
       return '단축 전 기준 1일 평균임금 ' + won(ctx.lawfulDaily) + ' / 단축 급여 기준 ' + won(Math.round(shiftData.companyDaily)) +
-        ' · 단축 후 주 소정근로시간 ' + shiftData.weeklyHours + '시간' + (shiftData.holidayHours > 0 ? '(주휴 ' + shiftData.holidayHours + '시간 포함)' : '');
+        ' · 단축 후 주 소정근로시간 ' + shiftData.weeklyHours + '시간' + (shiftData.holidayHours > 0 ? '(주휴 ' + shiftData.holidayHours + '시간 포함)' : '') +
+        (shiftData.payDays < ctx.serviceDays ? ' · 휴직 ' + (ctx.serviceDays - shiftData.payDays) + '일은 위 ②에서 따로 계산해서 겹치지 않게 뺐어요' : '');
     }
     if (id === 'leave') {
       return '정당한 퇴직금 추정 ' + won(ctx.lawfulDaily) + ' × 30일 × ' + ctx.serviceDays + '일 ÷ 365일';
@@ -902,27 +1027,44 @@
     var totalAmountEl = document.getElementById('total-amount');
     var totalSubEl = document.getElementById('total-sub');
     var totalListEl = document.getElementById('total-list');
+    var unempWrapEl = document.getElementById('total-unemp');
+    var unempAmountEl = document.getElementById('unemp-amount');
+    var unempListEl = document.getElementById('unemp-list');
+    var totalSumEl = document.getElementById('total-sum');
+    var totalSumValueEl = document.getElementById('total-sum-value');
     var basisEl = document.getElementById('basis-line');
     var docPanel = document.getElementById('doc-check');
     var docItemsEl = document.getElementById('doc-items');
     var docVerdictEl = document.getElementById('doc-verdict');
+    var copyStatus = document.getElementById('copy-status');
     var lastResult = null;
+    var LEAVE_MAX = 3;
 
-    function bindMoney(el) {
+    /* 금액·일수 칸: 정수만. 소수 칸(allowDecimal): 7.5처럼 첫째 자리까지. */
+    function bindNumber(el, allowDecimal) {
       if (!el) return;
+      if (allowDecimal) { el.setAttribute('inputmode', 'decimal'); el.setAttribute('type', 'text'); }
       el.addEventListener('input', function () {
-        var digits = el.value.replace(/[^0-9]/g, '');
-        if (digits !== el.value) el.value = digits;
+        var cleaned = allowDecimal
+          ? el.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1')
+          : el.value.replace(/[^0-9]/g, '');
+        if (cleaned !== el.value) el.value = cleaned;
       });
       el.addEventListener('blur', function () {
-        var n = toNum(el.value);
-        el.value = n > 0 ? comma(n) : '';
+        if (allowDecimal) {
+          var d = toDec(el.value);
+          el.value = d > 0 ? flexNum(d) : '';
+        } else {
+          var n = toNum(el.value);
+          el.value = n > 0 ? comma(n) : '';
+        }
       });
     }
     ['monthlyPay', 'threeMonthTotal', 'shiftPay', 'extraPaid', 'uiReportedPay', 'annualDays', 'annualUsed',
-     'uiBenefitDays', 'dailyHours', 'weekDays', 'shiftHours', 'shiftWeekDays', 'extraHours', 'uiAge',
-     'docDailyHours', 'docInsuredDays', 'docAvgDaily']
-      .forEach(function (id) { bindMoney(document.getElementById(id)); });
+     'uiBenefitDays', 'weekDays', 'shiftWeekDays', 'uiAge', 'docInsuredDays', 'docAvgDaily']
+      .forEach(function (id) { bindNumber(document.getElementById(id), false); });
+    ['dailyHours', 'shiftHours', 'extraHours', 'docDailyHours']
+      .forEach(function (id) { bindNumber(document.getElementById(id), true); });
 
     /* 연차 자동 계산 */
     var annualInput = document.getElementById('annualDays');
@@ -933,6 +1075,13 @@
     function refreshAnnualAuto() {
       var hire = parseDate(document.getElementById('hireDate').value);
       var quit = parseDate(document.getElementById('quitDate').value);
+      var hours = toDec(document.getElementById('dailyHours').value) || 8;
+      var days = toNum(document.getElementById('weekDays').value) || 5;
+      if (hours * days < 15) {
+        if (!annualEdited) annualInput.value = '0';
+        annualHint.textContent = '주 소정근로시간이 15시간 미만이면 연차유급휴가 규정이 적용되지 않아요.';
+        return;
+      }
       if (!hire || !quit || diffDays(hire, quit) <= 0) return;
       var auto = annualLeave(hire, quit);
       if (!annualEdited) annualInput.value = String(auto.days);
@@ -940,6 +1089,8 @@
     }
     document.getElementById('hireDate').addEventListener('change', refreshAnnualAuto);
     document.getElementById('quitDate').addEventListener('change', refreshAnnualAuto);
+    document.getElementById('dailyHours').addEventListener('change', refreshAnnualAuto);
+    document.getElementById('weekDays').addEventListener('change', refreshAnnualAuto);
 
     /* 소정급여일수 자동 */
     function refreshBenefitDays() {
@@ -954,7 +1105,7 @@
     document.getElementById('uiAge').addEventListener('blur', refreshBenefitDays);
     document.getElementById('uiInsured').addEventListener('change', refreshBenefitDays);
 
-    /* 육아휴직 기간 추가 */
+    /* 육아휴직 기간 추가·삭제 */
     var leaveList = document.getElementById('leave-list');
     var addLeaveBtn = document.getElementById('add-leave');
     function leaveRowHtml(idx) {
@@ -962,26 +1113,58 @@
         '<div class="grid2">' +
         '<label class="field"><span class="label">시작일</span><input type="date" id="leaveStart-' + idx + '" class="leave-start"></label>' +
         '<label class="field"><span class="label">종료일</span><input type="date" id="leaveEnd-' + idx + '" class="leave-end"></label>' +
-        '</div><p class="period-note" data-role="leave-length"></p></div>';
+        '</div>' +
+        '<div class="period-foot"><p class="period-note" data-role="leave-length"></p>' +
+        '<button type="button" class="period-del" data-role="del-leave">이 기간 지우기</button></div></div>';
     }
-    if (addLeaveBtn) {
+
+    function reindexLeave() {
+      if (!leaveList) return;
+      var rows = Array.prototype.slice.call(leaveList.querySelectorAll('.period-row'));
+      rows.forEach(function (row, i) {
+        row.setAttribute('data-index', String(i));
+        var s = row.querySelector('.leave-start'), e = row.querySelector('.leave-end');
+        if (s) s.id = 'leaveStart-' + i;
+        if (e) e.id = 'leaveEnd-' + i;
+        var del = row.querySelector('[data-role="del-leave"]');
+        if (del) del.hidden = rows.length <= 1;
+      });
+      if (addLeaveBtn) {
+        var full = rows.length >= LEAVE_MAX;
+        addLeaveBtn.disabled = full;
+        addLeaveBtn.textContent = full ? '기간은 최대 3개까지' : '＋ 기간 추가 (나눠 쓴 경우)';
+      }
+    }
+
+    if (addLeaveBtn && leaveList) {
       addLeaveBtn.addEventListener('click', function () {
         var idx = leaveList.querySelectorAll('.period-row').length;
-        if (idx >= 3) { addLeaveBtn.disabled = true; addLeaveBtn.textContent = '기간은 최대 3개까지'; return; }
+        if (idx >= LEAVE_MAX) return;
         leaveList.insertAdjacentHTML('beforeend', leaveRowHtml(idx));
-        if (idx + 1 >= 3) { addLeaveBtn.disabled = true; addLeaveBtn.textContent = '기간은 최대 3개까지'; }
+        reindexLeave();
       });
     }
 
-    leaveList.addEventListener('change', function (e) {
-      var row = e.target.closest('.period-row');
-      if (!row) return;
-      var note = row.querySelector('[data-role="leave-length"]');
-      var s = parseDate(row.querySelector('.leave-start').value);
-      var en = parseDate(row.querySelector('.leave-end').value);
-      if (s && en && en >= s) note.textContent = diffDays(s, en) + 1 + '일';
-      else note.textContent = '';
-    });
+    if (leaveList) {
+      leaveList.addEventListener('click', function (e) {
+        var del = e.target.closest('[data-role="del-leave"]');
+        if (!del) return;
+        var row = del.closest('.period-row');
+        var rows = leaveList.querySelectorAll('.period-row');
+        if (!row || rows.length <= 1) return;
+        row.parentNode.removeChild(row);
+        reindexLeave();
+      });
+
+      leaveList.addEventListener('change', function (e) {
+        var row = e.target.closest('.period-row');
+        if (!row) return;
+        var note = row.querySelector('[data-role="leave-length"]');
+        var s = parseDate(row.querySelector('.leave-start').value);
+        var en = parseDate(row.querySelector('.leave-end').value);
+        if (note) note.textContent = (s && en && en >= s) ? diffDays(s, en) + 1 + '일' : '';
+      });
+    }
 
     function collect() {
       var leaves = [];
@@ -1020,15 +1203,39 @@
       return document.getElementById(field);
     }
 
+    function clearResult() {
+      lastResult = null;
+      resultPanel.hidden = true;
+      cardsEl.innerHTML = '';
+      warningsEl.innerHTML = '';
+      warningsEl.hidden = true;
+      summaryEl.textContent = '';
+      if (basisEl) basisEl.textContent = '';
+      if (totalAmountEl) totalAmountEl.textContent = '0원';
+      if (totalSubEl) totalSubEl.textContent = '';
+      if (totalListEl) totalListEl.innerHTML = '';
+      if (unempWrapEl) unempWrapEl.hidden = true;
+      if (unempAmountEl) unempAmountEl.textContent = '0원';
+      if (unempListEl) unempListEl.innerHTML = '';
+      if (totalSumEl) totalSumEl.hidden = true;
+      if (docPanel) docPanel.hidden = true;
+      if (docItemsEl) docItemsEl.innerHTML = '';
+      if (docVerdictEl) docVerdictEl.textContent = '';
+      if (copyStatus) copyStatus.textContent = '';
+    }
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       clearErrors();
       var res = compute(collect());
       if (!res.ok) {
         var first = res.errors[0];
-        errorEl.textContent = res.errors.length > 1
+        var hadResult = lastResult !== null;
+        clearResult();
+        errorEl.innerHTML = '<span>' + (res.errors.length > 1
           ? first.message + ' (외 ' + (res.errors.length - 1) + '건)'
-          : first.message;
+          : first.message) + '</span>' +
+          (hadResult ? '<span class="form-error-sub">이전 계산 결과는 지웠어요. 입력을 고친 뒤 다시 계산해 주세요.</span>' : '');
         errorEl.hidden = false;
         var el = fieldElement(first.field);
         if (el) {
@@ -1054,8 +1261,10 @@
       if (basisEl) {
         basisEl.innerHTML = '적용 기준: 이직일 ' + res.meta.basisLabel + ' · 구직급여 상한 ' +
           comma(res.meta.dailyMax) + '원 / 하한 ' + comma(res.meta.dailyMin) +
-          '원(1일 8시간) · 평균임금 산정기간 ' + fmtDate(res.meta.windowStart) + '~' + fmtDate(res.meta.windowEnd) +
-          '(' + res.meta.windowDays + '일)';
+          '원(1일 8시간) · ' + (res.meta.avgFallback
+            ? '평균임금 산정기간을 잡을 수 없어 1일 통상임금 ' + comma(Math.round(res.meta.ordinaryDaily)) + '원으로 계산'
+            : '평균임금 산정기간 ' + fmtDate(res.meta.windowStart) + '~' + fmtDate(res.meta.windowEnd) +
+              '(' + res.meta.windowDays + '일) · 1일 평균임금 ' + comma(Math.round(res.meta.avgDaily)) + '원');
       }
 
       cardsEl.innerHTML = res.cards.map(cardHtml).join('');
@@ -1101,17 +1310,38 @@
 
     function refreshSums() {
       if (!lastResult) return;
-      var total = 0, included = 0, applicableCount = 0;
+      var company = 0, companyCount = 0, companyIncluded = 0;
+      var unemp = 0, unempIncluded = 0;
       lastResult.rows.forEach(function (r) {
-        if (r.applicable) applicableCount++;
-        if (r.applicable && r.checked) { total += r.amount; included++; }
+        if (!r.applicable) return;
+        if (r.group === 'unemp') {
+          if (r.checked) { unemp += r.amount; unempIncluded++; }
+          return;
+        }
+        companyCount++;
+        if (r.checked) { company += r.amount; companyIncluded++; }
       });
-      totalAmountEl.textContent = won(total);
-      totalSubEl.textContent = applicableCount + '개 항목 중 ' + included + '개 포함';
-      totalListEl.innerHTML = lastResult.rows.filter(function (r) { return r.applicable && r.checked; })
+      totalAmountEl.textContent = won(company);
+      totalSubEl.textContent = companyCount + '개 항목 중 ' + companyIncluded + '개 포함';
+      totalListEl.innerHTML = lastResult.rows.filter(function (r) { return r.group !== 'unemp' && r.applicable && r.checked; })
         .map(function (r) {
           return '<li><span>' + r.title + '</span><span>' + won(r.amount) + '</span></li>';
         }).join('') || '<li><span>포함된 항목이 없어요</span><span>0원</span></li>';
+
+      /* 실업급여는 회사가 아니라 고용센터에서 받는 돈이라 따로 보여 준다 */
+      if (unempWrapEl) {
+        unempWrapEl.hidden = !(unempIncluded > 0);
+        unempAmountEl.textContent = won(unemp);
+        unempListEl.innerHTML = lastResult.rows.filter(function (r) { return r.group === 'unemp' && r.applicable && r.checked; })
+          .map(function (r) {
+            return '<li><span>' + r.title + '</span><span>' + won(r.amount) + '</span></li>';
+          }).join('');
+      }
+      if (totalSumEl) {
+        var both = company + unemp;
+        totalSumEl.hidden = !(unempIncluded > 0);
+        if (totalSumValueEl) totalSumValueEl.textContent = won(both);
+      }
 
       lastResult.cards.forEach(function (card) {
         var el = document.querySelector('[data-card-sum="' + card.id + '"]');
@@ -1122,19 +1352,53 @@
       });
     }
 
+    /* 전체 초기화 */
+    var resetBtn = document.getElementById('reset-form');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        form.reset();
+        if (leaveList) {
+          Array.prototype.slice.call(leaveList.querySelectorAll('.period-row')).forEach(function (row, i) {
+            if (i > 0) row.parentNode.removeChild(row);
+            else {
+              var s = row.querySelector('.leave-start'), e = row.querySelector('.leave-end');
+              var note = row.querySelector('[data-role="leave-length"]');
+              if (s) s.value = '';
+              if (e) e.value = '';
+              if (note) note.textContent = '';
+            }
+          });
+          reindexLeave();
+        }
+        annualEdited = false;
+        annualInput.value = '';
+        annualHint.textContent = '입사일을 넣으면 자동으로 채워요. 직접 고쳐도 됩니다.';
+        var daysHint = document.getElementById('ui-days-hint');
+        if (daysHint) daysHint.textContent = '나이와 가입기간을 넣으면 자동으로 맞춰 드려요.';
+        clearErrors();
+        clearResult();
+      });
+    }
+
     /* 결과 복사 */
     var copyBtn = document.getElementById('copy-result');
-    var copyStatus = document.getElementById('copy-status');
     if (copyBtn) {
       copyBtn.addEventListener('click', function () {
         if (!lastResult) return;
         var lines = ['[육아휴직·단축근무 정산 자가 점검 메모]'];
+        var company = 0, unemp = 0;
         lastResult.rows.forEach(function (r) {
-          if (r.applicable) lines.push('· ' + r.title + ': ' + won(r.amount) + (r.checked ? '' : ' (미포함)'));
+          if (!r.applicable) return;
+          if (r.group === 'unemp') { if (r.checked) unemp += r.amount; return; }
+          lines.push('· ' + r.title + ': ' + won(r.amount) + (r.checked ? '' : ' (미포함)'));
+          if (r.checked) company += r.amount;
         });
-        var total = lastResult.rows.reduce(function (s, r) { return s + (r.applicable && r.checked ? r.amount : 0); }, 0);
-        lines.push('합계(최대 추정): ' + won(total));
-        lines.push('평균임금 산정기간: ' + fmtDate(lastResult.meta.windowStart) + '~' + fmtDate(lastResult.meta.windowEnd) + ' (' + lastResult.meta.windowDays + '일)');
+        lines.push('회사에 청구할 금액(최대 추정): ' + won(company));
+        if (unemp > 0) {
+          lines.push('고용센터에 이직확인서 정정을 요청해 받는 실업급여 차액(참고): ' + won(unemp));
+          lines.push('둘을 합치면: ' + won(company + unemp));
+        }
+        lines.push('평균임금 산정기간: ' + fmtDate(lastResult.meta.windowStart) + '~' + fmtDate(lastResult.meta.windowEnd) + ' (' + lastResult.meta.windowDays + '일, 1일 평균임금 ' + won(Math.round(lastResult.meta.avgDaily)) + ')');
         lines.push('※ 참고용 추정치입니다. 실제 산정·청구는 고용노동부 1350 또는 관할 고용센터·공인노무사에게 확인하세요.');
         lines.push('기준: ' + RULES.basis + ' · ' + lastResult.summary);
         var text = lines.join('\n');

@@ -58,7 +58,7 @@
         <div><dt>평균임금</dt><dd>퇴직 전 3개월 동안 받은 임금 총액을 그 기간 날짜 수로 나눈 금액. 퇴직금의 기준이에요.</dd></div>
         <div><dt>평균임금 산정제외기간</dt><dd>육아휴직·단축기간처럼 평균임금 계산에서 빼 주는 기간. 그 기간을 빼고 직전 3개월로 계산해요.</dd></div>
         <div><dt>피보험단위기간</dt><dd>고용보험에서 ‘보수를 받은 날’을 세는 기간. 실업급여를 받으려면 합쳐서 180일 이상이어야 해요.</dd></div>
-        <div><dt>기초일액</dt><dd>실업급여 하루치를 계산하는 밑값. 보통 평균임금을 쓰고, 통상임금이 더 크면 통상임금을 써요.</dd></div>
+        <div><dt>기초일액</dt><dd>실업급여 하루치를 계산하는 밑값. 이직 전 3개월 <b>평균임금</b>(휴직·단축기간은 빼고 계산)을 쓰고, 그 금액이 통상임금보다 적으면 통상임금을 써요.</dd></div>
         <div><dt>소정급여일수</dt><dd>실업급여를 받을 수 있는 날 수. 나이와 가입기간에 따라 120~270일이에요.</dd></div>
         <div><dt>이직확인서</dt><dd>회사가 고용센터에 내는 퇴사 확인 서류. 이직사유·피보험단위기간·평균임금·1일 소정근로시간 네 칸이 중요해요.</dd></div>
         <div><dt>간이대지급금</dt><dd>회사가 돈을 줄 수 없을 때 나라(근로복지공단)가 대신 먼저 주는 제도. 나중에 나라가 회사에 받아내요.</dd></div>
@@ -97,8 +97,8 @@
           <div class="grid2">
             <label class="field">
               <span class="label">1일 근무시간 <em>단축 전</em></span>
-              <span class="input-wrap"><input type="text" id="dailyHours" name="dailyHours" inputmode="numeric" value="8" autocomplete="off"><span class="unit">시간</span></span>
-              <span class="hint"><b class="term">소정근로시간</b> = 회사와 정한 하루 근무시간.</span>
+              <span class="input-wrap"><input type="text" id="dailyHours" name="dailyHours" inputmode="decimal" value="8" autocomplete="off"><span class="unit">시간</span></span>
+              <span class="hint"><b class="term">소정근로시간</b> = 회사와 정한 하루 근무시간. 7.5처럼 소수로도 적을 수 있어요.</span>
             </label>
             <label class="field">
               <span class="label">주 근무일수 <em>단축 전</em></span>
@@ -143,7 +143,10 @@
                   <input type="date" id="leaveEnd-0" class="leave-end" autocomplete="off">
                 </label>
               </div>
-              <p class="period-note" data-role="leave-length"></p>
+              <div class="period-foot">
+                <p class="period-note" data-role="leave-length"></p>
+                <button type="button" class="period-del" data-role="del-leave" hidden>이 기간 지우기</button>
+              </div>
             </div>
           </div>
           <button type="button" class="btn-ghost" id="add-leave">＋ 기간 추가 (나눠 쓴 경우)</button>
@@ -167,8 +170,8 @@
           <div class="grid2">
             <label class="field">
               <span class="label">단축 후 1일 근무시간</span>
-              <span class="input-wrap"><input type="text" id="shiftHours" inputmode="numeric" placeholder="예: 6" autocomplete="off"><span class="unit">시간</span></span>
-              <span class="hint">비우면 단축 전과 같다고 봐요.</span>
+              <span class="input-wrap"><input type="text" id="shiftHours" inputmode="decimal" placeholder="예: 6 또는 7.5" autocomplete="off"><span class="unit">시간</span></span>
+              <span class="hint">비우면 단축 전과 같다고 봐요. 소수(7.5)도 적을 수 있어요.</span>
             </label>
             <label class="field">
               <span class="label">단축 후 주 근무일수</span>
@@ -186,7 +189,7 @@
           <div class="grid2">
             <label class="field">
               <span class="label">단축 중 초과근무 <em>합계</em></span>
-              <span class="input-wrap"><input type="text" id="extraHours" inputmode="numeric" placeholder="예: 24" autocomplete="off"><span class="unit">시간</span></span>
+              <span class="input-wrap"><input type="text" id="extraHours" inputmode="decimal" placeholder="예: 24" autocomplete="off"><span class="unit">시간</span></span>
               <span class="hint">줄어든 시간을 넘겨 일한 시간의 합계</span>
             </label>
             <label class="field">
@@ -256,7 +259,7 @@
           <div class="grid2">
             <label class="field">
               <span class="label">이직확인서상 1일 근무시간</span>
-              <span class="input-wrap"><input type="text" id="docDailyHours" inputmode="numeric" placeholder="예: 6" autocomplete="off"><span class="unit">시간</span></span>
+              <span class="input-wrap"><input type="text" id="docDailyHours" inputmode="decimal" placeholder="예: 6" autocomplete="off"><span class="unit">시간</span></span>
               <span class="hint">비우면 단축 후 시간(없으면 단축 전)으로 봐요.</span>
             </label>
             <label class="field">
@@ -297,6 +300,7 @@
                 <option value="26">26 · 내 귀책사유로 징계해고·권고사직</option>
                 <option value="31">31 · 정년</option>
                 <option value="32">32 · 계약기간 만료</option>
+                <option value="41">41 · 고용보험 미적용 사업장에서 일함</option>
               </select>
             </label>
           </div>
@@ -308,6 +312,7 @@
         <div class="form-actions">
           <button type="submit" class="btn-primary" id="calc-submit">정산액 계산하기</button>
           <button type="button" class="btn-ghost" id="fill-example">예시 값으로 먼저 둘러보기</button>
+          <button type="button" class="btn-ghost" id="reset-form">입력 전체 지우기</button>
         </div>
         <p class="privacy">입력한 값은 이 브라우저 안에서만 계산되고, 어디로도 보내지 않아요.</p>
       </form>
@@ -324,11 +329,17 @@
 
       <div class="total" id="total-block">
         <div class="total-head">
-          <span class="total-label">최대 예상 청구액</span>
+          <span class="total-label">회사에 청구할 금액</span>
           <span class="total-sub" id="total-sub"></span>
         </div>
         <p class="total-amount" id="total-amount">0원</p>
         <ul class="total-list" id="total-list"></ul>
+        <div class="total-unemp" id="total-unemp" hidden>
+          <p class="total-unemp-label">고용센터에 이직확인서 정정을 요청해 받는 실업급여 차액 <em>(회사에 청구하는 돈이 아니에요)</em></p>
+          <p class="total-unemp-amount" id="unemp-amount">0원</p>
+          <ul class="total-list" id="unemp-list"></ul>
+        </div>
+        <p class="total-sum" id="total-sum" hidden>둘을 합치면 <b id="total-sum-value">0원</b> <em>(참고용)</em></p>
         <div class="total-actions">
           <button type="button" class="btn-primary small" id="copy-result">결과 복사</button>
           <button type="button" class="btn-ghost small" id="print-result">인쇄 · PDF 저장</button>
@@ -337,7 +348,8 @@
       </div>
 
       <p class="estimate-note">
-        회사가 이 항목을 하나도 주지 않았다고 가정한 <strong>최대 추정액</strong>이에요. 이미 받은 항목은 체크를 풀어 주세요.
+        <strong>회사에 청구할 금액</strong>은 퇴직금·연차수당·초과근무수당을 회사가 하나도 주지 않았다고 가정한 <strong>최대 추정액</strong>이에요. 이미 받은 항목은 체크를 풀어 주세요.
+        <strong>실업급여 차액</strong>은 회사가 아니라 <strong>고용센터</strong>가 지급하는 돈이라 따로 표시했습니다.
         실제 금액은 회사 규정·상여금·근무기록에 따라 달라지고, 청구할 때는 계산 근거 자료를 함께 내야 해요.
       </p>
 
