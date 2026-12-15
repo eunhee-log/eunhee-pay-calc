@@ -34,7 +34,9 @@ a{color:inherit}
 .serif{font-family:"Nanum Myeongjo","AppleMyungjo",Georgia,"바탕",serif}
 
 /* ---------- header ---------- */
-header{padding:22px 0 10px}
+header{padding:16px 0 10px}
+.hero{margin:0 -16px 16px; border-radius:0 0 20px 20px; overflow:hidden; line-height:0; box-shadow:var(--shadow)}
+.hero img{width:100%; height:auto; display:block}
 .eyebrow{font-size:10.5px; letter-spacing:.18em; color:var(--ink3); text-transform:uppercase}
 h1{margin:6px 0 4px; font-size:25px; line-height:1.28; letter-spacing:-.035em; font-weight:800}
 h1 em{font-style:normal; color:var(--coral)}
@@ -157,6 +159,7 @@ footer b{color:var(--ink2)}
 <div class="wrap">
 
 <header>
+  <div class="hero"><img src="hero.jpg" alt="" width="760" height="271" loading="eager"></div>
   <div class="eyebrow">Eunhee's Side-Income Board</div>
   <h1>은희 <em>쌀먹</em> 대시보드</h1>
   <p class="sub">고정 트랙은 그대로, 새 부수입은 계속 쌓이게</p>
@@ -331,7 +334,7 @@ footer b{color:var(--ink2)}
     list.sort((a,b)=>(ddayOf(a.deadline)??999)-(ddayOf(b.deadline)??999));
 
     const fresh = isBaseline() ? [] : list.filter(i=>i.first_seen===TODAY||i.is_new);
-    const rest = list.filter(i=>!(i.first_seen===TODAY||i.is_new));
+    const rest = isBaseline() ? list : list.filter(i=>!(i.first_seen===TODAY||i.is_new));
 
     $('#feed-count').textContent = `모집중 ${open.length}건`;
     $('#feed').innerHTML =
