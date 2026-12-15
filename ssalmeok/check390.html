@@ -5,9 +5,10 @@
 pre{position:fixed;right:0;top:0;background:#fff;margin:0;padding:6px;max-width:420px;white-space:pre-wrap}</style>
 </head><body>
 <pre id="out">측정 중…</pre>
-<iframe id="w" src="./index.html" scrolling="no"></iframe>
+<iframe id="w" scrolling="no"></iframe>
 <script>
 const f=document.getElementById('w');
+f.src='./index.html?v='+Date.now();
 f.addEventListener('load',()=>{ setTimeout(()=>{
   const d=f.contentDocument, w=f.contentWindow;
   const de=d.documentElement;
