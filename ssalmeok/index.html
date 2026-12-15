@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>은희 쌀먹 대시보드</title>
+<meta name="description" content="블로그·클립·크몽 3축 고정 트랙과 새로 들어온 부수입·공고·이벤트를 한 장에 쌓는 대시보드">
+<meta property="og:title" content="은희 쌀먹 대시보드">
+<meta property="og:description" content="고정 트랙은 그대로, 새 부수입은 계속 쌓이게">
+<meta property="og:image" content="og.png">
+<meta name="theme-color" content="#FBF7F0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💰</text></svg>">
+<style>
+:root{
+  --paper:#FBF7F0; --paper2:#FFFDF9; --ink:#2B241E; --ink2:#6C6156; --ink3:#9A8F84;
+  --line:#E7DFD3; --coral:#D9603A; --coral-soft:#FBEAE2;
+  --sage:#5F7A52; --sage-soft:#EAF0E4;
+  --plum:#6F5B8E; --plum-soft:#EFEAF6;
+  --gold:#A8812A; --gold-soft:#F7EFD9;
+  --shadow:0 1px 2px rgba(43,36,30,.05), 0 8px 24px -12px rgba(43,36,30,.18);
+  --r:16px;
+}
+*{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:var(--paper); color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
+  font-size:15px; line-height:1.55; letter-spacing:-.01em;
+  overflow-x:hidden; word-break:keep-all;
+  padding-bottom:28px;
+}
+.wrap{width:100%; max-width:430px; margin:0 auto; padding:0 16px}
+a{color:inherit}
+.serif{font-family:"Nanum Myeongjo","AppleMyungjo",Georgia,"바탕",serif}
+
+/* ---------- header ---------- */
+header{padding:22px 0 10px}
+.eyebrow{font-size:10.5px; letter-spacing:.18em; color:var(--ink3); text-transform:uppercase}
+h1{margin:6px 0 4px; font-size:25px; line-height:1.28; letter-spacing:-.035em; font-weight:800}
+h1 em{font-style:normal; color:var(--coral)}
+.sub{margin:0; font-size:12.5px; color:var(--ink2)}
+.stamp{margin-top:10px; display:inline-block; font-size:11px; color:var(--ink3);
+  border-top:1px solid var(--line); padding-top:7px; width:100%}
+
+/* ---------- summary ---------- */
+.summary{
+  margin-top:14px; background:var(--paper2); border:1px solid var(--line);
+  border-radius:var(--r); box-shadow:var(--shadow); overflow:hidden;
+}
+.sum-main{display:flex; align-items:stretch; border-bottom:1px solid var(--line)}
+.sum-cell{flex:1; padding:13px 12px; text-align:center; min-width:0}
+.sum-cell + .sum-cell{border-left:1px solid var(--line)}
+.sum-num{font-size:21px; font-weight:800; letter-spacing:-.03em; line-height:1.15}
+.sum-num.coral{color:var(--coral)} .sum-num.sage{color:var(--sage)} .sum-num.plum{color:var(--plum)}
+.sum-lbl{font-size:10.5px; color:var(--ink3); margin-top:2px; white-space:nowrap}
+.sum-today{padding:11px 14px; font-size:12.5px; color:var(--ink2); background:#FDF9F3}
+.sum-today b{color:var(--ink); font-weight:700}
+.sum-today .dot{color:var(--line); margin:0 6px}
+
+/* ---------- section ---------- */
+section{margin-top:26px}
+.sec-head{display:flex; align-items:baseline; gap:8px; border-bottom:1.5px solid var(--ink); padding-bottom:7px; margin-bottom:4px}
+.sec-head h2{margin:0; font-size:16.5px; letter-spacing:-.03em; font-weight:800}
+.sec-head .count{font-size:11.5px; color:var(--ink3); margin-left:auto; white-space:nowrap}
+.sec-desc{margin:8px 0 12px; font-size:12px; color:var(--ink3); line-height:1.5}
+
+/* ---------- fixed tracks ---------- */
+.track{border:1px solid var(--line); background:var(--paper2); border-radius:var(--r);
+  box-shadow:var(--shadow); margin-bottom:10px; overflow:hidden}
+.track-top{display:flex; align-items:center; gap:9px; padding:12px 14px; border-bottom:1px solid var(--line);
+  background:#FDFAF5}
+.track-top .ic{font-size:16px; line-height:1}
+.track-top .nm{font-size:14px; font-weight:800; letter-spacing:-.02em}
+.track-top .sb{font-size:10.5px; color:var(--ink3); margin-left:auto; text-align:right; max-width:52%}
+.trow{display:flex; gap:10px; padding:10px 14px; font-size:13px; align-items:flex-start}
+.trow + .trow{border-top:1px dashed var(--line)}
+.trow .txt{flex:1; min-width:0}
+.trow .lb{font-weight:600; display:block; line-height:1.4}
+.trow .nt{font-size:11.5px; color:var(--ink3); line-height:1.45; margin-top:2px; display:block}
+.pill{font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:999px; white-space:nowrap;
+  flex:none; margin-top:1px; letter-spacing:-.01em}
+.pill.done{background:var(--sage-soft); color:var(--sage)}
+.pill.wait{background:var(--gold-soft); color:var(--gold)}
+.pill.now{background:var(--coral-soft); color:var(--coral)}
+.pill.soso{background:#F1EDE7; color:var(--ink2)}
+
+/* ---------- channel cards (부수입) ---------- */
+.axis{margin-bottom:16px}
+.axis-h{display:flex; align-items:center; gap:7px; margin:0 0 9px; font-size:12px; color:var(--ink2); font-weight:700}
+.axis-h .n{font-size:10px; color:var(--ink3); font-weight:600; letter-spacing:.1em}
+.axis-h .rank{background:var(--ink); color:var(--paper); font-size:9.5px; padding:2px 7px; border-radius:4px; letter-spacing:.06em}
+.ch{background:var(--paper2); border:1px solid var(--line); border-radius:14px; padding:13px 14px; margin-bottom:9px;
+  box-shadow:var(--shadow)}
+.ch-h{display:flex; align-items:flex-start; gap:8px}
+.ch-t{font-size:14.5px; font-weight:700; letter-spacing:-.025em; line-height:1.35; flex:1; min-width:0}
+.money{font-size:14px; font-weight:800; color:var(--sage); white-space:nowrap; letter-spacing:-.02em}
+.money small{font-size:10px; font-weight:600; color:var(--ink3); display:block; text-align:right; letter-spacing:0}
+.ch-pay{margin:6px 0 0; font-size:12.5px; color:var(--ink2); line-height:1.5}
+.ch-meta{display:flex; flex-wrap:wrap; gap:6px; margin-top:9px}
+.tag{font-size:10.5px; color:var(--ink2); background:#F5F0E9; border-radius:6px; padding:3px 7px; letter-spacing:-.01em}
+.tag.k{color:var(--plum); background:var(--plum-soft); font-weight:700}
+.tag.s{color:var(--sage); background:var(--sage-soft); font-weight:700}
+.tag.c{color:var(--coral); background:var(--coral-soft); font-weight:700}
+.ch-note{margin:9px 0 0; font-size:11.5px; color:var(--ink3); line-height:1.5; padding-top:8px; border-top:1px dashed var(--line)}
+.ch-link{display:inline-block; margin-top:9px; font-size:11.5px; color:var(--coral); text-decoration:none;
+  font-weight:700; border-bottom:1px solid currentColor; padding-bottom:1px}
+
+/* ---------- filter ---------- */
+.filters{display:flex; gap:6px; overflow-x:auto; padding:2px 0 10px; margin:0 -16px 0; padding-left:16px; padding-right:16px;
+  scrollbar-width:none; -ms-overflow-style:none}
+.filters::-webkit-scrollbar{display:none}
+.fbtn{flex:none; font-size:12px; padding:7px 13px; border-radius:999px; border:1px solid var(--line);
+  background:var(--paper2); color:var(--ink2); font-weight:600; cursor:pointer; white-space:nowrap}
+.fbtn.on{background:var(--ink); color:var(--paper); border-color:var(--ink)}
+
+/* ---------- opportunity cards ---------- */
+.newbanner{display:flex; align-items:center; gap:8px; margin:0 0 10px; font-size:12px; color:var(--coral); font-weight:700}
+.newbanner:before{content:""; width:5px; height:5px; border-radius:50%; background:var(--coral)}
+.op{background:var(--paper2); border:1px solid var(--line); border-radius:14px; margin-bottom:9px;
+  box-shadow:var(--shadow); overflow:hidden}
+.op.fresh{border-color:#E9BFA6}
+.op-t{padding:12px 14px 0; display:flex; gap:9px; align-items:flex-start}
+.op-title{font-size:14px; font-weight:700; line-height:1.4; letter-spacing:-.025em; flex:1; min-width:0}
+.dday{flex:none; font-size:10.5px; font-weight:800; padding:3px 8px; border-radius:6px; white-space:nowrap; letter-spacing:-.02em; margin-top:1px}
+.dday.hot{background:var(--coral); color:#fff}
+.dday.warm{background:var(--gold-soft); color:var(--gold)}
+.dday.cool{background:#F1EDE7; color:var(--ink2)}
+.dday.none{background:#F1EDE7; color:var(--ink3); font-weight:600}
+.op-body{padding:7px 14px 12px}
+.op-line{font-size:12px; color:var(--ink2); line-height:1.5}
+.op-line b{color:var(--ink); font-weight:700}
+.op-row{display:flex; flex-wrap:wrap; gap:5px; margin-top:8px}
+.mini{font-size:10.5px; color:var(--ink3); background:#F7F3ED; padding:3px 7px; border-radius:5px}
+.mini.money{color:var(--sage); font-weight:700; background:var(--sage-soft)}
+.mini.rank{color:var(--plum); font-weight:700; background:var(--plum-soft)}
+.op-foot{display:flex; gap:8px; align-items:center; margin-top:10px; padding-top:9px; border-top:1px dashed var(--line)}
+.go{font-size:11.5px; font-weight:700; color:#fff; background:var(--ink); padding:6px 11px; border-radius:7px; text-decoration:none}
+.ev{font-size:10.5px; color:var(--ink3); text-decoration:none; border-bottom:1px solid var(--line); margin-left:auto}
+
+/* ---------- history ---------- */
+details.hist{margin-top:12px; border-top:1px solid var(--line); padding-top:10px}
+details.hist summary{font-size:12.5px; color:var(--ink2); cursor:pointer; font-weight:600; list-style:none}
+details.hist summary::-webkit-details-marker{display:none}
+details.hist summary:before{content:"▸ "; color:var(--ink3)}
+details.hist[open] summary:before{content:"▾ "}
+.hrow{display:flex; gap:8px; font-size:12px; color:var(--ink3); padding:7px 0; border-bottom:1px dashed var(--line); align-items:baseline}
+.hrow .h-t{flex:1; min-width:0; color:var(--ink2); text-decoration:none; line-height:1.4}
+.hrow .h-st{flex:none; font-size:10px; padding:2px 6px; border-radius:4px; background:#F1EDE7; color:var(--ink3); font-weight:700}
+
+/* ---------- footer ---------- */
+footer{margin-top:30px; padding-top:14px; border-top:1px solid var(--line); font-size:11px; color:var(--ink3); line-height:1.65}
+footer b{color:var(--ink2)}
+.empty{font-size:12.5px; color:var(--ink3); padding:14px; border:1px dashed var(--line); border-radius:12px; text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Eunhee's Side-Income Board</div>
+  <h1>은희 <em>쌀먹</em> 대시보드</h1>
+  <p class="sub">고정 트랙은 그대로, 새 부수입은 계속 쌓이게</p>
+  <div class="stamp" id="stamp">불러오는 중…</div>
+</header>
+
+<div class="summary">
+  <div class="sum-main">
+    <div class="sum-cell"><div class="sum-num coral" id="s-new">0</div><div class="sum-lbl">오늘 새로</div></div>
+    <div class="sum-cell"><div class="sum-num plum" id="s-soon">0</div><div class="sum-lbl">마감 D-2 이내</div></div>
+    <div class="sum-cell"><div class="sum-num sage" id="s-todo">0</div><div class="sum-lbl">고정 트랙 할 일</div></div>
+  </div>
+  <div class="sum-today" id="sum-today">—</div>
+</div>
+
+<section id="tracks-sec">
+  <div class="sec-head"><h2>고정 트랙</h2><span class="count">매일 도는 기준선</span></div>
+  <p class="sec-desc">은희 님이 원래 하던 블로그 · 클립/릴스 · 당근 카페. 이 칸은 대체되지 않고 매일 여기서 상태만 바뀝니다.</p>
+  <div id="tracks"></div>
+</section>
+
+<section id="income-sec">
+  <div class="sec-head"><h2>부수입 트랙</h2><span class="count">3축 우선</span></div>
+  <p class="sec-desc">예상 월 수익은 <b>실제로 찍힌 금액</b>이 있으면 그 숫자, 없으면 <b>검증 전</b>으로 표시했습니다. 소요 시간은 1건 처리 기준 예상치입니다.</p>
+  <div id="channels"></div>
+</section>
+
+<section id="feed-sec">
+  <div class="sec-head"><h2>새로 들어온 공고·이벤트</h2><span class="count" id="feed-count"></span></div>
+  <p class="sec-desc">조사될 때마다 아래로 계속 쌓입니다. 지난 항목도 지우지 않고 <b>마감·종료</b>로 남겨 이력을 봅니다.</p>
+  <div class="filters" id="filters"></div>
+  <div id="feed"></div>
+  <div id="histwrap"></div>
+</section>
+
+<footer>
+  <b>읽는 법</b> · D-day는 오늘 날짜로 그때그때 다시 계산합니다. 가성비는 (제공 금액 ÷ 예상 소요 시간) 순위입니다.<br>
+  <b>안전선</b> · 투자·코인·도박·리딩방·다단계·고수익 부업은 담지 않습니다. 주민등록번호·계좌 비밀번호·카드번호를 요구하는 곳, 앱 권한을 과하게 요구하는 곳도 제외했습니다. 이 페이지는 <b>조사·정리만</b> 합니다 — 신청·가입·결제·제출은 은희 님이 직접.<br>
+  <b>출처</b> · 체험단은 공개 모집 목록(미블·리뷰노트·레뷰·클립뷰·똑똑리워드·츄블), 공모전은 위비티 접수중 목록. 각 카드의 ‘근거’ 링크에서 원문을 확인하세요.<br>
+  <span id="footnote"></span>
+</footer>
+
+</div>
+
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const KST_MS = 9*3600*1000;
+  const now = new Date(Date.now() + (new Date().getTimezoneOffset()*60000) + KST_MS);
+  const today = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  const iso = d => d.toISOString().slice(0,10);
+  const TODAY = iso(today);
+
+  const NEAR = new Set(("수원시 성남시 고양시 용인시 부천시 안산시 안양시 남양주시 화성시 평택시 의정부시 파주시 시흥시 김포시 광주시 광명시 군포시 오산시 이천시 양주시 구리시 안성시 포천시 하남시 여주시 동두천시 과천시 양평군 가평군 연천군 분당구 동탄구 " +
+    "종로구 용산구 성동구 광진구 동대문구 중랑구 성북구 강북구 도봉구 노원구 은평구 서대문구 마포구 양천구 강서구 구로구 금천구 영등포구 동작구 관악구 서초구 강남구 송파구 강동구 " +
+    "미추홀구 연수구 남동구 부평구 계양구 영종구 재택 전국").split(" "));
+  const CLOSED_WORDS = ['마감','종료','취소'];
+
+  const won = n => n==null ? '' : (n>=10000 ? (Math.round(n/1000)/10).toString().replace(/\.0$/,'')+'만원' : n.toLocaleString()+'원');
+  const ddayOf = isoStr => {
+    if(!isoStr) return null;
+    const t = Date.parse(isoStr+'T00:00:00Z');
+    if(isNaN(t)) return null;
+    return Math.round((t - today.getTime())/86400000);
+  };
+  const ddayEl = d => {
+    if(d === null) return '<span class="dday none">공고 확인</span>';
+    if(d < 0) return '<span class="dday none">마감</span>';
+    if(d === 0) return '<span class="dday hot">D-DAY</span>';
+    if(d <= 3) return '<span class="dday hot">마감 D-'+d+'</span>';
+    if(d <= 7) return '<span class="dday warm">D-'+d+'</span>';
+    return '<span class="dday cool">D-'+d+'</span>';
+  };
+  const esc = s => (s==null?'':String(s)).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+  let DATA = null, FILTER = 'near';
+
+  function renderTracks(){
+    const g = (DATA.tracks && DATA.tracks.groups) || [];
+    $('#tracks').innerHTML = g.map(gr=>{
+      const rows = gr.rows.map(r=>{
+        let cls = 'soso';
+        if(/완료/.test(r.status)) cls='done';
+        else if(/마감/.test(r.status)) cls='now';
+        else if(/대기|예약|전달/.test(r.status)) cls='wait';
+        else if(/진행|담당/.test(r.status)) cls='now';
+        return `<div class="trow"><div class="txt"><span class="lb">${esc(r.label)}</span>
+          <span class="nt">${esc(r.note)}</span></div>
+          <span class="pill ${cls}">${esc(r.status)}</span></div>`;
+      }).join('');
+      return `<div class="track"><div class="track-top"><span class="ic">${esc(gr.icon)}</span>
+        <span class="nm">${esc(gr.name)}</span><span class="sb">${esc(gr.sub)}</span></div>${rows}</div>`;
+    }).join('');
+  }
+
+  function renderChannels(){
+    const ch = DATA.items.filter(i=>i.kind==='부수입');
+    const axes = [['블로그','①','1순위'],['클립·릴스','②','2순위'],['크몽','③','3순위'],['보조','＋','보조']];
+    $('#channels').innerHTML = axes.map(([name,no,rank])=>{
+      const list = ch.filter(c=>(c.track||'보조')===name);
+      if(!list.length) return '';
+      const cards = list.map(c=>{
+        const money = c.monthly_band
+          ? `<div class="money ${c.monthly_band==='검증 전'?'':' '}" ${c.monthly_band==='검증 전'?'style="color:var(--ink3);font-size:12.5px"':''}>${esc(c.monthly_band)}<small>예상</small></div>`
+          : (c.monthly_est==null
+            ? `<div class="money" style="color:var(--ink3);font-size:12.5px">검증 전<small>예상치 없음</small></div>`
+            : `<div class="money">${won(c.monthly_est)}<small>월 예상 · 실제 기준</small></div>`);
+        const tags = [];
+        if(c.est_minutes!=null) tags.push(`<span class="tag">1건 ${c.est_minutes===0?'0분(자동)':c.est_minutes+'분'}</span>`);
+        if(c.difficulty) tags.push(`<span class="tag ${c.difficulty==='낮음'?'s':(c.difficulty==='높음'?'c':'')}">난이도 ${esc(c.difficulty)}</span>`);
+        if(c.status_text) tags.push(`<span class="tag k">${esc(c.status_text)}</span>`);
+        return `<div class="ch"><div class="ch-h"><div class="ch-t">${esc(c.title)}</div>${money}</div>
+          <p class="ch-pay">${esc(c.pay_text||'')}</p>
+          <div class="ch-meta">${tags.join('')}</div>
+          ${c.note?`<p class="ch-note">${esc(c.note)}</p>`:''}
+          ${c.link?`<a class="ch-link" href="${esc(c.link)}" target="_blank" rel="noopener">바로가기 →</a>`:''}</div>`;
+      }).join('');
+      return `<div class="axis"><div class="axis-h"><span class="rank">${rank}</span>${esc(name)}<span class="n">${list.length}칸</span></div>${cards}</div>`;
+    }).join('');
+  }
+
+  function opCards(list, rankMap){
+    if(!list.length) return `<div class="empty">조건에 맞는 항목이 없습니다. 필터를 바꿔 보세요.</div>`;
+    return list.map(i=>{
+      const d = ddayOf(i.deadline);
+      const p10 = i.pay_krw && i.est_minutes ? Math.round(i.pay_krw/i.est_minutes*60) : null;
+      const rank = rankMap && rankMap[i.id] ? `<span class="mini rank">가성비 ${rankMap[i.id]}위</span>` : '';
+      const fresh = i.first_seen === TODAY || i.is_new;
+      return `<div class="op ${fresh?'fresh':''}">
+        <div class="op-t"><div class="op-title">${esc(i.title)}</div>${ddayEl(d)}</div>
+        <div class="op-body">
+          <div class="op-line">${i.pay_text?`<b>${esc(i.pay_text)}</b>`:'<b>제공 내용은 공고 확인</b>'}
+            ${i.pay_krw?` · 시간당 약 ${won(p10)}`:''}</div>
+          <div class="op-row">
+            <span class="mini">${esc(i.source_site||'')}</span>
+            ${i.region?`<span class="mini">${esc(i.region)}</span>`:''}
+            ${i.category?`<span class="mini">${esc(i.category)}</span>`:''}
+            <span class="mini">예상 ${i.est_minutes}분</span>
+            ${rank}
+          </div>
+          <div class="op-line" style="margin-top:8px;color:var(--ink3);font-size:11.5px">${esc(i.condition)}</div>
+          <div class="op-foot">
+            <a class="go" href="${esc(i.link)}" target="_blank" rel="noopener">공고 열기</a>
+            ${i.evidence&&i.evidence!==i.link?`<a class="ev" href="${esc(i.evidence)}" target="_blank" rel="noopener">근거</a>`:''}
+          </div>
+        </div></div>`;
+    }).join('');
+  }
+
+  function renderFeed(){
+    const all = DATA.items.filter(i=>['체험단','공모전','기프티콘','지원금','외주'].includes(i.kind));
+    const open = all.filter(i=>i.status!=='closed' && !(ddayOf(i.deadline)<0));
+    const closed = all.filter(i=>!(i.status!=='closed' && !(ddayOf(i.deadline)<0)));
+
+    // 가성비 순위: 금액/시간 (금액 없으면 제외)
+    const scored = open.filter(i=>i.pay_krw&&i.est_minutes)
+      .map(i=>({id:i.id, s:i.pay_krw/i.est_minutes}))
+      .sort((a,b)=>b.s-a.s);
+    const rankMap = {}; scored.forEach((x,idx)=>{ if(idx<8) rankMap[x.id]=idx+1; });
+
+    let list = open.slice();
+    if(FILTER==='near') list = list.filter(i=>!i.region || NEAR.has(i.region) || /재택|전국/.test(i.region||''));
+    else if(FILTER==='체험단') list = list.filter(i=>i.kind==='체험단');
+    else if(FILTER==='공모전') list = list.filter(i=>i.kind==='공모전');
+    else if(FILTER==='현금성') list = list.filter(i=>i.kind==='기프티콘'||/현금|페이백|캐시/.test((i.pay_text||'')+(i.note||'')));
+
+    list.sort((a,b)=>(ddayOf(a.deadline)??999)-(ddayOf(b.deadline)??999));
+
+    const fresh = list.filter(i=>i.first_seen===TODAY||i.is_new);
+    const rest = list.filter(i=>!(i.first_seen===TODAY||i.is_new));
+
+    $('#feed-count').textContent = `모집중 ${open.length}건`;
+    $('#feed').innerHTML =
+      (fresh.length?`<div class="newbanner">오늘 새로 들어온 ${fresh.length}건</div>${opCards(fresh,rankMap)}<div class="newbanner" style="margin-top:16px;color:var(--ink3)">마감 임박순</div>`:'')
+      + opCards(rest.slice(0,FILTER==='near'?40:30), rankMap);
+
+    $('#histwrap').innerHTML = closed.length ? `<details class="hist"><summary>지난 항목 ${closed.length}건 (마감·종료 이력)</summary>
+      ${closed.slice(0,60).map(i=>`<div class="hrow"><a class="h-t" href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+      <span class="h-st">${ddayOf(i.deadline)<0?'마감':'종료'}</span></div>`).join('')}
+      </details>` : '';
+  }
+
+  function renderSummary(){
+    const all = DATA.items.filter(i=>['체험단','공모전','기프티콘','지원금','외주'].includes(i.kind));
+    const open = all.filter(i=>i.status!=='closed' && !(ddayOf(i.deadline)<0));
+    const fresh = open.filter(i=>i.first_seen===TODAY||i.is_new);
+    const soon = open.filter(i=>{const d=ddayOf(i.deadline); return d!==null && d>=0 && d<=2;});
+    const todo = ((DATA.tracks&&DATA.tracks.groups)||[]).flatMap(g=>g.rows)
+      .filter(r=>!/완료/.test(r.status)).length;
+    $('#s-new').textContent = fresh.length;
+    $('#s-soon').textContent = soon.length;
+    $('#s-todo').textContent = todo;
+    const soonTop = soon.slice(0,2).map(i=>esc(i.title)).join(', ');
+    $('#sum-today').innerHTML = `오늘 <b>${TODAY.replace(/-/g,'.')}</b>` +
+      (soonTop?`<span class="dot">·</span>급한 것 <b>${soonTop}</b>`:`<span class="dot">·</span>D-2 이내 마감 없음`);
+    $('#stamp').textContent = `마지막 갱신 ${DATA.updated ? DATA.updated.replace('T',' ').slice(0,16) : '—'} · 모집중 ${open.length}건`;
+    $('#footnote').innerHTML = `데이터 ${all.length}건 · 부수입 채널 ${DATA.items.filter(i=>i.kind==='부수입').length}칸 · 마지막 갱신 ${(DATA.updated||'').slice(0,10)}`;
+  }
+
+  const FILTERS = [['near','내 생활권·재택'],['체험단','체험단'],['현금성','기프티콘·현금성'],['공모전','공모전'],['전체','전체']];
+  function renderFilters(){
+    $('#filters').innerHTML = FILTERS.map(([k,l])=>`<button class="fbtn ${FILTER===k?'on':''}" data-f="${k}">${l}</button>`).join('');
+    $('#filters').querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;renderFilters();renderFeed();});
+  }
+
+  fetch('items.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+    DATA = d;
+    renderTracks(); renderChannels(); renderFilters(); renderFeed(); renderSummary();
+  }).catch(e=>{
+    $('#stamp').textContent = '데이터를 불러오지 못했습니다 ('+e.message+')';
+    $('#sum-today').textContent = 'items.json 을 같은 폴더에 두면 채워집니다.';
+  });
+})();
+</script>
+</body>
+</html>
