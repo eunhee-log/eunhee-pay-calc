@@ -8,6 +8,8 @@ pre{position:fixed;right:0;top:0;background:#fff;margin:0;padding:6px;max-width:
 <iframe id="w" scrolling="no"></iframe>
 <script>
 const f=document.getElementById('w');
+const off=parseInt(new URLSearchParams(location.search).get('off')||'0',10);
+if(off){f.style.height='945px';f.style.marginTop=(-off)+'px';document.body.style.overflow='hidden';}
 f.src='./index.html?v='+Date.now()+(location.hash||'');
 f.addEventListener('load',()=>{ setTimeout(()=>{
   const d=f.contentDocument, w=f.contentWindow;
