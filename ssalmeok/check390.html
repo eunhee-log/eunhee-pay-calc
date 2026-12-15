@@ -8,7 +8,7 @@ pre{position:fixed;right:0;top:0;background:#fff;margin:0;padding:6px;max-width:
 <iframe id="w" scrolling="no"></iframe>
 <script>
 const f=document.getElementById('w');
-f.src='./index.html?v='+Date.now();
+f.src='./index.html?v='+Date.now()+(location.hash||'');
 f.addEventListener('load',()=>{ setTimeout(()=>{
   const d=f.contentDocument, w=f.contentWindow;
   const de=d.documentElement;
