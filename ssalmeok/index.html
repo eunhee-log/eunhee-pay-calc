@@ -219,7 +219,7 @@ footer b{color:var(--ink2)}
   const KINDS = ['체험단','공모전','기프티콘','지원금','채용','외주'];
   const isOpp = i => KINDS.includes(i.kind);
 
-  const inNear = r => !r || NEAR.has(r) || String(r).split(/[\s·,/]+/).some(x=>NEAR.has(x)) || /재택|전국/.test(r);
+  const inNear = r => !r || NEAR.has(r) || String(r).split(/[\s·,/]+/).some(x=>NEAR.has(x)) || /재택|전국|^경기|^서울|^인천/.test(r);
   const won = n => n==null ? '' : (n>=10000 ? (Math.round(n/1000)/10).toString().replace(/\.0$/,'')+'만원' : n.toLocaleString()+'원');
   const ddayOf = isoStr => {
     if(!isoStr) return null;
