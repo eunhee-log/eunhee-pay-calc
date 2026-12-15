@@ -213,7 +213,8 @@ footer b{color:var(--ink2)}
   const NEAR = new Set(("수원시 성남시 고양시 용인시 부천시 안산시 안양시 남양주시 화성시 평택시 의정부시 파주시 시흥시 김포시 광주시 광명시 군포시 오산시 이천시 양주시 구리시 안성시 포천시 하남시 여주시 동두천시 과천시 양평군 가평군 연천군 분당구 동탄구 " +
     "종로구 용산구 성동구 광진구 동대문구 중랑구 성북구 강북구 도봉구 노원구 은평구 서대문구 마포구 양천구 강서구 구로구 금천구 영등포구 동작구 관악구 서초구 강남구 송파구 강동구 " +
     "미추홀구 연수구 남동구 부평구 계양구 영종구 재택 전국").split(" "));
-  const CLOSED_WORDS = ['마감','종료','취소'];
+  const KINDS = ['체험단','공모전','기프티콘','지원금','채용','외주'];
+  const isOpp = i => KINDS.includes(i.kind);
 
   const won = n => n==null ? '' : (n>=10000 ? (Math.round(n/1000)/10).toString().replace(/\.0$/,'')+'만원' : n.toLocaleString()+'원');
   const ddayOf = isoStr => {
@@ -291,6 +292,7 @@ footer b{color:var(--ink2)}
           <div class="op-line">${i.pay_text?`<b>${esc(i.pay_text)}</b>`:'<b>제공 내용은 공고 확인</b>'}
             ${i.pay_krw?` · 시간당 약 ${won(p10)}`:''}</div>
           <div class="op-row">
+            <span class="mini">${esc(i.kind)}</span>
             <span class="mini">${esc(i.source_site||'')}</span>
             ${i.region?`<span class="mini">${esc(i.region)}</span>`:''}
             ${i.category?`<span class="mini">${esc(i.category)}</span>`:''}
@@ -307,7 +309,7 @@ footer b{color:var(--ink2)}
   }
 
   function renderFeed(){
-    const all = DATA.items.filter(i=>['체험단','공모전','기프티콘','지원금','외주'].includes(i.kind));
+    const all = DATA.items.filter(isOpp);
     const open = all.filter(i=>i.status!=='closed' && !(ddayOf(i.deadline)<0));
     const closed = all.filter(i=>!(i.status!=='closed' && !(ddayOf(i.deadline)<0)));
 
@@ -321,7 +323,8 @@ footer b{color:var(--ink2)}
     if(FILTER==='near') list = list.filter(i=>!i.region || NEAR.has(i.region) || /재택|전국/.test(i.region||''));
     else if(FILTER==='체험단') list = list.filter(i=>i.kind==='체험단');
     else if(FILTER==='공모전') list = list.filter(i=>i.kind==='공모전');
-    else if(FILTER==='현금성') list = list.filter(i=>i.kind==='기프티콘'||/현금|페이백|캐시/.test((i.pay_text||'')+(i.note||'')));
+    else if(FILTER==='채용') list = list.filter(i=>i.kind==='채용'||i.kind==='외주');
+    else if(FILTER==='현금성') list = list.filter(i=>i.kind==='기프티콘'||/현금|페이백|캐시|원고료/.test((i.pay_text||'')+(i.note||'')));
 
     list.sort((a,b)=>(ddayOf(a.deadline)??999)-(ddayOf(b.deadline)??999));
 
@@ -340,7 +343,7 @@ footer b{color:var(--ink2)}
   }
 
   function renderSummary(){
-    const all = DATA.items.filter(i=>['체험단','공모전','기프티콘','지원금','외주'].includes(i.kind));
+    const all = DATA.items.filter(isOpp);
     const open = all.filter(i=>i.status!=='closed' && !(ddayOf(i.deadline)<0));
     const fresh = open.filter(i=>i.first_seen===TODAY||i.is_new);
     const soon = open.filter(i=>{const d=ddayOf(i.deadline); return d!==null && d>=0 && d<=2;});
@@ -356,7 +359,7 @@ footer b{color:var(--ink2)}
     $('#footnote').innerHTML = `데이터 ${all.length}건 · 부수입 채널 ${DATA.items.filter(i=>i.kind==='부수입').length}칸 · 마지막 갱신 ${(DATA.updated||'').slice(0,10)}`;
   }
 
-  const FILTERS = [['near','내 생활권·재택'],['체험단','체험단'],['현금성','기프티콘·현금성'],['공모전','공모전'],['전체','전체']];
+  const FILTERS = [['near','내 생활권·재택'],['채용','취업·외주'],['체험단','체험단'],['현금성','공모전·현금성'],['공모전','공모전만'],['전체','전체']];
   function renderFilters(){
     $('#filters').innerHTML = FILTERS.map(([k,l])=>`<button class="fbtn ${FILTER===k?'on':''}" data-f="${k}">${l}</button>`).join('');
     $('#filters').querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;renderFilters();renderFeed();});
