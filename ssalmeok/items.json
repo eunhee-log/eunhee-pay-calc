@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated": "2026-12-15T13:09:32+09:00",
- "generated_at": "2026-12-15T13:10:26+09:00",
+ "updated": "2026-12-16T07:25:59+09:00",
+ "generated_at": "2026-12-16T07:26:20+09:00",
  "tracks": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "note": "은희 님이 원래 하던 일 — 대체되지 않고 매일 돌아가는 기준선. 이 칸은 사라지지 않는다.",
   "groups": [
    {
@@ -14,8 +14,8 @@
     "rows": [
      {
       "label": "은희로그 · 흑돈시백돈면 신화월드점",
-      "status": "마감 오늘",
-      "note": "슈퍼멤버스·구글맵 포토리뷰 · 원고 3,454자·사진 14장 완성 · 90일 유지",
+      "status": "블로그 완료",
+      "note": "12-15 블로그 발행 완료 · 구글맵 포토리뷰 확인 남음",
       "since": "12-15"
      },
      {
@@ -25,10 +25,10 @@
       "since": "12-12"
      },
      {
-      "label": "모아꿀 · 12월 트렌드 SEO 3편",
-      "status": "대기",
-      "note": "팽이버섯 밑동·아라우카리아·패딩 세탁법 · Codex/자체 검수 통과",
-      "since": "12-13"
+      "label": "모아꿀 · 겨울 텃밭 3편 + 트렌드 3편",
+      "status": "발행 대기",
+      "note": "비서실 v160 반영 완료 · 은희 님 직접 발행",
+      "since": "12-15"
      },
      {
       "label": "모으미 · 연말정산 부양가족 인적공제",
@@ -38,8 +38,8 @@
      },
      {
       "label": "리뷰노트 · 홍게형제",
-      "status": "발행 대기",
-      "note": "12-17 마감 · 원고 상태 확인 필요",
+      "status": "D-1 (12-17)",
+      "note": "12-17 마감 · 인스타 피드 리뷰",
       "since": "12-04"
      },
      {
@@ -64,15 +64,15 @@
      },
      {
       "label": "가평 레이키 푸이스토 공구 릴스",
-      "status": "게시 대기",
-      "note": "릴스·썸네일 2종·4:5 캐러셀 11장 완료 · 공구 ~12-15",
+      "status": "마감 지남 · 확인",
+      "note": "공구 기간 ~12-15 종료 · 게시 여부 확인 필요",
       "since": "12-09"
      },
      {
       "label": "꾸리의 텃밭 일기 숏츠",
-      "status": "업로드 담당",
-      "note": "겨울 쇼츠 시리즈 · 업로드는 내가 직접",
-      "since": "12-10"
+      "status": "1~14편 예약 완료",
+      "note": "12-15~12-28 매일 09:00 공개 · 09:05 고정댓글 자동",
+      "since": "12-15"
      }
     ]
    },
@@ -84,9 +84,9 @@
     "rows": [
      {
       "label": "오늘 글 1편 배달",
-      "status": "완료",
-      "note": "3호 · 하원 후 겨울 간식 vs 바로 저녁밥 (투표형) · 09:30 자동",
-      "since": "12-15"
+      "status": "09:30 예정",
+      "note": "12-16 09:30 선순환 구조 글 자동 배달",
+      "since": "12-16"
      },
      {
       "label": "영업활동 제재 해제",
@@ -97,8 +97,8 @@
      {
       "label": "다음 글",
       "status": "예약",
-      "note": "12-16 09:30 · 주제는 중복 없이 자동 선정",
-      "since": "12-15"
+      "note": "매일 09:30 · 중복 없이 자동 선정",
+      "since": "12-16"
      }
     ]
    }
@@ -123,6 +123,56 @@
    "status": "open",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15"
+  },
+  {
+   "id": "revu-15948045",
+   "kind": "체험단",
+   "title": "[메디슨벨] 마시는샐러드",
+   "source_site": "레뷰",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-16",
+   "link": "https://enjoeat.com/campaign/c/15948045",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15948044",
+   "kind": "체험단",
+   "title": "[아이엠그리너] 16온스 이중종이컵",
+   "source_site": "레뷰",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "18,490P",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-16",
+   "link": "https://enjoeat.com/campaign/c/15948044",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "revu-15861955",
@@ -167,30 +217,6 @@
    "last_seen": "2026-12-15"
   },
   {
-   "id": "clipview-11668440",
-   "kind": "체험단",
-   "title": "[경기 고양] 20~30만원 상당 눈썹 반영구 시술 받으러 오세요!",
-   "source_site": "클립뷰",
-   "category": "뷰티·건강",
-   "region": "고양시",
-   "pay_text": "",
-   "pay_krw": null,
-   "pay_kind": "물품/이용권",
-   "channels": [
-    "블로그"
-   ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/10명",
-   "est_minutes": 165,
-   "deadline": "2026-12-18",
-   "link": "https://enjoeat.com/campaign/c/11668440",
-   "evidence": "https://enjoeat.com/campaign/site/clipview",
-   "applicants": 0,
-   "openings": 10,
-   "status": "open",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
-  },
-  {
    "id": "clipview-11326980",
    "kind": "체험단",
    "title": "[충북 청주] 고기 맛집 방문해 보세요!",
@@ -212,7 +238,31 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "clipview-11668440",
+   "kind": "체험단",
+   "title": "[경기 고양] 20~30만원 상당 눈썹 반영구 시술 받으러 오세요!",
+   "source_site": "클립뷰",
+   "category": "뷰티·건강",
+   "region": "고양시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/10명",
+   "est_minutes": 165,
+   "deadline": "2026-12-19",
+   "link": "https://enjoeat.com/campaign/c/11668440",
+   "evidence": "https://enjoeat.com/campaign/site/clipview",
+   "applicants": 0,
+   "openings": 10,
+   "status": "open",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-11747806",
@@ -236,7 +286,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-11713004",
@@ -260,7 +310,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-11689557",
@@ -284,7 +334,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-11689387",
@@ -308,7 +358,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "mrblog-15603510",
@@ -1057,6 +1107,81 @@
    "last_seen": "2026-12-15"
   },
   {
+   "id": "revu-15971597",
+   "kind": "체험단",
+   "title": "[대구 달성군] 이쁘다헤어 다사대실역점",
+   "source_site": "레뷰",
+   "category": "뷰티·건강",
+   "region": "달성군",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-20",
+   "link": "https://enjoeat.com/campaign/c/15971597",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15933616",
+   "kind": "체험단",
+   "title": "[서울 강서구] 아실리아 마곡발산점",
+   "source_site": "레뷰",
+   "category": "뷰티·건강",
+   "region": "강서구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-20",
+   "link": "https://enjoeat.com/campaign/c/15933616",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15933615",
+   "kind": "체험단",
+   "title": "[인천 연수구] 엘르바레",
+   "source_site": "레뷰",
+   "category": "문화·체험",
+   "region": "연수구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-20",
+   "link": "https://enjoeat.com/campaign/c/15933615",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "revu-15848596",
    "kind": "체험단",
    "title": "[경기 화성시] 타임투샤인필라테스",
@@ -1366,7 +1491,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15834303",
@@ -1381,7 +1506,7 @@
    "channels": [
     "인스타그램"
    ],
-   "condition": "인스타그램 리뷰 · 방문형 · 경쟁 0/1명",
+   "condition": "인스타그램 리뷰 · 방문형",
    "est_minutes": 135,
    "deadline": "2026-12-21",
    "link": "https://enjoeat.com/campaign/c/15834303",
@@ -1390,7 +1515,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15834302",
@@ -1414,7 +1539,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15834301",
@@ -1438,7 +1563,7 @@
    "openings": 4,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15834300",
@@ -1462,7 +1587,7 @@
    "openings": 4,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15627864",
@@ -1486,7 +1611,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15619440",
@@ -1510,7 +1635,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15596578",
@@ -1534,7 +1659,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15596573",
@@ -1558,7 +1683,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15539276",
@@ -1582,7 +1707,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15539275",
@@ -1606,7 +1731,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15539274",
@@ -1630,7 +1755,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15539273",
@@ -1654,7 +1779,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15539272",
@@ -1678,7 +1803,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15539271",
@@ -1849,6 +1974,356 @@
    "last_seen": "2026-12-15"
   },
   {
+   "id": "revu-15971598",
+   "kind": "체험단",
+   "title": "[서울 영등포구] 굿리치 에이블지점",
+   "source_site": "레뷰",
+   "category": "기타",
+   "region": "영등포구",
+   "pay_text": "30,000P",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/2명",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15971598",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": 0,
+   "openings": 2,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15948047",
+   "kind": "체험단",
+   "title": "[인천 영종구] 파라다이스 부트레그쇼&클럽",
+   "source_site": "레뷰",
+   "category": "기타",
+   "region": "영종구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15948047",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934329",
+   "kind": "체험단",
+   "title": "[서울 강남구] 에버라틴댄스A학원",
+   "source_site": "레뷰",
+   "category": "기자단",
+   "region": "전국",
+   "pay_text": "10,000P",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934329",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934327",
+   "kind": "체험단",
+   "title": "[대전 중구] 다온짬뽕_클립",
+   "source_site": "레뷰",
+   "category": "맛집",
+   "region": "중구",
+   "pay_text": "2만원",
+   "pay_krw": 20000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그 클립"
+   ],
+   "condition": "블로그 클립 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 180,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934327",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934326",
+   "kind": "체험단",
+   "title": "[울산 동구] 83왕소금구이 본점",
+   "source_site": "레뷰",
+   "category": "기자단",
+   "region": "전국",
+   "pay_text": "3,000P",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934326",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934324",
+   "kind": "체험단",
+   "title": "[기자단] 나트랑 DS 부동산",
+   "source_site": "레뷰",
+   "category": "기자단",
+   "region": "전국",
+   "pay_text": "10,000P",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934324",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934322",
+   "kind": "체험단",
+   "title": "[서울 송파구] 다담뼈해장국",
+   "source_site": "레뷰",
+   "category": "맛집",
+   "region": "송파구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934322",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934321",
+   "kind": "체험단",
+   "title": "[제주 제주시] 잉겅 한림협재흑돼지_클립",
+   "source_site": "레뷰",
+   "category": "맛집",
+   "region": "제주시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그 클립"
+   ],
+   "condition": "블로그 클립 리뷰 · 방문형",
+   "est_minutes": 180,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934321",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934319",
+   "kind": "체험단",
+   "title": "[경기 군포시] 케로케로 산본점",
+   "source_site": "레뷰",
+   "category": "맛집",
+   "region": "군포시",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934319",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934318",
+   "kind": "체험단",
+   "title": "[서울 강남구] 뮤에르청담",
+   "source_site": "레뷰",
+   "category": "뷰티·건강",
+   "region": "강남구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934318",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934316",
+   "kind": "체험단",
+   "title": "[경기 고양시] 서커스돈까스 일산덕이점",
+   "source_site": "레뷰",
+   "category": "맛집",
+   "region": "고양시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934316",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934202",
+   "kind": "체험단",
+   "title": "[서울 중구] 스튜디오 모먼츠",
+   "source_site": "레뷰",
+   "category": "문화·체험",
+   "region": "중구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934202",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934183",
+   "kind": "체험단",
+   "title": "[경기 광주시] 허그맘허그인 경기광주센터",
+   "source_site": "레뷰",
+   "category": "생활·편의",
+   "region": "광주시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934183",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934067",
+   "kind": "체험단",
+   "title": "[경북 경산시] 디아크 중산점",
+   "source_site": "레뷰",
+   "category": "뷰티·건강",
+   "region": "경산시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-21",
+   "link": "https://enjoeat.com/campaign/c/15934067",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "revu-15848590",
    "kind": "체험단",
    "title": "[경기 남양주시] 진접돈",
@@ -2014,7 +2489,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15843573",
@@ -2038,7 +2513,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15843572",
@@ -2062,7 +2537,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "chuble-15843571",
@@ -2086,7 +2561,957 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "mrblog-16106480",
+   "kind": "체험단",
+   "title": "[용인 보라동] 정통집 용인보라점",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "용인시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106480",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106479",
+   "kind": "체험단",
+   "title": "[강남구 삼성동] 삼성직영점 이여곰탕",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "강남구",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106479",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106478",
+   "kind": "체험단",
+   "title": "[화성 동탄] 디라이프스타일키친 롯데백화점 동탄점",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "동탄구",
+   "pay_text": "8만원",
+   "pay_krw": 80000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106478",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106477",
+   "kind": "체험단",
+   "title": "[대전 둔산동] 고슬고슬꼬마김밥",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "서구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106477",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106476",
+   "kind": "체험단",
+   "title": "[역삼역] 아름나움",
+   "source_site": "미블",
+   "category": "뷰티·건강",
+   "region": "지역 미확인",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106476",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106475",
+   "kind": "체험단",
+   "title": "[부산 범내골역] 꿀세탁",
+   "source_site": "미블",
+   "category": "생활·편의",
+   "region": "부산진구",
+   "pay_text": "5만원",
+   "pay_krw": 50000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타그램"
+   ],
+   "condition": "인스타그램 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 135,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106475",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106474",
+   "kind": "체험단",
+   "title": "[송파구 삼전동] 수연에스떼",
+   "source_site": "미블",
+   "category": "뷰티·건강",
+   "region": "송파구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106474",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106473",
+   "kind": "체험단",
+   "title": "[광주 월계동] 신쭈꾸미 첨단점",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "광산구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106473",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106472",
+   "kind": "체험단",
+   "title": "[효창공원앞역] 돈까스산골녹차냉면",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "지역 미확인",
+   "pay_text": "3.5만원",
+   "pay_krw": 35000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106472",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106471",
+   "kind": "체험단",
+   "title": "[천안 불당동] 365 간장게장",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "천안시",
+   "pay_text": "45,800원",
+   "pay_krw": 45800,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106471",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106470",
+   "kind": "체험단",
+   "title": "[부산 초량역] 고반식당 초량점",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "부산",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106470",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106469",
+   "kind": "체험단",
+   "title": "[수원 권선동] 아미아 수원점",
+   "source_site": "미블",
+   "category": "뷰티·건강",
+   "region": "수원시",
+   "pay_text": "12만원",
+   "pay_krw": 120000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106469",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106468",
+   "kind": "체험단",
+   "title": "[강진 강진읍] 26빵집",
+   "source_site": "미블",
+   "category": "카페",
+   "region": "강진군",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106468",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106467",
+   "kind": "체험단",
+   "title": "[울산 매곡동] 뷰티앤드",
+   "source_site": "미블",
+   "category": "뷰티·건강",
+   "region": "북구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106467",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106466",
+   "kind": "체험단",
+   "title": "[대구 두류역] 뷰티콩드아카데미",
+   "source_site": "미블",
+   "category": "뷰티·건강",
+   "region": "달서구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106466",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106465",
+   "kind": "체험단",
+   "title": "[광주 상무점] 아이세이버안경 상무점",
+   "source_site": "미블",
+   "category": "생활·편의",
+   "region": "서구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그 클립"
+   ],
+   "condition": "블로그 클립 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 180,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106465",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106423",
+   "kind": "체험단",
+   "title": "[원주 단계동] 헬로맥주 봉화산점",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "원주시",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106423",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106422",
+   "kind": "체험단",
+   "title": "[서귀포 서귀동] 당주제제주오메기떡",
+   "source_site": "미블",
+   "category": "카페",
+   "region": "서귀포시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106422",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106421",
+   "kind": "체험단",
+   "title": "[화성 동탄] 제주꽃돈",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "동탄구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타 릴스"
+   ],
+   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 150,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106421",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106420",
+   "kind": "체험단",
+   "title": "[노원 공릉동] 피트니스씨씨 공릉점",
+   "source_site": "미블",
+   "category": "스포츠",
+   "region": "노원구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그 클립"
+   ],
+   "condition": "블로그 클립 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 180,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106420",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106418",
+   "kind": "체험단",
+   "title": "[부산 사상역] 이리로",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "사상구",
+   "pay_text": "3.5만원",
+   "pay_krw": 35000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106418",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106417",
+   "kind": "체험단",
+   "title": "[창원 서상동] 창원눈썹문신 연하다브로우",
+   "source_site": "미블",
+   "category": "뷰티·건강",
+   "region": "창원시",
+   "pay_text": "20만원",
+   "pay_krw": 200000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106417",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106416",
+   "kind": "체험단",
+   "title": "[화성 봉담] 선희네집",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "화성시",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106416",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "mrblog-16106415",
+   "kind": "체험단",
+   "title": "[진해 경화동] 진만두가 진해점",
+   "source_site": "미블",
+   "category": "맛집",
+   "region": "진해구",
+   "pay_text": "2만원",
+   "pay_krw": 20000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16106415",
+   "evidence": "https://enjoeat.com/campaign/site/mrblog",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15991767",
+   "kind": "체험단",
+   "title": "[전남광주통합특별시 여수시] 스킨그리다",
+   "source_site": "레뷰",
+   "category": "뷰티·건강",
+   "region": "여수시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15991767",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934328",
+   "kind": "체험단",
+   "title": "[서울 중구] 에이피아노 학원",
+   "source_site": "레뷰",
+   "category": "문화·체험",
+   "region": "중구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15934328",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "revu-15934187",
+   "kind": "체험단",
+   "title": "[푸꾸옥] 반미앤코",
+   "source_site": "레뷰",
+   "category": "카페",
+   "region": "지역 미확인",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15934187",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-16010031",
+   "kind": "체험단",
+   "title": "[경기 안산] 리미유네일",
+   "source_site": "츄블",
+   "category": "뷰티·건강",
+   "region": "안산시",
+   "pay_text": "4만원",
+   "pay_krw": 40000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/16010031",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15987759",
+   "kind": "체험단",
+   "title": "[충북 청주] 오브나",
+   "source_site": "츄블",
+   "category": "뷰티·건강",
+   "region": "청주시",
+   "pay_text": "5.5만원",
+   "pay_krw": 55000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15987759",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15950476",
+   "kind": "체험단",
+   "title": "[경기 파주] 홍익이지아트",
+   "source_site": "츄블",
+   "category": "기타",
+   "region": "파주시",
+   "pay_text": "4만원",
+   "pay_krw": 40000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/2명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15950476",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 2,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15950467",
+   "kind": "체험단",
+   "title": "[경기 파주] 운정카스파 워시타운",
+   "source_site": "츄블",
+   "category": "뷰티·건강",
+   "region": "파주시",
+   "pay_text": "1.5만원",
+   "pay_krw": 15000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15950467",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15944022",
+   "kind": "체험단",
+   "title": "[충남 천안] 헤세드바른체형교정원건강관리",
+   "source_site": "츄블",
+   "category": "뷰티·건강",
+   "region": "천안시",
+   "pay_text": "10만원",
+   "pay_krw": 100000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/2명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15944022",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 2,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15944016",
+   "kind": "체험단",
+   "title": "[서울 영등포] 삼화도령",
+   "source_site": "츄블",
+   "category": "문화·체험",
+   "region": "영등포구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15944016",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15928982",
+   "kind": "체험단",
+   "title": "[서울 동작] 소녀피부로",
+   "source_site": "츄블",
+   "category": "뷰티·건강",
+   "region": "동작구",
+   "pay_text": "15만원",
+   "pay_krw": 150000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15928982",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15928981",
+   "kind": "체험단",
+   "title": "[경북 경산] 달록",
+   "source_site": "츄블",
+   "category": "기타",
+   "region": "경산시",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15928981",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15928980",
+   "kind": "체험단",
+   "title": "[대구 동구] 설화신당",
+   "source_site": "츄블",
+   "category": "문화·체험",
+   "region": "동구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/2명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15928980",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 2,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15928979",
+   "kind": "체험단",
+   "title": "[경기 용인] 벤스튜디오 분당점",
+   "source_site": "츄블",
+   "category": "문화·체험",
+   "region": "용인시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/2명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15928979",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 2,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "chuble-15928978",
+   "kind": "체험단",
+   "title": "[서울 서초] 루아흐정신분석심리상담센터",
+   "source_site": "츄블",
+   "category": "문화·체험",
+   "region": "서초구",
+   "pay_text": "12만원",
+   "pay_krw": 120000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/2명",
+   "est_minutes": 165,
+   "deadline": "2026-12-22",
+   "link": "https://enjoeat.com/campaign/c/15928978",
+   "evidence": "https://enjoeat.com/campaign/site/chuble",
+   "applicants": 0,
+   "openings": 2,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "job-taepyeong",
@@ -2105,6 +3530,31 @@
    "status": "open",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15"
+  },
+  {
+   "id": "revu-15933614",
+   "kind": "체험단",
+   "title": "[경기 과천시] 플러시안 프리다이빙 과천점",
+   "source_site": "레뷰",
+   "category": "스포츠",
+   "region": "과천시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-23",
+   "link": "https://enjoeat.com/campaign/c/15933614",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "reviewnote-15906304",
@@ -2632,7 +4082,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-14009809",
@@ -2656,7 +4106,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-14009804",
@@ -2680,7 +4130,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-14009684",
@@ -2704,7 +4154,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-13991669",
@@ -2728,7 +4178,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-13991667",
@@ -2752,7 +4202,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-13991509",
@@ -2776,7 +4226,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-13982896",
@@ -2800,7 +4250,607 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "reviewnote-16063120",
+   "kind": "체험단",
+   "title": "주식회사 이코노미 개츠비",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "8,800원",
+   "pay_krw": 8800,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063120",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063119",
+   "kind": "체험단",
+   "title": "네리티아프라이머",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063119",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063118",
+   "kind": "체험단",
+   "title": "네리티아 쿠션",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063118",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063107",
+   "kind": "체험단",
+   "title": "캣디피 고양이 전용 원미닛 튜브형 치약 50g",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063107",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063106",
+   "kind": "체험단",
+   "title": "바이오보감",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "14.9만원",
+   "pay_krw": 149000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063106",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063105",
+   "kind": "체험단",
+   "title": "열린공원",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063105",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063104",
+   "kind": "체험단",
+   "title": "글릭스",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063104",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063103",
+   "kind": "체험단",
+   "title": "리브린랩",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063103",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063102",
+   "kind": "체험단",
+   "title": "제로슈거마트",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "2.1만원",
+   "pay_krw": 21000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타그램"
+   ],
+   "condition": "인스타그램 리뷰 · 배송형",
+   "est_minutes": 115,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063102",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063101",
+   "kind": "체험단",
+   "title": "리브린랩 루미율 스팟 패치 겔",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "22,900원",
+   "pay_krw": 22900,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063101",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063100",
+   "kind": "체험단",
+   "title": "쿠키쌀롱",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "1.1만원",
+   "pay_krw": 11000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063100",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063090",
+   "kind": "체험단",
+   "title": "클래딘",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 배송형",
+   "est_minutes": 145,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063090",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16063081",
+   "kind": "체험단",
+   "title": "주식회사 보타닉센스",
+   "source_site": "리뷰노트",
+   "category": "배송·제품",
+   "region": "전국",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타그램"
+   ],
+   "condition": "인스타그램 리뷰 · 배송형",
+   "est_minutes": 115,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16063081",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062777",
+   "kind": "체험단",
+   "title": "[제주 제주시] 옹포횟집 제주한림협재본점",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "제주시",
+   "pay_text": "9.4만원",
+   "pay_krw": 94000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062777",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062776",
+   "kind": "체험단",
+   "title": "[제주 제주시] 늘의집",
+   "source_site": "리뷰노트",
+   "category": "카페",
+   "region": "제주시",
+   "pay_text": "4,900원",
+   "pay_krw": 4900,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/20명",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062776",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 20,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062765",
+   "kind": "체험단",
+   "title": "[제주 제주시] 우도 코코나라",
+   "source_site": "리뷰노트",
+   "category": "카페",
+   "region": "제주시",
+   "pay_text": "15만원",
+   "pay_krw": 150000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062765",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062764",
+   "kind": "체험단",
+   "title": "[제주 서귀포시] 아이아이",
+   "source_site": "리뷰노트",
+   "category": "뷰티·건강",
+   "region": "서귀포시",
+   "pay_text": "4만원",
+   "pay_krw": 40000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062764",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062763",
+   "kind": "체험단",
+   "title": "[제주 제주시] 우도 달콤아재",
+   "source_site": "리뷰노트",
+   "category": "카페",
+   "region": "제주시",
+   "pay_text": "4만원",
+   "pay_krw": 40000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/20명",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062763",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 20,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062762",
+   "kind": "체험단",
+   "title": "[제주 제주시] 전지현플라워",
+   "source_site": "리뷰노트",
+   "category": "생활·편의",
+   "region": "제주시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062762",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062761",
+   "kind": "체험단",
+   "title": "[제주 제주시] 제주청년회",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "제주시",
+   "pay_text": "3.6만원",
+   "pay_krw": 36000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/4명",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062761",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 4,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062760",
+   "kind": "체험단",
+   "title": "[제주 제주시] 제주아홉 혼술바 협재점",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "제주시",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/15명",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062760",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 15,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062759",
+   "kind": "체험단",
+   "title": "[제주 서귀포시] 제주라듸오",
+   "source_site": "리뷰노트",
+   "category": "기타",
+   "region": "서귀포시",
+   "pay_text": "4만원",
+   "pay_krw": 40000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/4명",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062759",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 4,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062758",
+   "kind": "체험단",
+   "title": "[제주 제주시] 닛츠",
+   "source_site": "리뷰노트",
+   "category": "카페",
+   "region": "제주시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062758",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-16062757",
+   "kind": "체험단",
+   "title": "[제주 제주시] 라빈헤어",
+   "source_site": "리뷰노트",
+   "category": "뷰티·건강",
+   "region": "제주시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 165,
+   "deadline": "2026-12-25",
+   "link": "https://enjoeat.com/campaign/c/16062757",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "revu-15848576",
@@ -2845,6 +4895,31 @@
    "last_seen": "2026-12-15"
   },
   {
+   "id": "revu-15934325",
+   "kind": "체험단",
+   "title": "[수원] 소유메이크업",
+   "source_site": "레뷰",
+   "category": "뷰티·건강",
+   "region": "수원시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-27",
+   "link": "https://enjoeat.com/campaign/c/15934325",
+   "evidence": "https://enjoeat.com/campaign/site/revu",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
    "id": "wevity-gbnviewgp1ix112688",
    "kind": "공모전",
    "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집",
@@ -2857,12 +4932,12 @@
    "category": "광고/마케팅, 예체능/미술/음악, 대외활동/서포터즈, 봉사활동, 취업/창업, 기타",
    "condition": "주최 청소년그루터기재단 · 분야 광고/마케팅, 예체능/미술/음악, 대외활동/서포터즈, 봉사활동, 취업/창",
    "est_minutes": 180,
-   "deadline": "2026-12-28",
+   "deadline": "2026-12-29",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112688",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "wevity-gbnviewgp1ix109966",
@@ -2877,12 +4952,12 @@
    "category": "디자인/캐릭터/웹툰, 건축/건설/인테리어, 예체능/미술/음악",
    "condition": "주최 사단법인 한옥건축학회 · 분야 디자인/캐릭터/웹툰, 건축/건설/인테리어, 예체능/미술/음악",
    "est_minutes": 180,
-   "deadline": "2026-12-28",
+   "deadline": "2026-12-29",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=109966",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "wevity-gbnviewgp1ix112682",
@@ -2897,12 +4972,12 @@
    "category": "광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈",
    "condition": "주최 한국벤처투자 · 분야 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, ",
    "est_minutes": 180,
-   "deadline": "2026-12-29",
+   "deadline": "2026-12-30",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112682",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "wevity-gbnviewgp1ix111880",
@@ -2917,32 +4992,12 @@
    "category": "디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
    "condition": "주최 여성신문 / (사)여성문화네트워크 · 분야 디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
    "est_minutes": 180,
-   "deadline": "2026-12-30",
+   "deadline": "2026-12-31",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=111880",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
-  },
-  {
-   "id": "wevity-gbnviewgp1ix111812",
-   "kind": "공모전",
-   "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
-   "source_site": "위비티",
-   "region": "",
-   "pay_text": "상금·시상 확인 필요",
-   "pay_krw": null,
-   "pay_kind": "상금",
-   "channels": [],
-   "category": "기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
-   "condition": "주최 교정의 신 · 분야 기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/",
-   "est_minutes": 180,
-   "deadline": "2026-12-31",
-   "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=111812",
-   "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
-   "status": "open",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "wevity-gbnviewgp1ix112867",
@@ -2983,6 +5038,26 @@
    "last_seen": "2026-12-15"
   },
   {
+   "id": "wevity-gbnviewgp1ix111812",
+   "kind": "공모전",
+   "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
+   "source_site": "위비티",
+   "region": "",
+   "pay_text": "상금·시상 확인 필요",
+   "pay_krw": null,
+   "pay_kind": "상금",
+   "channels": [],
+   "category": "기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
+   "condition": "주최 교정의 신 · 분야 기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/",
+   "est_minutes": 180,
+   "deadline": "2027-01-01",
+   "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=111812",
+   "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
+   "status": "open",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "wevity-gbnviewgp1ix112911",
    "kind": "공모전",
    "title": "제 16기 한국환경공단 대학생 기자단 푸루미(美) 모집 신규",
@@ -2997,26 +5072,6 @@
    "est_minutes": 180,
    "deadline": "2027-01-03",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112911",
-   "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
-   "status": "open",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
-  },
-  {
-   "id": "wevity-gbnviewgp1ix112768",
-   "kind": "공모전",
-   "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
-   "source_site": "위비티",
-   "region": "",
-   "pay_text": "상금·시상 확인 필요",
-   "pay_krw": null,
-   "pay_kind": "상금",
-   "channels": [],
-   "category": "기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
-   "condition": "주최 모두출판 · 분야 기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/",
-   "est_minutes": 180,
-   "deadline": "2027-01-04",
-   "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112768",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
@@ -3041,6 +5096,47 @@
    "last_seen": "2026-12-15"
   },
   {
+   "id": "wevity-gbnviewgp1ix112930",
+   "kind": "공모전",
+   "title": "World ARTFESTA 2027 아트링커 7기 모집 신규",
+   "source_site": "위비티",
+   "region": "",
+   "pay_text": "상금·시상 확인 필요",
+   "pay_krw": null,
+   "pay_kind": "상금",
+   "channels": [],
+   "category": "대외활동/서포터즈",
+   "condition": "주최 월드아트페스타 · 분야 대외활동/서포터즈",
+   "est_minutes": 180,
+   "deadline": "2027-01-04",
+   "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112930",
+   "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
+  },
+  {
+   "id": "wevity-gbnviewgp1ix112768",
+   "kind": "공모전",
+   "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
+   "source_site": "위비티",
+   "region": "",
+   "pay_text": "상금·시상 확인 필요",
+   "pay_krw": null,
+   "pay_kind": "상금",
+   "channels": [],
+   "category": "기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/미술/음악, 기타",
+   "condition": "주최 모두출판 · 분야 기획/아이디어, 광고/마케팅, 논문/리포트, 문학/글/시나리오, 예체능/",
+   "est_minutes": 180,
+   "deadline": "2027-01-05",
+   "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112768",
+   "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
+   "status": "open",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-16"
+  },
+  {
    "id": "wevity-gbnviewgp1ix112589",
    "kind": "공모전",
    "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL",
@@ -3053,12 +5149,12 @@
    "category": "광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
    "condition": "주최 뉴테이크 · 분야 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/",
    "est_minutes": 180,
-   "deadline": "2027-01-05",
+   "deadline": "2027-01-06",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112589",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "wevity-gbnviewgp1ix112908",
@@ -3111,12 +5207,33 @@
    "category": "문학/글/시나리오, 예체능/미술/음악, 기타",
    "condition": "주최 알로나 · 분야 문학/글/시나리오, 예체능/미술/음악, 기타",
    "est_minutes": 180,
-   "deadline": "2027-01-10",
+   "deadline": "2027-01-11",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112240",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "wevity-gbnviewgp1ix112932",
+   "kind": "공모전",
+   "title": "모찌가드 제1회 전국 딴짓 변명대회 신규",
+   "source_site": "위비티",
+   "region": "",
+   "pay_text": "상금·시상 확인 필요",
+   "pay_krw": null,
+   "pay_kind": "상금",
+   "channels": [],
+   "category": "기타",
+   "condition": "주최 프랙탈 인터랙트(Fractal Interact) · 분야 기타",
+   "est_minutes": 180,
+   "deadline": "2027-01-11",
+   "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112932",
+   "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "wevity-gbnviewgp1ix110179",
@@ -3131,12 +5248,12 @@
    "category": "광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈, 기타",
    "condition": "주최 Da-Ho Construction Co., Ltd. · 분야 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, ",
    "est_minutes": 180,
-   "deadline": "2027-01-15",
+   "deadline": "2027-01-16",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=110179",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "wevity-gbnviewgp1ix112262",
@@ -3151,12 +5268,12 @@
    "category": "디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
    "condition": "주최 밝은성모안과의원 · 분야 디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
    "est_minutes": 180,
-   "deadline": "2027-01-22",
+   "deadline": "2027-01-23",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112262",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "wevity-gbnviewgp1ix112034",
@@ -3171,12 +5288,12 @@
    "category": "디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
    "condition": "주최 (주)미미월드 · 분야 디자인/캐릭터/웹툰, 예체능/미술/음악, 기타",
    "est_minutes": 180,
-   "deadline": "2027-01-31",
+   "deadline": "2027-02-01",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112034",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "wevity-gbnviewgp1ix109996",
@@ -3191,12 +5308,33 @@
    "category": "문학/글/시나리오, 예체능/미술/음악, 기타",
    "condition": "주최 현대문학, 미래엔 · 분야 문학/글/시나리오, 예체능/미술/음악, 기타",
    "est_minutes": 180,
-   "deadline": "2027-01-31",
+   "deadline": "2027-02-01",
    "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=109996",
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
+  },
+  {
+   "id": "wevity-gbnviewgp1ix112929",
+   "kind": "공모전",
+   "title": "한국AI융합사회복지평생교육협회 자원봉사자(경기북부) 모집 신규",
+   "source_site": "위비티",
+   "region": "",
+   "pay_text": "상금·시상 확인 필요",
+   "pay_krw": null,
+   "pay_kind": "상금",
+   "channels": [],
+   "category": "봉사활동",
+   "condition": "주최 한국AI융합사회복지평생교육협회 · 분야 봉사활동",
+   "est_minutes": 180,
+   "deadline": "2027-02-01",
+   "link": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112929",
+   "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
+   "status": "open",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "is_new": true
   },
   {
    "id": "job-myeongil",
@@ -3238,7 +5376,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1486797",
@@ -3262,7 +5400,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1470812",
@@ -3286,7 +5424,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1470783",
@@ -3310,7 +5448,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1349453",
@@ -3334,7 +5472,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1312998",
@@ -3358,7 +5496,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1278198",
@@ -3382,7 +5520,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1188665",
@@ -3406,7 +5544,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1170906",
@@ -3430,7 +5568,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "clipview-1170887",
@@ -3454,7 +5592,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15609374",
@@ -3478,7 +5616,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15603704",
@@ -3502,7 +5640,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15563193",
@@ -3526,7 +5664,7 @@
    "openings": 6,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15451827",
@@ -3550,7 +5688,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15451826",
@@ -3574,7 +5712,7 @@
    "openings": 18,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15451825",
@@ -3598,7 +5736,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15451824",
@@ -3613,7 +5751,7 @@
    "channels": [
     "블로그"
    ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/1명",
+   "condition": "블로그 리뷰 · 방문형",
    "est_minutes": 165,
    "deadline": null,
    "link": "https://enjoeat.com/campaign/c/15451824",
@@ -3622,7 +5760,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15451823",
@@ -3646,7 +5784,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-15451822",
@@ -3670,7 +5808,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-14446891",
@@ -3694,7 +5832,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-14441173",
@@ -3718,7 +5856,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-14395383",
@@ -3742,7 +5880,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-14395382",
@@ -3766,7 +5904,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-14395381",
@@ -3790,7 +5928,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-14307727",
@@ -3814,7 +5952,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-14307726",
@@ -3838,7 +5976,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "ddok-14293541",
@@ -3862,7 +6000,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15"
+   "last_seen": "2026-12-16"
   },
   {
    "id": "job-bluesell",
