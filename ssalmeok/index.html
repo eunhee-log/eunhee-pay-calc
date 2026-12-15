@@ -337,11 +337,15 @@ footer b{color:var(--ink2)}
     const rest = isBaseline() ? list : list.filter(i=>!(i.first_seen===TODAY||i.is_new));
 
     $('#feed-count').textContent = `모집중 ${open.length}건`;
-    $('#feed').innerHTML =
-      (fresh.length?`<div class="newbanner">오늘 새로 들어온 ${fresh.length}건</div>${opCards(fresh,rankMap)}<div class="newbanner" style="margin-top:16px;color:var(--ink3)">마감 임박순</div>`
-        :(isBaseline()?`<div class="newbanner" style="color:var(--ink3)">기준선 등록일 · 지금 모집 중인 전체 ${open.length}건을 마감 임박순으로</div>`:''
-          +`<div class="newbanner" style="color:var(--ink3)">마감 임박순</div>`))
-      + opCards(rest.slice(0,FILTER==='near'?40:30), rankMap);
+    const isB = isBaseline();
+    let head = '';
+    if(!isB && fresh.length){
+      head = `<div class="newbanner">오늘 새로 들어온 ${fresh.length}건</div>` + opCards(fresh, rankMap);
+    } else if(isB){
+      head = `<div class="newbanner" style="color:var(--ink3)">기준선 등록일 · 모집 중 ${open.length}건을 마감 임박순으로</div>`;
+    }
+    const body = opCards(rest.slice(0, FILTER==='near' ? 45 : 30), rankMap);
+    $('#feed').innerHTML = head + body;
 
     $('#histwrap').innerHTML = closed.length ? `<details class="hist"><summary>지난 항목 ${closed.length}건 (마감·종료 이력)</summary>
       ${closed.slice(0,60).map(i=>`<div class="hrow"><a class="h-t" href="${esc(i.link)}" target="_blank" rel="noopener">${esc(i.title)}</a>
