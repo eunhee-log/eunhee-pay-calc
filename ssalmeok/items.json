@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "updated": "2026-12-15T13:00:06+09:00",
- "generated_at": "2026-12-15T13:00:06+09:00",
+ "generated_at": "2026-12-15T13:01:00+09:00",
  "tracks": {
   "date": "2026-12-15",
   "note": "은희 님이 원래 하던 일 — 대체되지 않고 매일 돌아가는 기준선. 이 칸은 사라지지 않는다.",
@@ -104,6 +104,7 @@
    }
   ]
  },
+ "baseline": "2026-12-15",
  "items": [
   {
    "id": "revu-15861955",
@@ -127,8 +128,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-11668440",
@@ -152,8 +152,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-11326980",
@@ -177,8 +176,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-11747806",
@@ -202,8 +200,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-11713004",
@@ -227,8 +224,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-11689557",
@@ -252,8 +248,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-11689387",
@@ -277,8 +272,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15603510",
@@ -302,8 +296,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341926",
@@ -327,8 +320,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341925",
@@ -352,8 +344,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341924",
@@ -377,8 +368,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341923",
@@ -402,8 +392,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341922",
@@ -427,8 +416,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341921",
@@ -452,8 +440,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341920",
@@ -477,8 +464,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341919",
@@ -502,8 +488,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341918",
@@ -527,8 +512,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341917",
@@ -552,8 +536,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341916",
@@ -577,8 +560,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341915",
@@ -602,8 +584,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341914",
@@ -627,8 +608,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341913",
@@ -653,8 +633,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341912",
@@ -678,8 +657,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341911",
@@ -703,8 +681,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341910",
@@ -728,8 +705,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341909",
@@ -753,8 +729,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341791",
@@ -778,8 +753,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341790",
@@ -804,8 +778,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341788",
@@ -829,8 +802,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "mrblog-15341787",
@@ -854,8 +826,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15861670",
@@ -879,8 +850,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848597",
@@ -904,8 +874,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848592",
@@ -929,8 +898,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848580",
@@ -954,8 +922,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-14390765",
@@ -979,8 +946,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-14366470",
@@ -1004,8 +970,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-14309133",
@@ -1029,8 +994,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-14303786",
@@ -1054,8 +1018,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848596",
@@ -1079,8 +1042,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848595",
@@ -1104,8 +1066,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848594",
@@ -1129,8 +1090,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848593",
@@ -1154,8 +1114,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848591",
@@ -1179,8 +1138,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848589",
@@ -1204,8 +1162,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848587",
@@ -1229,8 +1186,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848583",
@@ -1254,8 +1210,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848582",
@@ -1279,8 +1234,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848581",
@@ -1304,8 +1258,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848579",
@@ -1329,8 +1282,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848578",
@@ -1354,8 +1306,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15861417",
@@ -1379,8 +1330,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15834303",
@@ -1404,8 +1354,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15834302",
@@ -1429,8 +1378,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15834301",
@@ -1454,8 +1402,7 @@
    "openings": 4,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15834300",
@@ -1479,8 +1426,7 @@
    "openings": 4,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15627864",
@@ -1504,8 +1450,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15619440",
@@ -1529,8 +1474,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15596578",
@@ -1554,8 +1498,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15596573",
@@ -1579,8 +1522,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15539276",
@@ -1604,8 +1546,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15539275",
@@ -1629,8 +1570,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15539274",
@@ -1654,8 +1594,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15539273",
@@ -1679,8 +1618,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15539272",
@@ -1704,8 +1642,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15539271",
@@ -1729,8 +1666,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15539270",
@@ -1754,8 +1690,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15539269",
@@ -1779,8 +1714,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15529406",
@@ -1804,8 +1738,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15529255",
@@ -1829,8 +1762,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15529253",
@@ -1854,8 +1786,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15474617",
@@ -1879,8 +1810,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848590",
@@ -1904,8 +1834,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848586",
@@ -1929,8 +1858,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848585",
@@ -1954,8 +1882,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848584",
@@ -1979,8 +1906,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848577",
@@ -2004,8 +1930,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848575",
@@ -2029,8 +1954,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15843574",
@@ -2054,8 +1978,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15843573",
@@ -2079,8 +2002,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15843572",
@@ -2104,8 +2026,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "chuble-15843571",
@@ -2129,8 +2050,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906304",
@@ -2154,8 +2074,7 @@
    "openings": 50,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906302",
@@ -2179,8 +2098,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906301",
@@ -2204,8 +2122,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906300",
@@ -2229,8 +2146,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906297",
@@ -2254,8 +2170,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906296",
@@ -2279,8 +2194,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906295",
@@ -2304,8 +2218,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906294",
@@ -2329,8 +2242,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906247",
@@ -2354,8 +2266,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906246",
@@ -2379,8 +2290,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906245",
@@ -2404,8 +2314,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906244",
@@ -2429,8 +2338,7 @@
    "openings": 20,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906243",
@@ -2454,8 +2362,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906242",
@@ -2479,8 +2386,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906241",
@@ -2504,8 +2410,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906240",
@@ -2529,8 +2434,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906239",
@@ -2554,8 +2458,7 @@
    "openings": 8,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906238",
@@ -2579,8 +2482,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906237",
@@ -2604,8 +2506,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906236",
@@ -2629,8 +2530,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "reviewnote-15906235",
@@ -2654,8 +2554,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-14009812",
@@ -2679,8 +2578,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-14009809",
@@ -2704,8 +2602,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-14009804",
@@ -2729,8 +2626,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-14009684",
@@ -2754,8 +2650,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-13991669",
@@ -2779,8 +2674,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-13991667",
@@ -2804,8 +2698,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-13991509",
@@ -2829,8 +2722,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-13982896",
@@ -2854,8 +2746,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "revu-15848576",
@@ -2879,8 +2770,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112688",
@@ -2900,8 +2790,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix109966",
@@ -2921,8 +2810,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112682",
@@ -2942,8 +2830,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix111880",
@@ -2963,8 +2850,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix111812",
@@ -2984,8 +2870,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112867",
@@ -3005,8 +2890,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112911",
@@ -3026,8 +2910,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112768",
@@ -3047,8 +2930,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112589",
@@ -3068,8 +2950,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112908",
@@ -3089,8 +2970,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112240",
@@ -3110,8 +2990,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix110179",
@@ -3131,8 +3010,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112262",
@@ -3152,8 +3030,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix112034",
@@ -3173,8 +3050,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "wevity-gbnviewgp1ix109996",
@@ -3194,8 +3070,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1486842",
@@ -3219,8 +3094,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1486797",
@@ -3244,8 +3118,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1470812",
@@ -3269,8 +3142,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1470783",
@@ -3294,8 +3166,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1349453",
@@ -3319,8 +3190,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1312998",
@@ -3344,8 +3214,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1278198",
@@ -3369,8 +3238,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1188665",
@@ -3394,8 +3262,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1170906",
@@ -3419,8 +3286,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "clipview-1170887",
@@ -3444,8 +3310,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15609374",
@@ -3469,8 +3334,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15603704",
@@ -3494,8 +3358,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15563193",
@@ -3519,8 +3382,7 @@
    "openings": 6,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15451827",
@@ -3544,8 +3406,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15451826",
@@ -3569,8 +3430,7 @@
    "openings": 18,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15451825",
@@ -3594,8 +3454,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15451824",
@@ -3619,8 +3478,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15451823",
@@ -3644,8 +3502,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-15451822",
@@ -3669,8 +3526,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-14446891",
@@ -3694,8 +3550,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-14441173",
@@ -3719,8 +3574,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-14395383",
@@ -3744,8 +3598,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-14395382",
@@ -3769,8 +3622,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-14395381",
@@ -3794,8 +3646,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-14307727",
@@ -3819,8 +3670,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-14307726",
@@ -3844,8 +3694,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ddok-14293541",
@@ -3869,8 +3718,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "is_new": true
+   "last_seen": "2026-12-15"
   },
   {
    "id": "ch-adpost",
