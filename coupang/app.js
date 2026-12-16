@@ -78,18 +78,22 @@
   }
 
   /* 모든 단어가 상품 정보 어딘가에 들어 있으면 일치(띄어쓰기 무시) */
-  function matches(tokens, values) {
+  function matches(tokens, values, needAll) {
     if (!tokens.length) return true;
     var hay = values.map(norm).join(' ');
-    return tokens.every(function (t) { return hay.indexOf(norm(t)) !== -1; });
+    var hit = function (t) { return hay.indexOf(norm(t)) !== -1; };
+    return needAll ? tokens.every(hit) : tokens.some(hit);
   }
 
-  function itemHit(item) {
-    return matches(state.tokens, [item.name, item.cat, item.coupang_cat]);
-  }
+  function itemValues(item) { return [item.name, item.cat, item.coupang_cat]; }
+  function reelValues(reel) { return [reel.hook, reel.name, reel.memo, reel.cat]; }
 
-  function reelHit(reel) {
-    return matches(state.tokens, [reel.hook, reel.name, reel.memo, reel.cat]);
+  /* 단어를 모두 포함하는 상품 → 없으면 일부만 포함하는 상품으로 넓혀서 찾는다 */
+  function pickList(list, valuesOf) {
+    if (!state.tokens.length) return list;
+    var strict = list.filter(function (x) { return matches(state.tokens, valuesOf(x), true); });
+    if (strict.length || state.tokens.length < 2) return strict;
+    return list.filter(function (x) { return matches(state.tokens, valuesOf(x), false); });
   }
 
   /* 검색어와 겹치는 글자만 강조해서 넣는다 */
@@ -228,7 +232,7 @@
 
     var cat = document.createElement('span');
     cat.className = 'card-cat';
-    cat.textContent = item.cat;
+    cat.appendChild(highlighted(item.cat, state.tokens));
     body.appendChild(cat);
 
     var name = document.createElement('p');
@@ -263,7 +267,7 @@
     var all = state.data.items || [];
     var searching = state.tokens.length > 0;
     var list = searching
-      ? all.filter(itemHit)
+      ? pickList(all, itemValues)
       : (state.cat === '전체' ? all : all.filter(function (i) { return i.cat === state.cat; }));
 
     el.grid.textContent = '';
@@ -305,7 +309,7 @@
     if (!state.data) return;
     var all = state.data.reels || [];
     var searching = state.tokens.length > 0;
-    var list = searching ? all.filter(reelHit) : all;
+    var list = searching ? pickList(all, reelValues) : all;
 
     el.reels.textContent = '';
     list.forEach(function (r) {
