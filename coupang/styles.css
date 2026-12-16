@@ -85,14 +85,14 @@ button{font-family:inherit}
   box-shadow:0 6px 12px -8px rgba(78,58,44,.6), inset 0 1px 0 #fff;
 }
 .tab:focus-visible,.chip:focus-visible,.btn:focus-visible,.more:focus-visible,.gchip:focus-visible,
-.noresult-cta:focus-visible,.search-clear:focus-visible{
+.noresult-cta:focus-visible,.search-clear:focus-visible,.search-go:focus-visible,.jump-all:focus-visible,.more-lab:focus-visible{
   outline:2px solid var(--mint-deep);outline-offset:2px;
 }
 
 /* ── 검색창 ────────────────────────────────── */
 .searchbar{
-  display:flex;align-items:center;gap:9px;margin-top:9px;height:44px;
-  padding:0 6px 0 12px;
+  display:flex;align-items:center;gap:8px;margin-top:9px;height:44px;
+  padding:0 5px 0 12px;
   border-radius:14px;border:1px solid var(--line);
   background:linear-gradient(180deg,#FFFDFA,#F8F0E7);
   box-shadow:inset 0 1px 0 #fff, 0 6px 14px -12px rgba(78,58,44,.75);
@@ -120,6 +120,25 @@ button{font-family:inherit}
   box-shadow:inset 0 1px 0 rgba(255,255,255,.9), 0 2px 4px -3px rgba(78,58,44,.8);
 }
 .search-clear:active{transform:translateY(1px)}
+/* 검색창 안 주황 버튼: 누르면(또는 엔터) 쿠팡 검색 화면으로 바로 이동 */
+.search-go{
+  display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+  height:33px;padding:0 11px;
+  appearance:none;cursor:pointer;border:0;border-radius:10px;
+  font-family:inherit;font-size:12px;font-weight:800;letter-spacing:-.03em;color:#4A3327;
+  background:linear-gradient(180deg,#F8D0B6,#EDB08C);
+  box-shadow:0 4px 8px -6px rgba(190,120,74,.9), inset 0 1px 0 rgba(255,255,255,.65);
+  white-space:nowrap;
+}
+.search-go:active{transform:translateY(1px)}
+.search-hint{
+  margin:7px 2px 0;font-size:10.5px;line-height:1.4;font-weight:600;
+  color:var(--muted);letter-spacing:-.015em;word-break:keep-all;
+}
+.search-hint-key{
+  padding:1px 5px;border-radius:5px;font-weight:800;color:#6E6055;
+  background:#F2E7DB;box-shadow:inset 0 -1px 0 rgba(160,135,115,.35);
+}
 
 /* ── 공통 ──────────────────────────────────── */
 .panel{padding:0 16px;scroll-margin-top:calc(var(--topbar-h,150px) + 12px)}
@@ -165,6 +184,18 @@ button{font-family:inherit}
 .list-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 2px 10px}
 .list-count{font-size:11px;color:var(--muted);font-weight:600}
 #panel-reels .list-head{margin-top:2px}
+/* 검색 결과가 있을 때도 쿠팡 전체 검색으로 넘어가는 작은 줄 */
+.jump-all{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  margin:-3px 2px 11px;padding:9px 11px;
+  border-radius:12px;border:1px solid var(--line);
+  text-decoration:none;font-size:11.5px;font-weight:800;letter-spacing:-.02em;color:#5A4A3E;
+  background:linear-gradient(180deg,#FFFFFF,#FBF3EA);
+  box-shadow:inset 0 1px 0 #fff, 0 5px 10px -8px rgba(78,58,44,.7);
+  word-break:keep-all;
+}
+.jump-all::after{content:"↗";font-size:13px;line-height:1;color:#B08258}
+.jump-all:active{transform:translateY(1px)}
 
 /* ── 검색 결과 없음 · 공식 바로가기 ─────────── */
 .noresult{
@@ -290,6 +321,24 @@ mark{
 
 /* ── 하단 ──────────────────────────────────── */
 .foot{margin:26px 16px 0;padding-top:14px;border-top:1px solid var(--line)}
+/* 다른 곳으로 넘어가는 버튼: 더 다양한 특가는 맘스랩에 */
+.more-lab{
+  display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:14px;
+  border-radius:16px;text-decoration:none;
+  border:1px solid rgba(233,166,127,.45);
+  background:linear-gradient(135deg,#FFF3E6,#FBE2CE);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8), 0 8px 18px -16px rgba(78,58,44,.9);
+}
+.more-lab:active{transform:translateY(1px)}
+.more-lab-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.more-lab-title{font-size:13.5px;font-weight:800;letter-spacing:-.02em;color:#4A3327}
+.more-lab-sub{font-size:10.5px;font-weight:600;color:#8A7466;letter-spacing:-.01em;word-break:keep-all}
+.more-lab-arrow{
+  margin-left:auto;flex:0 0 auto;display:flex;align-items:center;justify-content:center;
+  width:28px;height:28px;border-radius:999px;font-size:14px;font-weight:800;color:#4A3327;
+  background:linear-gradient(180deg,#FFFFFF,#FFF6EC);
+  box-shadow:inset 0 1px 0 #fff, 0 3px 7px -5px rgba(78,58,44,.8);
+}
 .foot-line{margin:0;font-size:10.5px;color:var(--muted);line-height:1.45}
 .foot-small{margin:6px 0 0;font-size:10px;color:#A79A90;line-height:1.5}
 

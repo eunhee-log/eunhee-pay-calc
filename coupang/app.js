@@ -11,14 +11,17 @@
   var el = {
     topbar: document.getElementById('topbar'),
     badge: document.getElementById('updatedBadge'),
+    searchForm: document.getElementById('searchForm'),
     searchInput: document.getElementById('searchInput'),
     searchClear: document.getElementById('searchClear'),
+    searchGo: document.getElementById('searchGo'),
     chips: document.getElementById('chips'),
     introDeal: document.getElementById('introDeal'),
     gateway: document.getElementById('gateway'),
     grid: document.getElementById('grid'),
     listTitle: document.getElementById('listTitle'),
     listCount: document.getElementById('listCount'),
+    jumpDeal: document.getElementById('jumpDeal'),
     more: document.getElementById('moreBtn'),
     emptyDeal: document.getElementById('emptyDeal'),
     noResultDeal: document.getElementById('noResultDeal'),
@@ -27,6 +30,7 @@
     noResultDealGate: document.getElementById('noResultDealGate'),
     reelsHead: document.getElementById('reelsHead'),
     reelsCount: document.getElementById('reelsCount'),
+    jumpReels: document.getElementById('jumpReels'),
     reels: document.getElementById('reels'),
     emptyReels: document.getElementById('emptyReels'),
     noResultReels: document.getElementById('noResultReels'),
@@ -88,6 +92,15 @@
   function itemValues(item) { return [item.name, item.cat, item.coupang_cat]; }
   function reelValues(reel) { return [reel.hook, reel.name, reel.memo, reel.cat]; }
 
+  /* 메뉴 구성: 전체 / 골드박스 / 육아 / 생활 / 다이어트 / 인기템
+     골드박스·인기템은 한 상품이 여러 메뉴에 들어가는 묶음이라 표시값으로 거른다. */
+  function inCategory(item, cat) {
+    if (!cat || cat === '전체') return true;
+    if (cat === '골드박스') return !!item.goldbox;
+    if (cat === '인기템') return !!item.popular;
+    return item.cat === cat;
+  }
+
   /* 단어를 모두 포함하는 상품 → 없으면 일부만 포함하는 상품으로 넓혀서 찾는다 */
   function pickList(list, valuesOf) {
     if (!state.tokens.length) return list;
@@ -144,6 +157,24 @@
     if (!p.lptag || !q) return '';
     var base = p.search_redirect || 'https://link.coupang.com/AFFSRP';
     return base + '?lptag=' + encodeURIComponent(p.lptag) + '&pageKey=' + encodeURIComponent(q);
+  }
+
+  /* 검색 결과 머리말 아래에 붙는 '쿠팡에서 전체 검색' 줄.
+     이 페이지 안에 결과가 있어도 쿠팡 전체에서 더 찾아볼 수 있게 같은 공식 링크를 건다. */
+  function updateJumpLink(node, count) {
+    if (!node) return;
+    var q = state.q.trim();
+    var url = state.tokens.length && q ? partnerSearchUrl(q) : '';
+    if (!url || !count) {
+      node.hidden = true;
+      node.removeAttribute('href');
+      node.textContent = '';
+      return;
+    }
+    node.href = url;
+    node.textContent = "쿠팡에서 '" + q + "' 전체 검색";
+    node.setAttribute('aria-label', "쿠팡에서 '" + q + "' 전체 검색 (새 창)");
+    node.hidden = false;
   }
 
   function fillNoResult(refs, q) {
@@ -268,7 +299,7 @@
     var searching = state.tokens.length > 0;
     var list = searching
       ? pickList(all, itemValues)
-      : (state.cat === '전체' ? all : all.filter(function (i) { return i.cat === state.cat; }));
+      : all.filter(function (i) { return inCategory(i, state.cat); });
 
     el.grid.textContent = '';
     var shown = searching ? list.length : state.shown;
@@ -287,6 +318,7 @@
     el.listCount.textContent = searching
       ? (list.length ? list.length + '개 찾았어요' : '0개')
       : (list.length ? '총 ' + list.length + '개' : '');
+    updateJumpLink(el.jumpDeal, searching ? list.length : 0);
     el.emptyDeal.hidden = searching || list.length > 0;
     el.more.hidden = searching || list.length <= state.shown;
     if (!el.more.hidden) {
@@ -377,6 +409,7 @@
     el.reelsCount.textContent = searching
       ? (list.length ? list.length + '개 찾았어요' : '0개')
       : '';
+    updateJumpLink(el.jumpReels, searching ? list.length : 0);
     el.emptyReels.hidden = searching || list.length > 0;
 
     var noResult = searching && list.length === 0;
@@ -410,6 +443,21 @@
     if (focus) el.searchInput.focus();
   }
 
+  /* 엔터(모바일 키보드의 검색 키)나 [쿠팡 검색] 버튼 → 쿠팡 파트너스 검색 화면으로 바로 이동.
+     팝업 차단을 피하려고 새 창이 아니라 지금 탭으로 넘긴다. */
+  function goCoupangSearch() {
+    var q = el.searchInput.value.trim();
+    if (!q) {
+      el.searchInput.focus();
+      return false;
+    }
+    var url = partnerSearchUrl(q);
+    if (!url) return false;
+    if (state.q !== el.searchInput.value) setQuery(el.searchInput.value);
+    window.location.href = url;
+    return true;
+  }
+
   /* 상단 고지·탭·검색창 높이를 재서 본문 스크롤 여백에 반영 */
   function syncTopbarHeight() {
     if (!el.topbar) return;
@@ -433,6 +481,12 @@
     el.searchInput.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') clearSearch(true);
     });
+    if (el.searchForm) {
+      el.searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        goCoupangSearch();
+      });
+    }
     el.searchClear.addEventListener('click', function () { clearSearch(true); });
     el.searchClear.hidden = true;
 
@@ -449,6 +503,19 @@
       })
       .then(function (data) {
         state.data = data;
+        /* 스크립트가 멈춰도 폼 기본 제출이 파트너스 추적 링크로 가도록 action·lptag를 데이터에서 채운다 */
+        var partner = data.partner || {};
+        if (el.searchForm && partner.lptag) {
+          el.searchForm.action = partner.search_redirect || 'https://link.coupang.com/AFFSRP';
+          el.searchForm.method = 'get';
+          if (!el.searchForm.querySelector('input[name="lptag"]')) {
+            var hidden = document.createElement('input');
+            hidden.type = 'hidden';
+            hidden.name = 'lptag';
+            hidden.value = partner.lptag;
+            el.searchForm.appendChild(hidden);
+          }
+        }
         if (data.updated_at) {
           el.badge.hidden = false;
           el.badge.textContent = '갱신 ' + data.updated_at.replace(' KST', '');
