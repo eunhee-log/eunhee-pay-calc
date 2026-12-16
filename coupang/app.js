@@ -18,6 +18,7 @@
     chips: document.getElementById('chips'),
     introDeal: document.getElementById('introDeal'),
     gateway: document.getElementById('gateway'),
+    gatewayLabel: document.getElementById('gatewayLabel'),
     grid: document.getElementById('grid'),
     listTitle: document.getElementById('listTitle'),
     listCount: document.getElementById('listCount'),
@@ -311,6 +312,7 @@
     el.introDeal.hidden = searching;
     el.chips.hidden = searching;
     el.gateway.hidden = searching;
+    if (el.gatewayLabel) el.gatewayLabel.hidden = searching;
 
     el.listTitle.textContent = searching
       ? "검색 결과 · '" + state.q.trim() + "'"
