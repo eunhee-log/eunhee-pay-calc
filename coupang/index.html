@@ -25,12 +25,24 @@
         <button class="tab is-active" id="tabBtn-deal" role="tab" aria-selected="true" aria-controls="panel-deal" data-tab="deal">오늘의 특가</button>
         <button class="tab" id="tabBtn-reels" role="tab" aria-selected="false" aria-controls="panel-reels" data-tab="reels">릴스 추천템</button>
       </nav>
+
+      <div class="searchbar" role="search" aria-label="상품 검색">
+        <span class="search-ico" aria-hidden="true">
+          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="8.6" cy="8.6" r="5.4"></circle><path d="M12.7 12.7 17 17"></path></svg>
+        </span>
+        <input class="search-input" id="searchInput" type="text" inputmode="search" enterkeyhint="search"
+               placeholder="예: 물티슈, 세제, 간식..." aria-label="상품 이름이나 카테고리로 검색"
+               autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false">
+        <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>
+          <svg viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l10 10M15 5 5 15"></path></svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="panel" id="panel-deal" role="tabpanel" aria-labelledby="tabBtn-deal">
-      <div class="intro">
+      <div class="intro" id="introDeal">
         <p class="intro-title">골드박스부터 생활·육아 인기 상품까지</p>
         <p class="intro-sub">카테고리를 눌러 골라 보세요. 가격·재고는 쿠팡에서 실시간으로 바뀝니다.</p>
       </div>
@@ -41,8 +53,17 @@
 
       <div class="list-head">
         <h2 class="section-title" id="listTitle">오늘의 특가</h2>
-        <span class="list-count" id="listCount"></span>
+        <span class="list-count" id="listCount" role="status" aria-live="polite"></span>
       </div>
+
+      <div class="noresult" id="noResultDeal" hidden>
+        <p class="noresult-title" id="noResultDealTitle"></p>
+        <p class="noresult-sub">목록에 없는 상품은 아래 쿠팡 파트너스 공식 바로가기로 들어가서 검색해 주세요.</p>
+        <a class="noresult-cta" id="noResultDealCta" target="_blank" rel="sponsored nofollow noopener" hidden></a>
+        <div class="noresult-gate" id="noResultDealGate" aria-label="쿠팡 파트너스 공식 바로가기"></div>
+        <p class="noresult-note">바로가기 버튼은 모두 쿠팡 파트너스 공식 링크입니다.</p>
+      </div>
+
       <div class="grid" id="grid"></div>
       <button class="more" id="moreBtn" type="button" hidden>더 보기</button>
       <p class="empty" id="emptyDeal" hidden>지금 보여 드릴 상품이 없어요. 잠시 뒤 새로고침해 주세요.</p>
@@ -53,6 +74,20 @@
         <p class="intro-title">릴스·클립에서 소개한 아이템</p>
         <p class="intro-sub">영상에 나온 순서대로 모아 뒀어요. 버튼을 누르면 쿠팡 상품 화면으로 이동합니다.</p>
       </div>
+
+      <div class="list-head" id="reelsHead" hidden>
+        <h2 class="section-title">검색 결과</h2>
+        <span class="list-count" id="reelsCount" role="status" aria-live="polite"></span>
+      </div>
+
+      <div class="noresult" id="noResultReels" hidden>
+        <p class="noresult-title" id="noResultReelsTitle"></p>
+        <p class="noresult-sub">목록에 없는 상품은 아래 쿠팡 파트너스 공식 바로가기로 들어가서 검색해 주세요.</p>
+        <a class="noresult-cta" id="noResultReelsCta" target="_blank" rel="sponsored nofollow noopener" hidden></a>
+        <div class="noresult-gate" id="noResultReelsGate" aria-label="쿠팡 파트너스 공식 바로가기"></div>
+        <p class="noresult-note">바로가기 버튼은 모두 쿠팡 파트너스 공식 링크입니다.</p>
+      </div>
+
       <ol class="reels" id="reels"></ol>
       <p class="empty" id="emptyReels" hidden>아직 정리된 아이템이 없어요.</p>
     </section>
