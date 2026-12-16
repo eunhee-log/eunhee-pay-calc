@@ -469,6 +469,13 @@
 
   /* ── 시작 ───────────────────────────── */
   function boot() {
+    /* 맘스랩 번호검색 탭 등에서 넘어온 ?q=키워드 를 검색창에 미리 채워 바로 걸러 준다 */
+    var initialQ = '';
+    try {
+      initialQ = (new URLSearchParams(window.location.search || '').get('q') || '').trim();
+    } catch (e) { initialQ = ''; }
+    if (initialQ) el.searchInput.value = initialQ;
+
     Array.prototype.forEach.call(document.querySelectorAll('.tab'), function (b) {
       b.addEventListener('click', function () { setTab(b.getAttribute('data-tab')); });
     });
@@ -525,8 +532,12 @@
         }
         renderChips();
         renderGateways();
-        renderGrid();
-        renderReels();
+        if (initialQ) {
+          setQuery(initialQ);
+        } else {
+          renderGrid();
+          renderReels();
+        }
         syncTopbarHeight();
       })
       .catch(function () {
