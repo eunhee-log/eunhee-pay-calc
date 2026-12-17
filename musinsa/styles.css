@@ -11,6 +11,7 @@
 }
 
 *{box-sizing:border-box}
+[hidden]{display:none !important}
 html,body{margin:0;padding:0}
 body{
   background:var(--bg);
@@ -96,15 +97,13 @@ button{font-family:inherit}
 
 /* ---------- chips ---------- */
 .chips{
-  display:flex;gap:6px;overflow-x:auto;padding:12px 0 4px;
-  scrollbar-width:none;-ms-overflow-style:none;
+  display:flex;flex-wrap:wrap;gap:6px;padding:12px 0 4px;
 }
-.chips::-webkit-scrollbar{display:none}
 .chip{
   flex:0 0 auto;
   border:1px solid var(--line);background:#fff;color:var(--ink-soft);
-  padding:8px 13px;border-radius:999px;
-  font-size:12.5px;font-weight:700;cursor:pointer;white-space:nowrap;
+  padding:8px 12px;border-radius:999px;
+  font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;letter-spacing:-.01em;
   transition:background .12s,color .12s,border-color .12s;
 }
 .chip.is-active{background:var(--ink);border-color:var(--ink);color:#fff}
