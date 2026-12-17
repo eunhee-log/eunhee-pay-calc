@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "updated": "2026-12-18T07:27:56+09:00",
- "generated_at": "2026-12-18T07:28:29+09:00",
+ "generated_at": "2026-12-18T08:32:00+09:00",
  "tracks": {
   "date": "2026-12-18",
   "note": "은희 님이 원래 하던 일 — 대체되지 않고 매일 돌아가는 기준선. 이 칸은 사라지지 않는다.",
@@ -11765,6 +11765,126 @@
    "note": "하루 10분. 기프티콘·현금성 이벤트는 아침 보고가 찾아 오면 쌓인다.",
    "evidence": "검증 전",
    "pay_text": ""
+  },
+  {
+   "id": "job-120793214",
+   "kind": "채용",
+   "title": "[성남 고등동] ㈜상단 온라인 쇼핑몰 운영관리 (09~15시 · 월~금)",
+   "source_site": "알바몬 · 남편 피클 조사",
+   "category": "이커머스·MD",
+   "region": "성남시 수정구",
+   "pay_text": "시급 10,320원 (월 약 124만 원)",
+   "pay_krw": 1240000,
+   "pay_kind": "급여",
+   "channels": [
+    "출근(단축)"
+   ],
+   "condition": "월~금 09:00~15:00 · 학력무관 · 운전면허 조건 없음 · 실업인정 ○",
+   "est_minutes": 360,
+   "deadline": "2026-12-21",
+   "link": "https://www.albamon.com/jobs/detail/120793214",
+   "evidence": "https://www.albamon.com/jobs/detail/120793214",
+   "applicants": null,
+   "openings": 1,
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "job-120822667",
+   "kind": "채용",
+   "title": "[성남 위례] ㈜우양메디칼 경리·온라인몰 CS 보조 (13~17시 시간협의)",
+   "source_site": "알바몬 · 남편 피클 조사",
+   "category": "CS·사무보조",
+   "region": "성남시 수정구",
+   "pay_text": "시급 11,000원 (월 약 88만 원 · 시간협의)",
+   "pay_krw": 880000,
+   "pay_kind": "급여",
+   "channels": [
+    "출근(파트)"
+   ],
+   "condition": "월~금 13:00~17:00(협의) · 남위례역 6분 · 학력무관 · 실업인정 ○",
+   "est_minutes": 240,
+   "deadline": "2027-01-07",
+   "link": "https://www.albamon.com/jobs/detail/120822667",
+   "evidence": "https://www.albamon.com/jobs/detail/120822667",
+   "applicants": null,
+   "openings": 1,
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "job-120820705",
+   "kind": "채용",
+   "title": "[재택] ㈜라온에이치알 (배달의민족) 고객상담·사무보조 (노트북 지급)",
+   "source_site": "알바몬 · 남편 피클 조사",
+   "category": "재택·CS",
+   "region": "재택근무",
+   "pay_text": "월 3,150,000원",
+   "pay_krw": 3150000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "주5일 요일협의 09~18시 · 학력무관 · 초기 교육 출근 확인 필요 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "상시모집",
+   "link": "https://www.albamon.com/jobs/detail/120820705",
+   "evidence": "https://www.albamon.com/jobs/detail/120820705",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "job-120739672",
+   "kind": "채용",
+   "title": "[재택] ㈜그랜드맨파워 (세일코리아넷) 홈쇼핑 주문접수 인바운드",
+   "source_site": "알바몬 · 남편 피클 조사",
+   "category": "재택·CS",
+   "region": "재택근무",
+   "pay_text": "월 1,600,000원",
+   "pay_krw": 1600000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "월~금 10:00~16:30 · 학력무관 · 초기 문래 교육 확인 필요 · 실업인정 ○",
+   "est_minutes": 360,
+   "deadline": "상시모집",
+   "link": "https://www.albamon.com/jobs/detail/120739672",
+   "evidence": "https://www.albamon.com/jobs/detail/120739672",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "job-120722889",
+   "kind": "채용",
+   "title": "[완전재택] ㈜성림맨파워 (세일코리아넷) 배송지 관리 인바운드",
+   "source_site": "알바몬 · 남편 피클 조사",
+   "category": "재택·CS",
+   "region": "재택근무",
+   "pay_text": "시급 18,000원 (4시간 월 약 144만)",
+   "pay_krw": 1440000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "요일·시간 협의 · 학력무관 · 문래동 교육 출근 여부 확인 필요 · 실업인정 ○",
+   "est_minutes": 240,
+   "deadline": "상시모집",
+   "link": "https://www.albamon.com/jobs/detail/120722889",
+   "evidence": "https://www.albamon.com/jobs/detail/120722889",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18"
   }
  ]
 }
