@@ -1728,30 +1728,6 @@
   },
   {
    "floor": "5F",
-   "mall": "크몽",
-   "name": "엄마표 영어 워크지 78쪽 PDF",
-   "price": 10000,
-   "img": "",
-   "url": "https://kmong.com/gig/913760",
-   "tag": "심사 중",
-   "hot": false,
-   "note": "크몽 #913760",
-   "orig": null
-  },
-  {
-   "floor": "5F",
-   "mall": "크몽",
-   "name": "5-7세 경제놀이 용돈교육 워크지 24쪽 PDF",
-   "price": 15000,
-   "img": "",
-   "url": "https://kmong.com/gig/921309",
-   "tag": "심사 중",
-   "hot": false,
-   "note": "크몽 #921309",
-   "orig": null
-  },
-  {
-   "floor": "5F",
    "mall": "리틀리",
    "name": "엄마표 독후활동 무료 맛보기 5쪽 PDF · 추천 그림책 12권",
    "price_label": "무료",
@@ -1831,10 +1807,10 @@
  "malls": [
   {
    "name": "쿠팡",
-   "desc": "로켓배송·골드박스 특가 350개",
+   "desc": "로켓배송·골드박스 특가 전체",
    "url": "https://eunhee-log.github.io/eunhee-pay-calc/coupang/",
    "color": "#e6332a",
-   "tag": "내부관",
+   "tag": "특가관",
    "search": "https://link.coupang.com/AFFSRP"
   },
   {
@@ -1842,7 +1818,7 @@
    "desc": "무탠다드 14종 큐레이터",
    "url": "https://eunhee-log.github.io/eunhee-pay-calc/musinsa/",
    "color": "#111111",
-   "tag": "내부관",
+   "tag": "전체관",
    "search": "https://www.musinsa.com/campaign/mssp_26seasonoff/0"
   },
   {
@@ -1887,7 +1863,7 @@
   },
   {
    "name": "크몽",
-   "desc": "내 상품 6종 (1~6호)",
+   "desc": "내가 만든 실무 템플릿 4종",
    "url": "https://kmong.com/gig/860038",
    "color": "#12b886",
    "tag": "내상품",
@@ -1895,7 +1871,7 @@
   },
   {
    "name": "리틀리",
-   "desc": "무료 워크지 5종",
+   "desc": "무료 워크지·도안 5종",
    "url": "https://litt.ly/eunhee_log",
    "color": "#845ef7",
    "tag": "무료",
