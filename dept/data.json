@@ -492,32 +492,6 @@
   },
   {
    "floor": "1F",
-   "mall": "무신사",
-   "name": "노스페이스 여성 솔리스 온 자켓 · 피치크림 / 샌드쉘 / 블랙",
-   "price": 245100,
-   "orig": 258000,
-   "rate": 5,
-   "img": "",
-   "url": "https://musinsa.onelink.me/PvkC/p93na456",
-   "tag": "무신사 단독 선발매",
-   "hot": false,
-   "note": "12/16~12/31 선발매 · 선할인 5% 적용가"
-  },
-  {
-   "floor": "1F",
-   "mall": "무신사",
-   "name": "노스페이스 남성 솔리스 온 자켓 · 다크베이지 / 블랙 / 그레이",
-   "price": 254600,
-   "orig": 268000,
-   "rate": 5,
-   "img": "",
-   "url": "https://musinsa.onelink.me/PvkC/p93na456",
-   "tag": "무신사 단독 선발매",
-   "hot": false,
-   "note": "12/16~12/31 선발매 · 선할인 5% 적용가"
-  },
-  {
-   "floor": "1F",
    "mall": "쿠팡",
    "name": "폴햄 남성용 무브 덕다운 숏 패딩 PHF4JP1760",
    "price": 53650,
