@@ -246,7 +246,11 @@
       q ? '“' + q + '” 검색 결과' : (state.mall + ' 상품');
     document.getElementById('result-count').textContent = hits.length + '개' +
       (state.mall && q ? ' · ' + state.mall : '');
-    document.getElementById('result-grid').innerHTML = hits.map(function (it) { return cardHTML(it, true); }).join('');
+    var g = document.getElementById('result-grid');
+    var ph = hits.filter(function (i) { return i.img; });
+    var pl = hits.filter(function (i) { return !i.img; });
+    g.innerHTML = ph.map(function (it) { return cardHTML(it, true); }).join('') +
+      (pl.length ? '<div class="mini-list" style="grid-column:1/-1">' + pl.map(miniHTML).join('') + '</div>' : '');
     document.getElementById('result-empty').hidden = hits.length > 0;
     if (scroll) {
       var y = document.getElementById('result').getBoundingClientRect().top + window.pageYOffset - 92;
