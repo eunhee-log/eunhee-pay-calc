@@ -158,7 +158,8 @@ button{font-family:inherit}
   display:flex;align-items:center;justify-content:center;
   background:var(--ink);color:#fff;
   border:0;border-radius:9px;
-  padding:10px 6px;font-size:12px;font-weight:800;letter-spacing:-.02em;
+  padding:10px 4px;font-size:12px;font-weight:800;letter-spacing:-.03em;
+  white-space:nowrap;
   cursor:pointer;
 }
 .buy:active{background:#000}
