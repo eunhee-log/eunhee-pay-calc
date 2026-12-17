@@ -191,6 +191,7 @@ footer b{color:var(--ink2)}
   <div class="sec-head"><h2>새로 들어온 공고·이벤트</h2><span class="count" id="feed-count"></span></div>
   <p class="sec-desc">조사될 때마다 아래로 계속 쌓입니다. 지난 항목도 지우지 않고 <b>마감·종료</b>로 남겨 이력을 봅니다.</p>
   <div class="filters" id="filters"></div>
+  <div class="filters" id="rfilters" style="padding-top:0"></div>
   <div id="feed"></div>
   <div id="histwrap"></div>
 </section>
@@ -238,7 +239,11 @@ footer b{color:var(--ink2)}
   const isBaseline = () => DATA && DATA.baseline === TODAY;
   const esc = s => (s==null?'':String(s)).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-  let DATA = null, FILTER = 'near';
+  let DATA = null, FILTER = '전체', RFILTER = 'near';
+
+  const inGwangjuSeongnam = i => /경기\s*광주|광주시|성남|분당|판교|위례|하남|용인/.test((i.region||'') + ' ' + (i.title||''));
+  const inSeoul = i => /서울|강남|송파|서초|강동|마포|영등포|종로|용산|성동|광진|동대문|중랑|성북|강북|도봉|노원|은평|서대문|양천|강서|구로|금천|동작|관악/.test((i.region||'') + ' ' + (i.title||''));
+  const isDeliveryOrRemote = i => i.region==='재택근무' || i.region==='전국' || !i.region || /배송|재택|기자단|공모전/.test((i.category||'') + ' ' + (i.condition||'') + ' ' + (i.title||'') + ' ' + (i.kind||''));
 
   function renderTracks(){
     const g = (DATA.tracks && DATA.tracks.groups) || [];
@@ -325,18 +330,27 @@ footer b{color:var(--ink2)}
     const rankMap = {}; scored.forEach((x,idx)=>{ if(idx<8) rankMap[x.id]=idx+1; });
 
     let list = open.slice();
-    if(FILTER==='near') list = list.filter(i=>inNear(i.region));
-    else if(FILTER==='체험단') list = list.filter(i=>i.kind==='체험단');
-    else if(FILTER==='공모전') list = list.filter(i=>i.kind==='공모전');
+    // 1) 항목별
+    if(FILTER==='체험단') list = list.filter(i=>i.kind==='체험단');
+    else if(FILTER==='배송') list = list.filter(i=>/배송·제품|구매평/.test(i.category||'') || /배송형/.test(i.condition||''));
+    else if(FILTER==='기자단') list = list.filter(i=>/기자단/.test((i.category||'')+(i.title||'')));
+    else if(FILTER==='맛집') list = list.filter(i=>/맛집|카페/.test(i.category||''));
+    else if(FILTER==='뷰티생활') list = list.filter(i=>/뷰티|건강|생활|문화|스포츠|숙박/.test(i.category||''));
     else if(FILTER==='채용') list = list.filter(i=>i.kind==='채용'||i.kind==='외주');
-    else if(FILTER==='현금성') list = list.filter(i=>i.kind==='기프티콘'||/현금|페이백|캐시|원고료/.test((i.pay_text||'')+(i.note||'')));
+    else if(FILTER==='공모전') list = list.filter(i=>i.kind==='공모전'||i.kind==='기프티콘'||/현금|페이백|캐시|원고료/.test((i.pay_text||'')+(i.note||'')));
+
+    // 2) 지역별
+    if(RFILTER==='near') list = list.filter(i=>inNear(i.region));
+    else if(RFILTER==='gg') list = list.filter(inGwangjuSeongnam);
+    else if(RFILTER==='remote') list = list.filter(isDeliveryOrRemote);
+    else if(RFILTER==='seoul') list = list.filter(inSeoul);
 
     list.sort((a,b)=>(ddayOf(a.deadline)??999)-(ddayOf(b.deadline)??999));
 
     const fresh = isBaseline() ? [] : list.filter(i=>i.first_seen===TODAY||i.is_new);
     const rest = isBaseline() ? list : list.filter(i=>!(i.first_seen===TODAY||i.is_new));
 
-    $('#feed-count').textContent = `모집중 ${open.length}건`;
+    $('#feed-count').textContent = `${list.length}건 표시 (전체 모집중 ${open.length}건)`;
     const isB = isBaseline();
     let head = '';
     if(!isB && fresh.length){
@@ -344,7 +358,7 @@ footer b{color:var(--ink2)}
     } else if(isB){
       head = `<div class="newbanner" style="color:var(--ink3)">기준선 등록일 · 모집 중 ${open.length}건을 마감 임박순으로</div>`;
     }
-    const body = opCards(rest.slice(0, FILTER==='near' ? 45 : 30), rankMap);
+    const body = opCards(rest.slice(0, 60), rankMap);
     $('#feed').innerHTML = head + body;
 
     $('#histwrap').innerHTML = closed.length ? `<details class="hist"><summary>지난 항목 ${closed.length}건 (마감·종료 이력)</summary>
@@ -370,10 +384,13 @@ footer b{color:var(--ink2)}
     $('#footnote').innerHTML = `데이터 ${all.length}건 · 부수입 채널 ${DATA.items.filter(i=>i.kind==='부수입').length}칸 · 마지막 갱신 ${(DATA.updated||'').slice(0,10)}`;
   }
 
-  const FILTERS = [['near','내 생활권·재택'],['채용','취업·외주'],['체험단','체험단'],['현금성','공모전·현금성'],['공모전','공모전만'],['전체','전체']];
+  const FILTERS = [['전체','전체 항목'],['채용','취업·재택'],['체험단','체험단 전체'],['배송','배송형·구매평'],['기자단','기자단'],['맛집','맛집·카페'],['뷰티생활','뷰티·생활·문화'],['공모전','공모전·현금성']];
+  const RFILTERS = [['near','내 생활권·재택'],['gg','경기광주·성남·하남'],['remote','배송·재택·전국'],['seoul','서울'],['all','전체 지역']];
   function renderFilters(){
     $('#filters').innerHTML = FILTERS.map(([k,l])=>`<button class="fbtn ${FILTER===k?'on':''}" data-f="${k}">${l}</button>`).join('');
     $('#filters').querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;renderFilters();renderFeed();});
+    $('#rfilters').innerHTML = RFILTERS.map(([k,l])=>`<button class="fbtn ${RFILTER===k?'on':''}" data-rf="${k}">${l}</button>`).join('');
+    $('#rfilters').querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{RFILTER=b.dataset.rf;renderFilters();renderFeed();});
   }
 
   fetch('items.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
