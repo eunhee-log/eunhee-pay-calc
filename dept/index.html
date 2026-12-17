@@ -10,7 +10,7 @@
 <meta property="og:title" content="🏬 은희백화점 — 층별로 모은 오늘특가">
 <meta property="og:description" content="B1F 행사장부터 5F 문화센터까지. 무신사·쿠팡·올리브영·카카오·마이리얼트립·애드픽·크몽 제휴 특가를 한 지붕에.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%AC%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -51,10 +51,20 @@
     <div class="chips" id="mallchips" role="group" aria-label="제휴몰 필터"></div>
   </section>
 
+  <section class="result" id="result" hidden>
+    <div class="result-head">
+      <h2 id="result-title">검색 결과</h2>
+      <p id="result-count"></p>
+    </div>
+    <div class="grid" id="result-grid"></div>
+    <p class="empty" id="result-empty" hidden>조건에 맞는 상품이 없어요. 다른 단어로 찾아보세요.</p>
+    <div class="more-row"><button type="button" class="more light" id="result-reset">전체 보기로 돌아가기</button></div>
+  </section>
+
   <section class="directory" id="directory">
     <div class="dir-head">
       <h2>층별 안내</h2>
-      <p>FlOOR GUIDE</p>
+      <p>FLOOR GUIDE</p>
     </div>
     <ul class="dir-list" id="dirlist"></ul>
   </section>
@@ -63,20 +73,11 @@
 
   <div id="floors"></div>
 
-  <section class="result" id="result" hidden>
-    <div class="result-head">
-      <h2 id="result-title">검색 결과</h2>
-      <p id="result-count"></p>
-    </div>
-    <div class="grid" id="result-grid"></div>
-    <p class="empty" id="result-empty" hidden>조건에 맞는 상품이 없어요. 다른 단어로 찾아보세요.</p>
-  </section>
-
   <footer class="foot">
     <div class="foot-card">
       <h2>제휴 수익 고지</h2>
       <p>이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
-      <p class="fine">올리브영·카카오 선물하기·네이버 브랜드커넥트·애드픽 링크도 같은 방식의 제휴 링크이며, 구매가 이루어지면 일정액의 수수료를 제공받습니다. 카카오 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공받습니다.</p>
+      <p class="fine">올리브영·카카오 선물하기·네이버 브랜드커넥트·애드픽 링크도 같은 방식의 제휴 링크이며, 구매가 이루어지면 일정액의 수수료를 제공받습니다. 카카오 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공받습니다. 이 페이지는 올리브영 쇼핑 큐레이터 활동의 일환으로, 구매 시 일정 금액의 수수료를 제공받습니다.</p>
       <p class="fine" id="sources"></p>
       <p class="fine">가격·할인율·재고·증정 조건은 각 판매처가 수집 시점에 표시한 값이며, 결제 전 판매처 페이지에서 다시 확인해 주세요. 쿠팡은 로켓배송·골드박스 여부로 표시했고, 쿠팡 데이터에는 정가·할인율 항목이 없어 할인율은 표시하지 않았습니다.</p>
     </div>
@@ -91,6 +92,6 @@
 
 </main>
 
-<script src="app.js?v=1"></script>
+<script src="app.js?v=8"></script>
 </body>
 </html>

@@ -61,25 +61,28 @@
     return s;
   }
 
-  function cardHTML(it) {
+  function cardHTML(it, withFloor) {
     var st = MALL_STYLE[it.mall] || { color: '#B99442', emoji: '🏬', short: it.mall };
     var thumb;
     if (it.img) {
       thumb = '<img loading="lazy" decoding="async" src="' + it.img + '" alt="">';
     } else {
-      thumb = '<div class="ph" style="background:linear-gradient(150deg,' + st.color + ' 0%,' +
-              st.color + 'CC 60%,' + st.color + '99 100%)"><span>' + st.emoji + '</span>' +
-              st.short + '</div>';
+      var kind = { '마이리얼트립': '숙소·티켓', '올리브영': '뷰티', '크몽': 'PDF·템플릿',
+                   '리틀리': '무료 PDF', '카카오': '선물' }[it.mall] || '상품';
+      thumb = '<div class="ph" style="--mc:' + st.color + '">' +
+              '<span class="ph-emoji">' + st.emoji + '</span>' +
+              '<span class="ph-mall">' + st.short + '</span>' +
+              '<span class="ph-kind">' + kind + '</span></div>';
     }
-    var rate = (it.rate && it.rate > 0) ? '<span class="rate">-' + it.rate + '%</span>' : '';
+    var rate = (it.rate && it.rate >= 10) ? '<span class="rate">-' + it.rate + '%</span>' : '';
     var hot = it.hot ? '<span class="hot-flag">오늘특가</span>' : '';
     var period = it.period ? '<span class="c-period">' + it.period + '</span>' : '';
     return '<a class="card" href="' + it.url + '" target="_blank" rel="noopener sponsored">' +
-      '<div class="thumb">' + thumb +
+      '<div class="thumb' + (it.img ? '' : ' noimg') + '">' + thumb +
         '<span class="mall-badge">' + it.mall + '</span>' + rate + hot +
       '</div>' +
       '<div class="card-body">' +
-        '<p class="c-tag">' + (it.tag || '') + '</p>' +
+        '<p class="c-tag">' + (withFloor ? '<b class="fl-tag">' + it.floor + '</b> ' : '') + (it.tag || '') + '</p>' +
         '<p class="c-name">' + it.name + '</p>' +
         '<p class="c-price">' + priceHTML(it) + '</p>' +
         (it.note ? '<p class="c-note">' + it.note + '</p>' : '') +
@@ -135,12 +138,29 @@
       b.textContent = pair[1];
       b.dataset.mall = pair[0];
       b.addEventListener('click', function () {
-        state.mall = pair[0];
+        state.mall = (state.mall === pair[0]) ? '' : pair[0];
         renderChips();
-        renderAll();
+        renderSearch(true);
+        document.querySelectorAll('.ev-btn').forEach(function (x) { x.classList.remove('is-active'); });
+        var top = document.querySelector('.ev-btn[data-jump="top"]');
+        if (top) top.classList.add('is-active');
       });
       box.appendChild(b);
     });
+  }
+
+  function miniHTML(it) {
+    var st = MALL_STYLE[it.mall] || { color: '#B99442', emoji: '🏬', short: it.mall };
+    var price;
+    if (it.price_label === '무료' || it.price === 0) price = '<span class="mini-free">무료</span>';
+    else if (it.price == null) price = '<span class="mini-more">보기 ›</span>';
+    else price = '<span class="mini-price">' + (it.orig && it.orig > it.price ? '<s>' + won.format(it.orig) + '원</s>' : '') +
+           won.format(it.price) + '원</span>';
+    return '<a class="mini" href="' + it.url + '" target="_blank" rel="noopener sponsored">' +
+      '<span class="mini-ico" style="--mc:' + st.color + '">' + st.emoji + '</span>' +
+      '<span class="mini-body"><b>' + it.name + '</b>' +
+        '<small>' + it.mall + ' · ' + (it.tag || '') + '</small></span>' +
+      price + '</a>';
   }
 
   function floorSection(f) {
@@ -163,8 +183,15 @@
       return sec;
     }
     var grid = el('div', 'grid');
-    grid.innerHTML = items.map(cardHTML).join('');
-    sec.appendChild(grid);
+    var photoItems = items.filter(function (i) { return i.img; });
+    var plainItems = items.filter(function (i) { return !i.img; });
+    grid.innerHTML = photoItems.map(function (it) { return cardHTML(it, false); }).join('');
+    if (photoItems.length) sec.appendChild(grid);
+    if (plainItems.length) {
+      var list = el('div', 'mini-list');
+      list.innerHTML = plainItems.map(miniHTML).join('');
+      sec.appendChild(list);
+    }
 
     var more = FLOOR_MORE[f.id];
     if (more) {
@@ -186,8 +213,14 @@
     var box = document.getElementById('floors');
     box.innerHTML = '';
     DATA.floors.forEach(function (f) { box.appendChild(floorSection(f)); });
-    renderSearch();
     observe();
+  }
+
+  function setMode(on) {
+    document.getElementById('floors').hidden = on;
+    document.getElementById('directory').hidden = on;
+    document.getElementById('mallstrip').hidden = on;
+    document.getElementById('result').hidden = !on;
   }
 
   function matches(it) {
@@ -197,19 +230,28 @@
     return state.q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) > -1; });
   }
 
-  function renderSearch() {
-    var res = document.getElementById('result');
+  function renderSearch(scroll) {
     var q = state.q.trim();
-    if (!q && !state.mall) { res.hidden = true; return; }
+    if (!q && !state.mall) { setMode(false); return; }
     var hits = DATA.items.filter(matches);
-    res.hidden = false;
+    var seen = {};
+    hits = hits.filter(function (it) {
+      var k = it.name + '|' + it.url;
+      if (seen[k]) return false;
+      seen[k] = 1;
+      return true;
+    });
+    setMode(true);
     document.getElementById('result-title').textContent =
       q ? '“' + q + '” 검색 결과' : (state.mall + ' 상품');
-    document.getElementById('result-count').textContent = hits.length + '개';
-    var grid = document.getElementById('result-grid');
-    grid.innerHTML = hits.map(cardHTML).join('');
+    document.getElementById('result-count').textContent = hits.length + '개' +
+      (state.mall && q ? ' · ' + state.mall : '');
+    document.getElementById('result-grid').innerHTML = hits.map(function (it) { return cardHTML(it, true); }).join('');
     document.getElementById('result-empty').hidden = hits.length > 0;
-    res.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (scroll) {
+      var y = document.getElementById('result').getBoundingClientRect().top + window.pageYOffset - 92;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+    }
   }
 
   function jump(id) {
@@ -221,19 +263,20 @@
     if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
-  var io = null;
+    var io = null;
   function observe() {
     if (io) io.disconnect();
     if (!('IntersectionObserver' in window)) return;
     io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
         if (!e.isIntersecting) return;
+        if (document.getElementById('floors').hidden) return;
         var id = e.target.id.replace('f-', '');
         document.querySelectorAll('.ev-btn').forEach(function (b) {
           b.classList.toggle('is-active', b.dataset.jump === id);
         });
       });
-    }, { rootMargin: '-96px 0px -60% 0px', threshold: 0 });
+    }, { rootMargin: '-100px 0px -55% 0px', threshold: 0 });
     document.querySelectorAll('.floor').forEach(function (s) { io.observe(s); });
   }
 
@@ -253,12 +296,23 @@
       clearTimeout(t);
       t = setTimeout(function () {
         state.q = q.value;
-        renderAll();
+        renderSearch(true);
       }, 220);
     });
     clear.addEventListener('click', function () {
       q.value = ''; clear.hidden = true; state.q = '';
-      renderAll();
+      renderSearch(false);
+      document.querySelectorAll('.ev-btn').forEach(function (x) { x.classList.remove('is-active'); });
+      var top = document.querySelector('.ev-btn[data-jump="top"]');
+      if (top) top.classList.add('is-active');
+    });
+    document.getElementById('result-reset').addEventListener('click', function () {
+      q.value = ''; clear.hidden = true; state.q = ''; state.mall = '';
+      renderChips();
+      renderSearch(false);
+      document.querySelectorAll('.ev-btn').forEach(function (x) { x.classList.remove('is-active'); });
+      var top = document.querySelector('.ev-btn[data-jump="top"]');
+      if (top) top.classList.add('is-active');
     });
   }
 
@@ -278,6 +332,7 @@
       renderChips();
       renderAll();
       renderSources();
+      setMode(false);
       bind();
     })
     .catch(function (e) {
