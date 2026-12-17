@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🏬 은희백화점 — 층별로 모은 오늘특가·마감세일</title>
+<meta name="description" content="의류·키즈·문구·살림·문화센터까지, 층별로 모은 제휴 특가. 무신사 60% 마감세일, 쿠팡 골드박스, 올리브영 어워즈, 카카오 선물하기, 마이리얼트립 숙소·티켓을 카드로 바로 확인하세요.">
+<meta name="theme-color" content="#14161a">
+<meta property="og:type" content="website">
+<meta property="og:title" content="🏬 은희백화점 — 층별로 모은 오늘특가">
+<meta property="og:description" content="B1F 행사장부터 5F 문화센터까지. 무신사·쿠팡·올리브영·카카오·마이리얼트립·애드픽·크몽 제휴 특가를 한 지붕에.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%AC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🏬</span>
+      <div>
+        <p class="brand-kicker">EUNHEE DEPARTMENT STORE</p>
+        <h1>은희백화점</h1>
+      </div>
+    </div>
+    <p class="store-note">층별로 모은 <strong>오늘특가 · 마감세일</strong><br><span>카드 누르면 그 상품으로 바로 갑니다</span></p>
+  </div>
+</header>
+
+<div class="elevator" id="elevator">
+  <div class="elevator-inner">
+    <span class="elevator-label" aria-hidden="true">EV</span>
+    <button class="ev-btn is-active" data-jump="top">전층</button>
+    <button class="ev-btn" data-jump="B1F">B1F</button>
+    <button class="ev-btn" data-jump="1F">1F</button>
+    <button class="ev-btn" data-jump="2F">2F</button>
+    <button class="ev-btn" data-jump="3F">3F</button>
+    <button class="ev-btn" data-jump="4F">4F</button>
+    <button class="ev-btn" data-jump="5F">5F</button>
+  </div>
+</div>
+
+<main id="top">
+
+  <section class="search-wrap">
+    <label class="search" for="q">
+      <span aria-hidden="true">🔍</span>
+      <input id="q" type="search" placeholder="상품·브랜드 검색 (예: 패딩, 물티슈, 올리브영)" autocomplete="off">
+      <button type="button" id="qclear" class="qclear" aria-label="검색어 지우기" hidden>✕</button>
+    </label>
+    <div class="chips" id="mallchips" role="group" aria-label="제휴몰 필터"></div>
+  </section>
+
+  <section class="directory" id="directory">
+    <div class="dir-head">
+      <h2>층별 안내</h2>
+      <p>FlOOR GUIDE</p>
+    </div>
+    <ul class="dir-list" id="dirlist"></ul>
+  </section>
+
+  <section class="mallstrip" id="mallstrip" aria-label="오늘 문 연 제휴몰"></section>
+
+  <div id="floors"></div>
+
+  <section class="result" id="result" hidden>
+    <div class="result-head">
+      <h2 id="result-title">검색 결과</h2>
+      <p id="result-count"></p>
+    </div>
+    <div class="grid" id="result-grid"></div>
+    <p class="empty" id="result-empty" hidden>조건에 맞는 상품이 없어요. 다른 단어로 찾아보세요.</p>
+  </section>
+
+  <footer class="foot">
+    <div class="foot-card">
+      <h2>제휴 수익 고지</h2>
+      <p>이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
+      <p class="fine">올리브영·카카오 선물하기·네이버 브랜드커넥트·애드픽 링크도 같은 방식의 제휴 링크이며, 구매가 이루어지면 일정액의 수수료를 제공받습니다. 카카오 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공받습니다.</p>
+      <p class="fine" id="sources"></p>
+      <p class="fine">가격·할인율·재고·증정 조건은 각 판매처가 수집 시점에 표시한 값이며, 결제 전 판매처 페이지에서 다시 확인해 주세요. 쿠팡은 로켓배송·골드박스 여부로 표시했고, 쿠팡 데이터에는 정가·할인율 항목이 없어 할인율은 표시하지 않았습니다.</p>
+    </div>
+    <p class="foot-links">
+      <a href="../">정산 계산기</a><span>·</span>
+      <a href="../coupang/">쿠팡 특가 전체</a><span>·</span>
+      <a href="../musinsa/">무신사 전체관</a><span>·</span>
+      <a href="https://litt.ly/eunhee_log" target="_blank" rel="noopener">무료 워크지</a>
+    </p>
+    <p class="foot-copy">은희백화점 · 2026.12 · 만든 사람 은희</p>
+  </footer>
+
+</main>
+
+<script src="app.js?v=1"></script>
+</body>
+</html>
