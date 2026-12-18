@@ -78,7 +78,7 @@
       ]
     },
     'B1F': {
-      name: '태오 매니저', role: 'B1F 식품·핫딜관', img: 'staff/b1f.webp',
+      name: '태오 매니저', role: 'B1F 행사장·식품·핫딜관', img: 'staff/b1f.webp',
       hello: [
         '행사장은 오늘 골드박스와 간편식 특가로 채웠어요. 60% 넘는 것만 모았습니다.',
         '비비고·햇반 같은 간편식은 박스로 사야 싸요. 몇 개 드실지 알려 주세요.',
@@ -241,7 +241,7 @@
     var img = it.img
       ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">'
       : '';
-    var brand = withFloor ? it.floor + ' · ' + it.mall : it.mall;
+    var brand = (withFloor ? it.floor + ' · ' : '') + it.mall + (it.category ? ' · ' + it.category : '');
     return '<a class="showcase" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored">' +
       '<span class="case" style="--mc:' + st.color + '">' + photoHTML(it) + img + today + rate +
         '<span class="brandplate">' + esc(brand) + '</span>' +
@@ -258,7 +258,8 @@
 
   function counterHTML(it) {
     var st = MALL_STYLE[it.mall] || { color: '#B99442', emoji: '🏬', short: it.mall };
-    var sub = it.tag && it.tag.indexOf(it.mall) === 0 ? it.tag : (it.mall + (it.tag ? ' · ' + it.tag : ''));
+    var sub = it.category ? it.mall + ' · ' + it.category
+      : (it.tag && it.tag.indexOf(it.mall) === 0 ? it.tag : (it.mall + (it.tag ? ' · ' + it.tag : '')));
     var price;
     if (it.price_label === '무료' || it.price === 0) price = '<span class="free">무료</span>';
     else if (it.price == null) price = '<b>' + esc(it.price_label || '보기') + '</b>';
