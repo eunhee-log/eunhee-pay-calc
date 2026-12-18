@@ -3,79 +3,161 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>🏬 은희백화점 — 층별로 모은 오늘특가·마감세일</title>
-<meta name="description" content="의류·키즈·문구·살림·문화센터까지, 층별로 모은 제휴 특가. 무신사 60% 마감세일, 쿠팡 골드박스, 올리브영 어워즈, 카카오 선물하기, 마이리얼트립 숙소·티켓을 카드로 바로 확인하세요.">
-<meta name="theme-color" content="#14161a">
+<title>은희백화점 — 층별로 모은 오늘특가</title>
+<meta name="description" content="대리석 로비에서 엘리베이터를 타고 5F 문화센터부터 B1F 행사장까지. 무신사·쿠팡·올리브영·카카오·마이리얼트립·애드픽·크몽 제휴 특가 138선을 백화점 층별 매장으로 모았습니다.">
+<meta name="theme-color" content="#101216">
 <meta property="og:type" content="website">
-<meta property="og:title" content="🏬 은희백화점 — 층별로 모은 오늘특가">
-<meta property="og:description" content="B1F 행사장부터 5F 문화센터까지. 무신사·쿠팡·올리브영·카카오·마이리얼트립·애드픽·크몽 제휴 특가를 한 지붕에.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%AC%3C/text%3E%3C/svg%3E">
-<link rel="stylesheet" href="styles.css?v=9">
+<meta property="og:title" content="은희백화점 — 층별로 모은 오늘특가">
+<meta property="og:description" content="B1F 행사장부터 5F 문화센터까지. 백화점에 들어와 엘리베이터로 층별 매장을 구경하세요.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23101216'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='%23d9b96a' font-family='Georgia,serif'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css?v=10">
 </head>
 <body>
+<a class="skip" href="#floors">층별 매장으로 바로 가기</a>
 
-<header class="top">
-  <div class="top-inner">
-    <div class="brand">
-      <span class="brand-mark" aria-hidden="true">🏬</span>
-      <div>
-        <p class="brand-kicker">EUNHEE DEPARTMENT STORE</p>
-        <h1>은희백화점</h1>
-      </div>
-    </div>
-    <p class="store-note">층별로 모은 <strong>오늘특가 · 마감세일</strong><br><span>카드 누르면 그 상품으로 바로 갑니다</span></p>
+<!-- ───────────── 백화점 외관 ───────────── -->
+<header class="store" id="lobby">
+  <div class="sky" aria-hidden="true">
+    <span class="halo h1"></span><span class="halo h2"></span><span class="halo h3"></span>
+    <span class="halo h4"></span><span class="halo h5"></span>
   </div>
+
+  <div class="topbar">
+    <span>SEOUL · SINCE 2026</span>
+    <i></i>
+    <span>OPEN 10:30 — 22:00</span>
+  </div>
+
+  <div class="facade">
+    <div class="cornice"><span>EUNHEE DEPARTMENT STORE</span></div>
+    <div class="dentils" aria-hidden="true"></div>
+
+    <div class="facade-windows" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="signboard">
+      <p class="wordmark" aria-label="EUNHEE DEPARTMENT STORE">EUNHEE</p>
+      <p class="word-sub">DEPARTMENT STORE</p>
+      <p class="word-kr"><i></i><span>은희백화점</span><i></i></p>
+    </div>
+
+    <div class="entrance">
+      <div class="col" aria-hidden="true"></div>
+      <div class="arch" aria-hidden="true">
+        <span class="arch-plate">OPEN</span>
+        <span class="arch-glow"></span>
+        <span class="arch-door"></span>
+        <span class="arch-handles"></span>
+      </div>
+      <div class="col" aria-hidden="true"></div>
+    </div>
+
+    <div class="canopy"><span>TODAY&rsquo;S SPECIAL · 12.18 FRI</span></div>
+    <div class="pavement" aria-hidden="true"></div>
+  </div>
+
+  <section class="lobby-desk" aria-label="로비 안내 데스크">
+    <button type="button" class="staff-stand" data-staff="lobby" aria-label="안내 데스크 하늘 팀장에게 물어보기">
+      <img src="staff/lobby.webp" width="420" height="1008" alt="백화점 유니폼을 입은 안내 데스크 직원">
+      <span class="staff-tag">안내 데스크</span>
+    </button>
+    <div class="lobby-say">
+      <div class="bubble" id="lobbyBubble">
+        <p>어서 오세요, 은희백화점입니다! 오늘 특가는 <b>B1F 행사장</b>에 있어요.</p>
+      </div>
+      <p class="here" id="lobbyHere">지금 계신 곳 — <b>로비</b></p>
+      <button type="button" class="ask-btn" data-staff="lobby">
+        <span>직원에게 물어보기</span><b aria-hidden="true">›</b>
+      </button>
+    </div>
+  </section>
 </header>
 
-<div class="elevator" id="elevator">
-  <div class="elevator-inner">
-    <span class="elevator-label" aria-hidden="true">EV</span>
-    <button class="ev-btn is-active" data-jump="top">전층</button>
-    <button class="ev-btn" data-jump="B1F">B1F</button>
-    <button class="ev-btn" data-jump="1F">1F</button>
-    <button class="ev-btn" data-jump="2F">2F</button>
-    <button class="ev-btn" data-jump="3F">3F</button>
-    <button class="ev-btn" data-jump="4F">4F</button>
-    <button class="ev-btn" data-jump="5F">5F</button>
+<!-- ───────────── 엘리베이터 조작반 ───────────── -->
+<div class="lift" id="lift">
+  <div class="lift-in">
+    <div class="led-box">
+      <span class="led" id="ledFloor">L</span>
+      <span class="led-sub" id="ledSub">LOBBY</span>
+    </div>
+    <div class="lift-dir" id="ledDir" aria-hidden="true">▶</div>
+    <div class="lift-btns" role="group" aria-label="엘리베이터 층 선택">
+      <button type="button" class="lbtn" data-floor="5F" aria-label="5층 문화센터">5</button>
+      <button type="button" class="lbtn" data-floor="4F" aria-label="4층 살림·생활·여행관">4</button>
+      <button type="button" class="lbtn" data-floor="3F" aria-label="3층 문구·선물·뷰티관">3</button>
+      <button type="button" class="lbtn" data-floor="2F" aria-label="2층 키즈·육아관">2</button>
+      <button type="button" class="lbtn" data-floor="1F" aria-label="1층 의류·패션관">1</button>
+      <button type="button" class="lbtn lbtn-b" data-floor="B1F" aria-label="지하 1층 행사장">B1</button>
+      <button type="button" class="lbtn-lobby" data-floor="lobby" aria-label="로비로 이동">로비</button>
+    </div>
   </div>
 </div>
 
-<main id="top">
+<main>
 
-  <section class="search-wrap">
-    <label class="search" for="q">
-      <span aria-hidden="true">🔍</span>
-      <input id="q" type="search" placeholder="상품·브랜드 검색 (예: 패딩, 물티슈, 올리브영)" autocomplete="off">
-      <button type="button" id="qclear" class="qclear" aria-label="검색어 지우기" hidden>✕</button>
-    </label>
-    <div class="chips" id="mallchips" role="group" aria-label="제휴몰 필터"></div>
+  <!-- ───────────── 안내 데스크 (검색) ───────────── -->
+  <section class="info" id="info">
+    <div class="desk">
+      <div class="desk-head">
+        <span class="desk-kicker">INFORMATION</span>
+        <h2>무엇을 찾으세요?</h2>
+      </div>
+      <label class="search" for="q">
+        <span class="search-ico" aria-hidden="true"></span>
+        <input id="q" type="search" placeholder="상품·브랜드 검색 (예: 패딩, 물티슈, 올리브영)" autocomplete="off">
+        <button type="button" id="qclear" class="qclear" aria-label="검색어 지우기" hidden>✕</button>
+      </label>
+      <div class="chips" id="mallchips" role="group" aria-label="제휴몰 필터"></div>
+    </div>
   </section>
 
+  <!-- ───────────── 건물 단면도 ───────────── -->
+  <section class="cut" id="cut">
+    <div class="sec-head">
+      <h2>층별 안내</h2>
+      <p>FLOOR GUIDE · 5F — B1F</p>
+    </div>
+    <div class="cut-body" id="cutBody">
+      <div class="cut-roof"><span>EUNHEE</span></div>
+      <ul class="cut-list" id="cutList"></ul>
+      <div class="shaft" aria-hidden="true">
+        <span class="shaft-cable"></span>
+        <span class="shaft-car" id="shaftCar"></span>
+      </div>
+      <div class="cut-base" aria-hidden="true"></div>
+    </div>
+    <p class="cut-hint">층을 누르면 엘리베이터가 그 층으로 데려다 드려요.</p>
+  </section>
+
+  <!-- ───────────── 입점 브랜드 부티크 ───────────── -->
+  <section class="boutiques" id="boutiques">
+    <div class="sec-head">
+      <h2>오늘 문 연 제휴몰</h2>
+      <p>1F BRAND AVENUE</p>
+    </div>
+    <div class="bt-rail" id="mallstrip"></div>
+  </section>
+
+  <!-- ───────────── 검색 결과 ───────────── -->
   <section class="result" id="result" hidden>
-    <div class="result-head">
+    <div class="sec-head">
       <h2 id="result-title">검색 결과</h2>
       <p id="result-count"></p>
     </div>
     <div class="grid" id="result-grid"></div>
     <p class="empty" id="result-empty" hidden>조건에 맞는 상품이 없어요. 다른 단어로 찾아보세요.</p>
-    <div class="more-row"><button type="button" class="more light" id="result-reset">전체 보기로 돌아가기</button></div>
+    <div class="more-row"><button type="button" class="more light" id="result-reset">전체 매장으로 돌아가기</button></div>
   </section>
 
-  <section class="directory" id="directory">
-    <div class="dir-head">
-      <h2>층별 안내</h2>
-      <p>FLOOR GUIDE</p>
-    </div>
-    <ul class="dir-list" id="dirlist"></ul>
-  </section>
-
-  <section class="mallstrip" id="mallstrip" aria-label="오늘 문 연 제휴몰"></section>
-
+  <!-- ───────────── 층별 매장 ───────────── -->
   <div id="floors"></div>
 
+  <!-- ───────────── 안내판 (고지) ───────────── -->
   <footer class="foot">
-    <div class="foot-card">
-      <h2>제휴 수익 고지</h2>
+    <div class="notice">
+      <div class="notice-head"><h2>제휴 수익 고지</h2><span>NOTICE</span></div>
       <p>이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.</p>
       <p class="fine">올리브영·카카오 선물하기·네이버 브랜드커넥트·애드픽 링크도 같은 방식의 제휴 링크이며, 구매가 이루어지면 일정액의 수수료를 제공받습니다. 카카오 선물하기 큐레이터 활동의 일환으로, 주문 발생 시 일정액의 수수료를 제공받습니다. 이 페이지는 올리브영 쇼핑 큐레이터 활동의 일환으로, 구매 시 일정 금액의 수수료를 제공받습니다.</p>
       <p class="fine" id="sources"></p>
@@ -87,11 +169,44 @@
       <a href="../musinsa/">무신사 전체관</a><span>·</span>
       <a href="https://litt.ly/eunhee_log" target="_blank" rel="noopener">무료 워크지</a>
     </p>
-    <p class="foot-copy">은희백화점 · 2026.12 · 만든 사람 은희</p>
+    <p class="foot-copy">EUNHEE DEPARTMENT STORE · 2026.12 · 만든 사람 은희</p>
   </footer>
 
 </main>
 
-<script src="app.js?v=9"></script>
+<!-- ───────────── 엘리베이터 문 ───────────── -->
+<div class="doors" id="doors" aria-hidden="true">
+  <div class="door door-l"><span></span></div>
+  <div class="door door-r"><span></span></div>
+  <div class="door-led" id="doorLed">L</div>
+  <div class="door-name" id="doorName">로비</div>
+</div>
+
+<!-- ───────────── 점원 응대 창 ───────────── -->
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-bg" data-close="1"></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" aria-labelledby="cgName">
+    <div class="cg-head">
+      <div class="cg-avatar"><img id="cgImg" src="staff/lobby.webp" alt=""></div>
+      <div class="cg-id">
+        <p class="cg-role" id="cgRole">안내 데스크</p>
+        <h2 id="cgName">하늘 팀장</h2>
+      </div>
+      <button type="button" class="cg-close" id="cgClose" aria-label="응대 창 닫기">✕</button>
+    </div>
+    <div class="cg-body" id="cgBody">
+      <div class="cg-say" id="cgSay"></div>
+      <div class="cg-chips" id="cgChips"></div>
+      <div class="cg-results" id="cgResults"></div>
+    </div>
+    <form class="cg-form" id="cgForm">
+      <label class="sr" for="cgInput">점원에게 묻기</label>
+      <input id="cgInput" type="text" placeholder="패딩, 쿠션, 로션, 워크지처럼 물어보세요" autocomplete="off">
+      <button type="submit">묻기</button>
+    </form>
+  </div>
+</div>
+
+<script src="app.js?v=10"></script>
 </body>
 </html>
