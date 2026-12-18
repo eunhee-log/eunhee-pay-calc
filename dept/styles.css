@@ -220,9 +220,9 @@ button{font:inherit;cursor:pointer;color:inherit}
 .lift-dir{font-size:8px;color:#C7B187;flex:0 0 auto;opacity:.9;transition:.2s}
 .lift-dir.is-up{transform:rotate(-90deg);color:#B08A4C;opacity:1}
 .lift-dir.is-down{transform:rotate(90deg);color:#B08A4C;opacity:1}
-.lift-btns{display:flex;align-items:center;gap:6px;margin-left:auto;min-width:0}
+.lift-btns{display:flex;align-items:center;gap:5px;margin-left:auto;min-width:0}
 .lbtn{
-  flex:0 0 auto;width:31px;height:31px;border-radius:50%;border:1px solid #DCC8A2;
+  flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid #DCC8A2;
   background:radial-gradient(circle at 34% 26%,#FFFFFF,#F8F1E4 40%,#EBDCC3 76%,#DCC9A9 100%);
   color:#6B5636;font-size:11px;font-weight:800;letter-spacing:.02em;
   box-shadow:0 2px 4px -2px rgba(120,90,40,.45), inset 0 1px 1px #fff;
@@ -244,6 +244,8 @@ button{font:inherit;cursor:pointer;color:inherit}
   box-shadow:inset 0 1px 0 #fff;
 }
 .lbtn-lobby.is-on{color:#4E3A15;background:linear-gradient(180deg,#F9EACA,#E3C592);border-color:#C9A66B;box-shadow:0 0 12px rgba(201,166,107,.5)}
+.lbtn-ev{font-size:13px;line-height:1;background:radial-gradient(circle at 34% 26%,#FFF6EE,#FBE3D2 40%,#F1C9B6 76%,#E2B298 100%);border-color:#E0B89C}
+.lbtn-ev.is-on{background:radial-gradient(circle at 34% 26%,#FFF3E4,#FBD8BE 42%,#EFB791 78%,#D99B78 100%);border-color:#D99B78;box-shadow:0 0 0 1px rgba(217,155,120,.55), 0 0 14px rgba(217,155,120,.55), inset 0 1px 2px #fff}
 
 /* ── 공통 섹션 머리 ───────────────────────── */
 .sec-head{
@@ -943,3 +945,127 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
   .door,.shaft-car,.door-led,.door-name{transition-duration:.01s !important}
   .sheet-panel{animation:none}
 }
+
+/* ══════════════════════════════════════════════
+   🎪 이벤트홀 (세일전·기획전) + 이번 주 홍보 현수막 (v16)
+   ══════════════════════════════════════════════ */
+
+/* ── 이번 주 백화점 홍보 현수막 ─────────────── */
+.promo{max-width:760px;margin:0 auto;padding:14px 12px 2px}
+.promo-head{display:flex;flex-direction:column;gap:2px;margin-bottom:8px}
+.promo-kicker{margin:0;font-size:7px;letter-spacing:.26em;color:#B08A4C;font-weight:800}
+.promo-head h2{margin:0;font-family:var(--serif);font-size:13px;letter-spacing:.03em;color:#4A4034;font-weight:600}
+.promo-track{display:flex;gap:9px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 9px}
+.promo-track::-webkit-scrollbar{display:none}
+.promo-card{
+  position:relative;flex:0 0 87%;max-width:320px;scroll-snap-align:center;display:flex;flex-direction:column;
+  min-height:136px;border-radius:18px;padding:13px 14px 12px;overflow:hidden;color:#fff;
+  border:1px solid rgba(255,255,255,.42);
+  box-shadow:0 16px 24px -20px rgba(90,50,40,.85);
+  transition:transform .12s;
+}
+.promo-card:active{transform:translateY(1px)}
+.promo-card::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 90% at 88% 10%,rgba(255,255,255,.34),transparent 55%),
+             repeating-linear-gradient(135deg,rgba(255,255,255,.07) 0 2px,transparent 2px 9px);
+}
+.promo-card::after{
+  content:"";position:absolute;left:0;right:0;top:0;height:5px;
+  background:repeating-linear-gradient(90deg,rgba(255,255,255,.85) 0 10px,rgba(255,255,255,.25) 10px 20px);opacity:.7;
+}
+.promo-kick{position:relative;z-index:1;font-size:6.5px;letter-spacing:.24em;font-weight:800;opacity:.9}
+.promo-title{position:relative;z-index:1;margin-top:5px;font-family:var(--serif);font-size:19px;font-weight:700;letter-spacing:.01em;line-height:1.22;text-shadow:0 2px 6px rgba(0,0,0,.18)}
+.promo-sub{position:relative;z-index:1;margin-top:5px;font-size:9.5px;line-height:1.5;opacity:.92;max-width:80%}
+.promo-foot{position:relative;z-index:1;margin-top:auto;display:flex;align-items:center;gap:6px;padding-top:9px}
+.promo-badge{font-size:8px;font-weight:800;letter-spacing:.04em;background:rgba(255,255,255,.9);color:#5B3A28;border-radius:999px;padding:2px 8px}
+.promo-cta{font-size:8.5px;font-weight:800;letter-spacing:.02em;opacity:.95}
+.promo-emoji{position:absolute;right:12px;bottom:12px;z-index:1;font-size:34px;line-height:1;filter:drop-shadow(0 4px 6px rgba(0,0,0,.22));opacity:.95}
+.promo-stamp{
+  position:absolute;right:10px;top:14px;z-index:2;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--serif);font-size:7.5px;font-weight:800;letter-spacing:.05em;
+  border:1.5px solid rgba(255,255,255,.78);transform:rotate(11deg);background:rgba(255,255,255,.14);
+}
+.promo--wine{background:linear-gradient(135deg,#7B1F35 0%,#A83249 48%,#D4687B 100%)}
+.promo--teal{background:linear-gradient(135deg,#0E5E6B 0%,#128093 48%,#4FB6C4 100%)}
+.promo--gold{background:linear-gradient(135deg,#9A6A12 0%,#C8922B 48%,#EFC75E 100%);color:#3F2B06}
+.promo--gold .promo-badge{background:rgba(255,255,255,.82);color:#5B3A0A}
+.promo--gold .promo-stamp{border-color:rgba(63,43,6,.55)}
+.promo--orange{background:linear-gradient(135deg,#B33D00 0%,#E2601A 48%,#F79A4D 100%)}
+.promo--coral{background:linear-gradient(135deg,#B2352C 0%,#DD5A3C 48%,#F59A6C 100%)}
+.promo--night{background:linear-gradient(135deg,#1E2436 0%,#33405E 48%,#5A6E9B 100%)}
+.promo--royal{background:linear-gradient(135deg,#28348F 0%,#3F52C4 48%,#7D90E8 100%)}
+.promo-dots{display:flex;justify-content:center;gap:5px;padding:2px 0 4px}
+.promo-dot{width:5px;height:5px;border-radius:50%;border:0;padding:0;background:#DFCFB4;transition:.2s}
+.promo-dot.is-on{width:14px;border-radius:999px;background:linear-gradient(90deg,#D99B78,#C97C5B)}
+
+/* ── 🎪 이벤트홀 ──────────────────────────────── */
+.hall-ev{
+  --wall:linear-gradient(170deg,#FDF0F0 0%,#F9E2E2 46%,#F3D7C8 100%);--wall-solid:#FDF0F0;
+  --fg:#6E2C3A;--sub:#B07E88;--desc:#5F333C;--accent:#B44A50;--line-hall:rgba(180,74,80,.26);
+  --chip-bg:rgba(255,255,255,.66);--shelf:linear-gradient(180deg,#F2D2C0,#D8A98C 55%,#C08A72);
+  --wall-pat:radial-gradient(70% 55% at 82% 0%,rgba(255,255,255,.82),transparent 60%),
+             repeating-linear-gradient(90deg,rgba(180,74,80,.05) 0 1px,transparent 1px 16px);
+}
+.ev-awning{
+  position:relative;height:13px;margin:0 0 2px;
+  background:repeating-linear-gradient(90deg,#C1544A 0 14px,#FFF6EE 14px 28px);
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent 100%);
+  mask-image:linear-gradient(180deg,#000 55%,transparent 100%);opacity:.82;
+}
+.hall-ev .hall-no{background:linear-gradient(135deg,#FFF7EE,#F8DDD2);border-color:#E7B7A3;color:#94404A}
+.hall-ev .hall-name h2{font-size:17px}
+
+.ev-grid{display:grid;grid-template-columns:1fr;gap:9px}
+@media (min-width:620px){.ev-grid{grid-template-columns:1fr 1fr}}
+.ev-card{
+  position:relative;display:flex;flex-direction:column;gap:5px;overflow:hidden;
+  padding:11px 12px 10px 15px;border-radius:14px;background:#FFFDF9;
+  border:1px solid rgba(180,120,100,.22);color:#3B2E28;
+  box-shadow:0 10px 16px -14px rgba(120,80,50,.5);transition:transform .12s;
+}
+.ev-card:active{transform:translateY(1px)}
+.ev-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--ec,#C9A66B),rgba(201,166,107,.14))}
+.ev-card::after{content:"";position:absolute;right:-26px;top:-26px;width:78px;height:78px;border-radius:50%;background:radial-gradient(circle,var(--ec,#C9A66B) 0%,transparent 70%);opacity:.1;pointer-events:none}
+.ev-top{display:flex;align-items:center;gap:6px;min-width:0}
+.ev-logo{flex:0 0 auto;width:24px;height:24px;display:grid;place-items:center;border-radius:8px;overflow:hidden;background:#fff;border:1px solid #EADCC4}
+.ev-logo .mall-logo{width:17px;height:17px;object-fit:contain;display:block}
+.ev-mall{font-size:9px;font-weight:800;letter-spacing:.05em;color:#8A6A45;white-space:nowrap}
+.ev-kicker{font-size:6.5px;letter-spacing:.16em;font-weight:800;color:#C0A57C;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ev-dday{margin-left:auto;flex:0 0 auto;font-size:8px;font-weight:800;letter-spacing:.02em;color:#fff;background:linear-gradient(180deg,#E0746A,#C1544A);padding:2px 7px;border-radius:999px;border:1px solid rgba(255,235,225,.6);box-shadow:0 2px 5px -3px rgba(150,70,60,.6)}
+.ev-dday.is-soon{background:linear-gradient(180deg,#F0A04B,#D9822B)}
+.ev-dday.is-open{background:linear-gradient(180deg,#8FB08A,#6E8A5B)}
+.ev-title{font-size:12.5px;font-weight:800;line-height:1.35;letter-spacing:-.01em;color:#3B2E28}
+.ev-badge{align-self:flex-start;font-size:9px;font-weight:800;color:#8A2E2E;background:linear-gradient(180deg,#FFF1E8,#FBE3D3);border:1px solid #EBC9B2;border-radius:7px;padding:2px 7px}
+.ev-desc{font-size:10px;line-height:1.55;color:#6E5A52}
+.ev-hl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.ev-hl li{position:relative;padding-left:9px;font-size:9px;line-height:1.45;color:#7A665C}
+.ev-hl li::before{content:"";position:absolute;left:1px;top:6px;width:3px;height:3px;border-radius:50%;background:#C9A66B}
+.ev-foot{display:flex;align-items:center;gap:6px;margin-top:auto;padding-top:5px}
+.ev-period{font-size:8px;font-weight:800;color:#8A6A2E;border:1px solid #E9D6AE;background:#FDF7E8;padding:1px 6px;border-radius:999px}
+.ev-go{margin-left:auto;font-size:9px;font-weight:800;color:#9C5B3F;white-space:nowrap}
+
+/* ── 이번 주 제휴 할인코드 ─────────────────── */
+.cp-wrap{margin-top:14px}
+.cp-title{margin:0 0 7px;font-size:11px;font-weight:800;letter-spacing:.02em;color:#6E2C3A;font-family:var(--serif)}
+.cp-card{border-radius:13px;background:linear-gradient(135deg,#FFF9F0,#FDEFE3);border:1px dashed #D9A98A;padding:10px 11px;margin-bottom:8px}
+.cp-head{display:flex;align-items:center;gap:6px;color:#4A3226}
+.cp-mall{font-size:8.5px;font-weight:800;letter-spacing:.05em;color:#8A5A3A;border:1px solid #E2C6A6;border-radius:999px;padding:1px 6px;background:#FFFDF8;white-space:nowrap}
+.cp-name{font-size:11px;font-weight:800;line-height:1.3}
+.cp-go{margin-left:auto;font-size:11px;color:#B08A6A}
+.cp-codes{display:flex;flex-direction:column;gap:4px;margin-top:7px}
+.cp-code{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:9px;color:#6E5A45}
+.cp-cond{min-width:0;line-height:1.35}
+.cp-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;border:1px solid #E3CDA4;background:#fff;border-radius:7px;padding:2px 6px;color:#7A4A2A}
+.cp-btn b{font-family:"Courier New",monospace;font-size:10px;letter-spacing:.02em}
+.cp-btn i{font-style:normal;font-size:7.5px;font-weight:800;color:#B08A5A}
+.cp-btn.is-copied{background:#EEF6E8;border-color:#B9D3A8}
+.cp-note{margin:6px 0 0;font-size:8px;color:#A0897A}
+
+/* ── 단면도 EV(이벤트홀) 줄 ─────────────────── */
+.sc-EV{background:linear-gradient(180deg,#FBE6E4,#F4D2C6);color:#7A3340}
+.sc-EV::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;pointer-events:none;
+  background:repeating-linear-gradient(90deg,#C1544A 0 8px,transparent 8px 16px);
+  -webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 100%);
+  mask-image:linear-gradient(180deg,#000 40%,transparent 100%);opacity:.3}
+.cut-row-ev .cut-no{background:linear-gradient(90deg,#FDF1EC,#F7DDD2);color:#9A4A4A;font-size:11px}

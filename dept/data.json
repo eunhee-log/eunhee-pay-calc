@@ -2200,6 +2200,504 @@
    "hot": false,
    "note": "평점 5.0 · 후기 64",
    "category": "아우터"
+  },
+  {
+   "floor": "B1F",
+   "mall": "대상웰라이프",
+   "name": "대상웰라이프 링크프라이스 전용 첫 만남 혜택 — 뉴케어·락피도·마이밀 최대 70% 할인",
+   "price": null,
+   "orig": null,
+   "price_label": "최대 70%",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=dswellife&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wellife.co.kr%2Fpages%2Flinkprice_joinevent",
+   "tag": "대상웰라이프 · 첫 만남 혜택",
+   "hot": true,
+   "note": "멤버십 가입 시 3천원 할인쿠폰 4장 + 적립금 6천원 · 전 품목 무료배송",
+   "category": "건강식품",
+   "src": "linkprice",
+   "period": "2026.04.09 ~ 2026.12.31"
+  },
+  {
+   "floor": "B1F",
+   "mall": "아이허브",
+   "name": "아이허브 영양제·건강식품 인기 상품 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "직구 특가",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=iherb&a=A100712368&l=0000",
+   "tag": "아이허브 · 건강식품",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 결제 전 가격·배송비 확인",
+   "category": "건강식품",
+   "src": "linkprice"
+  },
+  {
+   "floor": "B1F",
+   "mall": "이마트몰",
+   "name": "이마트몰 연말 장보기 특가 — 신선식품·생활용품 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "장보기 특가",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=emart&a=A100712368&l=0000",
+   "tag": "이마트몰 · 연말 장보기",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 이마트몰 인기 상품",
+   "category": "식품·간식",
+   "src": "linkprice"
+  },
+  {
+   "floor": "B1F",
+   "mall": "윙잇",
+   "name": "윙잇 신선식품 새벽배송 — 오늘의 식탁 특가",
+   "price": null,
+   "orig": null,
+   "price_label": "새벽배송",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=wingeat&a=A100712368&l=0000",
+   "tag": "윙잇 · 신선식품",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 신선식품 새벽배송",
+   "category": "식품·간식",
+   "src": "linkprice"
+  },
+  {
+   "floor": "1F",
+   "mall": "네이처리퍼블릭",
+   "name": "네이처리퍼블릭 출석 체크! 우리 매일 만나요! — 매일 최대 5,300원 혜택",
+   "price": null,
+   "orig": null,
+   "price_label": "최대 5,300원",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=naturerep&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.naturerepublic.com%2Fpromo%2Fevent%2Fview%2F30916",
+   "tag": "네이처리퍼블릭 · 출석 체크",
+   "hot": true,
+   "note": "총 5,000원 쿠폰 + 300P 적립 · 회원가입 후 진행 가능",
+   "category": "스킨케어",
+   "src": "linkprice",
+   "period": "2026.10.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "1F",
+   "mall": "네이처리퍼블릭",
+   "name": "네이처리퍼블릭 웰컴 회원 900원 특가!",
+   "price": null,
+   "orig": null,
+   "price_label": "900원 특가",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=naturerep&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.naturerepublic.com%2Fpromo%2Fevent%2Fview%2F30976%3Futm_source%3Dlinkprice%26utm_content%3Dwelcomedeal",
+   "tag": "네이처리퍼블릭 · 웰컴 회원",
+   "hot": false,
+   "note": "웰컴 등급 한정 · 1만원 이상 장바구니 담아야 구매 가능",
+   "category": "스킨케어",
+   "src": "linkprice",
+   "period": "2026.10.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "1F",
+   "mall": "클리오",
+   "name": "클리오 12월 히든 할인코드 — 최대 58% 할인",
+   "price": null,
+   "orig": null,
+   "price_label": "최대 58%",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=clubclio&a=A100712368&l=0000",
+   "tag": "클리오 · 12월 할인코드",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 클리오 공식몰",
+   "category": "메이크업",
+   "src": "linkprice"
+  },
+  {
+   "floor": "1F",
+   "mall": "뉴퍼마켓",
+   "name": "뉴퍼마켓 연말 어워즈 — 카테고리 1위 상품 총집합",
+   "price": null,
+   "orig": null,
+   "price_label": "연말 어워즈",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=newper&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.newpermarket.com%2Fevent%2F456%3Futm_source%3Dlinkprice%26utm_medium%3Dad_image%26utm_campaign%3Dawards",
+   "tag": "뉴퍼마켓 · 연말 어워즈",
+   "hot": true,
+   "note": "새해 목표 댓글 10명에게 쇼핑지원금 5만원",
+   "category": "선물·잡화",
+   "src": "linkprice",
+   "period": "2026.12.01 ~ 2027.01.04"
+  },
+  {
+   "floor": "1F",
+   "mall": "G마켓",
+   "name": "G마켓 오늘의 특가 — 매일 바뀌는 슈퍼딜 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "오늘의 특가",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=gmarket&a=A100712368&l=0000",
+   "tag": "G마켓 · 오늘의 특가",
+   "hot": false,
+   "note": "링크프라이스 제휴 · G마켓 인기 상품",
+   "category": "선물·잡화",
+   "src": "linkprice"
+  },
+  {
+   "floor": "1F",
+   "mall": "롯데온",
+   "name": "롯데온 단독 특가·브랜드딜 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "단독 특가",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=lotteon&a=A100712368&l=0000",
+   "tag": "롯데온 · 단독 특가",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 롯데온 인기 상품",
+   "category": "선물·잡화",
+   "src": "linkprice"
+  },
+  {
+   "floor": "1F",
+   "mall": "토스쇼핑",
+   "name": "토스쇼핑 오늘의 핫딜 — 토스에서만 보는 특가",
+   "price": null,
+   "orig": null,
+   "price_label": "핫딜",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=tossshop&a=A100712368&l=0000",
+   "tag": "토스쇼핑 · 오늘의 핫딜",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 토스쇼핑 인기 상품",
+   "category": "선물·잡화",
+   "src": "linkprice"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "무신사 주말 한파 아웃도어 세일 — 내셔널지오그래픽·노스페이스·블랙야크·네파·아크테릭스",
+   "price": null,
+   "orig": null,
+   "price_label": "한파 세일",
+   "img": "",
+   "url": "https://mss.kr/sh/d9898f1f",
+   "tag": "무신사 큐레이터 · 주말 한파 세일",
+   "hot": true,
+   "note": "무신사 쿠폰 적용가 · 한파 아웃도어 7종 입점",
+   "category": "아우터",
+   "src": "linkprice",
+   "period": "이번 주말 한파 특가"
+  },
+  {
+   "floor": "2F",
+   "mall": "더블유컨셉",
+   "name": "더블유컨셉 W웰컴딜 — 첫구매 최대 90% 세일",
+   "price": null,
+   "orig": null,
+   "price_label": "최대 90%",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=wconcept&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2Fevent%2FFirstBuyEvent",
+   "tag": "더블유컨셉 · W웰컴딜",
+   "hot": true,
+   "note": "전상품 20% 쿠폰(최대 3만원) · 첫구매 페이백 10%(최대 20,000P)",
+   "category": "기획전",
+   "src": "linkprice",
+   "period": "2026.12.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "2F",
+   "mall": "H패션",
+   "name": "H패션 Nice to meet Hfashion! — 신규 고객 웰컴 쿠폰 20%",
+   "price": null,
+   "orig": null,
+   "price_label": "웰컴 20%",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=hfashion&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.hfashionmall.com%2Fevent%2FEV202412240006819%2Fview",
+   "tag": "H패션 · 웰컴 혜택",
+   "hot": false,
+   "note": "더블 쿠폰 10,000원 · 마케팅 수신 동의 시 15% 장바구니 쿠폰",
+   "category": "기획전",
+   "src": "linkprice",
+   "period": "2026.06.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "2F",
+   "mall": "찰스앤키스",
+   "name": "찰스앤키스 12월 10% 할인코드",
+   "price": null,
+   "orig": null,
+   "price_label": "10% 할인코드",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=charlesnk&a=A100712368&l=0000",
+   "tag": "찰스앤키스 · 12월 할인코드",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 찰스앤키스 공식몰",
+   "category": "잡화",
+   "src": "linkprice"
+  },
+  {
+   "floor": "2F",
+   "mall": "하프클럽",
+   "name": "하프클럽 패션 아울렛 특가 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "아울렛 특가",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=halfclub1&a=A100712368&l=0000",
+   "tag": "하프클럽 · 아울렛",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 하프클럽 인기 상품",
+   "category": "기획전",
+   "src": "linkprice"
+  },
+  {
+   "floor": "3F",
+   "mall": "보리보리",
+   "name": "보리보리 유아동복·키즈용품 인기 상품 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "키즈 특가",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=boribori&a=A100712368&l=0000",
+   "tag": "보리보리 · 키즈몰",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 보리보리 인기 상품",
+   "category": "아동복",
+   "src": "linkprice"
+  },
+  {
+   "floor": "4F",
+   "mall": "하이마트",
+   "name": "하이마트 연말 총결산 세일 ! — TV 광고 상품 할인",
+   "price": null,
+   "orig": null,
+   "price_label": "최대 23만원 쿠폰",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+   "tag": "하이마트 · 연말 총결산",
+   "hot": true,
+   "note": "LG 연말 결산 FESTA · 모바일 대전 · 겨울 난방 가전 40%",
+   "category": "가전",
+   "src": "linkprice",
+   "period": "2026.12.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "하이마트",
+   "name": "LG 연말 결산 FESTA — 최대 23만원 쿠폰팩",
+   "price": null,
+   "orig": null,
+   "price_label": "최대 23만원 쿠폰",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+   "tag": "하이마트 · LG 결산 FESTA",
+   "hot": false,
+   "note": "2026.12.01 ~ 2026.12.31",
+   "category": "가전",
+   "src": "linkprice",
+   "period": "2026.12.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "하이마트",
+   "name": "모바일 대전 — 갤럭시·아이폰 연중 최대 혜택가 · L.POINT 20만P 증정",
+   "price": null,
+   "orig": null,
+   "price_label": "L.POINT 20만P",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+   "tag": "하이마트 · 모바일 대전",
+   "hot": false,
+   "note": "갤럭시·아이폰 연중 최대 혜택가",
+   "category": "가전",
+   "src": "linkprice",
+   "period": "2026.12.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "하이마트",
+   "name": "닌텐도 해피 홀리데이 — 5만원 즉시할인",
+   "price": null,
+   "orig": null,
+   "price_label": "5만원 즉시할인",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+   "tag": "하이마트 · 닌텐도",
+   "hot": false,
+   "note": "연말 게임기 선물 특가",
+   "category": "가전",
+   "src": "linkprice",
+   "period": "2026.12.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "하이마트",
+   "name": "많이 찾는 겨울 난방 가전 — 최대 40% 특가",
+   "price": null,
+   "orig": null,
+   "price_label": "최대 40%",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+   "tag": "하이마트 · 겨울 난방 가전",
+   "hot": false,
+   "note": "난방 가전 연말 특가",
+   "category": "가전",
+   "src": "linkprice",
+   "period": "2026.12.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "하이마트",
+   "name": "연말 선물가전 SALE — 15% 카드 즉시할인",
+   "price": null,
+   "orig": null,
+   "price_label": "15% 즉시할인",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+   "tag": "하이마트 · 선물가전",
+   "hot": false,
+   "note": "카드 즉시할인 적용",
+   "category": "가전",
+   "src": "linkprice",
+   "period": "2026.12.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "하이마트",
+   "name": "하이마트 블랙프라이데이 ! — 카드사별 최대 15% + 무이자 36개월",
+   "price": null,
+   "orig": null,
+   "price_label": "최대 15% + 무이자",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13792",
+   "tag": "하이마트 · 블랙프라이데이",
+   "hot": false,
+   "note": "선착순 쿠폰팩 + 신규 가입 웰컴 쿠폰팩",
+   "category": "가전",
+   "src": "linkprice",
+   "period": "2026.11.10 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "케이케이데이",
+   "name": "케이케이데이 2026 마지막 세일 특가&쿠폰팩 — 해외여행 8% 쿠폰 KK26BYE",
+   "price": null,
+   "orig": null,
+   "price_label": "해외여행 8% 쿠폰",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Fyearend-n-newyear",
+   "tag": "케이케이데이 · 2026 마지막 세일",
+   "hot": true,
+   "note": "최소 결제 100,000원 · 최대 할인 30,000원",
+   "category": "여행",
+   "src": "linkprice",
+   "period": "2026.12.15 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "케이케이데이",
+   "name": "케이케이데이 후쿠오카 요카버스투어 — 50% 할인 쿠폰 GOFUKUOKA",
+   "price": null,
+   "orig": null,
+   "price_label": "50% 할인 쿠폰",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Ffukuoka_yokabus_kr",
+   "tag": "케이케이데이 · 후쿠오카 투어",
+   "hot": false,
+   "note": "시라이토 폭포·미야지다케 신사 일일투어",
+   "category": "여행",
+   "src": "linkprice",
+   "period": "2026.07.08 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "아고다",
+   "name": "아고다 12월 12% 할인코드 — 얼리버드 최대 $50",
+   "price": null,
+   "orig": null,
+   "price_label": "얼리버드 12%",
+   "img": "",
+   "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu=",
+   "tag": "아고다 · 12월 할인코드",
+   "hot": false,
+   "note": "EARLY12AGD1 · LP12AGD1 · LPAGDKR10(국내 5%)",
+   "category": "여행",
+   "src": "linkprice",
+   "period": "예약 2026.12.01 ~ 2026.12.31"
+  },
+  {
+   "floor": "4F",
+   "mall": "야놀자",
+   "name": "야놀자 국내 숙소·레저 특가 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "숙소 특가",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=yanolja&a=A100712368&l=0000",
+   "tag": "야놀자 · 국내 숙소",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 야놀자 인기 상품",
+   "category": "여행",
+   "src": "linkprice"
+  },
+  {
+   "floor": "5F",
+   "mall": "샥즈",
+   "name": "샥즈 연말 감사제 — 선착순 사은품 · 소원 작성 시 3,000P",
+   "price": null,
+   "orig": null,
+   "price_label": "선착순 사은품",
+   "img": "",
+   "url": "https://click.linkprice.com/click.php?m=shockzkr&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fpages%2Fend-of-year-festival",
+   "tag": "샥즈 · 연말 감사제",
+   "hot": true,
+   "note": "오픈런 구매 순서 사은품 · 회원 포인트 3,000P",
+   "category": "디지털",
+   "src": "linkprice",
+   "period": "2026.12.14 ~ 2026.12.24"
+  },
+  {
+   "floor": "5F",
+   "mall": "교보문고",
+   "name": "교보문고 도서 베스트 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "도서",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=kbbook&a=A100712368&l=0000",
+   "tag": "교보문고 · 도서",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 교보문고 인기 도서",
+   "category": "도서·문구",
+   "src": "linkprice"
+  },
+  {
+   "floor": "5F",
+   "mall": "예스24",
+   "name": "예스24 도서·음반 베스트 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "도서",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=yes24&a=A100712368&l=0000",
+   "tag": "예스24 · 도서",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 예스24 인기 도서",
+   "category": "도서·문구",
+   "src": "linkprice"
+  },
+  {
+   "floor": "5F",
+   "mall": "유데미",
+   "name": "유데미 온라인 클래스 — 실무·자격증 강의 모아보기",
+   "price": null,
+   "orig": null,
+   "price_label": "온라인 클래스",
+   "img": "",
+   "url": "https://lpweb.kr/click.php?m=udemy&a=A100712368&l=0000",
+   "tag": "유데미 · 클래스",
+   "hot": false,
+   "note": "링크프라이스 제휴 · 유데미 인기 강의",
+   "category": "템플릿·클래스",
+   "src": "linkprice"
   }
  ],
  "malls": [
@@ -2338,6 +2836,213 @@
    "color": "#845ef7",
    "tag": "무료",
    "search": ""
+  },
+  {
+   "name": "이마트몰",
+   "desc": "이마트·SSG 연말 장보기 특가",
+   "url": "https://lpweb.kr/click.php?m=emart&a=A100712368&l=0000",
+   "color": "#E60012",
+   "tag": "장보기",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "윙잇",
+   "desc": "신선식품 새벽배송 특가",
+   "url": "https://lpweb.kr/click.php?m=wingeat&a=A100712368&l=0000",
+   "color": "#00B36B",
+   "tag": "식품",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "아이허브",
+   "desc": "영양제·건강식품 직구",
+   "url": "https://lpweb.kr/click.php?m=iherb&a=A100712368&l=0000",
+   "color": "#3E8E41",
+   "tag": "건강식품",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "대상웰라이프",
+   "desc": "첫 만남 혜택 · 최대 70%",
+   "url": "https://lpweb.kr/click.php?m=dswellife&a=A100712368&l=0000",
+   "color": "#E85D2A",
+   "tag": "건강식품",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "네이처리퍼블릭",
+   "desc": "출석체크·웰컴 900원 특가",
+   "url": "https://lpweb.kr/click.php?m=naturerep&a=A100712368&l=0000",
+   "color": "#2E7D32",
+   "tag": "뷰티",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "클리오",
+   "desc": "12월 히든 할인코드 최대 58%",
+   "url": "https://lpweb.kr/click.php?m=clubclio&a=A100712368&l=0000",
+   "color": "#E6007E",
+   "tag": "뷰티",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "뉴퍼마켓",
+   "desc": "연말 어워즈 1위 상품",
+   "url": "https://lpweb.kr/click.php?m=newper&a=A100712368&l=0000",
+   "color": "#2F6BE0",
+   "tag": "종합",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "G마켓",
+   "desc": "오늘의 특가·슈퍼딜",
+   "url": "https://lpweb.kr/click.php?m=gmarket&a=A100712368&l=0000",
+   "color": "#00A651",
+   "tag": "종합",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "롯데온",
+   "desc": "단독 특가·브랜드딜",
+   "url": "https://lpweb.kr/click.php?m=lotteon&a=A100712368&l=0000",
+   "color": "#E60013",
+   "tag": "종합",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "토스쇼핑",
+   "desc": "토스쇼핑 오늘의 핫딜",
+   "url": "https://lpweb.kr/click.php?m=tossshop&a=A100712368&l=0000",
+   "color": "#0064FF",
+   "tag": "핫딜",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "더블유컨셉",
+   "desc": "W웰컴딜 첫구매 최대 90%",
+   "url": "https://lpweb.kr/click.php?m=wconcept&a=A100712368&l=0000",
+   "color": "#1A1A1A",
+   "tag": "패션",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "H패션",
+   "desc": "신규 웰컴 쿠폰 20%",
+   "url": "https://lpweb.kr/click.php?m=hfashion&a=A100712368&l=0000",
+   "color": "#111111",
+   "tag": "패션",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "찰스앤키스",
+   "desc": "12월 10% 할인코드",
+   "url": "https://lpweb.kr/click.php?m=charlesnk&a=A100712368&l=0000",
+   "color": "#222222",
+   "tag": "패션",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "하프클럽",
+   "desc": "패션 아울렛 특가",
+   "url": "https://lpweb.kr/click.php?m=halfclub1&a=A100712368&l=0000",
+   "color": "#E61E2A",
+   "tag": "패션",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "보리보리",
+   "desc": "유아동복·용품 키즈몰",
+   "url": "https://lpweb.kr/click.php?m=boribori&a=A100712368&l=0000",
+   "color": "#FF8A00",
+   "tag": "키즈",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "하이마트",
+   "desc": "연말 총결산 가전 특가·쿠폰",
+   "url": "https://lpweb.kr/click.php?m=himart&a=A100712368&l=0000",
+   "color": "#FF6A00",
+   "tag": "가전",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "케이케이데이",
+   "desc": "해외여행 투어·티켓·할인코드",
+   "url": "https://lpweb.kr/click.php?m=kkday&a=A100712368&l=0000",
+   "color": "#EF5A2A",
+   "tag": "여행",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "아고다",
+   "desc": "호텔 예약 12% 할인코드",
+   "url": "https://lpweb.kr/click.php?m=agoda&a=A100712368&l=0000",
+   "color": "#F03C56",
+   "tag": "호텔",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "야놀자",
+   "desc": "국내 숙소·레저 특가",
+   "url": "https://lpweb.kr/click.php?m=yanolja&a=A100712368&l=0000",
+   "color": "#F23064",
+   "tag": "숙소",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "샥즈",
+   "desc": "연말 감사제·오픈런 사은품",
+   "url": "https://lpweb.kr/click.php?m=shockzkr&a=A100712368&l=0000",
+   "color": "#1A1A1A",
+   "tag": "디지털",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "교보문고",
+   "desc": "도서·베스트셀러",
+   "url": "https://lpweb.kr/click.php?m=kbbook&a=A100712368&l=0000",
+   "color": "#1E4D8C",
+   "tag": "도서",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "예스24",
+   "desc": "도서·음반·굿즈",
+   "url": "https://lpweb.kr/click.php?m=yes24&a=A100712368&l=0000",
+   "color": "#1D6FD8",
+   "tag": "도서",
+   "search": "",
+   "src": "linkprice"
+  },
+  {
+   "name": "유데미",
+   "desc": "온라인 클래스·강의",
+   "url": "https://lpweb.kr/click.php?m=udemy&a=A100712368&l=0000",
+   "color": "#A435F0",
+   "tag": "클래스",
+   "search": "",
+   "src": "linkprice"
   }
  ],
  "sources": [
@@ -2384,7 +3089,408 @@
   {
    "name": "시트 신규 7건",
    "date": "2026-12-18"
+  },
+  {
+   "name": "링크프라이스 기획전·할인코드",
+   "date": "2026-12-18"
   }
  ],
- "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 카카오 선물하기, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가) 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다."
+ "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 카카오 선물하기, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가), 링크프라이스(이마트몰·하이마트·G마켓·롯데온·토스쇼핑·윙잇·케이케이데이·아고다·더블유컨셉·뉴퍼마켓·샥즈·네이처리퍼블릭·대상웰라이프 등) 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
+ "events": [
+  {
+   "id": "lp-1096",
+   "title": "하이마트 연말 총결산 세일 !",
+   "mall": "하이마트",
+   "floor": "4F",
+   "kicker": "연말 총결산",
+   "badge": "최대 23만원 쿠폰",
+   "desc": "TV 광고 상품 할인부터 LG 연말 결산 FESTA, 모바일 대전, 겨울 난방 가전까지 — 연말 가전 특가를 한 번에.",
+   "highlights": [
+    "LG 연말 결산 FESTA — 최대 23만원 쿠폰팩",
+    "갤럭시·아이폰 L.POINT 20만P 증정",
+    "연말 선물가전 15% 카드 즉시할인",
+    "닌텐도 해피 홀리데이 5만원 즉시할인",
+    "겨울 난방 가전 최대 40% 특가"
+   ],
+   "period": "2026.12.01 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-1106",
+   "title": "샥즈 연말 감사제",
+   "mall": "샥즈",
+   "floor": "5F",
+   "kicker": "연말 감사제",
+   "badge": "선착순 사은품 + 3,000P",
+   "desc": "오픈런 구매 순서에 따라 연말 기프트 세트·스트링 백 증정, 소원 작성 시 3,000P 즉시 적립.",
+   "highlights": [
+    "오픈닷 원·오픈런 프로 2·오픈핏 프로 구매 시 선착순 사은품",
+    "1~100번째 연말 기프트 세트 · 101~400번째 스트링 백",
+    "소원 작성 시 회원 포인트 3,000P + 이어폰 추첨"
+   ],
+   "period": "2026.12.14 ~ 2026.12.24",
+   "until": "2026-12-24",
+   "url": "https://click.linkprice.com/click.php?m=shockzkr&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fpages%2Fend-of-year-festival",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-1107",
+   "title": "케이케이데이 2026 마지막 세일 특가&쿠폰팩",
+   "mall": "케이케이데이",
+   "floor": "4F",
+   "kicker": "2026 마지막 세일",
+   "badge": "해외여행 8% 쿠폰",
+   "desc": "해외여행 8% 쿠폰 — 쿠폰코드 KK26BYE. 최소 결제 100,000원, 최대 30,000원 할인.",
+   "highlights": [
+    "쿠폰코드 KK26BYE — 해외여행 8% 쿠폰",
+    "최소 결제 100,000원 / 최대 할인 30,000원",
+    "사용 12/15~12/31 · 출발 12/15~2027/1/31"
+   ],
+   "period": "2026.12.15 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Fyearend-n-newyear",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-1068",
+   "title": "하이마트 블랙프라이데이 !",
+   "mall": "하이마트",
+   "floor": "4F",
+   "kicker": "블랙프라이데이",
+   "badge": "최대 15% + 무이자 36개월",
+   "desc": "선착순 쿠폰팩과 신규 가입 웰컴 쿠폰팩, 카드사별 최대 15% 할인 + 최대 무이자 36개월.",
+   "highlights": [
+    "선착순 쿠폰팩 — 30만원 이상 구매 시 1만원 할인",
+    "신규 가입 웰컴 쿠폰팩 — 30만원 이상 구매 시 1만원 할인",
+    "온라인 PLUX 첫 구매 3% · 온라인 서비스 첫 구매 5% 할인",
+    "카드사별 최대 15% 할인 + 최대 무이자 36개월"
+   ],
+   "period": "2026.11.10 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13792",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-1103",
+   "title": "뉴퍼마켓 연말 어워즈 !",
+   "mall": "뉴퍼마켓",
+   "floor": "1F",
+   "kicker": "연말 어워즈",
+   "badge": "1위 상품 총집합",
+   "desc": "2026년 뉴퍼마켓을 빛낸 카테고리별 1위 상품 총집합! 새해 목표 댓글 10명에게 쇼핑지원금 5만원.",
+   "highlights": [
+    "카테고리별 1위 상품 총집합",
+    "2027년 새해 목표 댓글 추첨 10명 — 쇼핑지원금 5만원"
+   ],
+   "period": "2026.12.01 ~ 2027.01.04",
+   "until": "2027-01-04",
+   "url": "https://click.linkprice.com/click.php?m=newper&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.newpermarket.com%2Fevent%2F456%3Futm_source%3Dlinkprice%26utm_medium%3Dad_image%26utm_campaign%3Dawards",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-1095",
+   "title": "더블유컨셉 W웰컴딜 첫구매 최대 90% 세일",
+   "mall": "더블유컨셉",
+   "floor": "2F",
+   "kicker": "W웰컴딜",
+   "badge": "첫구매 최대 90%",
+   "desc": "첫구매라면 최대 90% 세일 · 전상품 20% 쿠폰(최대 3만원) · 첫구매 페이백 10%(최대 20,000P).",
+   "highlights": [
+    "첫구매 최대 90% 할인",
+    "전상품 20% 쿠폰 (최대 3만원)",
+    "첫구매 페이백 10% (최대 20,000P)"
+   ],
+   "period": "2026.12.01 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=wconcept&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2Fevent%2FFirstBuyEvent",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-1038",
+   "title": "네이처리퍼블릭 출석 체크! 우리 매일 만나요!",
+   "mall": "네이처리퍼블릭",
+   "floor": "1F",
+   "kicker": "출석 체크",
+   "badge": "매일 최대 5,300원",
+   "desc": "매일 출석체크하고 최대 5,300원 혜택받기! 총 5,000원 쿠폰에 300P 적립까지.",
+   "highlights": [
+    "매일 출석체크 — 최대 5,300원 혜택",
+    "총 5,000원 쿠폰 + 300P 적립",
+    "회원가입 후 진행 가능"
+   ],
+   "period": "2026.10.01 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=naturerep&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.naturerepublic.com%2Fpromo%2Fevent%2Fview%2F30916",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-1021",
+   "title": "네이처리퍼블릭 웰컴 회원 900원 특가!",
+   "mall": "네이처리퍼블릭",
+   "floor": "1F",
+   "kicker": "웰컴 회원",
+   "badge": "웰컴 900원 특가",
+   "desc": "웰컴 등급 회원은 900원 특가! ID당 상품별 1개, 1만원 이상 장바구니 담아야 구매 가능.",
+   "highlights": [
+    "웰컴 등급 회원 900원 구매 가능",
+    "ID당 상품별 1개 · 1만원 이상 장바구니 필요"
+   ],
+   "period": "2026.10.01 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=naturerep&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.naturerepublic.com%2Fpromo%2Fevent%2Fview%2F30976%3Futm_source%3Dlinkprice%26utm_content%3Dwelcomedeal",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-1001",
+   "title": "H패션 Nice to meet Hfashion!",
+   "mall": "H패션",
+   "floor": "2F",
+   "kicker": "웰컴 혜택",
+   "badge": "웰컴 20% 쿠폰",
+   "desc": "신규 고객에게 드리는 웰컴 혜택 — 20% 할인쿠폰과 더블 쿠폰 10,000원, 마케팅 수신 동의 15% 쿠폰.",
+   "highlights": [
+    "20% 할인쿠폰 (5만원 이상, 최대 10만원 할인)",
+    "10% 할인쿠폰 + 더블 쿠폰 10,000원",
+    "마케팅 수신 동의 시 15% 장바구니 쿠폰"
+   ],
+   "period": "2026.06.01 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=hfashion&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.hfashionmall.com%2Fevent%2FEV202412240006819%2Fview",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-788",
+   "title": "대상웰라이프 링크프라이스 전용 첫 만남 혜택!",
+   "mall": "대상웰라이프",
+   "floor": "B1F",
+   "kicker": "첫 만남 혜택",
+   "badge": "최대 70% 할인",
+   "desc": "뉴케어·락피도·마이밀 등 인기 건강식품 최대 약 70% 할인 + 멤버십 가입 추가 혜택.",
+   "highlights": [
+    "뉴케어·락피도·마이밀 등 인기 건강식품 최대 약 70% 할인",
+    "멤버십 가입 시 3천원 할인쿠폰 4장 + 적립금 6천원",
+    "월 2,900원 상시 7% 할인 + 매월 적립금 페이백 · 전 품목 무료배송"
+   ],
+   "period": "2026.04.09 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=dswellife&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wellife.co.kr%2Fpages%2Flinkprice_joinevent",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "lp-901",
+   "title": "케이케이데이 후쿠오카 요카버스투어 + 50% 할인 쿠폰!",
+   "mall": "케이케이데이",
+   "floor": "4F",
+   "kicker": "후쿠오카 투어",
+   "badge": "50% 할인 쿠폰",
+   "desc": "후쿠오카 요카버스 일일투어 오픈! 기간 한정 50% 할인 쿠폰 — 코드 GOFUKUOKA.",
+   "highlights": [
+    "시라이토 폭포·미야지다케 신사 일일투어",
+    "녹차밭·야나가와 뱃놀이 일일투어",
+    "50% 할인 쿠폰 코드 GOFUKUOKA"
+   ],
+   "period": "2026.07.08 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Ffukuoka_yokabus_kr",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "moa-cold",
+   "title": "무신사 주말 한파 아웃도어 세일",
+   "mall": "무신사",
+   "floor": "2F",
+   "kicker": "WINTER SPECIAL",
+   "badge": "한파 아웃도어 최대 60%",
+   "desc": "내셔널지오그래픽·노스페이스·블랙야크·네파·아크테릭스 — 무신사 큐레이터 한파 특가 7종 입점.",
+   "highlights": [
+    "내셔널지오그래픽·노스페이스·블랙야크·네파·아크테릭스",
+    "무신사 쿠폰 적용가 · 한파 아웃도어 7종",
+    "2F 패션관에서 바로 보기"
+   ],
+   "period": "이번 주말 한파 특가",
+   "until": "",
+   "url": "https://mss.kr/sh/d9898f1f",
+   "source": "무신사 큐레이터"
+  },
+  {
+   "id": "moa-goldbox",
+   "title": "오늘의 골드박스 타임세일",
+   "mall": "쿠팡",
+   "floor": "B1F",
+   "kicker": "TODAY'S GOLD BOX",
+   "badge": "오늘만 이 가격",
+   "desc": "매일 바뀌는 쿠팡 골드박스 타임세일 — 오늘의 골드박스 특가를 B1F 행사장에 모았어요.",
+   "highlights": [
+    "오늘만 이 가격, 골드박스 특가",
+    "로켓배송 · B1F 행사장에 4종 진열",
+    "매일 갱신되는 타임세일"
+   ],
+   "period": "매일 갱신",
+   "until": "",
+   "url": "https://eunhee-log.github.io/eunhee-pay-calc/coupang/",
+   "source": "쿠팡 파트너스"
+  },
+  {
+   "id": "moa-olive",
+   "title": "올리브영 어워즈 12선",
+   "mall": "올리브영",
+   "floor": "1F",
+   "kicker": "AWARDS 12",
+   "badge": "어워즈 12선",
+   "desc": "2026 올리브영 어워즈 수상·한정기획 12선을 스킨케어·메이크업·클렌징·헤어바디로 나눠 담았어요.",
+   "highlights": [
+    "2026 올리브영 어워즈 수상·한정기획",
+    "스킨케어·메이크업·클렌징·헤어바디 12선",
+    "1F 뷰티관에서 보기"
+   ],
+   "period": "진행 중",
+   "until": "",
+   "url": "https://oy.run/ryOxy6o3pHpT27",
+   "source": "올리브영 큐레이터"
+  }
+ ],
+ "coupons": [
+  {
+   "id": "cp-kkday",
+   "mall": "케이케이데이",
+   "floor": "4F",
+   "title": "12월 링크프라이스 단독 할인코드",
+   "period": "2026.12.01 ~ 2026.12.31",
+   "note": "예약 12/1~12/31 · 여행 12/1~2027/3/31",
+   "codes": [
+    [
+     "10만원 이상 구매 시 7천원 할인",
+     "LINKPR26067K"
+    ],
+    [
+     "40만원 이상 구매 시 3만원 할인",
+     "LINKPR260530K"
+    ],
+    [
+     "5만원 이상 구매 시 2천원 할인",
+     "KKWINTER2K"
+    ],
+    [
+     "10만원 이상 구매 시 5천원 할인",
+     "KKWINTER5K"
+    ],
+    [
+     "20만원 이상 구매 시 1만원 할인",
+     "KKWINTER10K"
+    ]
+   ],
+   "url": "https://newtip.net/click.php?m=kkday&a=A100712368&l=9999&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2Fproductlist"
+  },
+  {
+   "id": "cp-agoda",
+   "mall": "아고다",
+   "floor": "4F",
+   "title": "12월 12%, 최대 $50 할인코드",
+   "period": "예약 2026.12.01 ~ 2026.12.31",
+   "note": "숙박 2027.01.01 ~ 2027.06.30",
+   "codes": [
+    [
+     "얼리버드 12% · 최대 $50",
+     "EARLY12AGD1"
+    ],
+    [
+     "해외 12% · 최대 $30",
+     "LP12AGD1"
+    ],
+    [
+     "국내 5% · 할인금액 제한 없음",
+     "LPAGDKR10"
+    ]
+   ],
+   "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu="
+  }
+ ],
+ "promos": [
+  {
+   "id": "pr-cold",
+   "theme": "wine",
+   "kicker": "WINTER SPECIAL",
+   "emoji": "❄️",
+   "title": "겨울 아웃도어 한파 대전",
+   "sub": "무신사 주말 한파 세일 — 내셔널지오그래픽·노스페이스·블랙야크",
+   "badge": "이번 주말",
+   "cta": "2F 패션관 보기",
+   "url": "https://mss.kr/sh/d9898f1f",
+   "target": "floor:2F"
+  },
+  {
+   "id": "pr-hotel",
+   "theme": "teal",
+   "kicker": "YEAR-END LUCKY",
+   "emoji": "✈️",
+   "title": "연말 럭키 호캉스 특가전",
+   "sub": "케이케이데이 해외여행 8% 쿠폰 · 아고다 호텔 12% 할인코드",
+   "badge": "~12.31",
+   "cta": "이벤트홀 보기",
+   "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Fyearend-n-newyear",
+   "target": "eventhall"
+  },
+  {
+   "id": "pr-gold",
+   "theme": "gold",
+   "kicker": "TODAY'S GOLD BOX",
+   "emoji": "🎁",
+   "title": "오늘의 골드박스 타임세일",
+   "sub": "쿠팡 골드박스 — 매일 바뀌는 로켓배송 한정 특가",
+   "badge": "매일 갱신",
+   "cta": "B1F 행사장 보기",
+   "url": "https://eunhee-log.github.io/eunhee-pay-calc/coupang/",
+   "target": "floor:B1F"
+  },
+  {
+   "id": "pr-himart",
+   "theme": "orange",
+   "kicker": "HI-MART YEAR END",
+   "emoji": "🔌",
+   "title": "하이마트 연말 총결산 세일",
+   "sub": "LG 최대 23만원 쿠폰팩 · 닌텐도 5만원 즉시할인 · 난방 가전 40%",
+   "badge": "~12.31",
+   "cta": "4F 가전관 보기",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+   "target": "floor:4F"
+  },
+  {
+   "id": "pr-kkday",
+   "theme": "coral",
+   "kicker": "KKDAY FINAL SALE",
+   "emoji": "🧳",
+   "title": "케이케이데이 2026 마지막 세일",
+   "sub": "해외여행 8% 쿠폰 KK26BYE — 최대 3만원 할인",
+   "badge": "~12.31",
+   "cta": "기획전 보기",
+   "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Fyearend-n-newyear",
+   "target": "eventhall"
+  },
+  {
+   "id": "pr-shokz",
+   "theme": "night",
+   "kicker": "SHOKZ YEAR-END",
+   "emoji": "🎧",
+   "title": "샥즈 연말 감사제",
+   "sub": "오픈런 구매 시 선착순 사은품 · 소원 작성 시 3,000P",
+   "badge": "~12.24",
+   "cta": "5F 디지털 보기",
+   "url": "https://click.linkprice.com/click.php?m=shockzkr&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fpages%2Fend-of-year-festival",
+   "target": "eventhall"
+  },
+  {
+   "id": "pr-newper",
+   "theme": "royal",
+   "kicker": "NEWPER AWARDS",
+   "emoji": "🏆",
+   "title": "뉴퍼마켓 연말 어워즈",
+   "sub": "2026 카테고리별 1위 상품 총집합 · 쇼핑지원금 5만원 추첨",
+   "badge": "~1.4",
+   "cta": "기획전 보기",
+   "url": "https://click.linkprice.com/click.php?m=newper&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.newpermarket.com%2Fevent%2F456%3Futm_source%3Dlinkprice%26utm_medium%3Dad_image%26utm_campaign%3Dawards",
+   "target": "eventhall"
+  }
+ ]
 }

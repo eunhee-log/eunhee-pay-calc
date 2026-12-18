@@ -22,7 +22,31 @@
     'SSG':        { color: '#E8172F', emoji: '🥬', short: 'SSG', mark: 'S' },
     '롯데홈쇼핑': { color: '#E60013', emoji: '🛍️', short: '롯데홈쇼핑', mark: '롯' },
     'CJ온스타일': { color: '#1E9FD8', emoji: '👗', short: 'CJ온스타일', mark: 'CJ' },
-    '알리익스프레스': { color: '#FF4747', emoji: '📦', short: '알리', mark: '알' }
+    '알리익스프레스': { color: '#FF4747', emoji: '📦', short: '알리', mark: '알' },
+    /* 링크프라이스 제휴몰 23곳 (2026-12-18 입점) */
+    '이마트몰':   { color: '#E60012', emoji: '🛒', short: '이마트몰', mark: '이' },
+    '하이마트':   { color: '#FF6A00', emoji: '🔌', short: '하이마트', mark: '하' },
+    'G마켓':      { color: '#00A651', emoji: '🛍️', short: 'G마켓', mark: 'G' },
+    '롯데온':     { color: '#E60013', emoji: '🏬', short: '롯데온', mark: '롯' },
+    '토스쇼핑':   { color: '#0064FF', emoji: '💳', short: '토스쇼핑', mark: '토' },
+    '윙잇':       { color: '#00B36B', emoji: '🍗', short: '윙잇', mark: '윙' },
+    '케이케이데이': { color: '#EF5A2A', emoji: '✈️', short: '케이케이데이', mark: 'KK' },
+    '아고다':     { color: '#F03C56', emoji: '🏨', short: '아고다', mark: '아' },
+    '야놀자':     { color: '#F23064', emoji: '🛏️', short: '야놀자', mark: '야' },
+    '더블유컨셉': { color: '#1A1A1A', emoji: '👗', short: '더블유컨셉', mark: 'W' },
+    '뉴퍼마켓':   { color: '#2F6BE0', emoji: '🛒', short: '뉴퍼마켓', mark: '뉴' },
+    '샥즈':       { color: '#1A1A1A', emoji: '🎧', short: '샥즈', mark: '샥' },
+    'H패션':      { color: '#111111', emoji: '🧥', short: 'H패션', mark: 'H' },
+    '네이처리퍼블릭': { color: '#2E7D32', emoji: '🌿', short: '네이처리퍼블릭', mark: '네' },
+    '대상웰라이프': { color: '#E85D2A', emoji: '🥤', short: '대상웰라이프', mark: '대' },
+    '보리보리':   { color: '#FF8A00', emoji: '🧸', short: '보리보리', mark: '보' },
+    '클리오':     { color: '#E6007E', emoji: '💄', short: '클리오', mark: '클' },
+    '찰스앤키스': { color: '#222222', emoji: '👠', short: '찰스앤키스', mark: '찰' },
+    '교보문고':   { color: '#1E4D8C', emoji: '📚', short: '교보문고', mark: '교' },
+    '아이허브':   { color: '#3E8E41', emoji: '💊', short: '아이허브', mark: '허' },
+    '예스24':     { color: '#1D6FD8', emoji: '📖', short: '예스24', mark: '예' },
+    '유데미':     { color: '#A435F0', emoji: '💻', short: '유데미', mark: '유' },
+    '하프클럽':   { color: '#E61E2A', emoji: '👕', short: '하프클럽', mark: '하' }
   };
 
   /* 각 몰의 공식 브랜드 아이콘 (로컬 PNG — 외부 요청 없이 즉시 로드) */
@@ -46,7 +70,30 @@
     'SSG': 'assets/logos/ssg.png',
     '롯데홈쇼핑': 'assets/logos/lotteimall.png',
     'CJ온스타일': 'assets/logos/cjonstyle.png',
-    '알리익스프레스': 'assets/logos/aliexpress.png'
+    '알리익스프레스': 'assets/logos/aliexpress.png',
+    '이마트몰': 'assets/logos/emart.png',
+    '하이마트': 'assets/logos/himart.png',
+    'G마켓': 'assets/logos/gmarket.png',
+    '롯데온': 'assets/logos/lotteon.png',
+    '토스쇼핑': 'assets/logos/tossshop.png',
+    '윙잇': 'assets/logos/wingeat.png',
+    '케이케이데이': 'assets/logos/kkday.png',
+    '아고다': 'assets/logos/agoda.png',
+    '야놀자': 'assets/logos/yanolja.png',
+    '더블유컨셉': 'assets/logos/wconcept.png',
+    '뉴퍼마켓': 'assets/logos/newper.png',
+    '샥즈': 'assets/logos/shockzkr.png',
+    'H패션': 'assets/logos/hfashion.png',
+    '네이처리퍼블릭': 'assets/logos/naturerep.png',
+    '대상웰라이프': 'assets/logos/dswellife.png',
+    '보리보리': 'assets/logos/boribori.png',
+    '클리오': 'assets/logos/clubclio.png',
+    '찰스앤키스': 'assets/logos/charlesnk.png',
+    '교보문고': 'assets/logos/kbbook.png',
+    '아이허브': 'assets/logos/iherb.png',
+    '예스24': 'assets/logos/yes24.png',
+    '유데미': 'assets/logos/udemy.png',
+    '하프클럽': 'assets/logos/halfclub1.png'
   };
 
   /* 로고 img + 로딩 실패 시 글자 마크 fallback */
@@ -59,10 +106,10 @@
   }
 
   var ORDER = ['5F', '4F', '3F', '2F', '1F', 'B1F'];
-  var RANK = { 'lobby': -9, 'B1F': 0, '1F': 1, '2F': 2, '3F': 3, '4F': 4, '5F': 5 };
+  var RANK = { 'lobby': -9, 'B1F': 0, '1F': 1, '2F': 2, '3F': 3, '4F': 4, '5F': 5, 'EV': 6 };
   var FLOOR_SHORT = {
     'B1F': '식품·핫딜', '1F': '뷰티·잡화', '2F': '패션관',
-    '3F': '키즈·유아', '4F': '리빙·여행', '5F': '문화센터'
+    '3F': '키즈·유아', '4F': '리빙·여행', '5F': '문화센터', 'EV': '이벤트홀'
   };
 
   var FLOOR_MORE = {
@@ -102,6 +149,7 @@
         '오늘 157개 상품이 입점해 있어요. 어느 층부터 보여 드릴까요?'
       ],
       quick: [
+        ['event', '🎪 이벤트홀 세일전'],
         ['sale', '🔥 오늘 최대 할인 TOP'],
         ['goldbox', '🎁 골드박스 특가'],
         ['skin', '💧 올영 스킨케어'],
@@ -203,7 +251,8 @@
     '2F': '2층 패션·의류관이에요. 무신사 <b>아우터·팬츠·니트</b>를 종류별로 모았어요.',
     '3F': '3층 키즈·유아관이에요. 완구·아동복·도서·육아용품으로 <b>나눠</b> 진열했어요.',
     '4F': '4층 리빙·가전·여행관이에요. <b>세탁기·밥솥</b>부터 겨울 호캉스까지 있어요.',
-    '5F': '5층 문화센터예요. <b>무료 워크지</b>와 템플릿을 바로 받아 가세요.'
+    '5F': '5층 문화센터예요. <b>무료 워크지</b>와 템플릿을 바로 받아 가세요.',
+    'EV': '🎪 이벤트홀이에요. 이번 주 <b>세일전·기획전</b>과 <b>할인코드</b>를 한곳에 모았어요.'
   };
 
   var won = new Intl.NumberFormat('ko-KR');
@@ -337,6 +386,30 @@
     var ul = $('cutList');
     ul.innerHTML = '';
     cutRows = [];
+    /* 🎪 이벤트홀 줄 (EV) — 단면도 맨 위 */
+    if (DATA.events && DATA.events.length) {
+      var eb = el('button', 'cut-row cut-row-ev');
+      eb.type = 'button';
+      eb.setAttribute('data-floor', 'EV');
+      eb.setAttribute('aria-label', '🎪 이벤트홀 — 이번 주 세일전·기획전으로 이동');
+      var ebrands = [];
+      DATA.events.forEach(function (ev) {
+        var sm = (MALL_STYLE[ev.mall] && MALL_STYLE[ev.mall].short) || ev.mall;
+        if (ebrands.indexOf(sm) < 0) ebrands.push(sm);
+      });
+      eb.innerHTML = '<span class="cut-no">EV</span>' +
+        '<span class="cut-scene sc-EV">' +
+          '<span class="cut-shelf" aria-hidden="true"></span>' +
+          '<span class="cut-name">🎪 이벤트홀</span>' +
+          '<span class="cut-brands">' + esc(ebrands.slice(0, 3).join(' · ')) + '</span>' +
+          '<span class="cut-go" aria-hidden="true">›</span>' +
+          '<span class="cut-count">' + DATA.events.length + '개</span>' +
+        '</span>';
+      var eli = el('li');
+      eli.appendChild(eb);
+      ul.appendChild(eli);
+      cutRows.push({ id: 'EV', row: eb });
+    }
     ORDER.forEach(function (fid) {
       var f = DATA.floors.filter(function (x) { return x.id === fid; })[0];
       if (!f) return;
@@ -538,6 +611,7 @@
   /* ── 엘리베이터 ─────────────────────────── */
   function floorName(fid) {
     if (fid === 'lobby') return '로비';
+    if (fid === 'EV') return '🎪 이벤트홀';
     var f = DATA && DATA.floors.filter(function (x) { return x.id === fid; })[0];
     return f ? f.label + ' ' + f.name : fid;
   }
@@ -634,6 +708,7 @@
         }
         if (dl) {
           if (cur <= 0) dl.textContent = 'B1F';
+          else if (cur >= 6) dl.textContent = 'EV';
           else dl.textContent = cur + 'F';
         }
       }, 85);
@@ -652,13 +727,26 @@
 
   /* ── 검색 ───────────────────────────────── */
   function setMode(on) {
-    ['cut', 'boutiques', 'floors'].forEach(function (id) {
+    ['cut', 'boutiques', 'floors', 'f-EV', 'promo'].forEach(function (id) {
       var n = $(id);
       if (n) n.hidden = on;
     });
     var r = $('result');
     if (r) r.hidden = !on;
   }
+
+  /* ── 이벤트홀(세일전·기획전)도 상품 검색·AI 점원 추천에 함께 쓴다 ── */
+  function eventItems() {
+    return (DATA.events || []).map(function (ev) {
+      return {
+        floor: ev.floor, mall: ev.mall, name: ev.title, url: ev.url,
+        tag: '세일전 · ' + (ev.kicker || ev.mall), category: '세일전',
+        note: '이벤트홀 · ' + (ev.badge || '') + ' · ' + (ev.desc || '') + ' ' + (ev.highlights || []).join(' '),
+        price: null, price_label: ev.badge || '기획전', img: '', period: ev.period || '', _ev: ev.id
+      };
+    });
+  }
+  function searchPool() { return DATA.items.concat(eventItems()); }
 
   function matchItem(it, q) {
     if (state.mall && it.mall !== state.mall) return false;
@@ -673,7 +761,7 @@
   function renderSearch(scroll) {
     var q = state.q.trim();
     if (!q && !state.mall) { setMode(false); return; }
-    var hits = DATA.items.filter(function (it) { return matchItem(it, q); });
+    var hits = searchPool().filter(function (it) { return matchItem(it, q); });
     var seen = {};
     hits = hits.filter(function (it) {
       var k = it.name + '|' + it.url;
@@ -790,6 +878,10 @@
       return rateSort(all.filter(function (i) { return cs.indexOf(i.category) > -1; }));
     };
 
+    if (kind === 'event') {
+      return { say: '🎪 이벤트홀에 열린 이번 주 세일전·기획전이에요. 카드를 누르면 바로 이동하고, 층 버튼을 누르면 그 매장으로 모셔다 드려요.',
+        items: pick(eventItems(), 8) };
+    }
     if (kind === 'sale') {
       return { say: '오늘 할인율이 가장 센 네 가지예요. 층 버튼을 누르면 그 매장으로 모셔다 드릴게요.',
         items: pick(rateSort(all.filter(function (i) { return i.rate >= 20; }))) };
@@ -923,7 +1015,7 @@
   function ask(text) {
     var q = String(text || '').trim();
     if (!q) return;
-    var hits = pick(DATA.items.filter(function (it) {
+    var hits = pick(searchPool().filter(function (it) {
       var f = DATA.floors.filter(function (x) { return x.id === it.floor; })[0];
       var hay = (it.name + ' ' + (it.tag || '') + ' ' + it.mall + ' ' + (it.category || '') + ' ' +
         (it.via || '') + ' ' + it.floor + ' ' + (it.note || '') + ' ' +
@@ -941,9 +1033,154 @@
     $('cgBody').scrollTop = 0;
   }
 
+  /* ── 🎪 이벤트홀 · 홍보 현수막 · 할인코드 ───────────── */
+  function ddayLabel(until) {
+    if (!until) return '<span class="ev-dday is-open">진행 중</span>';
+    var p = String(until).split('-');
+    if (p.length < 3) return '<span class="ev-dday is-open">진행 중</span>';
+    var tEnd = Date.UTC(+p[0], +p[1] - 1, +p[2]);
+    var n = new Date();
+    var tNow = Date.UTC(n.getFullYear(), n.getMonth(), n.getDate());
+    var d = Math.round((tEnd - tNow) / 86400000);
+    if (isNaN(d)) return '<span class="ev-dday is-open">진행 중</span>';
+    if (d < 0) return '<span class="ev-dday">종료</span>';
+    if (d <= 3) return '<span class="ev-dday is-soon">D-' + d + '</span>';
+    return '<span class="ev-dday">D-' + d + '</span>';
+  }
+
+  function renderEvents() {
+    var grid = $('evGrid');
+    if (!grid || !DATA.events) return;
+    grid.innerHTML = DATA.events.map(function (ev) {
+      var st = MALL_STYLE[ev.mall] || { color: '#C9A66B', mark: (ev.mall || '?').charAt(0) };
+      var hl = (ev.highlights || []).slice(0, 2).map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('');
+      return '<a class="ev-card" href="' + esc(ev.url) + '" target="_blank" rel="noopener sponsored" style="--ec:' + st.color + '">' +
+        '<span class="ev-top">' +
+          '<span class="ev-logo">' + mallIconHTML(ev.mall, st.mark || (ev.mall || '?').charAt(0)) + '</span>' +
+          '<span class="ev-mall">' + esc(ev.mall) + '</span>' +
+          '<span class="ev-kicker">' + esc(ev.kicker || '') + '</span>' +
+          ddayLabel(ev.until) +
+        '</span>' +
+        '<span class="ev-title">' + esc(ev.title) + '</span>' +
+        (ev.badge ? '<span class="ev-badge">' + esc(ev.badge) + '</span>' : '') +
+        '<span class="ev-desc">' + esc(ev.desc || '') + '</span>' +
+        (hl ? '<ul class="ev-hl">' + hl + '</ul>' : '') +
+        '<span class="ev-foot"><span class="ev-period">' + esc(ev.period || '진행 중') + '</span>' +
+          '<span class="ev-go">기획전 보기 ›</span></span>' +
+      '</a>';
+    }).join('');
+    var c = $('evCount');
+    if (c) c.textContent = DATA.events.length + '개';
+  }
+
+  function renderCoupons() {
+    var box = $('cpList');
+    if (!box || !DATA.coupons) return;
+    box.innerHTML = DATA.coupons.map(function (c) {
+      var codes = (c.codes || []).map(function (pair) {
+        return '<span class="cp-code"><span class="cp-cond">' + esc(pair[0]) + '</span>' +
+          '<button type="button" class="cp-btn" data-copy="' + esc(pair[1]) + '"><b>' + esc(pair[1]) + '</b><i>복사</i></button></span>';
+      }).join('');
+      return '<div class="cp-card">' +
+        '<a class="cp-head" href="' + esc(c.url) + '" target="_blank" rel="noopener sponsored">' +
+          '<span class="cp-mall">' + esc(c.mall) + '</span>' +
+          '<span class="cp-name">' + esc(c.title) + '</span>' +
+          '<span class="cp-go" aria-hidden="true">›</span>' +
+        '</a>' +
+        '<div class="cp-codes">' + codes + '</div>' +
+        '<p class="cp-note">' + esc(c.period || '') + (c.note ? ' · ' + esc(c.note) : '') + '</p>' +
+      '</div>';
+    }).join('');
+  }
+
+  function copyCode(btn) {
+    var code = btn.getAttribute('data-copy') || '';
+    function done() {
+      btn.classList.add('is-copied');
+      var i = btn.querySelector('i');
+      if (i) i.textContent = '복사됨';
+      setTimeout(function () {
+        btn.classList.remove('is-copied');
+        if (i) i.textContent = '복사';
+      }, 1400);
+    }
+    function fallback() {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = code; ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.left = '-9999px';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); document.body.removeChild(ta);
+      } catch (e) {}
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(done, function () { fallback(); done(); });
+    } else { fallback(); done(); }
+  }
+
+  function renderPromo() {
+    var track = $('promoTrack');
+    if (!track || !DATA.promos) return;
+    track.innerHTML = DATA.promos.map(function (p) {
+      return '<a class="promo-card promo--' + esc(p.theme || 'wine') + '" href="' + esc(p.url) + '" target="_blank" rel="noopener sponsored">' +
+        '<span class="promo-kick">' + esc(p.kicker || '') + '</span>' +
+        '<span class="promo-stamp" aria-hidden="true">SALE</span>' +
+        '<span class="promo-title">' + esc(p.title) + '</span>' +
+        '<span class="promo-sub">' + esc(p.sub || '') + '</span>' +
+        '<span class="promo-foot"><span class="promo-badge">' + esc(p.badge || '') + '</span>' +
+          '<span class="promo-cta">' + esc(p.cta || '보기') + ' ›</span></span>' +
+        '<span class="promo-emoji" aria-hidden="true">' + (p.emoji || '🎪') + '</span>' +
+      '</a>';
+    }).join('');
+
+    var dots = $('promoDots');
+    var cards = track.querySelectorAll('.promo-card');
+    if (!dots) return;
+    dots.innerHTML = Array.prototype.map.call(cards, function (c, i) {
+      return '<button type="button" class="promo-dot' + (i === 0 ? ' is-on' : '') + '" data-dot="' + i + '" aria-label="' + (i + 1) + '번째 행사 배너"></button>';
+    }).join('');
+
+    var idx = 0, timer = null;
+    function setDot(i) {
+      dots.querySelectorAll('.promo-dot').forEach(function (d, n) { d.classList.toggle('is-on', n === i); });
+    }
+    function go(i) {
+      if (!cards.length) return;
+      idx = (i + cards.length) % cards.length;
+      var c = cards[idx];
+      var left = c.offsetLeft - (track.clientWidth - c.offsetWidth) / 2;
+      track.scrollTo({ left: Math.max(0, left), behavior: reduceMotion ? 'auto' : 'smooth' });
+      setDot(idx);
+    }
+    function stop() { if (timer) { clearInterval(timer); timer = null; } }
+    function start() { stop(); if (!reduceMotion) timer = setInterval(function () { if (!document.hidden) go(idx + 1); }, 4800); }
+
+    dots.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-dot]');
+      if (!b) return;
+      go(parseInt(b.getAttribute('data-dot'), 10));
+      start();
+    });
+    track.addEventListener('pointerdown', stop, { passive: true });
+    track.addEventListener('scroll', function () {
+      if (!cards.length) return;
+      var mid = track.scrollLeft + track.clientWidth / 2, best = 0, dist = 1e9;
+      for (var i = 0; i < cards.length; i++) {
+        var c = cards[i], cc = c.offsetLeft + c.offsetWidth / 2;
+        var dd = Math.abs(cc - mid);
+        if (dd < dist) { dist = dd; best = i; }
+      }
+      if (best !== idx) { idx = best; setDot(best); }
+    }, { passive: true });
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else start(); });
+    setTimeout(function () { go(0); start(); }, 1500);
+  }
+
   /* ── 이벤트 ─────────────────────────────── */
   function bind() {
     document.addEventListener('click', function (e) {
+      var cpBtn = e.target.closest('[data-copy]');
+      if (cpBtn) { e.preventDefault(); copyCode(cpBtn); return; }
       var st = e.target.closest('[data-staff]');
       if (st) { e.preventDefault(); openSheet(st.getAttribute('data-staff')); return; }
       var fl = e.target.closest('[data-floor]');
@@ -1053,6 +1290,9 @@
       renderBoutiques();
       renderChips();
       renderHalls();
+      renderEvents();
+      renderCoupons();
+      renderPromo();
       renderSources();
       setMode(false);
       setFloor('lobby');
