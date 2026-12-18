@@ -914,6 +914,12 @@
     .then(function (d) {
       DATA = d;
       document.title = '은희백화점 — ' + d.items.length + '개 층별 특가';
+      var lb = $('lbItems');
+      if (lb) lb.textContent = d.items.length;
+      var lf = $('lbFloors');
+      if (lf) lf.textContent = d.floors.length;
+      var lm = $('lbMalls');
+      if (lm) lm.textContent = d.malls.length;
       renderCut();
       renderBoutiques();
       renderChips();

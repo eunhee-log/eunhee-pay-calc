@@ -228,6 +228,13 @@ button{font:inherit;cursor:pointer;color:inherit}
 .bubble b{color:#7a1f2b;font-weight:800}
 .here{margin:6px 0 6px;font-size:9px;letter-spacing:.1em;color:#7d7460}
 .here b{color:#3d3a33;font-weight:800}
+.lobby-bar{
+  grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:9px;
+  margin:6px 0 0;padding:8px 0 2px;border-top:1px solid rgba(24,26,31,.13);
+  font-size:8px;letter-spacing:.1em;color:#857a63;
+}
+.lobby-bar b{font-family:var(--serif);font-size:12px;color:#3b3830;margin-right:2px;letter-spacing:0}
+.lobby-bar i{width:3px;height:3px;border-radius:50%;background:#c1ad84;display:block}
 .ask-btn{
   display:inline-flex;align-items:center;gap:5px;border:1px solid #2a2c31;border-radius:2px;
   background:#1b1d22;color:#f0dfb2;font-size:9.5px;font-weight:700;letter-spacing:.06em;
