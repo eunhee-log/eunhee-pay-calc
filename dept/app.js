@@ -54,7 +54,7 @@
     var src = MALL_LOGO[name];
     var fb = '<span class="ico-fb' + (src ? '' : ' is-on') + '">' + esc(mark || (name || '?').charAt(0)) + '</span>';
     if (!src) return fb;
-    return '<img class="mall-logo" src="' + src + '" alt="" loading="lazy" decoding="async" ' +
+    return '<img class="mall-logo" src="' + src + '" alt="" decoding="async" ' +
       'onerror="this.parentNode.classList.add(&quot;logo-fail&quot;)">' + fb;
   }
 
