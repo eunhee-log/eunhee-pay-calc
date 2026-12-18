@@ -446,11 +446,17 @@ button{font:inherit;cursor:pointer;color:inherit}
   height:52px;position:relative;display:grid;place-items:center;
   background:radial-gradient(70% 120% at 50% 118%,#FFF6E4 0%,#FBF1DF 55%,#F6EBDC 100%);
 }
-.bt-win span{
+.bt-win .ico-fb{
   font-family:var(--serif);font-size:21px;color:var(--mc);opacity:.9;line-height:1;
   filter:saturate(.9);
 }
-.bt-win::after{content:"";position:absolute;inset:0;background:linear-gradient(122deg,rgba(255,255,255,.75),transparent 44%);}
+.bt-win .bt-logo{
+  position:relative;z-index:1;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:#FFFEFB;border:1px solid rgba(201,166,107,.4);
+  box-shadow:0 6px 10px -7px rgba(122,92,48,.65), inset 0 1px 0 #fff;
+}
+.bt-logo .mall-logo{width:30px;height:30px;object-fit:contain;border-radius:7px;display:block}
+.bt-win::after{content:"";position:absolute;inset:0;background:linear-gradient(122deg,rgba(255,255,255,.75),transparent 44%);pointer-events:none;}
 .bt-meta{padding:8px 9px 9px;display:flex;flex-direction:column;gap:3px;flex:1}
 .bt-meta small{font-size:8.5px;line-height:1.35;color:#8C7F69;
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
@@ -647,10 +653,16 @@ button{font:inherit;cursor:pointer;color:inherit}
   background:linear-gradient(180deg,var(--gold),rgba(201,166,107,.12));
 }
 .counter-ico{
-  width:30px;height:30px;display:grid;place-items:center;border-radius:50%;
+  width:30px;height:30px;display:grid;place-items:center;border-radius:50%;overflow:hidden;
   background:linear-gradient(160deg,#FFFEFB,#F6ECDA);border:1px solid #E8D8BA;
   font-family:var(--serif);font-size:11px;font-weight:700;color:var(--mc,#8A6A2E);
 }
+.counter-ico .mall-logo{width:22px;height:22px;object-fit:contain;border-radius:6px;display:block}
+/* 로고 img / 글자 마크 fallback */
+.mall-logo{background:#fff}
+.ico-fb{display:none}
+.ico-fb.is-on,.logo-fail .ico-fb{display:block}
+.logo-fail .mall-logo{display:none}
 .counter-body{min-width:0}
 .counter-body b{
   display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;

@@ -25,6 +25,39 @@
     '알리익스프레스': { color: '#FF4747', emoji: '📦', short: '알리', mark: '알' }
   };
 
+  /* 각 몰의 공식 브랜드 아이콘 (로컬 PNG — 외부 요청 없이 즉시 로드) */
+  var MALL_LOGO = {
+    '쿠팡': 'assets/logos/coupang.png',
+    '무신사': 'assets/logos/musinsa.png',
+    '올리브영': 'assets/logos/oliveyoung.png',
+    '카카오': 'assets/logos/kakao.png',
+    '카카오 선물하기': 'assets/logos/kakao_gift.png',
+    '마이리얼트립': 'assets/logos/myrealtrip.png',
+    '11번가': 'assets/logos/11st.png',
+    'CJ더마켓': 'assets/logos/cjthemarket.png',
+    '이유몰': 'assets/logos/eyoumall.png',
+    '네이버': 'assets/logos/naver.png',
+    '네이버 브랜드커넥트': 'assets/logos/naver.png',
+    '크몽': 'assets/logos/kmong.png',
+    '리틀리': 'assets/logos/littly.png',
+    '오늘의집': 'assets/logos/ohou.png',
+    '트립닷컴': 'assets/logos/trip.png',
+    '클룩': 'assets/logos/klook.png',
+    'SSG': 'assets/logos/ssg.png',
+    '롯데홈쇼핑': 'assets/logos/lotteimall.png',
+    'CJ온스타일': 'assets/logos/cjonstyle.png',
+    '알리익스프레스': 'assets/logos/aliexpress.png'
+  };
+
+  /* 로고 img + 로딩 실패 시 글자 마크 fallback */
+  function mallIconHTML(name, mark) {
+    var src = MALL_LOGO[name];
+    var fb = '<span class="ico-fb' + (src ? '' : ' is-on') + '">' + esc(mark || (name || '?').charAt(0)) + '</span>';
+    if (!src) return fb;
+    return '<img class="mall-logo" src="' + src + '" alt="" loading="lazy" decoding="async" ' +
+      'onerror="this.parentNode.classList.add(&quot;logo-fail&quot;)">' + fb;
+  }
+
   var ORDER = ['5F', '4F', '3F', '2F', '1F', 'B1F'];
   var RANK = { 'lobby': -9, 'B1F': 0, '1F': 1, '2F': 2, '3F': 3, '4F': 4, '5F': 5 };
   var FLOOR_SHORT = {
@@ -266,7 +299,7 @@
     else price = '<b>' + money(it.price) + '<span class="won">원</span></b>' +
       (it.orig && it.orig > it.price ? '<s>' + money(it.orig) + '원</s>' : '');
     return '<a class="counter" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored">' +
-      '<span class="counter-ico" style="--mc:' + st.color + '" aria-hidden="true">' + esc(st.mark || (it.mall || '?').charAt(0)) + '</span>' +
+      '<span class="counter-ico" style="--mc:' + st.color + '" aria-hidden="true">' + mallIconHTML(it.mall, st.mark || (it.mall || '?').charAt(0)) + '</span>' +
       '<span class="counter-body"><b>' + esc(it.name) + '</b>' +
         '<small>' + esc(sub) + '</small></span>' +
       '<span class="counter-price">' + price + '</span>' +
@@ -345,7 +378,7 @@
       a.innerHTML =
         '<span class="bt-top"><b>' + esc(m.name) + '</b></span>' +
         '<span class="bt-awning" aria-hidden="true"></span>' +
-        '<span class="bt-win" aria-hidden="true"><span>' + esc((m.name || '?').charAt(0)) + '</span></span>' +
+        '<span class="bt-win" aria-hidden="true"><span class="bt-logo">' + mallIconHTML(m.name, (m.name || '?').charAt(0)) + '</span></span>' +
         '<span class="bt-meta"><small>' + esc(m.desc) + '</small>' +
           '<em>' + esc(m.tag || '입장') + '</em></span>';
       box.appendChild(a);
