@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "floors": [
   {
    "id": "B1F",
@@ -1931,7 +1931,7 @@
    "price": 149890,
    "orig": 249900,
    "rate": 40,
-   "img": "assets/thumbs/c2700048.webp",
+   "img": "https://image.msscdn.net/images/goods_img/20220805/2700048/2700048_17956776131869_500.jpg",
    "url": "https://www.musinsa.com/curator/goods/U0pNhNel",
    "tag": "무신사 스탠다드 우먼",
    "hot": true,
@@ -2085,15 +2085,14 @@
    "price": null,
    "orig": null,
    "price_label": "최대 70%",
-   "img": "assets/thumbs/t39.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=dswellife&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wellife.co.kr%2Fpages%2Flinkprice_joinevent",
    "tag": "대상웰라이프 · 첫 만남 혜택",
    "hot": true,
    "note": "멤버십 가입 시 3천원 할인쿠폰 4장 + 적립금 6천원 · 전 품목 무료배송",
    "category": "건강식품",
    "src": "linkprice",
-   "period": "2026.04.09 ~ 2026.12.31",
-   "benefit": "최대 70% 할인"
+   "period": "2026.04.09 ~ 2026.12.31"
   },
   {
    "floor": "B1F",
@@ -2102,14 +2101,13 @@
    "price": null,
    "orig": null,
    "price_label": "직구 특가",
-   "img": "assets/thumbs/t40.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=iherb&a=A100712368&l=0000",
    "tag": "아이허브 · 건강식품",
    "hot": false,
    "note": "링크프라이스 제휴 · 결제 전 가격·배송비 확인",
    "category": "건강식품",
-   "src": "linkprice",
-   "benefit": "직구 특가"
+   "src": "linkprice"
   },
   {
    "floor": "B1F",
@@ -2118,14 +2116,13 @@
    "price": null,
    "orig": null,
    "price_label": "장보기 특가",
-   "img": "assets/thumbs/t41.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=emart&a=A100712368&l=0000",
    "tag": "이마트몰 · 연말 장보기",
    "hot": false,
    "note": "링크프라이스 제휴 · 이마트몰 인기 상품",
    "category": "식품·간식",
-   "src": "linkprice",
-   "benefit": "장보기 특가"
+   "src": "linkprice"
   },
   {
    "floor": "B1F",
@@ -2134,14 +2131,13 @@
    "price": null,
    "orig": null,
    "price_label": "새벽배송",
-   "img": "assets/thumbs/t42.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=wingeat&a=A100712368&l=0000",
    "tag": "윙잇 · 신선식품",
    "hot": false,
    "note": "링크프라이스 제휴 · 신선식품 새벽배송",
    "category": "식품·간식",
-   "src": "linkprice",
-   "benefit": "새벽배송"
+   "src": "linkprice"
   },
   {
    "floor": "1F",
@@ -2150,15 +2146,14 @@
    "price": null,
    "orig": null,
    "price_label": "최대 5,300원",
-   "img": "assets/thumbs/t43.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=naturerep&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.naturerepublic.com%2Fpromo%2Fevent%2Fview%2F30916",
    "tag": "네이처리퍼블릭 · 출석 체크",
    "hot": true,
    "note": "총 5,000원 쿠폰 + 300P 적립 · 회원가입 후 진행 가능",
    "category": "스킨케어",
    "src": "linkprice",
-   "period": "2026.10.01 ~ 2026.12.31",
-   "benefit": "매일 최대 5,300원"
+   "period": "2026.10.01 ~ 2026.12.31"
   },
   {
    "floor": "1F",
@@ -2167,15 +2162,14 @@
    "price": null,
    "orig": null,
    "price_label": "900원 특가",
-   "img": "assets/thumbs/t44.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=naturerep&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.naturerepublic.com%2Fpromo%2Fevent%2Fview%2F30976%3Futm_source%3Dlinkprice%26utm_content%3Dwelcomedeal",
    "tag": "네이처리퍼블릭 · 웰컴 회원",
    "hot": false,
    "note": "웰컴 등급 한정 · 1만원 이상 장바구니 담아야 구매 가능",
    "category": "스킨케어",
    "src": "linkprice",
-   "period": "2026.10.01 ~ 2026.12.31",
-   "benefit": "900원 특가"
+   "period": "2026.10.01 ~ 2026.12.31"
   },
   {
    "floor": "1F",
@@ -2184,14 +2178,13 @@
    "price": null,
    "orig": null,
    "price_label": "최대 58%",
-   "img": "assets/thumbs/t45.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=clubclio&a=A100712368&l=0000",
    "tag": "클리오 · 12월 할인코드",
    "hot": false,
    "note": "링크프라이스 제휴 · 클리오 공식몰",
    "category": "메이크업",
-   "src": "linkprice",
-   "benefit": "최대 58% 할인"
+   "src": "linkprice"
   },
   {
    "floor": "1F",
@@ -2200,15 +2193,14 @@
    "price": null,
    "orig": null,
    "price_label": "연말 어워즈",
-   "img": "assets/thumbs/t46.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=newper&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.newpermarket.com%2Fevent%2F456%3Futm_source%3Dlinkprice%26utm_medium%3Dad_image%26utm_campaign%3Dawards",
    "tag": "뉴퍼마켓 · 연말 어워즈",
    "hot": true,
    "note": "새해 목표 댓글 10명에게 쇼핑지원금 5만원",
    "category": "선물·잡화",
    "src": "linkprice",
-   "period": "2026.12.01 ~ 2027.01.04",
-   "benefit": "연말 어워즈"
+   "period": "2026.12.01 ~ 2027.01.04"
   },
   {
    "floor": "1F",
@@ -2217,14 +2209,13 @@
    "price": null,
    "orig": null,
    "price_label": "오늘의 특가",
-   "img": "assets/thumbs/t47.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=gmarket&a=A100712368&l=0000",
    "tag": "G마켓 · 오늘의 특가",
    "hot": false,
    "note": "링크프라이스 제휴 · G마켓 인기 상품",
    "category": "선물·잡화",
-   "src": "linkprice",
-   "benefit": "오늘의 특가"
+   "src": "linkprice"
   },
   {
    "floor": "1F",
@@ -2233,14 +2224,13 @@
    "price": null,
    "orig": null,
    "price_label": "단독 특가",
-   "img": "assets/thumbs/t48.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=lotteon&a=A100712368&l=0000",
    "tag": "롯데온 · 단독 특가",
    "hot": false,
    "note": "링크프라이스 제휴 · 롯데온 인기 상품",
    "category": "선물·잡화",
-   "src": "linkprice",
-   "benefit": "단독 특가"
+   "src": "linkprice"
   },
   {
    "floor": "1F",
@@ -2249,14 +2239,13 @@
    "price": null,
    "orig": null,
    "price_label": "핫딜",
-   "img": "assets/thumbs/t49.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=tossshop&a=A100712368&l=0000",
    "tag": "토스쇼핑 · 오늘의 핫딜",
    "hot": false,
    "note": "링크프라이스 제휴 · 토스쇼핑 인기 상품",
    "category": "선물·잡화",
-   "src": "linkprice",
-   "benefit": "오늘의 핫딜"
+   "src": "linkprice"
   },
   {
    "floor": "2F",
@@ -2265,15 +2254,14 @@
    "price": null,
    "orig": null,
    "price_label": "한파 세일",
-   "img": "assets/thumbs/t50.webp",
+   "img": "",
    "url": "https://mss.kr/sh/d9898f1f",
    "tag": "무신사 큐레이터 · 주말 한파 세일",
    "hot": true,
    "note": "무신사 쿠폰 적용가 · 한파 아웃도어 7종 입점",
    "category": "아우터",
    "src": "linkprice",
-   "period": "이번 주말 한파 특가",
-   "benefit": "한파 세일"
+   "period": "이번 주말 한파 특가"
   },
   {
    "floor": "2F",
@@ -2282,15 +2270,14 @@
    "price": null,
    "orig": null,
    "price_label": "최대 90%",
-   "img": "assets/thumbs/t51.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=wconcept&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.wconcept.co.kr%2Fevent%2FFirstBuyEvent",
    "tag": "더블유컨셉 · W웰컴딜",
    "hot": true,
    "note": "전상품 20% 쿠폰(최대 3만원) · 첫구매 페이백 10%(최대 20,000P)",
    "category": "기획전",
    "src": "linkprice",
-   "period": "2026.12.01 ~ 2026.12.31",
-   "benefit": "최대 90%"
+   "period": "2026.12.01 ~ 2026.12.31"
   },
   {
    "floor": "2F",
@@ -2299,15 +2286,14 @@
    "price": null,
    "orig": null,
    "price_label": "웰컴 20%",
-   "img": "assets/thumbs/t52.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=hfashion&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.hfashionmall.com%2Fevent%2FEV202412240006819%2Fview",
    "tag": "H패션 · 웰컴 혜택",
    "hot": false,
    "note": "더블 쿠폰 10,000원 · 마케팅 수신 동의 시 15% 장바구니 쿠폰",
    "category": "기획전",
    "src": "linkprice",
-   "period": "2026.06.01 ~ 2026.12.31",
-   "benefit": "웰컴 20% 쿠폰"
+   "period": "2026.06.01 ~ 2026.12.31"
   },
   {
    "floor": "2F",
@@ -2316,14 +2302,13 @@
    "price": null,
    "orig": null,
    "price_label": "10% 할인코드",
-   "img": "assets/thumbs/t53.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=charlesnk&a=A100712368&l=0000",
    "tag": "찰스앤키스 · 12월 할인코드",
    "hot": false,
    "note": "링크프라이스 제휴 · 찰스앤키스 공식몰",
    "category": "잡화",
-   "src": "linkprice",
-   "benefit": "10% 할인코드"
+   "src": "linkprice"
   },
   {
    "floor": "2F",
@@ -2332,14 +2317,13 @@
    "price": null,
    "orig": null,
    "price_label": "아울렛 특가",
-   "img": "assets/thumbs/t54.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=halfclub1&a=A100712368&l=0000",
    "tag": "하프클럽 · 아울렛",
    "hot": false,
    "note": "링크프라이스 제휴 · 하프클럽 인기 상품",
    "category": "기획전",
-   "src": "linkprice",
-   "benefit": "아울렛 특가"
+   "src": "linkprice"
   },
   {
    "floor": "3F",
@@ -2348,14 +2332,13 @@
    "price": null,
    "orig": null,
    "price_label": "키즈 특가",
-   "img": "assets/thumbs/t55.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=boribori&a=A100712368&l=0000",
    "tag": "보리보리 · 키즈몰",
    "hot": false,
    "note": "링크프라이스 제휴 · 보리보리 인기 상품",
    "category": "아동복",
-   "src": "linkprice",
-   "benefit": "키즈 특가"
+   "src": "linkprice"
   },
   {
    "floor": "4F",
@@ -2364,15 +2347,14 @@
    "price": null,
    "orig": null,
    "price_label": "최대 23만원 쿠폰",
-   "img": "assets/thumbs/t56.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
    "tag": "하이마트 · 연말 총결산",
    "hot": true,
    "note": "LG 연말 결산 FESTA · 모바일 대전 · 겨울 난방 가전 40%",
    "category": "가전",
    "src": "linkprice",
-   "period": "2026.12.01 ~ 2026.12.31",
-   "benefit": "최대 23만원 쿠폰"
+   "period": "2026.12.01 ~ 2026.12.31"
   },
   {
    "floor": "4F",
@@ -2381,15 +2363,14 @@
    "price": null,
    "orig": null,
    "price_label": "최대 23만원 쿠폰",
-   "img": "assets/thumbs/t57.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
    "tag": "하이마트 · LG 결산 FESTA",
    "hot": false,
    "note": "2026.12.01 ~ 2026.12.31",
    "category": "가전",
    "src": "linkprice",
-   "period": "2026.12.01 ~ 2026.12.31",
-   "benefit": "최대 23만원 쿠폰팩"
+   "period": "2026.12.01 ~ 2026.12.31"
   },
   {
    "floor": "4F",
@@ -2398,15 +2379,14 @@
    "price": null,
    "orig": null,
    "price_label": "L.POINT 20만P",
-   "img": "assets/thumbs/t58.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
    "tag": "하이마트 · 모바일 대전",
    "hot": false,
    "note": "갤럭시·아이폰 연중 최대 혜택가",
    "category": "가전",
    "src": "linkprice",
-   "period": "2026.12.01 ~ 2026.12.31",
-   "benefit": "L.POINT 20만P"
+   "period": "2026.12.01 ~ 2026.12.31"
   },
   {
    "floor": "4F",
@@ -2415,7 +2395,7 @@
    "price": null,
    "orig": null,
    "price_label": "젤다 에디션 증정",
-   "img": "assets/thumbs/t59.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fevent%2FeventDetails%3FevtNo%3D18179",
    "tag": "하이마트 · 닌텐도",
    "hot": false,
@@ -2432,15 +2412,14 @@
    "price": null,
    "orig": null,
    "price_label": "최대 40%",
-   "img": "assets/thumbs/t60.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
    "tag": "하이마트 · 겨울 난방 가전",
    "hot": false,
    "note": "난방 가전 연말 특가",
    "category": "가전",
    "src": "linkprice",
-   "period": "2026.12.01 ~ 2026.12.31",
-   "benefit": "최대 40%"
+   "period": "2026.12.01 ~ 2026.12.31"
   },
   {
    "floor": "4F",
@@ -2449,7 +2428,7 @@
    "price": null,
    "orig": null,
    "price_label": "매일 선착순 쿠폰",
-   "img": "assets/thumbs/t61.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
    "tag": "하이마트 · 선물가전",
    "hot": false,
@@ -2466,7 +2445,7 @@
    "price": null,
    "orig": null,
    "price_label": "오늘핫딜·전시특가",
-   "img": "assets/thumbs/t62.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fdisplay%2Fmain%3Ftab%3D10018408",
    "tag": "하이마트 · 초특가",
    "hot": true,
@@ -2483,7 +2462,7 @@
    "price": null,
    "orig": null,
    "price_label": "최대 40%",
-   "img": "assets/thumbs/t92.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13908",
    "tag": "하이마트 · 로지텍",
    "hot": false,
@@ -2500,15 +2479,14 @@
    "price": null,
    "orig": null,
    "price_label": "해외여행 8% 쿠폰",
-   "img": "assets/thumbs/t63.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Fyearend-n-newyear",
    "tag": "케이케이데이 · 2026 마지막 세일",
    "hot": true,
    "note": "최소 결제 100,000원 · 최대 할인 30,000원",
    "category": "여행",
    "src": "linkprice",
-   "period": "2026.12.15 ~ 2026.12.31",
-   "benefit": "해외여행 8% 쿠폰"
+   "period": "2026.12.15 ~ 2026.12.31"
   },
   {
    "floor": "4F",
@@ -2517,15 +2495,14 @@
    "price": null,
    "orig": null,
    "price_label": "50% 할인 쿠폰",
-   "img": "assets/thumbs/t64.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Ffukuoka_yokabus_kr",
    "tag": "케이케이데이 · 후쿠오카 투어",
    "hot": false,
    "note": "시라이토 폭포·미야지다케 신사 일일투어",
    "category": "여행",
    "src": "linkprice",
-   "period": "2026.07.08 ~ 2026.12.31",
-   "benefit": "50% 할인 쿠폰"
+   "period": "2026.07.08 ~ 2026.12.31"
   },
   {
    "floor": "4F",
@@ -2534,15 +2511,14 @@
    "price": null,
    "orig": null,
    "price_label": "얼리버드 12%",
-   "img": "assets/thumbs/t65.webp",
+   "img": "",
    "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu=",
    "tag": "아고다 · 12월 할인코드",
    "hot": false,
    "note": "EARLY12AGD1 · LP12AGD1 · LPAGDKR10(국내 5%)",
    "category": "여행",
    "src": "linkprice",
-   "period": "예약 2026.12.01 ~ 2026.12.31",
-   "benefit": "얼리버드 12%"
+   "period": "예약 2026.12.01 ~ 2026.12.31"
   },
   {
    "floor": "4F",
@@ -2551,14 +2527,13 @@
    "price": null,
    "orig": null,
    "price_label": "숙소 특가",
-   "img": "assets/thumbs/t66.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=yanolja&a=A100712368&l=0000",
    "tag": "야놀자 · 국내 숙소",
    "hot": false,
    "note": "링크프라이스 제휴 · 야놀자 인기 상품",
    "category": "여행",
-   "src": "linkprice",
-   "benefit": "숙소 특가"
+   "src": "linkprice"
   },
   {
    "floor": "5F",
@@ -2567,15 +2542,14 @@
    "price": null,
    "orig": null,
    "price_label": "선착순 사은품",
-   "img": "assets/thumbs/t67.webp",
+   "img": "",
    "url": "https://click.linkprice.com/click.php?m=shockzkr&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fpages%2Fend-of-year-festival",
    "tag": "샥즈 · 연말 감사제",
    "hot": true,
    "note": "오픈런 구매 순서 사은품 · 회원 포인트 3,000P",
    "category": "디지털",
    "src": "linkprice",
-   "period": "2026.12.14 ~ 2026.12.24",
-   "benefit": "선착순 사은품"
+   "period": "2026.12.14 ~ 2026.12.24"
   },
   {
    "floor": "5F",
@@ -2584,14 +2558,13 @@
    "price": null,
    "orig": null,
    "price_label": "도서",
-   "img": "assets/thumbs/t68.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=kbbook&a=A100712368&l=0000",
    "tag": "교보문고 · 도서",
    "hot": false,
    "note": "링크프라이스 제휴 · 교보문고 인기 도서",
    "category": "도서·문구",
-   "src": "linkprice",
-   "benefit": "도서 베스트"
+   "src": "linkprice"
   },
   {
    "floor": "5F",
@@ -2600,14 +2573,13 @@
    "price": null,
    "orig": null,
    "price_label": "도서",
-   "img": "assets/thumbs/t69.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=yes24&a=A100712368&l=0000",
    "tag": "예스24 · 도서",
    "hot": false,
    "note": "링크프라이스 제휴 · 예스24 인기 도서",
    "category": "도서·문구",
-   "src": "linkprice",
-   "benefit": "도서·음반 베스트"
+   "src": "linkprice"
   },
   {
    "floor": "5F",
@@ -2616,14 +2588,13 @@
    "price": null,
    "orig": null,
    "price_label": "온라인 클래스",
-   "img": "assets/thumbs/t70.webp",
+   "img": "",
    "url": "https://lpweb.kr/click.php?m=udemy&a=A100712368&l=0000",
    "tag": "유데미 · 클래스",
    "hot": false,
    "note": "링크프라이스 제휴 · 유데미 인기 강의",
    "category": "템플릿·클래스",
-   "src": "linkprice",
-   "benefit": "온라인 클래스"
+   "src": "linkprice"
   },
   {
    "floor": "1F",
@@ -2632,7 +2603,7 @@
    "price": 39000,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t71.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116618",
    "tag": "맥 · 대표 립스틱",
    "hot": true,
@@ -2648,15 +2619,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t72.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116633",
    "tag": "에스티 로더 · 갈색병 세럼",
    "hot": true,
    "note": "12년 연속 아시아 No.1 안티에이징 세럼(갈색병) · 용량별 34,000원~337,000원",
    "category": "스킨케어",
    "price_label": "34,000원~",
-   "src": "3hoursahead",
-   "benefit": "34,000원~"
+   "src": "3hoursahead"
   },
   {
    "floor": "1F",
@@ -2665,15 +2635,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t73.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116638",
    "tag": "바비 브라운 · 베스트셀러",
    "hot": false,
    "note": "비타민 인리치드 페이스 베이스+ 109,000원 · 스킨 롱웨어 웨이트리스 파운데이션 SPF 15 93,000원 · 럭스 립스틱 57,000원 등",
    "category": "메이크업",
    "price_label": "57,000원~",
-   "src": "3hoursahead",
-   "benefit": "57,000원~"
+   "src": "3hoursahead"
   },
   {
    "floor": "1F",
@@ -2682,15 +2651,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t74.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116640",
    "tag": "조 말론 런던 · 베스트셀러",
    "hot": false,
    "note": "English Pear & Freesia · Wood Sage & Sea Salt · Blackberry & Bay 코롱 등 · 100ml",
    "category": "선물·잡화",
    "price_label": "코롱 100ml",
-   "src": "3hoursahead",
-   "benefit": "코롱 100ml"
+   "src": "3hoursahead"
   },
   {
    "floor": "1F",
@@ -2699,15 +2667,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t75.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116642",
    "tag": "라 메르 · 크렘 드 라 메르",
    "hot": false,
    "note": "시그니처 모이스춰라이저 · 용량별 186,000원~",
    "category": "스킨케어",
    "price_label": "186,000원~",
-   "src": "3hoursahead",
-   "benefit": "186,000원~"
+   "src": "3hoursahead"
   },
   {
    "floor": "1F",
@@ -2716,15 +2683,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t76.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116645",
    "tag": "클리오 · 오늘의 특가",
    "hot": false,
    "note": "공식몰 단독 특가 · 킬커버 쿠션·샤프 쏘 심플 워터프루프 라이너·페리페라 무드 글로이 틴트 등",
    "category": "메이크업",
    "price_label": "단독 특가",
-   "src": "3hoursahead",
-   "benefit": "단독 특가"
+   "src": "3hoursahead"
   },
   {
    "floor": "2F",
@@ -2733,7 +2699,7 @@
    "price": 29848,
    "orig": 52000,
    "rate": 42,
-   "img": "assets/thumbs/t77.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116647",
    "tag": "더블유컨셉 · 베스트셀러",
    "hot": true,
@@ -2749,15 +2715,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t78.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116649",
    "tag": "LFmall · 남성의류",
    "hot": false,
    "note": "남성의류 카테고리 · 무료배송 90% · 헤지스 남성 시즌오프 중량 다운 점퍼 등 인기",
    "category": "기획전",
    "price_label": "무료배송 90%",
-   "src": "3hoursahead",
-   "benefit": "무료배송 90%"
+   "src": "3hoursahead"
   },
   {
    "floor": "4F",
@@ -2766,15 +2731,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t79.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116654",
    "tag": "아고다 · 제주신화월드",
    "hot": false,
    "note": "아고다 호텔 ID 86202496 · 링크 클릭 시 호텔 검색결과 상단 노출 · 제주 서귀포",
    "category": "여행",
    "price_label": "제주 서귀포",
-   "src": "3hoursahead",
-   "benefit": "제주 서귀포"
+   "src": "3hoursahead"
   },
   {
    "floor": "4F",
@@ -2783,15 +2747,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t80.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116657",
    "tag": "클룩 · USJ 입장권",
    "hot": true,
    "note": "클룩 대표 인기 티켓 · 평점 4.8 (92K+)",
    "category": "여행",
    "price_label": "평점 4.8",
-   "src": "3hoursahead",
-   "benefit": "평점 4.8"
+   "src": "3hoursahead"
   },
   {
    "floor": "4F",
@@ -2800,15 +2763,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t81.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116661",
    "tag": "여기어때 · 스플라스 리솜",
    "hot": false,
    "note": "여기어때 앱 딥링크(onelink) 연결 · 충남 예산 덕산 스플라스 리솜",
    "category": "여행",
    "price_label": "덕산 리솜",
-   "src": "3hoursahead",
-   "benefit": "덕산 리솜"
+   "src": "3hoursahead"
   },
   {
    "floor": "4F",
@@ -2817,15 +2779,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t82.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116666",
    "tag": "마이리얼트립 · 제주신화월드",
    "hot": false,
    "note": "제주신화월드 테마파크·워터파크 자유이용권 · 테마파크 1인권~",
    "category": "여행",
    "price_label": "테마파크 1인권~",
-   "src": "3hoursahead",
-   "benefit": "테마파크 1인권~"
+   "src": "3hoursahead"
   },
   {
    "floor": "4F",
@@ -2834,15 +2795,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t83.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116672",
    "tag": "트립닷컴 · 제주신화월드",
    "hot": false,
    "note": "제주 서귀포 숙소 · 호텔 ID 25673737",
    "category": "여행",
    "price_label": "제주 서귀포",
-   "src": "3hoursahead",
-   "benefit": "제주 서귀포"
+   "src": "3hoursahead"
   },
   {
    "floor": "4F",
@@ -2851,15 +2811,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t84.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116683",
    "tag": "야놀자 · NOL 제주신화월드",
    "hot": false,
    "note": "NOL(야놀자) · 제주 서귀포 숙소 · place id 3015955",
    "category": "여행",
    "price_label": "제주 서귀포",
-   "src": "3hoursahead",
-   "benefit": "제주 서귀포"
+   "src": "3hoursahead"
   },
   {
    "floor": "4F",
@@ -2868,15 +2827,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t85.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116690",
    "tag": "하이마트 · 베스트홀",
    "hot": false,
    "note": "인기 가전 베스트홀 · LG 세탁기·냉장고·인덕션, 삼성 TV, 닌텐도 스위치2, 쿠쿠 밥솥·히터 등",
    "category": "가전",
    "price_label": "베스트홀",
-   "src": "3hoursahead",
-   "benefit": "베스트홀"
+   "src": "3hoursahead"
   },
   {
    "floor": "5F",
@@ -2885,15 +2843,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t86.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116697",
    "tag": "교보문고 · 실시간 베스트",
    "hot": false,
    "note": "2026-12-18 실시간 베스트 1위 《서늘한 대화》(정재승) · 2위 《곽튜브 인생 표류기》 · 3위 《가호》(무라카미 하루키)",
    "category": "도서·문구",
    "price_label": "실시간 베스트",
-   "src": "3hoursahead",
-   "benefit": "실시간 베스트"
+   "src": "3hoursahead"
   },
   {
    "floor": "5F",
@@ -2902,15 +2859,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t87.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116701",
    "tag": "예스24 · 베스트셀러",
    "hot": false,
    "note": "1위 《서늘한 대화》 · 2~3위 2027 큰별쌤 최태성 한국사능력검정시험 심화 상·하 · 4위 《싯다르타》 · 5위 《모순》",
    "category": "도서·문구",
    "price_label": "베스트셀러",
-   "src": "3hoursahead",
-   "benefit": "베스트셀러"
+   "src": "3hoursahead"
   },
   {
    "floor": "5F",
@@ -2919,15 +2875,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t88.webp",
+   "img": "",
    "url": "https://3ha.in/r/527191",
    "tag": "캡컷 · CapCut Pro",
    "hot": false,
    "note": "Pro 월 USD 19.99 / 연 USD 179.99 · 신규 7일 무료 체험",
    "category": "디지털",
    "price_label": "월 $19.99",
-   "src": "3hoursahead",
-   "benefit": "월 $19.99"
+   "src": "3hoursahead"
   },
   {
    "floor": "B1F",
@@ -2936,15 +2891,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t89.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116704",
    "tag": "컬리 · 신선식품",
    "hot": false,
    "note": "컬리 공식몰 메인 연결 · 신선식품 새벽배송",
    "category": "식품·간식",
    "price_label": "공식몰",
-   "src": "3hoursahead",
-   "benefit": "공식몰"
+   "src": "3hoursahead"
   },
   {
    "floor": "B1F",
@@ -2953,15 +2907,14 @@
    "price": null,
    "orig": null,
    "rate": null,
-   "img": "assets/thumbs/t90.webp",
+   "img": "",
    "url": "https://3ha.in/r/1116708",
    "tag": "G마켓 · 베스트 랭킹",
    "hot": false,
    "note": "실시간 판매 데이터 기준 베스트 · 1위 하남쭈꾸미 보통매운맛 500g x 5팩 47,180원 · 2위 맥심 모카골드 마일드 210T 29,400원",
    "category": "식품·간식",
    "price_label": "베스트",
-   "src": "3hoursahead",
-   "benefit": "베스트 랭킹"
+   "src": "3hoursahead"
   }
  ],
  "malls": [
