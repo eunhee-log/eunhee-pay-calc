@@ -1,11 +1,12 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "campaign": {
     "title": "무신사 스탠다드 26 겨울 시즌오프",
     "period": "12/17 ~ 1/10",
-    "headline": "최대 80% + 쿠폰",
+    "headline": "최대 60% + 시즌오프 쿠폰(~30%)",
     "allUrl": "https://www.musinsa.com/campaign/mssp_26seasonoff/0",
-    "boostNote": "12월 무탠다드 수수료 부스트 기획전 상품으로 구성"
+    "boostNote": "12월 무탠다드 수수료 부스트 기획전 상품으로 구성",
+    "note": "5% 할인 표기 상품(5215538)은 제외하고 13종으로 구성"
   },
   "products": [
     {
@@ -17,8 +18,8 @@
       "rate": 27,
       "rating": 4.9,
       "reviews": "5,883",
+      "category": "아우터",
       "tags": [
-        "아우터",
         "인기"
       ],
       "badge": "경량패딩 3위",
@@ -34,28 +35,11 @@
       "rate": 29,
       "rating": 4.9,
       "reviews": "2천+",
-      "tags": [
-        "아우터"
-      ],
+      "category": "아우터",
+      "tags": [],
       "badge": "9가지 컬러",
       "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260724/6917752/6917752_17961109802825_500.jpg",
       "url": "https://www.musinsa.com/curator/goods/0cbgQ15o"
-    },
-    {
-      "id": 5215538,
-      "brand": "무신사 스탠다드",
-      "name": "[시티 레저] 시어 립스탑 후디드 라이트 다운 재킷 [머드 베이지]",
-      "price": 123390,
-      "orig": 129900,
-      "rate": 5,
-      "rating": 4.9,
-      "reviews": "389",
-      "tags": [
-        "아우터"
-      ],
-      "badge": "",
-      "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250701/5215538/5215538_17581716624407_500.jpg",
-      "url": "https://www.musinsa.com/curator/goods/5gD4lCIr"
     },
     {
       "id": 6796676,
@@ -66,8 +50,8 @@
       "rate": 17,
       "rating": 4.9,
       "reviews": "1천+",
+      "category": "아우터",
       "tags": [
-        "아우터",
         "우먼즈"
       ],
       "badge": "리뷰 1천+",
@@ -83,8 +67,8 @@
       "rate": 30,
       "rating": 4.9,
       "reviews": "90",
+      "category": "아우터",
       "tags": [
-        "아우터",
         "우먼즈"
       ],
       "badge": "",
@@ -100,8 +84,8 @@
       "rate": 40,
       "rating": 4.8,
       "reviews": "1,202",
+      "category": "아우터",
       "tags": [
-        "아우터",
         "우먼즈"
       ],
       "badge": "조회 3.3만",
@@ -117,8 +101,8 @@
       "rate": 30,
       "rating": 4.9,
       "reviews": "1천+",
+      "category": "슬랙스",
       "tags": [
-        "팬츠",
         "인기"
       ],
       "badge": "기본 와이드",
@@ -134,8 +118,8 @@
       "rate": 60,
       "rating": 4.8,
       "reviews": "384",
+      "category": "슬랙스",
       "tags": [
-        "팬츠",
         "특가"
       ],
       "badge": "1만원대",
@@ -151,8 +135,8 @@
       "rate": 60,
       "rating": 4.8,
       "reviews": "749",
+      "category": "슬랙스",
       "tags": [
-        "팬츠",
         "특가"
       ],
       "badge": "1만원대",
@@ -168,9 +152,8 @@
       "rate": 17,
       "rating": 4.9,
       "reviews": "281",
-      "tags": [
-        "팬츠"
-      ],
+      "category": "슬랙스",
+      "tags": [],
       "badge": "",
       "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260612/6659259/6659259_17865142067727_500.jpg",
       "url": "https://www.musinsa.com/curator/goods/CemI2HxP"
@@ -184,8 +167,8 @@
       "rate": 40,
       "rating": 4.7,
       "reviews": "1,748",
+      "category": "슬랙스",
       "tags": [
-        "팬츠",
         "우먼즈"
       ],
       "badge": "속기모",
@@ -201,9 +184,8 @@
       "rate": 43,
       "rating": 4.8,
       "reviews": "119",
-      "tags": [
-        "니트"
-      ],
+      "category": "니트",
+      "tags": [],
       "badge": "울 니트",
       "img": "https://image.msscdn.net/thumbnails/images/goods_img/20260626/6736330/6736330_17872768546731_500.jpg",
       "url": "https://www.musinsa.com/curator/goods/n5kOLrSz"
@@ -217,8 +199,8 @@
       "rate": 42,
       "rating": 4.9,
       "reviews": "1천+",
+      "category": "니트",
       "tags": [
-        "니트",
         "인기"
       ],
       "badge": "리뷰 1천+",
@@ -234,8 +216,8 @@
       "rate": 43,
       "rating": 4.8,
       "reviews": "755",
+      "category": "니트",
       "tags": [
-        "니트",
         "특가"
       ],
       "badge": "울 니트",

@@ -1,20 +1,29 @@
 (function () {
   'use strict';
 
-  var TABS = [
-    { key: '전체', tag: null },
-    { key: '아우터·패딩', tag: '아우터' },
-    { key: '팬츠·슬랙스', tag: '팬츠' },
-    { key: '니트·이너', tag: '니트' },
-    { key: '우먼즈', tag: '우먼즈' }
+  var CATS = [
+    { key: '전체', cat: null },
+    { key: '아우터', cat: '아우터' },
+    { key: '슬랙스', cat: '슬랙스' },
+    { key: '니트', cat: '니트' }
   ];
 
-  var state = { tag: null, q: '' };
+  // 검색어 보조 키워드 (카테고리별 동의어)
+  var CAT_WORDS = {
+    '아우터': '아우터 패딩 다운 재킷 점퍼',
+    '슬랙스': '슬랙스 팬츠 바지',
+    '니트': '니트 가디건 니트웨어'
+  };
+
+  var state = { cat: null, women: false, q: '' };
   var DATA = null;
+  var chipRefs = [];
+  var womenChip = null;
 
   var $chips = document.getElementById('chips');
   var $grid = document.getElementById('grid');
   var $count = document.getElementById('listCount');
+  var $listTitle = document.getElementById('listTitle');
   var $search = document.getElementById('searchInput');
   var $clear = document.getElementById('searchClear');
   var $form = document.getElementById('searchForm');
@@ -27,31 +36,84 @@
     return n.toLocaleString('ko-KR');
   }
 
+  function categoryOf(p) {
+    return p.category || '';
+  }
+
+  function isWomen(p) {
+    return (p.tags || []).indexOf('우먼즈') !== -1;
+  }
+
+  function countFor(cat) {
+    if (!DATA) return 0;
+    return DATA.products.filter(function (p) {
+      return !cat || categoryOf(p) === cat;
+    }).length;
+  }
+
+  function syncChips() {
+    chipRefs.forEach(function (r) {
+      var on = r.cat === state.cat;
+      r.btn.classList.toggle('is-active', on);
+      r.btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (womenChip) {
+      womenChip.classList.toggle('is-active', state.women);
+      womenChip.setAttribute('aria-pressed', state.women ? 'true' : 'false');
+    }
+  }
+
   function buildChips() {
-    TABS.forEach(function (t) {
+    $chips.innerHTML = '';
+    chipRefs = [];
+
+    CATS.forEach(function (c) {
       var b = document.createElement('button');
       b.type = 'button';
-      b.className = 'chip' + (t.tag === state.tag ? ' is-active' : '');
-      b.textContent = t.key;
-      b.setAttribute('aria-pressed', t.tag === state.tag ? 'true' : 'false');
+      b.className = 'chip';
+      b.setAttribute('aria-pressed', 'false');
+      b.appendChild(document.createTextNode(c.key));
+      var cnt = document.createElement('span');
+      cnt.className = 'chip-count';
+      cnt.textContent = countFor(c.cat);
+      b.appendChild(cnt);
       b.addEventListener('click', function () {
-        state.tag = t.tag;
-        Array.prototype.forEach.call($chips.children, function (c) {
-          c.classList.remove('is-active');
-          c.setAttribute('aria-pressed', 'false');
-        });
-        b.classList.add('is-active');
-        b.setAttribute('aria-pressed', 'true');
+        state.cat = c.cat;
+        syncChips();
         render();
       });
+      chipRefs.push({ cat: c.cat, btn: b });
       $chips.appendChild(b);
     });
+
+    var sep = document.createElement('span');
+    sep.className = 'chip-sep';
+    sep.setAttribute('aria-hidden', 'true');
+    $chips.appendChild(sep);
+
+    womenChip = document.createElement('button');
+    womenChip.type = 'button';
+    womenChip.className = 'chip chip-women';
+    womenChip.textContent = '우먼즈만';
+    womenChip.setAttribute('aria-pressed', 'false');
+    womenChip.addEventListener('click', function () {
+      state.women = !state.women;
+      syncChips();
+      render();
+    });
+    $chips.appendChild(womenChip);
+
+    syncChips();
   }
 
   function matches(p) {
-    if (state.tag && p.tags.indexOf(state.tag) === -1) return false;
+    if (state.cat && categoryOf(p) !== state.cat) return false;
+    if (state.women && !isWomen(p)) return false;
     if (!state.q) return true;
-    var hay = (p.name + ' ' + p.brand + ' ' + p.tags.join(' ')).toLowerCase();
+    var hay = [
+      p.name, p.brand, categoryOf(p), CAT_WORDS[categoryOf(p)] || '',
+      (p.tags || []).join(' ')
+    ].join(' ').toLowerCase();
     return state.q.toLowerCase().split(/\s+/).filter(Boolean).some(function (w) {
       return hay.indexOf(w) !== -1;
     });
@@ -94,10 +156,19 @@
     var body = document.createElement('div');
     body.className = 'card-body';
 
-    var brand = document.createElement('p');
+    var meta = document.createElement('div');
+    meta.className = 'card-meta';
+    var brand = document.createElement('span');
     brand.className = 'card-brand';
     brand.textContent = p.brand;
-    body.appendChild(brand);
+    meta.appendChild(brand);
+    if (p.category) {
+      var cat = document.createElement('span');
+      cat.className = 'card-cat';
+      cat.textContent = p.category;
+      meta.appendChild(cat);
+    }
+    body.appendChild(meta);
 
     var name = document.createElement('h4');
     name.className = 'card-name';
@@ -211,12 +282,26 @@
     $grid.innerHTML = '';
     list.forEach(function (p) { $grid.appendChild(card(p)); });
     $count.textContent = list.length + '개';
+
+    var parts = [];
+    if (state.cat) parts.push(state.cat);
+    if (state.women) parts.push('우먼즈');
+    $listTitle.textContent = parts.length ? parts.join(' · ') + ' 추천' : '큐레이터 추천';
+
     $noResult.hidden = list.length !== 0;
   }
 
   function readParams() {
     var params = new URLSearchParams(window.location.search);
-    var q = params.get('q') || params.get('tag') || '';
+    var cat = params.get('cat') || params.get('tag') || '';
+    if (cat && cat !== '우먼즈' && CATS.some(function (c) { return c.cat === cat; })) {
+      state.cat = cat;
+    }
+    if (cat === '우먼즈' || params.get('women') === '1') {
+      state.women = true;
+    }
+    syncChips();
+    var q = params.get('q') || '';
     if (q) {
       state.q = q;
       $search.value = q;
