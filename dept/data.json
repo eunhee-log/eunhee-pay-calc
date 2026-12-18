@@ -21,16 +21,16 @@
    "id": "2F",
    "label": "2F",
    "name": "패션·의류관",
-   "sub": "무신사 · 아우터 · 팬츠",
-   "desc": "무신사 스탠다드 아우터·팬츠·니트를 종류별로. 후기 많은 핏부터 보여 드릴게요.",
+   "sub": "무신사 · 아우터 · 팬츠 · 잡화",
+   "desc": "무신사 스탠다드와 브랜드 아우터·팬츠·니트·잡화를 종류별로. 후기 많은 핏부터 보여 드릴게요.",
    "emoji": "🧥"
   },
   {
    "id": "3F",
    "label": "3F",
    "name": "키즈·유아관",
-   "sub": "유아완구 · 아동복 · 도서 · 육아용품",
-   "desc": "완구, 아동복, 그림책·문구, 이유식·물티슈까지. 아이 물건은 이 층에서 한 번에 끝내세요.",
+   "sub": "유아완구 · 아동복 · 도서 · 육아용품 · 체험",
+   "desc": "완구, 아동복, 그림책·문구, 이유식·물티슈, 키즈 체험·입장권까지. 아이 물건은 이 층에서 한 번에 끝내세요.",
    "emoji": "🧸"
   },
   {
@@ -38,7 +38,7 @@
    "label": "4F",
    "name": "리빙·가전·여행관",
    "sub": "생활용품 · 가전 · 마이리얼트립",
-   "desc": "세제·주방·침구 같은 살림과 세탁기·밥솥 가전, 그리고 겨울 호캉스 숙소·티켓까지.",
+   "desc": "세제·주방·침구 같은 살림과 세탁기·밥솥 가전, 그리고 겨울 호캉스 숙소·티켓·입장권까지.",
    "emoji": "🧺"
   },
   {
@@ -1934,6 +1934,174 @@
    "orig": null,
    "via": "애드픽",
    "category": "템플릿·클래스"
+  },
+  {
+   "floor": "3F",
+   "mall": "마이리얼트립",
+   "name": "[춘천] 레고랜드 당일 이용권",
+   "price": 40000,
+   "orig": null,
+   "rate": null,
+   "img": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/16/5WMd/QzRhCc6EBn",
+   "url": "https://myrealt.rip/1HG9v61",
+   "tag": "티켓 · 강원 춘천",
+   "hot": false,
+   "note": "평점 4.5 · 후기 165 · 옵션·날짜에 따라 달라요",
+   "category": "키즈·체험"
+  },
+  {
+   "floor": "3F",
+   "mall": "마이리얼트립",
+   "name": "서울랜드 어린이 종일권 (V2)",
+   "price": 26900,
+   "orig": null,
+   "rate": null,
+   "img": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/11/05/gTJt/ErFBpohMDm.jpg",
+   "url": "https://myrealt.rip/1HG9w63",
+   "tag": "티켓 · 경기 과천",
+   "hot": false,
+   "note": "평점 4.9 · 후기 172 · 옵션·날짜에 따라 달라요",
+   "category": "키즈·체험"
+  },
+  {
+   "floor": "3F",
+   "mall": "마이리얼트립",
+   "name": "국립중앙박물관 초등 도슨트 투어",
+   "price": 28900,
+   "orig": null,
+   "rate": null,
+   "img": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2024/11/25/46jK/y607Wp7zmw.jpg",
+   "url": "https://myrealt.rip/1HG9y1e",
+   "tag": "투어 · 서울 용산",
+   "hot": false,
+   "note": "평점 4.9 · 후기 474 · 초등 도슨트 투어",
+   "category": "키즈·체험"
+  },
+  {
+   "floor": "4F",
+   "mall": "마이리얼트립",
+   "name": "롯데월드 아이스링크 입장권",
+   "price": 19000,
+   "orig": null,
+   "rate": null,
+   "img": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/10/19/yD2s/RN8hlEjuT6",
+   "url": "https://myrealt.rip/1HGADe3",
+   "tag": "티켓 · 서울 잠실",
+   "hot": false,
+   "note": "평점 4.8 · 후기 120 · 옵션·날짜에 따라 달라요",
+   "category": "여행"
+  },
+  {
+   "floor": "4F",
+   "mall": "마이리얼트립",
+   "name": "[강릉] 아르떼뮤지엄 입장권",
+   "price": 12000,
+   "orig": null,
+   "rate": null,
+   "img": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/10/cxkO/cXkY8VQVdE.jpg",
+   "url": "https://myrealt.rip/1HGAab4",
+   "tag": "티켓 · 강원 강릉",
+   "hot": false,
+   "note": "평점 4.8 · 후기 351 · 옵션·날짜에 따라 달라요",
+   "category": "여행"
+  },
+  {
+   "floor": "4F",
+   "mall": "마이리얼트립",
+   "name": "[강릉] 스카이베이 경포 인피니티풀&사우나",
+   "price": 14500,
+   "orig": 15000,
+   "rate": 3,
+   "img": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/12/16/a76N/Sw6BOv8FpG",
+   "url": "https://myrealt.rip/1HGAg3c",
+   "tag": "티켓 · 강원 강릉",
+   "hot": false,
+   "note": "평점 4.6 · 후기 30 · 쿠폰할인가 · 날짜에 따라 달라요",
+   "category": "여행"
+  },
+  {
+   "floor": "4F",
+   "mall": "마이리얼트립",
+   "name": "노보텔 앰배서더 서울 동대문 호텔&레지던스",
+   "price": 365000,
+   "orig": null,
+   "rate": null,
+   "img": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2026/02/11/7ynO/PLQpF0fJSE.JPG?width=1724&quality=80",
+   "url": "https://myrealt.rip/1HGAi7f",
+   "tag": "숙소 · 서울 동대문",
+   "hot": false,
+   "note": "평점 4.5 · 후기 2,113 · 12/26 1박 기준 최저가 · 날짜·객실에 따라 달라요",
+   "category": "여행"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "[시티 레저] 우먼즈 후디드 다운 숏 패딩 재킷 [블랙]",
+   "price": 179290,
+   "orig": 229900,
+   "rate": 22,
+   "img": "https://image.msscdn.net/images/goods_img/20260721/6887566/6887566_17918703703216_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/cjI5uX6q",
+   "tag": "무신사 스탠다드 우먼",
+   "hot": false,
+   "note": "평점 4.9 · 후기 92",
+   "category": "아우터"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "우먼즈 캐시미어 블렌드 발마칸 로브 코트 [블랙]",
+   "price": 149890,
+   "orig": 249900,
+   "rate": 40,
+   "img": "https://image.msscdn.net/images/goods_img/20220805/2700048/2700048_17956776131869_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/U0pNhNel",
+   "tag": "무신사 스탠다드 우먼",
+   "hot": true,
+   "note": "평점 4.8 · 후기 6,415",
+   "category": "아우터"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "CLASSIC WOOL SCARF CHECK - 7 colors",
+   "price": 49810,
+   "orig": 69000,
+   "rate": 28,
+   "img": "https://image.msscdn.net/images/goods_img/20240924/4456920/4456920_17884895993695_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/UHzO9Y2I",
+   "tag": "락피쉬웨더웨어",
+   "hot": false,
+   "note": "쿠폰 적용가 · 평점 4.8 · 후기 128",
+   "category": "잡화"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "메리노 울 터치스크린 글로브",
+   "price": 99000,
+   "orig": null,
+   "rate": null,
+   "img": "https://image.msscdn.net/images/goods_img/20261013/7498804/7498804_17936121023784_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/72jG2G4p",
+   "tag": "폴로 랄프 로렌",
+   "hot": false,
+   "note": "평점 5.0 · 후기 2",
+   "category": "잡화"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "[벨라] 리본 숄더백 - 4colors",
+   "price": 102400,
+   "orig": 128000,
+   "rate": 20,
+   "img": "https://image.msscdn.net/images/goods_img/20250731/5285042/5285042_17676638014745_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/L4keaiNJ",
+   "tag": "질바이질스튜어트",
+   "hot": false,
+   "note": "평점 4.9 · 후기 87",
+   "category": "잡화"
   }
  ],
  "malls": [
@@ -1947,7 +2115,7 @@
   },
   {
    "name": "무신사",
-   "desc": "무탠다드 20종 큐레이터",
+   "desc": "무탠다드·브랜드 25선 큐레이터",
    "url": "https://eunhee-log.github.io/eunhee-pay-calc/musinsa/",
    "color": "#1a1a1a",
    "tag": "전체관",
@@ -1971,7 +2139,7 @@
   },
   {
    "name": "마이리얼트립",
-   "desc": "숙소·티켓 7종 (파트너 6785393)",
+   "desc": "숙소·티켓·키즈 체험 14종 (파트너 6785393)",
    "url": "https://myrealt.rip/1Gagu0e",
    "color": "#00b3be",
    "tag": "여행",
@@ -2110,6 +2278,10 @@
   {
    "name": "리틀리",
    "date": "2026-12-16"
+  },
+  {
+   "name": "시트 신규 12건",
+   "date": "2026-12-18"
   }
  ],
  "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 카카오 선물하기, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가) 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다."
