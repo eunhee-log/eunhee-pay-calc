@@ -895,7 +895,8 @@ button.more{background:#fffdf8;color:#3a3730;border-color:#cfc2a6}
 }
 @media (min-width:700px){
   .facade{width:520px}
-  .lobby-desk{max-width:760px;grid-template-columns:120px minmax(0,1fr);padding:14px 12px 22px}
+  .lobby-desk{max-width:560px;grid-template-columns:104px minmax(0,1fr);padding:14px 12px 22px}
+  .lobby-say{max-width:420px}
   .topbar{font-size:8px}
   .led{font-size:22px}
   .lbtn{width:34px;height:34px;font-size:12px}
