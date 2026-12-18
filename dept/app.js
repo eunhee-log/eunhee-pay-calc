@@ -1,44 +1,53 @@
 /* ══════════════════════════════════════════════
-   은희백화점 · floors, lift, concierge (v10)
+   더모아 백화점 (THE MOA) · floors, lift, concierge (v11)
    ══════════════════════════════════════════════ */
 (function () {
   'use strict';
 
+  /* 애드픽은 제휴 네트워크라 몰로 쓰지 않는다 — 실제 판매몰 이름으로 나눠 표시 */
   var MALL_STYLE = {
-    '쿠팡':       { color: '#E6332A', emoji: '🛒', short: '쿠팡' },
-    '무신사':     { color: '#1A1A1A', emoji: '🧥', short: '무신사' },
-    '올리브영':   { color: '#7FB800', emoji: '💄', short: '올리브영' },
-    '카카오':     { color: '#C7A100', emoji: '🎁', short: '카카오' },
-    '마이리얼트립': { color: '#00A9B5', emoji: '✈️', short: '마이리얼트립' },
-    '애드픽':     { color: '#6C5CE7', emoji: '🏷️', short: '애드픽' },
-    '크몽':       { color: '#0CA678', emoji: '💻', short: '크몽' },
-    '리틀리':     { color: '#7048E8', emoji: '📄', short: '리틀리' },
-    '네이버':     { color: '#03C75A', emoji: '🟢', short: '네이버' }
+    '쿠팡':       { color: '#E6332A', emoji: '🛒', short: '쿠팡', mark: '쿠' },
+    '무신사':     { color: '#1A1A1A', emoji: '🧥', short: '무신사', mark: '무' },
+    '올리브영':   { color: '#8CB800', emoji: '💄', short: '올리브영', mark: '올' },
+    '카카오':     { color: '#D9AE00', emoji: '🎁', short: '카카오', mark: '카' },
+    '11번가':     { color: '#E8332A', emoji: '🏷️', short: '11번가', mark: '11' },
+    'CJ더마켓':   { color: '#E2621B', emoji: '🍚', short: 'CJ더마켓', mark: 'CJ' },
+    '이유몰':     { color: '#6C4FD8', emoji: '🧴', short: '이유몰', mark: '이' },
+    '마이리얼트립': { color: '#00A9B5', emoji: '✈️', short: '마이리얼트립', mark: '마' },
+    '네이버':     { color: '#03C75A', emoji: '🟢', short: '네이버', mark: 'N' },
+    '크몽':       { color: '#0CA678', emoji: '💻', short: '크몽', mark: '크' },
+    '리틀리':     { color: '#845EF7', emoji: '📄', short: '리틀리', mark: '리' },
+    '트립닷컴':   { color: '#2F6DF6', emoji: '🏨', short: '트립닷컴', mark: '트' },
+    '클룩':       { color: '#FF5722', emoji: '🎡', short: '클룩', mark: '클' },
+    'SSG':        { color: '#E8172F', emoji: '🥬', short: 'SSG', mark: 'S' },
+    '롯데홈쇼핑': { color: '#E60013', emoji: '🛍️', short: '롯데홈쇼핑', mark: '롯' },
+    'CJ온스타일': { color: '#1E9FD8', emoji: '👗', short: 'CJ온스타일', mark: 'CJ' },
+    '알리익스프레스': { color: '#FF4747', emoji: '📦', short: '알리', mark: '알' }
   };
 
   var ORDER = ['5F', '4F', '3F', '2F', '1F', 'B1F'];
   var RANK = { 'lobby': -9, 'B1F': 0, '1F': 1, '2F': 2, '3F': 3, '4F': 4, '5F': 5 };
   var FLOOR_SHORT = {
-    'B1F': '행사장', '1F': '패션관', '2F': '키즈관',
-    '3F': '뷰티관', '4F': '리빙관', '5F': '문화센터'
+    'B1F': '식품·핫딜', '1F': '뷰티·잡화', '2F': '패션관',
+    '3F': '키즈·유아', '4F': '리빙·여행', '5F': '문화센터'
   };
 
   var FLOOR_MORE = {
     'B1F': [
       { href: '../coupang/', label: '쿠팡 전체 특가 350개', cls: 'solid' },
-      { href: 'https://www.musinsa.com/campaign/mssp_26seasonoff/0', label: '무신사 시즌오프 기획전', cls: '' }
+      { href: 'https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2F', label: 'CJ더마켓 특가 전체', cls: '' }
     ],
     '1F': [
+      { href: 'https://oy.run/ryOxy6o3pHpT27', label: '올리브영 어워즈 전체 보기', cls: 'solid' },
+      { href: 'https://gift.kakao.com/curator?input_channel_id=19950', label: '카카오 선물하기 큐레이터', cls: '' }
+    ],
+    '2F': [
       { href: '../musinsa/', label: '무신사 전체관 보기', cls: 'solid' },
       { href: 'https://www.musinsa.com/campaign/mssp_26seasonoff/0', label: '시즌오프 최대 80% + 쿠폰', cls: '' }
     ],
-    '2F': [
+    '3F': [
       { href: '../coupang/', label: '쿠팡 육아·출산 전체', cls: 'solid' },
       { href: 'https://moagool-momlab-kr.deed.page/', label: '맘스랩 놀이방 가기', cls: '' }
-    ],
-    '3F': [
-      { href: 'https://oy.run/ryOxy6o3pHpT27', label: '올리브영 어워즈 전체 보기', cls: 'solid' },
-      { href: 'https://gift.kakao.com/curator?input_channel_id=19950', label: '카카오 선물하기 큐레이터', cls: '' }
     ],
     '4F': [
       { href: '../coupang/', label: '쿠팡 생활 특가 전체', cls: 'solid' },
@@ -55,86 +64,86 @@
     'lobby': {
       name: '하늘 팀장', role: '안내 데스크', img: 'staff/lobby.webp',
       hello: [
-        '어서 오세요, 은희백화점입니다. 오늘 특가는 지하 1층 행사장에 모아 뒀어요.',
-        '찾으시는 게 있으면 말씀만 하세요. 제가 그 층 매장까지 안내해 드릴게요.',
-        '오늘 138개 상품이 입점해 있어요. 뭐부터 보여 드릴까요?'
+        '어서 오세요, 더모아 백화점입니다. 오늘 특가는 지하 1층 식품·핫딜관에 모아 뒀어요.',
+        '층마다 매장을 나눠 놨어요. 찾으시는 게 있으면 말씀만 하세요, 그 층까지 안내해 드릴게요.',
+        '오늘 138개 상품이 입점해 있어요. 어느 층부터 보여 드릴까요?'
       ],
       quick: [
         ['sale', '🔥 오늘 최대 할인 TOP'],
-        ['gift', '🎁 1~2만 원대 선물'],
-        ['kids', '👶 키즈·육아 필수템'],
-        ['beauty', '💄 올영 겨울 보습'],
+        ['goldbox', '🎁 골드박스 특가'],
+        ['skin', '💧 올영 스킨케어'],
+        ['toys', '🧸 키즈 완구'],
         ['travel', '✈️ 겨울 호캉스 특가'],
-        ['free', '📄 무료 워크지·템플릿']
+        ['free', '📄 무료 워크지']
       ]
     },
     'B1F': {
-      name: '태오 매니저', role: 'B1F 행사장', img: 'staff/b1f.webp',
+      name: '태오 매니저', role: 'B1F 식품·핫딜관', img: 'staff/b1f.webp',
       hello: [
-        '행사장은 오늘 마감세일부터 시작합니다. 60% 넘는 것만 모아 뒀어요!',
-        '여기 있는 건 오늘 안에 결정하셔야 해요. 수량이 금방 빠집니다.',
-        '할인 많은 것부터 보여 드릴까요? 제가 바로 옆에서 골라 드릴게요.'
+        '행사장은 오늘 골드박스와 간편식 특가로 채웠어요. 60% 넘는 것만 모았습니다.',
+        '비비고·햇반 같은 간편식은 박스로 사야 싸요. 몇 개 드실지 알려 주세요.',
+        '마감세일 옷도 이 층에 걸어 뒀어요. 오늘 안에 결정하셔야 해요.'
       ],
       quick: [
         ['floor', '🔥 이 층 특가 먼저'],
-        ['sale', '💸 오늘 최대 할인'],
-        ['gift', '🎁 1~2만 원대 선물'],
-        ['under', '🧾 1만 원 이하 특가']
+        ['goldbox', '🎁 골드박스'],
+        ['food', '🍚 간편식·식품'],
+        ['sale', '💸 오늘 최대 할인']
       ]
     },
     '1F': {
-      name: '서연 스타일리스트', role: '1F 의류·패션관', img: 'staff/f1.webp',
+      name: '지우 뷰티 컨설턴트', role: '1F 뷰티·잡화·선물관', img: 'staff/f1.webp',
       hello: [
-        '오늘 무신사 스탠다드 60% 마감이 이 층에 들어와 있어요.',
+        '1층은 뷰티부터예요. 올영 어워즈 12선을 스킨케어·메이크업·클렌징·헤어바디로 나눠 뒀어요.',
+        '건조한 계절엔 보습 라인이 제일 많이 나가요. 피부 고민 말씀해 주시면 골라 드릴게요.',
+        '선물 찾으세요? 카카오 선물하기 코너에 1~2만 원대도 많이 있어요.'
+      ],
+      quick: [
+        ['skin', '💧 스킨케어'],
+        ['makeup', '💋 메이크업'],
+        ['hair', '🧴 헤어·바디'],
+        ['gift', '🎁 1~2만 원대 선물']
+      ]
+    },
+    '2F': {
+      name: '서연 스타일리스트', role: '2F 패션·의류관', img: 'staff/f2.webp',
+      hello: [
+        '2층은 무신사 스탠다드 아우터·팬츠·니트로 나눠 걸었어요.',
         '핏이 중요한 옷은 후기 많은 순으로 골라 드릴게요. 사이즈부터 볼까요?',
         '한 벌만 사도 되니까, 지금 제일 잘 나가는 것부터 보여 드릴게요.'
       ],
       quick: [
-        ['floor', '🧥 이 층 추천'],
         ['outer', '❄️ 겨울 아우터'],
         ['pants', '👖 팬츠·슬랙스'],
+        ['knit', '🧶 니트·가디건'],
         ['sale', '💸 오늘 최대 할인']
       ]
     },
-    '2F': {
-      name: '보라 선생님', role: '2F 키즈·육아관', img: 'staff/f2.webp',
+    '3F': {
+      name: '보라 선생님', role: '3F 키즈·유아관', img: 'staff/f3.webp',
       hello: [
-        '애기랑 오셨네요! 이 층은 물티슈·이유식·장난감을 한 번에 보실 수 있어요.',
+        '애기랑 오셨네요! 이 층은 완구·아동복·도서·육아용품으로 나눠 놨어요.',
         '무료 워크지도 준비돼 있어요. 집에서 바로 인쇄해서 쓰시면 돼요.',
-        '오늘 많이 나간 육아템부터 보여 드릴까요?'
+        '이유식 턱받이랑 물티슈는 육아용품 코너에 모아 뒀어요.'
       ],
       quick: [
-        ['floor', '🍼 이 층 인기템'],
-        ['kids', '👶 키즈·육아 필수템'],
-        ['free', '📄 무료 워크지'],
+        ['toys', '🧸 유아완구'],
+        ['kids', '👶 육아용품'],
+        ['book', '📚 도서·문구'],
         ['under', '🧾 1만 원 이하']
       ]
     },
-    '3F': {
-      name: '지우 컨설턴트', role: '3F 문구·선물·뷰티관', img: 'staff/f3.webp',
-      hello: [
-        '건조한 계절이라 보습 라인이 제일 많이 나가요. 올영 어워즈 12선이 준비돼 있어요.',
-        '선물 찾으세요? 1~2만 원대에 포장까지 생각한 것만 골라 드릴게요.',
-        '문구랑 선물, 뷰티가 같이 있어서 한 번에 해결하실 수 있어요.'
-      ],
-      quick: [
-        ['floor', '💄 이 층 추천'],
-        ['beauty', '💄 올영 겨울 보습'],
-        ['gift', '🎁 1~2만 원대 선물'],
-        ['stationery', '✏️ 문구·학용품']
-      ]
-    },
     '4F': {
-      name: '다온 플래너', role: '4F 살림·생활·여행관', img: 'staff/f4.webp',
+      name: '다온 플래너', role: '4F 리빙·가전·여행관', img: 'staff/f4.webp',
       hello: [
-        '살림은 오늘 쿠팡 특가로, 여행은 마이리얼트립으로 준비해 뒀어요.',
-        '겨울 호캉스 찾으시면 숙소·티켓을 이 층에서 바로 보실 수 있어요.',
-        '생활용품은 묶음이 싸요. 몇 개 쓰시는지 알려 주시면 맞춰 드릴게요.'
+        '살림은 생활용품·침구·가전으로 나눠 두었어요. 여행은 마이리얼트립 코너로 모셔 드릴게요.',
+        '세탁기·밥솥처럼 큰 건 방문설치 여부를 확인하고 담으세요.',
+        '겨울 호캉스 찾으시면 숙소·티켓을 이 층에서 바로 보실 수 있어요.'
       ],
       quick: [
-        ['floor', '🏠 이 층 추천'],
-        ['travel', '✈️ 겨울 호캉스 특가'],
-        ['living', '🧺 살림·생활 특가'],
+        ['living', '🧺 생활용품'],
+        ['appliance', '🔌 가전·침구'],
+        ['travel', '✈️ 겨울 호캉스'],
         ['under', '🧾 1만 원 이하']
       ]
     },
@@ -146,26 +155,26 @@
         '엄마표 영어·한글·경제놀이 자료를 한자리에서 보실 수 있어요.'
       ],
       quick: [
-        ['floor', '🎓 이 층 자료'],
         ['free', '📄 무료 워크지'],
         ['kmong', '💻 실무 템플릿(크몽)'],
+        ['floor', '🎓 이 층 자료'],
         ['search', '📚 워크지 검색']
       ]
     }
   };
 
   var LOBBY_LINES = {
-    'lobby': '어서 오세요, 은희백화점입니다! 오늘 특가는 <b>B1F 행사장</b>에 있어요.',
-    'B1F': '지하 1층 행사장이에요. <b>오늘 마감세일</b>이 여기서 제일 먼저 나갑니다.',
-    '1F': '1층 의류·패션관이에요. 무신사 스탠다드 <b>60% 마감</b>이 들어와 있어요.',
-    '2F': '2층 키즈·육아관이에요. 물티슈부터 장난감까지 <b>한 번에</b> 보세요.',
-    '3F': '3층 문구·선물·뷰티관이에요. <b>올영 어워즈 12선</b>이 준비돼 있어요.',
-    '4F': '4층 살림·생활·여행관이에요. <b>겨울 호캉스</b> 숙소·티켓도 여기 있어요.',
+    'lobby': '어서 오세요, 더모아 백화점입니다! 오늘 특가는 <b>B1F 행사장</b>에 있어요.',
+    'B1F': '지하 1층 식품·핫딜관이에요. <b>골드박스</b>와 간편식 특가가 여기서 제일 먼저 나갑니다.',
+    '1F': '1층 뷰티·잡화·선물관이에요. <b>올영 어워즈 12선</b>이 스킨케어·메이크업으로 나뉘어 있어요.',
+    '2F': '2층 패션·의류관이에요. 무신사 <b>아우터·팬츠·니트</b>를 종류별로 모았어요.',
+    '3F': '3층 키즈·유아관이에요. 완구·아동복·도서·육아용품으로 <b>나눠</b> 진열했어요.',
+    '4F': '4층 리빙·가전·여행관이에요. <b>세탁기·밥솥</b>부터 겨울 호캉스까지 있어요.',
     '5F': '5층 문화센터예요. <b>무료 워크지</b>와 템플릿을 바로 받아 가세요.'
   };
 
   var won = new Intl.NumberFormat('ko-KR');
-  var state = { q: '', mall: '', current: 'lobby', sheetFloor: 'lobby', greet: 0, riding: false };
+  var state = { q: '', mall: '', current: 'lobby', sheetFloor: 'lobby', greet: 0, riding: false, cat: {} };
   var DATA = null;
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -215,7 +224,7 @@
   }
   function photoHTML(it) {
     var st = MALL_STYLE[it.mall] || { color: '#B99442', emoji: '🏬', short: it.mall };
-    var kind = { '마이리얼트립': '숙소·티켓', '올리브영': '뷰티', '크몽': 'PDF·템플릿',
+    var kind = it.category || { '마이리얼트립': '숙소·티켓', '크몽': 'PDF·템플릿',
                  '리틀리': '무료 PDF', '카카오': '선물', '네이버': '공구' }[it.mall] || '상품';
     return '<span class="ph">' +
              '<span class="ph-emoji" aria-hidden="true">' + st.emoji + '</span>' +
@@ -256,7 +265,7 @@
     else price = '<b>' + money(it.price) + '<span class="won">원</span></b>' +
       (it.orig && it.orig > it.price ? '<s>' + money(it.orig) + '원</s>' : '');
     return '<a class="counter" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored">' +
-      '<span class="counter-ico" style="--mc:' + st.color + '" aria-hidden="true">' + esc((it.mall || '?').charAt(0)) + '</span>' +
+      '<span class="counter-ico" style="--mc:' + st.color + '" aria-hidden="true">' + esc(st.mark || (it.mall || '?').charAt(0)) + '</span>' +
       '<span class="counter-body"><b>' + esc(it.name) + '</b>' +
         '<small>' + esc(sub) + '</small></span>' +
       '<span class="counter-price">' + price + '</span>' +
@@ -264,17 +273,27 @@
   }
 
   function itemsFor(floorId) {
+    var cat = state.cat[floorId] || '';
+    return DATA.items.filter(function (i) {
+      if (i.floor !== floorId) return false;
+      if (state.mall && i.mall !== state.mall) return false;
+      if (cat && (i.category || '기타') !== cat) return false;
+      return true;
+    });
+  }
+  function floorPool(floorId) {
     return DATA.items.filter(function (i) {
       return i.floor === floorId && (!state.mall || i.mall === state.mall);
     });
   }
   function floorBrands(floorId) {
-    var seen = {}, arr = [];
+    var count = {}, arr = [];
     DATA.items.forEach(function (i) {
       if (i.floor !== floorId) return;
-      var k = i.mall;
-      if (!seen[k]) { seen[k] = 1; arr.push(k); }
+      if (count[i.mall] == null) arr.push(i.mall);
+      count[i.mall] = (count[i.mall] || 0) + 1;
     });
+    arr.sort(function (a, b) { return count[b] - count[a]; });
     return arr;
   }
 
@@ -364,7 +383,7 @@
     })[0];
     var line = st ? st.hello[0] : '';
     if (fid === '5F') line = '무료 워크지·템플릿만 따로 모아 봤어요.';
-    if (fid === 'B1F') line = '오늘 마감세일, 60% 넘는 것만 모았어요.';
+    if (fid === 'B1F') line = '오늘 골드박스랑 간편식 특가, 60% 넘는 것만 모았어요.';
     if (top) {
       line += ' 오늘 이 층에서 제일 많이 나간 건 <a href="' + esc(top.url) + '" target="_blank" rel="noopener sponsored">' +
         '「' + esc(shortName(top.name)) + '」</a>이고, ' + priceShort(top) + '입니다.';
@@ -379,6 +398,8 @@
       var f = DATA.floors.filter(function (x) { return x.id === fid; })[0];
       if (!f) return;
       var items = itemsFor(fid);
+      var pool = floorPool(fid);
+      var total = DATA.items.filter(function (i) { return i.floor === fid; }).length;
       var photos = items.filter(function (i) { return i.img; });
       var plains = items.filter(function (i) { return !i.img; });
       var cls = 'hall hall-' + fid.toLowerCase();
@@ -392,7 +413,7 @@
         '<span class="hall-no">' + f.label + '</span>' +
         '<div class="hall-name"><h2>' + esc(f.name) + '</h2>' +
           '<p>' + esc(f.sub) + '</p></div>' +
-        '<span class="hall-count">' + items.length + '개</span>';
+        '<span class="hall-count">' + (state.mall ? items.length : total) + '개</span>';
       stage.appendChild(head);
       stage.appendChild(el('div', 'hall-led'));
 
@@ -402,13 +423,48 @@
         '<button type="button" class="fs-fig" data-staff="' + fid + '" aria-label="' + esc(staff.role) + ' ' + esc(staff.name) + '에게 추천 받기">' +
           '<img src="' + staff.img + '" alt="' + esc(staff.name) + '">' +
         '</button>' +
-        '<div class="fs-say"><div class="bubble">' + staffBubbleHTML(fid, items) + '</div></div>' +
+        '<div class="fs-say"><div class="bubble">' + staffBubbleHTML(fid, items.length ? items : pool) + '</div></div>' +
         '<button type="button" class="fs-ask" data-staff="' + fid + '">추천</button>';
       stage.appendChild(staffRow);
 
       var desc = el('p', 'hall-desc');
       desc.innerHTML = esc(f.desc) + ' <b>' + items.length + '개 진열</b>';
       stage.appendChild(desc);
+
+      /* 이 층의 세부 카테고리 칩 */
+      var cats = [];
+      pool.forEach(function (i) {
+        var c = i.category || '기타';
+        if (cats.indexOf(c) < 0) cats.push(c);
+      });
+      var cur = state.cat[fid] || '';
+      if (cur && cats.indexOf(cur) < 0) { delete state.cat[fid]; cur = ''; }
+      if (cats.length > 1) {
+        var catBox = el('div', 'hall-cats');
+        var pairs = [['', '전체 ' + pool.length]];
+        cats.map(function (c) {
+          var n = pool.filter(function (i) { return (i.category || '기타') === c; }).length;
+          return [c, c + ' ' + n, n];
+        }).sort(function (a, b) { return b[2] - a[2]; }).forEach(function (p) {
+          pairs.push([p[0], p[1]]);
+        });
+        pairs.forEach(function (pair) {
+          var b = el('button', 'hcat' + (pair[0] === cur ? ' is-on' : ''));
+          b.type = 'button';
+          b.setAttribute('aria-pressed', pair[0] === cur ? 'true' : 'false');
+          b.textContent = pair[1];
+          b.addEventListener('click', function () {
+            if (pair[0] && state.cat[fid] !== pair[0]) state.cat[fid] = pair[0];
+            else delete state.cat[fid];
+            var y = window.pageYOffset;
+            renderHalls();
+            window.scrollTo(0, y);
+            setActive(fid);
+          });
+          catBox.appendChild(b);
+        });
+        stage.appendChild(catBox);
+      }
 
       var body = el('div', 'hall-body');
       if (!items.length) {
@@ -574,7 +630,8 @@
     if (state.mall && it.mall !== state.mall) return false;
     if (!q) return true;
     var f = DATA.floors.filter(function (x) { return x.id === it.floor; })[0];
-    var hay = (it.name + ' ' + (it.tag || '') + ' ' + it.mall + ' ' + (it.note || '') + ' ' +
+    var hay = (it.name + ' ' + (it.tag || '') + ' ' + it.mall + ' ' + (it.category || '') + ' ' +
+      (it.via || '') + ' ' + it.floor + ' ' + (it.note || '') + ' ' +
       (it.price_label || '') + ' ' + (f ? f.name + ' ' + f.sub : '')).toLowerCase();
     return q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) > -1; });
   }
@@ -694,6 +751,10 @@
     var floor = state.sheetFloor;
     var byFloor = function (f) { return rateSort(all.filter(function (i) { return i.floor === f; })); };
     var byMall = function (m) { return rateSort(all.filter(function (i) { return i.mall === m; })); };
+    var byCat = function () {
+      var cs = Array.prototype.slice.call(arguments);
+      return rateSort(all.filter(function (i) { return cs.indexOf(i.category) > -1; }));
+    };
 
     if (kind === 'sale') {
       return { say: '오늘 할인율이 가장 센 네 가지예요. 층 버튼을 누르면 그 매장으로 모셔다 드릴게요.',
@@ -708,25 +769,50 @@
       return { say: '1~2만 원대 선물 후보예요. 포장 생각하면 이 정도가 제일 무난해요.',
         items: pick(rateSort(gift)) };
     }
+    if (kind === 'goldbox') {
+      return { say: '골드박스는 B1F 행사장에 있어요. 오늘 제일 크게 빠진 것들입니다.',
+        items: pick(byCat('골드박스')) };
+    }
+    if (kind === 'food') {
+      return { say: '간편식·건강식품은 B1F 식품·핫딜관이에요. 박스로 사야 싸요.',
+        items: pick(byCat('식품·간식', '건강식품')) };
+    }
     if (kind === 'kids') {
-      return { say: '육아 필수템은 2F에 모아 뒀어요. 물티슈·이유식·장난감 위주로 골랐습니다.',
-        items: pick(rateSort(all.filter(function (i) {
-          return i.floor === '2F' || /아기|유아|키즈|물티슈|이유식|장난감|기저귀/.test(i.name);
-        }))) };
+      return { say: '육아용품과 아동복은 3F 키즈·유아관에 나눠 뒀어요. 턱받이·물티슈·기저귀 위주입니다.',
+        items: pick(byCat('육아용품', '아동복')) };
+    }
+    if (kind === 'toys') {
+      return { say: '유아완구는 3F 앞쪽에 모았어요. 조카 선물로도 좋아요.',
+        items: pick(byCat('유아완구')) };
+    }
+    if (kind === 'book') {
+      return { say: '도서·문구는 3F 한쪽에, 무료 워크지는 5F에 있어요. 둘 다 모아 봤어요.',
+        items: pick(byCat('도서·문구').concat(byMall('리틀리'))) };
+    }
+    if (kind === 'skin') {
+      return { say: '1F 스킨케어 코너에서 보습·진정 라인만 추렸어요. 건조한 날 제일 많이 나가요.',
+        items: pick(byCat('스킨케어')) };
+    }
+    if (kind === 'makeup') {
+      return { say: '메이크업 코너예요. 쿠션·마스카라처럼 손이 자주 가는 것부터 보여 드릴게요.',
+        items: pick(byCat('메이크업')) };
+    }
+    if (kind === 'hair') {
+      return { say: '헤어·바디와 클렌징이에요. 샴푸·트리트먼트는 큰 용량이 남이에요.',
+        items: pick(byCat('헤어·바디', '클렌징')) };
     }
     if (kind === 'beauty') {
       var ol = byMall('올리브영');
-      var faves = ol.filter(function (i) { return /크림|로션|세럼|마스크|앰플|클렌징/.test(i.name); });
-      return { say: '올영 어워즈에서 보습 라인만 추렸어요. 건조한 날 제일 많이 나가는 것들이에요.',
-        items: pick(faves.concat(ol)) };
+      return { say: '올영 어워즈 12선은 1F 뷰티관에 있어요. 스킨케어부터 보실까요?',
+        items: pick(ol) };
     }
     if (kind === 'travel') {
-      return { say: '겨울 호캉스는 마이리얼트립 숙소·티켓으로 준비했어요. 4F 여행 부스에서 보세요.',
-        items: pick(byMall('마이리얼트립')) };
+      return { say: '겨울 호캉스는 마이리얼트립 숙소·티켓으로 준비했어요. 4F 여행 코너에서 보세요.',
+        items: pick(byCat('여행')) };
     }
     if (kind === 'free') {
       var free = all.filter(function (i) { return i.mall === '리틀리' || (i.price === 0 || i.price_label === '무료'); });
-      return { say: '무료로 바로 받으실 수 있는 워크지예요. 집에서 인쇄해서 쓰시면 됩니다.',
+      return { say: '무료로 바로 받으실 수 있는 워크지예요. 5F 문화센터에서 인쇄해서 쓰시면 됩니다.',
         items: pick(free) };
     }
     if (kind === 'kmong') {
@@ -734,18 +820,26 @@
         items: pick(byMall('크몽')) };
     }
     if (kind === 'living') {
-      return { say: '살림은 묶음이 싸요. 오늘 4F에서 많이 나간 것만 골랐습니다.', items: pick(byFloor('4F')) };
+      return { say: '생활용품은 4F에 모았어요. 세제·주방은 묶음이 싸요.', items: pick(byCat('생활용품')) };
+    }
+    if (kind === 'appliance') {
+      return { say: '가전과 침구는 4F 뒤쪽이에요. 큰 건 방문설치 여부를 확인하세요.',
+        items: pick(byCat('가전', '가구·침구')) };
     }
     if (kind === 'stationery') {
-      return { say: '문구·학용품은 3F에 있어요. 이번 주 많이 담긴 것부터 보여 드릴게요.', items: pick(byFloor('3F')) };
+      return { say: '문구·학용품은 3F 도서·문구 코너에 있어요.', items: pick(byCat('도서·문구')) };
     }
     if (kind === 'outer') {
-      return { say: '겨울 아우터만 따로 봤어요. 후기 많은 순으로 골랐습니다.',
-        items: pick(rateSort(all.filter(function (i) { return /패딩|코트|자켓|점퍼|무스탕|플리스/.test(i.name); }))) };
+      return { say: '겨울 아우터만 따로 봤어요. 2F 아우터 코너, 후기 많은 순입니다.',
+        items: pick(byCat('아우터')) };
     }
     if (kind === 'pants') {
       return { say: '팬츠는 핏이 중요하니 후기 많은 것부터 보여 드릴게요.',
-        items: pick(rateSort(all.filter(function (i) { return /팬츠|슬랙스|데님|바지/.test(i.name); }))) };
+        items: pick(byCat('팬츠')) };
+    }
+    if (kind === 'knit') {
+      return { say: '니트·가디건은 2F 안쪽에 있어요. 겨울엔 이 코너가 제일 붐벼요.',
+        items: pick(byCat('니트·가디건')) };
     }
     if (kind === 'search') {
       return { say: '찾으시는 걸 직접 입력해 주세요. 예: 패딩, 쿠션, 로션, 워크지', items: [] };
@@ -797,7 +891,8 @@
     if (!q) return;
     var hits = pick(DATA.items.filter(function (it) {
       var f = DATA.floors.filter(function (x) { return x.id === it.floor; })[0];
-      var hay = (it.name + ' ' + (it.tag || '') + ' ' + it.mall + ' ' + (it.note || '') + ' ' +
+      var hay = (it.name + ' ' + (it.tag || '') + ' ' + it.mall + ' ' + (it.category || '') + ' ' +
+        (it.via || '') + ' ' + it.floor + ' ' + (it.note || '') + ' ' +
         (it.price_label || '') + ' ' + (f ? f.name + ' ' + f.sub : '')).toLowerCase();
       return q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) > -1; });
     }));
@@ -913,7 +1008,7 @@
     })
     .then(function (d) {
       DATA = d;
-      document.title = '은희백화점 — ' + d.items.length + '개 층별 특가';
+      document.title = '더모아 백화점 — ' + d.items.length + '개 층별 특가';
       var lb = $('lbItems');
       if (lb) lb.textContent = d.items.length;
       var lf = $('lbFloors');

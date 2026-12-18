@@ -4,49 +4,49 @@
   {
    "id": "B1F",
    "label": "B1F",
-   "name": "행사장",
-   "sub": "오늘특가 · 마감세일",
-   "desc": "할인율 높은 특가만 모은 오늘의 행사장. 무신사 60% 마감, 애드픽 초특가, 골드박스, 기간 한정 공구.",
+   "name": "행사장·식품·핫딜관",
+   "sub": "골드박스 · 마감세일 · 식품",
+   "desc": "오늘 바로 나가는 특가만 모은 행사장. 골드박스 가전·생활, 무신사 60% 마감, 비비고·햇반 간편식과 초특가 핫딜까지.",
    "emoji": "🎪"
   },
   {
    "id": "1F",
    "label": "1F",
-   "name": "의류·패션관",
-   "sub": "무신사 · 노스페이스",
-   "desc": "무신사 스탠다드 20% 부스트 큐레이터 14종과 단독 선발매. 카드 누르면 해당 상품으로 바로 이동해요.",
-   "emoji": "🧥"
+   "name": "뷰티·잡화·선물관",
+   "sub": "올리브영 · 카카오 선물하기",
+   "desc": "백화점 1층은 뷰티부터. 스킨케어·메이크업·클렌징·헤어바디를 나눠 진열하고, 선물용 잡화는 카카오 선물하기 코너에 모았어요.",
+   "emoji": "💄"
   },
   {
    "id": "2F",
    "label": "2F",
-   "name": "키즈·육아관",
-   "sub": "쿠팡 · 무료 워크지",
-   "desc": "장난감·이유식·물티슈·아기 칫솔까지 육아용품 특가와 무료 워크지·놀이방.",
-   "emoji": "🧸"
+   "name": "패션·의류관",
+   "sub": "무신사 · 아우터 · 팬츠",
+   "desc": "무신사 스탠다드 아우터·팬츠·니트를 종류별로. 후기 많은 핏부터 보여 드릴게요.",
+   "emoji": "🧥"
   },
   {
    "id": "3F",
    "label": "3F",
-   "name": "문구·선물·뷰티관",
-   "sub": "올리브영 · 카카오 선물하기",
-   "desc": "올리브영 어워즈 12선, 카카오 선물하기 큐레이터, 학용품·뷰티 특가.",
-   "emoji": "🎁"
+   "name": "키즈·유아관",
+   "sub": "유아완구 · 아동복 · 도서 · 육아용품",
+   "desc": "완구, 아동복, 그림책·문구, 이유식·물티슈까지. 아이 물건은 이 층에서 한 번에 끝내세요.",
+   "emoji": "🧸"
   },
   {
    "id": "4F",
    "label": "4F",
-   "name": "살림·생활·여행관",
-   "sub": "쿠팡 · 마이리얼트립",
-   "desc": "살림·생활 특가와 숙소·티켓. 여행은 마이리얼트립 파트너 링크로 바로.",
+   "name": "리빙·가전·여행관",
+   "sub": "생활용품 · 가전 · 마이리얼트립",
+   "desc": "세제·주방·침구 같은 살림과 세탁기·밥솥 가전, 그리고 겨울 호캉스 숙소·티켓까지.",
    "emoji": "🧺"
   },
   {
    "id": "5F",
    "label": "5F",
    "name": "문화센터",
-   "sub": "크몽 · 무료 체험 클래스",
-   "desc": "내가 만든 실무 템플릿(크몽)과 아이 무료 워크지(리틀리)를 한 자리에.",
+   "sub": "크몽 템플릿 · 무료 워크지",
+   "desc": "내가 만든 실무 템플릿(크몽)과 아이 무료 워크지(리틀리). 출력해서 바로 쓰는 자료만 모았어요.",
    "emoji": "🎓"
   }
  ],
@@ -62,7 +62,8 @@
    "url": "https://www.musinsa.com/curator/goods/yfTUpRrX",
    "tag": "무신사 스탠다드 · 60% 마감세일",
    "hot": true,
-   "note": "평점 4.8 · 후기 384"
+   "note": "평점 4.8 · 후기 384",
+   "category": "마감세일"
   },
   {
    "floor": "B1F",
@@ -75,7 +76,8 @@
    "url": "https://www.musinsa.com/curator/goods/YLcIqdiC",
    "tag": "무신사 스탠다드 · 60% 마감세일",
    "hot": true,
-   "note": "평점 4.8 · 후기 749"
+   "note": "평점 4.8 · 후기 749",
+   "category": "마감세일"
   },
   {
    "floor": "B1F",
@@ -88,7 +90,8 @@
    "url": "https://www.musinsa.com/curator/goods/rsljHJ1N",
    "tag": "무신사 스탠다드 · 43%",
    "hot": true,
-   "note": "평점 4.8 · 후기 755"
+   "note": "평점 4.8 · 후기 755",
+   "category": "마감세일"
   },
   {
    "floor": "B1F",
@@ -101,7 +104,8 @@
    "url": "https://www.musinsa.com/curator/goods/n5kOLrSz",
    "tag": "무신사 스탠다드 · 43%",
    "hot": true,
-   "note": "평점 4.8 · 후기 119"
+   "note": "평점 4.8 · 후기 119",
+   "category": "마감세일"
   },
   {
    "floor": "B1F",
@@ -114,7 +118,8 @@
    "url": "https://www.musinsa.com/curator/goods/Fi5A8UCY",
    "tag": "무신사 스탠다드 우먼 · 40%",
    "hot": true,
-   "note": "평점 4.8 · 후기 1,202"
+   "note": "평점 4.8 · 후기 1,202",
+   "category": "마감세일"
   },
   {
    "floor": "B1F",
@@ -127,7 +132,8 @@
    "url": "https://www.musinsa.com/curator/goods/a3EIVUEK",
    "tag": "무신사 스탠다드 우먼 · 40%",
    "hot": true,
-   "note": "평점 4.7 · 후기 1,748"
+   "note": "평점 4.7 · 후기 1,748",
+   "category": "마감세일"
   },
   {
    "floor": "B1F",
@@ -139,7 +145,8 @@
    "tag": "가전디지털 · 로켓",
    "hot": true,
    "note": "골드박스",
-   "orig": null
+   "orig": null,
+   "category": "골드박스"
   },
   {
    "floor": "B1F",
@@ -151,7 +158,8 @@
    "tag": "가전디지털 · 로켓",
    "hot": true,
    "note": "골드박스",
-   "orig": null
+   "orig": null,
+   "category": "골드박스"
   },
   {
    "floor": "B1F",
@@ -163,7 +171,8 @@
    "tag": "가구/홈인테리어 · 로켓",
    "hot": true,
    "note": "골드박스",
-   "orig": null
+   "orig": null,
+   "category": "골드박스"
   },
   {
    "floor": "B1F",
@@ -175,11 +184,12 @@
    "tag": "패션의류 · 로켓",
    "hot": true,
    "note": "골드박스",
-   "orig": null
+   "orig": null,
+   "category": "골드박스"
   },
   {
-   "floor": "B1F",
-   "mall": "애드픽",
+   "floor": "1F",
+   "mall": "이유몰",
    "name": "어헤즈 히든테라피 트리트먼트 300ml",
    "price": 2999,
    "orig": 30000,
@@ -188,11 +198,13 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D636787%26amp%253Bcategory%3D035",
    "tag": "이유몰",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "헤어·바디"
   },
   {
-   "floor": "B1F",
-   "mall": "애드픽",
+   "floor": "1F",
+   "mall": "이유몰",
    "name": "어헤즈 폴리니크 프리미엄 스칼프 샴푸 500ml",
    "price": 3999,
    "orig": 38000,
@@ -201,11 +213,13 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663155",
    "tag": "이유몰",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "헤어·바디"
   },
   {
-   "floor": "B1F",
-   "mall": "애드픽",
+   "floor": "1F",
+   "mall": "이유몰",
    "name": "어헤즈 리페어 두피 샴푸 1000ml",
    "price": 4999,
    "orig": 23000,
@@ -214,11 +228,13 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663156%26category%3D035",
    "tag": "이유몰",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "헤어·바디"
   },
   {
    "floor": "B1F",
-   "mall": "애드픽",
+   "mall": "이유몰",
    "name": "채수담 담백한맛/매콤한맛 코인육수 4g x 20정 2종",
    "price": 1999,
    "orig": 19000,
@@ -227,11 +243,13 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=http%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D655747",
    "tag": "이유몰",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
    "floor": "B1F",
-   "mall": "애드픽",
+   "mall": "이유몰",
    "name": "광천김 구운감태김 20g",
    "price": 3999,
    "orig": 12900,
@@ -240,11 +258,13 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663019",
    "tag": "이유몰",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
-   "floor": "B1F",
-   "mall": "애드픽",
+   "floor": "1F",
+   "mall": "이유몰",
    "name": "립아이스 스트로베리 촉촉한 보습립밤 3.5g",
    "price": 1999,
    "orig": 5900,
@@ -253,11 +273,13 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663027",
    "tag": "이유몰",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "스킨케어"
   },
   {
-   "floor": "B1F",
-   "mall": "애드픽",
+   "floor": "4F",
+   "mall": "이유몰",
    "name": "비스카 2in1 키높이 에어써큘레이터 기계식 화이트 VK-PE700AC",
    "price": 39999,
    "orig": 109000,
@@ -266,24 +288,28 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D361205",
    "tag": "이유몰",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "가전"
   },
   {
    "floor": "B1F",
-   "mall": "애드픽",
+   "mall": "CJ더마켓",
    "name": "[박스특가]비비고 저염 사골곰탕 500g, 18개",
    "price": 21513,
    "orig": 44820,
    "rate": 52,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40192135%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D41%26code%3DLP1",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
    "floor": "B1F",
-   "mall": "애드픽",
+   "mall": "11번가",
    "name": "[투썸쿠폰] 드시모네 365 포도향(100억+아연),30포, 3개",
    "price": 61500,
    "orig": 144000,
@@ -292,7 +318,9 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7449827330%3FtrTypeCd%3D42",
    "tag": "11번가",
    "hot": true,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "건강식품"
   },
   {
    "floor": "B1F",
@@ -306,10 +334,11 @@
    "tag": "네이버 브랜드커넥트 공구",
    "hot": true,
    "note": "공구 12/16~12/31 · 수량 소진 시 조기 종료 · 쿠폰 적용 시 113,000원까지",
-   "period": "12/16 ~ 12/31"
+   "period": "12/16 ~ 12/31",
+   "category": "건강식품"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "[시티 레저] 후디드 라이트 다운 재킷 [블랙]",
    "price": 79900,
@@ -319,10 +348,11 @@
    "url": "https://www.musinsa.com/curator/goods/08H6l74I",
    "tag": "무신사 스탠다드",
    "hot": false,
-   "note": "평점 4.9 · 후기 5,883"
+   "note": "평점 4.9 · 후기 5,883",
+   "category": "아우터"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "[시티 레저] 시어 후디드 라이트 다운 재킷 (9 colors)",
    "price": 99900,
@@ -332,10 +362,11 @@
    "url": "https://www.musinsa.com/curator/goods/0cbgQ15o",
    "tag": "무신사 스탠다드",
    "hot": false,
-   "note": "평점 4.9 · 후기 2천+"
+   "note": "평점 4.9 · 후기 2천+",
+   "category": "아우터"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "[시티 레저] 시어 립스탑 후디드 라이트 다운 재킷 [머드 베이지]",
    "price": 123390,
@@ -345,10 +376,11 @@
    "url": "https://www.musinsa.com/curator/goods/5gD4lCIr",
    "tag": "무신사 스탠다드",
    "hot": false,
-   "note": "평점 4.9 · 후기 389"
+   "note": "평점 4.9 · 후기 389",
+   "category": "아우터"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "[시티 레저] 우먼즈 시어 후디드 라이트 다운 재킷 [클라우디 블루]",
    "price": 116090,
@@ -358,10 +390,11 @@
    "url": "https://www.musinsa.com/curator/goods/EkqLoyhs",
    "tag": "무신사 스탠다드 우먼",
    "hot": false,
-   "note": "평점 4.9 · 후기 1천+"
+   "note": "평점 4.9 · 후기 1천+",
+   "category": "아우터"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "[시티 레저] 우먼즈 시어 립스탑 후디드 라이트 다운 재킷 [블랙]",
    "price": 97890,
@@ -371,10 +404,11 @@
    "url": "https://www.musinsa.com/curator/goods/mlmZh6gh",
    "tag": "무신사 스탠다드 우먼",
    "hot": false,
-   "note": "평점 4.9 · 후기 90"
+   "note": "평점 4.9 · 후기 90",
+   "category": "아우터"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "우먼즈 데일리 푸퍼 숏 패딩 재킷 [아이보리]",
    "price": 47890,
@@ -384,10 +418,11 @@
    "url": "https://www.musinsa.com/curator/goods/Fi5A8UCY",
    "tag": "무신사 스탠다드 우먼",
    "hot": true,
-   "note": "평점 4.8 · 후기 1,202"
+   "note": "평점 4.8 · 후기 1,202",
+   "category": "아우터"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "와이드 히든 밴딩 슬랙스 [라이트 카키]",
    "price": 34890,
@@ -397,10 +432,11 @@
    "url": "https://www.musinsa.com/curator/goods/ZXeirIOx",
    "tag": "무신사 스탠다드",
    "hot": false,
-   "note": "평점 4.9 · 후기 1천+"
+   "note": "평점 4.9 · 후기 1천+",
+   "category": "팬츠"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "세미 부츠 컷 히든 밴딩 슬랙스 [브라운]",
    "price": 15890,
@@ -410,10 +446,11 @@
    "url": "https://www.musinsa.com/curator/goods/yfTUpRrX",
    "tag": "무신사 스탠다드",
    "hot": true,
-   "note": "평점 4.8 · 후기 384"
+   "note": "평점 4.8 · 후기 384",
+   "category": "팬츠"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "라이트웨이트 세미 와이드 히든 밴딩 슬랙스 [다크 그레이]",
    "price": 15890,
@@ -423,10 +460,11 @@
    "url": "https://www.musinsa.com/curator/goods/YLcIqdiC",
    "tag": "무신사 스탠다드",
    "hot": true,
-   "note": "평점 4.8 · 후기 749"
+   "note": "평점 4.8 · 후기 749",
+   "category": "팬츠"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "휩코드 커브드 히든 밴딩 슬랙스 [블랙]",
    "price": 49900,
@@ -436,10 +474,11 @@
    "url": "https://www.musinsa.com/curator/goods/CemI2HxP",
    "tag": "무신사 스탠다드",
    "hot": false,
-   "note": "평점 4.9 · 후기 281"
+   "note": "평점 4.9 · 후기 281",
+   "category": "팬츠"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "우먼즈 헤비웨이트 속기모 하이 웨이스트 와이드 히든 밴딩 슬랙스 [블랙]",
    "price": 35890,
@@ -449,10 +488,11 @@
    "url": "https://www.musinsa.com/curator/goods/a3EIVUEK",
    "tag": "무신사 스탠다드 우먼",
    "hot": true,
-   "note": "평점 4.7 · 후기 1,748"
+   "note": "평점 4.7 · 후기 1,748",
+   "category": "팬츠"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "[빅토리아 울] 리브드 후디드 니트 집업 [블랙]",
    "price": 51190,
@@ -462,10 +502,11 @@
    "url": "https://www.musinsa.com/curator/goods/n5kOLrSz",
    "tag": "무신사 스탠다드",
    "hot": true,
-   "note": "평점 4.8 · 후기 119"
+   "note": "평점 4.8 · 후기 119",
+   "category": "니트·가디건"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "[빅토리아 울] 라운드 넥 크롭 가디건 (4 colors)",
    "price": 45990,
@@ -475,10 +516,11 @@
    "url": "https://www.musinsa.com/curator/goods/1jHZPTHX",
    "tag": "무신사 스탠다드",
    "hot": true,
-   "note": "평점 4.9 · 후기 1천+"
+   "note": "평점 4.9 · 후기 1천+",
+   "category": "니트·가디건"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "무신사",
    "name": "[빅토리아 울] 미니멀 리브드 크루 넥 니트 [블랙]",
    "price": 33990,
@@ -488,10 +530,11 @@
    "url": "https://www.musinsa.com/curator/goods/rsljHJ1N",
    "tag": "무신사 스탠다드",
    "hot": true,
-   "note": "평점 4.8 · 후기 755"
+   "note": "평점 4.8 · 후기 755",
+   "category": "니트·가디건"
   },
   {
-   "floor": "1F",
+   "floor": "2F",
    "mall": "쿠팡",
    "name": "폴햄 남성용 무브 덕다운 숏 패딩 PHF4JP1760",
    "price": 53650,
@@ -500,10 +543,11 @@
    "tag": "패션의류 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "아우터"
   },
   {
-   "floor": "1F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "오즈맘 유아동용 캐릭터 가제 손수건 10p 세트",
    "price": 6440,
@@ -512,10 +556,11 @@
    "tag": "패션의류 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "아동복"
   },
   {
-   "floor": "1F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "베이비베어 가제무지 면 손수건 10p",
    "price": 5990,
@@ -524,10 +569,11 @@
    "tag": "패션의류 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "아동복"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "캐치티니핑 쥬얼스타폰",
    "price": 94400,
@@ -536,10 +582,11 @@
    "tag": "완구/취미 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "유아완구"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "코리아보드게임즈 아미고 할리갈리 순발력 게임",
    "price": 15200,
@@ -548,10 +595,11 @@
    "tag": "완구/취미 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "유아완구"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "다다랜드 페이스 체인지 루빅큐브 순발력 게임",
    "price": 3290,
@@ -560,10 +608,11 @@
    "tag": "완구/취미 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "유아완구"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "오볼 오리지널 소 아기공",
    "price": 7500,
@@ -572,10 +621,11 @@
    "tag": "완구/취미 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "유아완구"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "포켓몬스터 라이팅 요요",
    "price": 6000,
@@ -584,10 +634,11 @@
    "tag": "완구/취미 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "유아완구"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "캐치티니핑 티니핑 노트북",
    "price": 111800,
@@ -596,10 +647,11 @@
    "tag": "완구/취미 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "유아완구"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "키즈클레이",
    "price": 8870,
@@ -608,10 +660,11 @@
    "tag": "완구/취미 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "유아완구"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "퍼기 큐피드 손목 치발기 세트",
    "price": 11300,
@@ -620,10 +673,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "퍼기 유아용 자기주도 이유식 긴팔형 턱받이",
    "price": 21900,
@@ -632,10 +686,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "아띠래빗 일회용 방수 턱받이",
    "price": 14780,
@@ -644,10 +699,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "베이비뵨 스몰 베이비 빕 이유식 턱받이",
    "price": 27000,
@@ -656,10 +712,11 @@
    "tag": "출산/유아",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "밤부베베 대나무 시그니처 사각 천기저귀",
    "price": 36900,
@@ -668,10 +725,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "네이쳐러브메레 오리지널 수유패드",
    "price": 7900,
@@ -680,10 +738,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "닥터노아 미세플라스틱 안심 대나무 유아 아기 칫솔 1단계",
    "price": 19800,
@@ -692,10 +751,11 @@
    "tag": "생활용품 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "KC인증 베이비핏 360도 양면 유아용 순면 턱받이 7종세트 기본선물포장",
    "price": 18600,
@@ -704,10 +764,11 @@
    "tag": "패션의류 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "설레발 유아용 미끄럼방지 논슬립 타이즈",
    "price": 7500,
@@ -716,10 +777,11 @@
    "tag": "패션잡화 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "아동복"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "리벤스 유아용 시그니처 블루 도톰한 엠보싱 물티슈 캡형",
    "price": 12150,
@@ -728,10 +790,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "그린핑거 유아용품용 데일리 클린티슈 50p",
    "price": 15960,
@@ -740,10 +803,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "세타필 베이비 젠틀 바디워시 앤 샴푸",
    "price": 10920,
@@ -752,10 +816,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "2F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "존슨즈 베이비 로션 핑크",
    "price": 9320,
@@ -764,7 +829,8 @@
    "tag": "출산/유아 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
    "floor": "3F",
@@ -776,7 +842,8 @@
    "tag": "문구/사무용품 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "유아완구"
   },
   {
    "floor": "3F",
@@ -788,7 +855,8 @@
    "tag": "문구/사무용품 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "도서·문구"
   },
   {
    "floor": "3F",
@@ -800,10 +868,11 @@
    "tag": "문구/사무용품 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "도서·문구"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "케라시스 히트 액티브 극손상 바르는 트리트먼트",
    "price": 16990,
@@ -812,10 +881,11 @@
    "tag": "뷰티 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "라네즈 립 슬리핑 마스크 베리 20g + 미니 3g x 2p 세트",
    "price": 13900,
@@ -824,10 +894,11 @@
    "tag": "뷰티 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "세타필 모이스춰라이징 로션",
    "price": 11150,
@@ -836,10 +907,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "라운드랩 독도 토너",
    "price": 12300,
@@ -848,10 +920,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "닥터지 블랙 스네일 크림 듀오",
    "price": 19530,
@@ -860,10 +933,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "웰라쥬 리얼 히알루로닉 블루 앰플",
    "price": 18600,
@@ -872,10 +946,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "비플레인 녹두 약산성 클렌징폼 120ml + 80ml 기획세트",
    "price": 19300,
@@ -884,10 +959,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "클렌징"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "바세린 립테라피 스틱",
    "price": 4480,
@@ -896,10 +972,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "티스 딥 오프 클렌징 오일",
    "price": 8370,
@@ -908,10 +985,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "클렌징"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "바스로망 입욕제 히노끼",
    "price": 9700,
@@ -920,10 +998,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "세타필 모이스춰라이징 크림",
    "price": 17180,
@@ -932,10 +1011,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "도브 Miffy 뷰티너리싱 바디워시",
    "price": 6500,
@@ -944,10 +1024,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "미쟝센 쉽고 빠른 거품 염색 새치전용",
    "price": 11140,
@@ -956,10 +1037,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "리엔 흑모비책 새치염색 크림",
    "price": 9560,
@@ -968,10 +1050,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "고운발 명품 크림",
    "price": 5000,
@@ -980,10 +1063,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "크리스마 더마랩 3코튼 엠보 화장솜",
    "price": 6900,
@@ -992,10 +1076,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "쿠팡",
    "name": "온더바디 코튼풋 발을 씻자 풋샴푸 레몬민트향",
    "price": 6400,
@@ -1004,10 +1089,11 @@
    "tag": "뷰티 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "메디힐 에센셜 마스크팩 10+1매/10매 7종 골라담기",
    "price": 10000,
@@ -1018,10 +1104,11 @@
    "url": "https://oy.run/2Rp0tDjgsW1jAY",
    "tag": "올리브영 어워즈",
    "hot": true,
-   "note": "12/16 기준 · 2026-12-16 기준"
+   "note": "12/16 기준 · 2026-12-16 기준",
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "에스트라 아토베리어365 크림 80ml 어워즈 한정기획",
    "price": 25500,
@@ -1032,10 +1119,11 @@
    "url": "https://oy.run/y6LpOQKN9eL08p",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "12/16 기준 · 2026-12-16 기준"
+   "note": "12/16 기준 · 2026-12-16 기준",
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "토리든 다이브인 저분자 히알루론산 세럼 50ml 어워즈 한정기획",
    "price": 35200,
@@ -1046,10 +1134,11 @@
    "url": "https://oy.run/IaiSSUjzGvIqOT",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "세럼 190ml 기획 · 2026-12-16 기준"
+   "note": "세럼 190ml 기획 · 2026-12-16 기준",
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "정샘물 에센셜 스킨 누더 쿠션 어워즈 기획",
    "price": 38400,
@@ -1060,10 +1149,11 @@
    "url": "https://oy.run/AHHHuLsaZGWCfE",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "12/16 기준 · 2026-12-16 기준"
+   "note": "12/16 기준 · 2026-12-16 기준",
+   "category": "메이크업"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "비플레인 녹두 약산성 클렌징폼 160ml 어워즈 기획",
    "price": 24900,
@@ -1074,10 +1164,11 @@
    "url": "https://oy.run/I0rjFBzJaApK9y",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "12/16 기준 · 2026-12-16 기준"
+   "note": "12/16 기준 · 2026-12-16 기준",
+   "category": "클렌징"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "어노브 하이드라코트 글로우 헤어 마스크 200ml 기획/단품",
    "price": 16200,
@@ -1088,10 +1179,11 @@
    "url": "https://oy.run/mdGoboKowdpD2U",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "12/16 하루특가 · 2026-12-16 기준"
+   "note": "12/16 하루특가 · 2026-12-16 기준",
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "일리윤 세라마이드 아토 로션 어워즈기획 600ml+334ml",
    "price": 25000,
@@ -1102,10 +1194,11 @@
    "url": "https://oy.run/bRENIqfcYb73K0",
    "tag": "올리브영 어워즈",
    "hot": true,
-   "note": "12/16 기준 · 2026-12-16 기준"
+   "note": "12/16 기준 · 2026-12-16 기준",
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "셀리맥스 더 비타 A 레티날 샷 타이트닝 듀얼 크림 50ml",
    "price": 27900,
@@ -1116,10 +1209,11 @@
    "url": "https://oy.run/gu8A7BmkZ4kVP8",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "12/16 기준 · 2026-12-16 기준"
+   "note": "12/16 기준 · 2026-12-16 기준",
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "어노브 딥 데미지 리페어 헤어 마스크 320ml 더블/듀오 기획",
    "price": 29800,
@@ -1130,10 +1224,11 @@
    "url": "https://oy.run/OeO8YLYS4ib6EP",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "듀오 29,800원 · 2026-12-16 기준"
+   "note": "듀오 29,800원 · 2026-12-16 기준",
+   "category": "헤어·바디"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "에스트라 아토베리어365 로션 150ml 기획",
    "price": 26700,
@@ -1144,10 +1239,11 @@
    "url": "https://oy.run/vLPEn9yq76tVS7",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "크림+로션 52,200원 · 2026-12-16 기준"
+   "note": "크림+로션 52,200원 · 2026-12-16 기준",
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "닥터지 레드블레미쉬 클리어 수딩크림 EX 70ml 기획",
    "price": 25600,
@@ -1158,10 +1254,11 @@
    "url": "https://oy.run/OBS7SEuXqQzzds",
    "tag": "올리브영 어워즈",
    "hot": true,
-   "note": "12/16 기준 · 2026-12-16 기준"
+   "note": "12/16 기준 · 2026-12-16 기준",
+   "category": "스킨케어"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "올리브영",
    "name": "헤라 블랙 쿠션 파운데이션 10 Colors 본품+리필 기획",
    "price": 62900,
@@ -1172,10 +1269,11 @@
    "url": "https://oy.run/u6hR4SWeasvsm5",
    "tag": "올리브영 어워즈",
    "hot": false,
-   "note": "쿠폰 적용 59,760원 · 2026-12-16 기준"
+   "note": "쿠폰 적용 59,760원 · 2026-12-16 기준",
+   "category": "메이크업"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "카카오",
    "name": "[단독] 부이 붕어빵 손난로 핫팩 보조배터리 충전식 휴대용",
    "price": 24900,
@@ -1184,10 +1282,11 @@
    "tag": "카카오 선물하기 큐레이터",
    "hot": false,
    "note": "발급 시점 24,900원대 · 예상 수익 9%",
-   "orig": null
+   "orig": null,
+   "category": "선물·잡화"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "카카오",
    "name": "알파카&웰시코기 온수찜질기",
    "price": 23900,
@@ -1196,10 +1295,11 @@
    "tag": "카카오 선물하기 큐레이터",
    "hot": false,
    "note": "발급 시점 24,900원대 · 예상 수익 9%",
-   "orig": null
+   "orig": null,
+   "category": "선물·잡화"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "카카오",
    "name": "짱구 온천 가습기",
    "price": 24900,
@@ -1208,10 +1308,11 @@
    "tag": "카카오 선물하기 큐레이터",
    "hot": false,
    "note": "발급 시점 24,900원대 · 예상 수익 9%",
-   "orig": null
+   "orig": null,
+   "category": "선물·잡화"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "카카오",
    "name": "단미 미니 라면포트",
    "price": 25900,
@@ -1220,10 +1321,11 @@
    "tag": "카카오 선물하기 큐레이터",
    "hot": false,
    "note": "발급 시점 24,900원대 · 예상 수익 9%",
-   "orig": null
+   "orig": null,
+   "category": "선물·잡화"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "카카오",
    "name": "미니덕트 음파 렌즈 클린버블 렌즈 세척기",
    "price": 19700,
@@ -1232,10 +1334,11 @@
    "tag": "카카오 선물하기 큐레이터",
    "hot": false,
    "note": "발급 시점 24,900원대 · 예상 수익 9%",
-   "orig": null
+   "orig": null,
+   "category": "선물·잡화"
   },
   {
-   "floor": "3F",
+   "floor": "1F",
    "mall": "카카오",
    "name": "레고 40809 진저브레드 하우스",
    "price": 59900,
@@ -1244,11 +1347,12 @@
    "tag": "카카오 선물하기 큐레이터",
    "hot": false,
    "note": "발급 시점 24,900원대 · 예상 수익 9%",
-   "orig": null
+   "orig": null,
+   "category": "선물·잡화"
   },
   {
-   "floor": "3F",
-   "mall": "애드픽",
+   "floor": "1F",
+   "mall": "11번가",
    "name": "[NEW] 키스미 히로인메이크 컬 킵 마스카라 베이스 앤 픽서",
    "price": 13580,
    "orig": 15000,
@@ -1257,11 +1361,13 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6578403171%3FtrTypeCd%3DPW102%26trCtgrNo%3D585021%26checkCtlgPrd%3Dtrue%26couponPriceYn%3DY",
    "tag": "11번가",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "메이크업"
   },
   {
-   "floor": "3F",
-   "mall": "애드픽",
+   "floor": "1F",
+   "mall": "11번가",
    "name": "[키스미] 히로인메이크 프라임 리퀴드 아이라이너 리치 킵",
    "price": 17050,
    "orig": 18000,
@@ -1270,7 +1376,9 @@
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6054266913%3FtrTypeCd%3D42",
    "tag": "11번가",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "메이크업"
   },
   {
    "floor": "4F",
@@ -1282,7 +1390,8 @@
    "tag": "생활용품 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "생활용품"
   },
   {
    "floor": "4F",
@@ -1294,7 +1403,8 @@
    "tag": "생활용품 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "생활용품"
   },
   {
    "floor": "4F",
@@ -1306,7 +1416,8 @@
    "tag": "생활용품 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "생활용품"
   },
   {
    "floor": "4F",
@@ -1318,7 +1429,8 @@
    "tag": "생활용품 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "생활용품"
   },
   {
    "floor": "4F",
@@ -1330,7 +1442,8 @@
    "tag": "생활용품 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "생활용품"
   },
   {
    "floor": "4F",
@@ -1342,7 +1455,8 @@
    "tag": "가구/홈인테리어 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "가구·침구"
   },
   {
    "floor": "4F",
@@ -1354,7 +1468,8 @@
    "tag": "가구/홈인테리어 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "가구·침구"
   },
   {
    "floor": "4F",
@@ -1366,7 +1481,8 @@
    "tag": "가전디지털 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "가전"
   },
   {
    "floor": "4F",
@@ -1378,7 +1494,8 @@
    "tag": "가전디지털 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "가전"
   },
   {
    "floor": "4F",
@@ -1390,7 +1507,8 @@
    "tag": "생활용품 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "생활용품"
   },
   {
    "floor": "4F",
@@ -1402,7 +1520,8 @@
    "tag": "생활용품 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "생활용품"
   },
   {
    "floor": "4F",
@@ -1414,10 +1533,11 @@
    "tag": "생활용품",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "생활용품"
   },
   {
-   "floor": "4F",
+   "floor": "3F",
    "mall": "쿠팡",
    "name": "코멧 오리지널 유아용 아기물티슈 캡형",
    "price": 10890,
@@ -1426,10 +1546,11 @@
    "tag": "출산/유아 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "육아용품"
   },
   {
-   "floor": "4F",
+   "floor": "B1F",
    "mall": "쿠팡",
    "name": "제주삼다수 그린 무라벨",
    "price": 9150,
@@ -1438,10 +1559,11 @@
    "tag": "식품 · 로켓",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
+   "floor": "B1F",
    "mall": "쿠팡",
    "name": "햇반 백미밥",
    "price": 14670,
@@ -1450,10 +1572,11 @@
    "tag": "식품",
    "hot": false,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
+   "floor": "B1F",
    "mall": "쿠팡",
    "name": "곰곰 아메리카노 다크로스트",
    "price": 10570,
@@ -1462,111 +1585,128 @@
    "tag": "식품 · 로켓",
    "hot": true,
    "note": "",
-   "orig": null
+   "orig": null,
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
-   "mall": "애드픽",
+   "floor": "B1F",
+   "mall": "CJ더마켓",
    "name": "[무료배송]그리카야 그릭요거트 100g, 5개+저당 콩포트 5개(복숭아, 2, 딸기, 블루베리, 애플망고)",
    "price": 23920,
    "orig": 29900,
    "rate": 20,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3Fprdcd%3D40215498%26ctgrid%3D%26plnid%3D300001%26giftsetevntid%3D%26areanum%3D17",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
-   "mall": "애드픽",
+   "floor": "B1F",
+   "mall": "CJ더마켓",
    "name": "[무료배송]햇반 스팸김치 440g, 2개+새우 420g, 2개+차돌깍두기볶음밥 410g, 2개 (총6개)",
    "price": 29104,
    "orig": 43440,
    "rate": 33,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223107",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
-   "mall": "애드픽",
+   "floor": "B1F",
+   "mall": "CJ더마켓",
    "name": "[박스특가]비비고 사골곰탕 300g, 30개",
    "price": 30195,
    "orig": 49500,
    "rate": 39,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40184977",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
-   "mall": "애드픽",
+   "floor": "B1F",
+   "mall": "CJ더마켓",
    "name": "[UPCYCLE]햇반 윤기가득쌀밥 210g, 36개",
    "price": 40824,
    "orig": 75600,
    "rate": 46,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40213293",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
-   "mall": "애드픽",
+   "floor": "B1F",
+   "mall": "CJ더마켓",
    "name": "[무료배송]고메 크리스피+오리지널 400g+치즈크리스피+통모짜핫도그 340g (총4개)",
    "price": 28411,
    "orig": 38920,
    "rate": 27,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223108",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
-   "mall": "애드픽",
+   "floor": "B1F",
+   "mall": "CJ더마켓",
    "name": "비비고 연어 스테이크 60g, 5개",
    "price": 34573,
    "orig": 44900,
    "rate": 23,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40224101",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
-   "mall": "애드픽",
+   "floor": "B1F",
+   "mall": "CJ더마켓",
    "name": "햇반컵반 골라담기",
    "price": 4980,
    "orig": null,
    "rate": null,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002718%26amp%253BplnId%3D300004%26amp%253BareaNum%3D1",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
-   "floor": "4F",
-   "mall": "애드픽",
+   "floor": "B1F",
+   "mall": "CJ더마켓",
    "name": "인기 후랑크/비엔나 골라담기",
    "price": 2080,
    "orig": null,
    "rate": null,
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3DS0005634",
-   "tag": "CJ 더 마켓",
+   "tag": "CJ더마켓",
    "hot": false,
-   "note": ""
+   "note": "",
+   "via": "애드픽",
+   "category": "식품·간식"
   },
   {
    "floor": "4F",
@@ -1578,7 +1718,8 @@
    "hot": false,
    "note": "요금은 날짜·객실에 따라 달라요 · 결제 전 상품 페이지에서 확인",
    "price": null,
-   "orig": null
+   "orig": null,
+   "category": "여행"
   },
   {
    "floor": "4F",
@@ -1590,7 +1731,8 @@
    "hot": false,
    "note": "요금은 날짜·객실에 따라 달라요 · 결제 전 상품 페이지에서 확인",
    "price": null,
-   "orig": null
+   "orig": null,
+   "category": "여행"
   },
   {
    "floor": "4F",
@@ -1602,7 +1744,8 @@
    "hot": false,
    "note": "요금은 날짜·객실에 따라 달라요 · 결제 전 상품 페이지에서 확인",
    "price": null,
-   "orig": null
+   "orig": null,
+   "category": "여행"
   },
   {
    "floor": "4F",
@@ -1614,7 +1757,8 @@
    "hot": false,
    "note": "요금은 날짜·객실에 따라 달라요 · 결제 전 상품 페이지에서 확인",
    "price": null,
-   "orig": null
+   "orig": null,
+   "category": "여행"
   },
   {
    "floor": "4F",
@@ -1626,7 +1770,8 @@
    "hot": false,
    "note": "요금은 날짜·객실에 따라 달라요 · 결제 전 상품 페이지에서 확인",
    "price": null,
-   "orig": null
+   "orig": null,
+   "category": "여행"
   },
   {
    "floor": "4F",
@@ -1638,7 +1783,8 @@
    "hot": false,
    "note": "요금은 날짜·객실에 따라 달라요 · 결제 전 상품 페이지에서 확인",
    "price": null,
-   "orig": null
+   "orig": null,
+   "category": "여행"
   },
   {
    "floor": "4F",
@@ -1650,7 +1796,8 @@
    "hot": false,
    "note": "요금은 날짜·객실에 따라 달라요 · 결제 전 상품 페이지에서 확인",
    "price": null,
-   "orig": null
+   "orig": null,
+   "category": "여행"
   },
   {
    "floor": "5F",
@@ -1662,7 +1809,8 @@
    "tag": "판매중",
    "hot": false,
    "note": "크몽 #855058",
-   "orig": null
+   "orig": null,
+   "category": "템플릿·클래스"
   },
   {
    "floor": "5F",
@@ -1674,7 +1822,8 @@
    "tag": "판매중",
    "hot": false,
    "note": "크몽 #855070",
-   "orig": null
+   "orig": null,
+   "category": "템플릿·클래스"
   },
   {
    "floor": "5F",
@@ -1686,7 +1835,8 @@
    "tag": "판매중",
    "hot": false,
    "note": "크몽 #860038",
-   "orig": null
+   "orig": null,
+   "category": "템플릿·클래스"
   },
   {
    "floor": "5F",
@@ -1698,7 +1848,8 @@
    "tag": "판매중",
    "hot": false,
    "note": "크몽 #883370",
-   "orig": null
+   "orig": null,
+   "category": "템플릿·클래스"
   },
   {
    "floor": "5F",
@@ -1711,7 +1862,8 @@
    "tag": "무료 PDF · 바로 다운로드",
    "hot": false,
    "note": "결제·주소 입력 없이 바로 받기",
-   "orig": null
+   "orig": null,
+   "category": "무료 워크지"
   },
   {
    "floor": "5F",
@@ -1724,7 +1876,8 @@
    "tag": "무료 PDF · 바로 다운로드",
    "hot": false,
    "note": "결제·주소 입력 없이 바로 받기",
-   "orig": null
+   "orig": null,
+   "category": "무료 워크지"
   },
   {
    "floor": "5F",
@@ -1737,7 +1890,8 @@
    "tag": "무료 PDF · 바로 다운로드",
    "hot": false,
    "note": "결제·주소 입력 없이 바로 받기",
-   "orig": null
+   "orig": null,
+   "category": "무료 워크지"
   },
   {
    "floor": "5F",
@@ -1750,7 +1904,8 @@
    "tag": "무료 PDF · 바로 다운로드",
    "hot": false,
    "note": "결제·주소 입력 없이 바로 받기",
-   "orig": null
+   "orig": null,
+   "category": "무료 워크지"
   },
   {
    "floor": "5F",
@@ -1763,25 +1918,28 @@
    "tag": "무료 PDF · 바로 다운로드",
    "hot": false,
    "note": "결제·주소 입력 없이 바로 받기",
-   "orig": null
+   "orig": null,
+   "category": "무료 워크지"
   },
   {
    "floor": "5F",
-   "mall": "애드픽",
+   "mall": "크몽",
    "name": "크몽에서 인기 프롬프트·템플릿 둘러보기",
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=0e82c&url=https%3A%2F%2Fkmong.com%2F",
-   "tag": "애드픽 · 크몽",
+   "tag": "크몽 · 인기 템플릿 둘러보기",
    "hot": false,
    "note": "제휴 링크 경유",
    "price": null,
-   "orig": null
+   "orig": null,
+   "via": "애드픽",
+   "category": "템플릿·클래스"
   }
  ],
  "malls": [
   {
    "name": "쿠팡",
-   "desc": "로켓배송·골드박스 특가 전체",
+   "desc": "로켓배송·골드박스 특가 63선",
    "url": "https://eunhee-log.github.io/eunhee-pay-calc/coupang/",
    "color": "#e6332a",
    "tag": "특가관",
@@ -1789,9 +1947,9 @@
   },
   {
    "name": "무신사",
-   "desc": "무탠다드 14종 큐레이터",
+   "desc": "무탠다드 20종 큐레이터",
    "url": "https://eunhee-log.github.io/eunhee-pay-calc/musinsa/",
-   "color": "#111111",
+   "color": "#1a1a1a",
    "tag": "전체관",
    "search": "https://www.musinsa.com/campaign/mssp_26seasonoff/0"
   },
@@ -1800,15 +1958,15 @@
    "desc": "어워즈 12선 · 쇼핑 큐레이터",
    "url": "https://oy.run/ryOxy6o3pHpT27",
    "color": "#9bc400",
-   "tag": "제휴",
+   "tag": "뷰티",
    "search": ""
   },
   {
    "name": "카카오 선물하기",
    "desc": "큐레이터 5종 + 레고 40809",
    "url": "https://gift.kakao.com/curator?input_channel_id=19950",
-   "color": "#fee500",
-   "tag": "제휴",
+   "color": "#e0b400",
+   "tag": "선물",
    "search": ""
   },
   {
@@ -1816,7 +1974,7 @@
    "desc": "숙소·티켓 7종 (파트너 6785393)",
    "url": "https://myrealt.rip/1Gagu0e",
    "color": "#00b3be",
-   "tag": "제휴",
+   "tag": "여행",
    "search": ""
   },
   {
@@ -1824,20 +1982,84 @@
    "desc": "마고마카 공구 12/16~12/31",
    "url": "https://naver.me/Gi0hcUhV",
    "color": "#03c75a",
-   "tag": "제휴",
+   "tag": "공구",
    "search": ""
   },
   {
-   "name": "애드픽",
-   "desc": "11번가·CJ더마켓·이유몰·SSG·롯데·알리",
-   "url": "https://www.adpick.co.kr/",
-   "color": "#6c5ce7",
-   "tag": "제휴",
+   "name": "11번가",
+   "desc": "뷰티·건강 특가 3선",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2F",
+   "color": "#e8332a",
+   "tag": "뷰티·건강",
+   "search": ""
+  },
+  {
+   "name": "CJ더마켓",
+   "desc": "비비고·햇반 박스특가 9선",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2F",
+   "color": "#e2621b",
+   "tag": "식품",
+   "search": ""
+  },
+  {
+   "name": "이유몰",
+   "desc": "생활·뷰티 초특가 7선",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2F",
+   "color": "#7048e8",
+   "tag": "생활·뷰티",
+   "search": ""
+  },
+  {
+   "name": "트립닷컴",
+   "desc": "호텔 검색",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=2f07c&url=https%3A%2F%2Fkr.trip.com%2Fhotels%2F",
+   "color": "#2f6df6",
+   "tag": "호텔",
+   "search": ""
+  },
+  {
+   "name": "클룩",
+   "desc": "해외 액티비티·티켓",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=b796d&url=https%3A%2F%2Fwww.klook.com%2Fko%2Fattractions%2F",
+   "color": "#ff5722",
+   "tag": "액티비티",
+   "search": ""
+  },
+  {
+   "name": "SSG",
+   "desc": "SSG닷컴 신선·생활",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2F",
+   "color": "#e8172f",
+   "tag": "식품·생활",
+   "search": ""
+  },
+  {
+   "name": "롯데홈쇼핑",
+   "desc": "롯데아이몰 패션·리빙",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=7676b&url=https%3A%2F%2Fwww.lotteimall.com%2F",
+   "color": "#e60013",
+   "tag": "패션·리빙",
+   "search": ""
+  },
+  {
+   "name": "CJ온스타일",
+   "desc": "CJ온스타일 패션·뷰티",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f66b5&url=https%3A%2F%2Fdisplay.cjonstyle.com%2F",
+   "color": "#1e9fd8",
+   "tag": "패션·뷰티",
+   "search": ""
+  },
+  {
+   "name": "알리익스프레스",
+   "desc": "알리 생활·잡화",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=83eca&url=https%3A%2F%2Fko.aliexpress.com%2F",
+   "color": "#ff4747",
+   "tag": "생활·잡화",
    "search": ""
   },
   {
    "name": "크몽",
-   "desc": "내가 만든 실무 템플릿 4종",
+   "desc": "내 템플릿 4종 + 인기 자료",
    "url": "https://kmong.com/gig/860038",
    "color": "#12b886",
    "tag": "내상품",
@@ -1849,78 +2071,6 @@
    "url": "https://litt.ly/eunhee_log",
    "color": "#845ef7",
    "tag": "무료",
-   "search": ""
-  },
-  {
-   "name": "트립닷컴",
-   "desc": "호텔 검색 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=2f07c&url=https%3A%2F%2Fkr.trip.com%2Fhotels%2F",
-   "color": "#0d6efd",
-   "tag": "애드픽",
-   "search": ""
-  },
-  {
-   "name": "클룩",
-   "desc": "해외 액티비티 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=b796d&url=https%3A%2F%2Fwww.klook.com%2Fko%2Fattractions%2F",
-   "color": "#ff5722",
-   "tag": "애드픽",
-   "search": ""
-  },
-  {
-   "name": "SSG",
-   "desc": "SSG닷컴 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2F",
-   "color": "#ff0033",
-   "tag": "애드픽",
-   "search": ""
-  },
-  {
-   "name": "롯데홈쇼핑",
-   "desc": "롯데아이몰 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=7676b&url=https%3A%2F%2Fwww.lotteimall.com%2F",
-   "color": "#e60013",
-   "tag": "애드픽",
-   "search": ""
-  },
-  {
-   "name": "CJ온스타일",
-   "desc": "CJ온스타일 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f66b5&url=https%3A%2F%2Fdisplay.cjonstyle.com%2F",
-   "color": "#00a0e9",
-   "tag": "애드픽",
-   "search": ""
-  },
-  {
-   "name": "알리익스프레스",
-   "desc": "알리 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=83eca&url=https%3A%2F%2Fko.aliexpress.com%2F",
-   "color": "#ff4747",
-   "tag": "애드픽",
-   "search": ""
-  },
-  {
-   "name": "11번가",
-   "desc": "11번가 뷰티·건강 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2F",
-   "color": "#f33",
-   "tag": "애드픽",
-   "search": ""
-  },
-  {
-   "name": "CJ더마켓",
-   "desc": "CJ더마켓 식품 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2F",
-   "color": "#e2621b",
-   "tag": "애드픽",
-   "search": ""
-  },
-  {
-   "name": "이유몰",
-   "desc": "이유몰 초특가 (애드픽)",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2F",
-   "color": "#7048e8",
-   "tag": "애드픽",
    "search": ""
   }
  ],
@@ -1942,7 +2092,7 @@
    "date": "2026-11-29 발급"
   },
   {
-   "name": "애드픽",
+   "name": "애드픽(이유몰·CJ더마켓·11번가)",
    "date": "2026-12-17 06:33:07 KST"
   },
   {
@@ -1962,5 +2112,5 @@
    "date": "2026-12-16"
   }
  ],
- "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 카카오 선물하기, 네이버 브랜드커넥트, 애드픽 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다."
+ "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 카카오 선물하기, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가) 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다."
 }
