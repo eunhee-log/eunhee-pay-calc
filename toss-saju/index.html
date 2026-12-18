@@ -55,14 +55,14 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
 .card{
   background:var(--card);
   border-radius:20px;
-  padding:14px 16px;
+  padding:13px 16px;
   box-shadow:0 1px 2px rgba(23,31,40,.04), 0 6px 18px rgba(23,31,40,.05);
-  margin-bottom:10px;
+  margin-bottom:9px;
 }
 .label{display:block; font-size:13px; font-weight:700; color:var(--sub); letter-spacing:-.01em}
 
 /* ---------- 입력 화면 ---------- */
-.in-top{text-align:center; padding:6px 0 15px}
+.in-top{text-align:center; padding:4px 0 12px}
 .in-ico{
   width:92px; height:92px; border-radius:50%; overflow:hidden; margin:0 auto 11px;
   background:#FFFDF8; box-shadow:0 6px 18px rgba(23,31,40,.12), 0 0 0 1px rgba(255,255,255,.9) inset;
@@ -117,13 +117,16 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
 .cta{
   width:100%; border:0; border-radius:16px; background:var(--blue); color:#fff;
   font-size:16.5px; font-weight:800; letter-spacing:-.02em;
-  padding:17px 0; margin-top:2px; cursor:pointer;
+  padding:16px 0; margin-top:2px; cursor:pointer;
   box-shadow:0 6px 16px rgba(49,130,246,.28);
   transition:transform .12s, box-shadow .15s;
 }
 .cta:active{transform:scale(.985); box-shadow:0 3px 10px rgba(49,130,246,.24)}
-.trust{display:flex; align-items:center; justify-content:center; gap:0; margin:0 0 9px; font-size:12px; font-weight:700; color:var(--muted); letter-spacing:-.01em}
-.fine{margin:10px 0 0; text-align:center; font-size:11.5px; line-height:1.5; color:var(--muted); font-weight:600}
+.prev-t{font-size:12px; font-weight:800; color:var(--muted); margin:0 0 8px}
+.prev-row{display:flex; align-items:center; gap:9px; font-size:13px; font-weight:700; color:var(--sub); margin-top:6px; letter-spacing:-.01em}
+.prev-row i{width:12px; height:12px; border-radius:50%; display:block; flex:0 0 auto; box-shadow:inset 0 1px 0 rgba(255,255,255,.85), 0 1px 3px rgba(23,31,40,.16)}
+.trust{display:flex; align-items:center; justify-content:center; gap:0; margin:0 0 7px; font-size:12px; font-weight:700; color:var(--muted); letter-spacing:-.01em}
+.fine{margin:8px 0 0; text-align:center; font-size:11.5px; line-height:1.5; color:var(--muted); font-weight:600}
 
 /* ---------- 결과 화면 ---------- */
 .res{padding-top:2px; animation:rise .32s ease-out both}
@@ -518,9 +521,6 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
           '<div class="in-ico"><img src="' + IMG_HERO + '" alt="" width="92" height="92"></div>' +
           '<h1 class="in-title">10초 사주</h1>' +
           '<p class="in-sub">생년월일만 넣으면 사주팔자 8글자와 오행, 오늘의 기운까지 바로 나와요</p>' +
-          '<div class="dots">' + EL.map(function (e) {
-            return '<i style="background:radial-gradient(circle at 34% 28%,#fff,' + e.c1 + ' 30%,' + e.c2 + ')"></i>';
-          }).join("") + '</div>' +
         '</div>' +
         '<div class="card">' +
           '<div class="row-head">' +
@@ -551,6 +551,12 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
             '<button type="button" data-sex="f" class="' + (state.sex === "f" ? "on" : "") + '">여자</button>' +
             '<button type="button" data-sex="m" class="' + (state.sex === "m" ? "on" : "") + '">남자</button>' +
           '</div>' +
+        '</div>' +
+        '<div class="card prev">' +
+          '<p class="prev-t">결과에 이렇게 나와요</p>' +
+          '<div class="prev-row"><i style="background:radial-gradient(circle at 32% 28%,#fff,' + EL[0].c1 + ' 30%,' + EL[0].c2 + ')"></i>사주팔자 8글자와 오행 균형</div>' +
+          '<div class="prev-row"><i style="background:radial-gradient(circle at 32% 28%,#fff,' + EL[1].c1 + ' 30%,' + EL[1].c2 + ')"></i>성향 · 재물운 · 일·부업운</div>' +
+          '<div class="prev-row"><i style="background:radial-gradient(circle at 32% 28%,#fff,' + EL[4].c1 + ' 30%,' + EL[4].c2 + ')"></i>오늘의 기운과 행운 컬러·숫자</div>' +
         '</div>' +
         '<div class="grow"></div>' +
         '<p class="trust">로그인 없이 · 결제 없이 · 약 10초</p>' +
