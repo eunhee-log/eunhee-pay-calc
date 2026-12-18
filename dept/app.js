@@ -316,12 +316,42 @@
     if (it.price_label) return it.price_label;
     return '가격 보기';
   }
-  function tagHTML(it) {
-    if (it.price_label && !it.price) return '<span class="lab">' + esc(it.price_label) + '</span>';
-    if (it.price === 0 || it.price_label === '무료') return '<span class="free">무료</span>';
-    var s = '<b>' + money(it.price) + '</b><span class="won">원</span>';
-    if (it.orig && it.orig > it.price) s += '<s>' + money(it.orig) + '원</s>';
+  /* v18 구매전환 — 가격 없는 카드는 혜택 배지, 0원은 무료 배지 */
+  function benefitText(it) {
+    if (it.benefit) return it.benefit;
+    if (it.price_label) return it.price_label;
+    return '특가 확인';
+  }
+  function benefitKind(it) {
+    var b = benefitText(it);
+    if (/베스트|랭킹|어워즈|인기|클래스|도서/.test(b)) return 'best';
+    if (/%|원|쿠폰|할인|적립|P|세일|특가|핫딜|사은품|즉시/.test(b)) return 'hot';
+    return 'info';
+  }
+  function isFreeItem(it) { return it.price === 0 || it.price_label === '무료'; }
+  function dealHTML(it) {
+    if (isFreeItem(it)) {
+      var fb = benefitText(it);
+      var rest = fb.replace(/^무료\s*/, '');
+      return '<span class="benefit free"><i>무료</i>' + esc(rest || '바로 받기') + '</span>';
+    }
+    if (!it.price) {
+      return '<span class="benefit ' + benefitKind(it) + '"><i>혜택</i>' + esc(benefitText(it)) + '</span>';
+    }
+    var s = '<b class="pr">' + money(it.price) + '<span class="won">원</span></b>';
+    var save = 0;
+    if (it.orig && it.orig > it.price) {
+      s += '<s class="orig">' + money(it.orig) + '원</s>';
+      save = it.orig - it.price;
+    }
+    if (save > 0) s += '<span class="save">' + money(save) + '원 할인</span>';
     return s;
+  }
+  function ctaInfo(it) {
+    if (isFreeItem(it)) return ['무료로 받기', 'is-free'];
+    if (!it.price) return ['혜택 받기', 'is-benefit'];
+    if (it.rate && it.rate >= 50) return ['핫딜 보기', 'is-hot'];
+    return ['특가 보기', ''];
   }
   function photoHTML(it) {
     var st = MALL_STYLE[it.mall] || { color: '#B99442', emoji: '🏬', short: it.mall };
@@ -334,24 +364,28 @@
            '</span>';
   }
 
-  /* ── 상품 진열 카드 (가독성 v17: 몰 로고 + 상품명 + 가격만) ── */
+  /* ── 상품 진열 카드 (v18 구매전환: 할인율 강조 + 취소선 원가 + 할인액 칩 + CTA) ── */
   function showcaseHTML(it, withFloor) {
     var st = MALL_STYLE[it.mall] || { color: '#B99442', emoji: '🏬', short: it.mall, mark: (it.mall || '?').charAt(0) };
-    var rate = (it.rate && it.rate >= 10) ? '<span class="seal">-' + it.rate + '%</span>' : '';
+    var hasPrice = it.price != null && it.price > 0;
+    var hotRate = !!(hasPrice && it.rate && it.rate >= 50);
+    var rate = (hasPrice && it.rate && it.rate >= 10) ? '<span class="seal' + (hotRate ? ' is-hot' : '') + '">-' + it.rate + '%</span>' : '';
     var today = it.hot ? '<span class="today">오늘특가</span>' : '';
     var img = it.img
       ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">'
       : '';
     var mallLine = (withFloor ? it.floor + ' · ' : '') + it.mall;
-    return '<a class="showcase" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored">' +
+    var cta = ctaInfo(it);
+    return '<a class="showcase' + (hotRate ? ' is-hotdeal' : '') + '" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored" style="--mc:' + st.color + '">' +
       '<span class="case" style="--mc:' + st.color + '">' + photoHTML(it) + img + today + rate + '</span>' +
       '<span class="case-body">' +
         '<span class="case-mall"><span class="case-mall-ico" aria-hidden="true">' +
           mallIconHTML(it.mall, st.mark || (it.mall || '?').charAt(0)) + '</span>' + esc(mallLine) + '</span>' +
         '<span class="case-name">' + esc(it.name) + '</span>' +
         (it.note ? '<span class="case-note">' + esc(it.note) + '</span>' : '') +
-        '<span class="tag">' + tagHTML(it) + '</span>' +
+        '<span class="tag">' + dealHTML(it) + '</span>' +
         (it.period ? '<span class="c-period">' + esc(it.period) + '</span>' : '') +
+        '<span class="case-cta ' + cta[1] + '">' + cta[0] + ' <i aria-hidden="true">›</i></span>' +
       '</span>' +
     '</a>';
   }
@@ -362,7 +396,7 @@
       : (it.tag && it.tag.indexOf(it.mall) === 0 ? it.tag : (it.mall + (it.tag ? ' · ' + it.tag : '')));
     var price;
     if (it.price_label === '무료' || it.price === 0) price = '<span class="free">무료</span>';
-    else if (it.price == null) price = '<b>' + esc(it.price_label || '보기') + '</b>';
+    else if (it.price == null) price = '<span class="benefit ' + benefitKind(it) + '"><i>혜택</i>' + esc(benefitText(it)) + '</span>';
     else price = '<b>' + money(it.price) + '<span class="won">원</span></b>' +
       (it.orig && it.orig > it.price ? '<s>' + money(it.orig) + '원</s>' : '');
     return '<a class="counter" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored">' +
@@ -476,13 +510,15 @@
     });
   }
 
+  /* 검색창 아래 몰 필터 칩 — 상품 3개 이상인 핵심 몰만 (나머지 브랜드는 브랜드관·검색·층별에서) */
+  var CORE_MALL_MIN = 3;
   function renderChips() {
     var box = $('mallchips');
     var counts = {};
     DATA.items.forEach(function (i) { counts[i.mall] = (counts[i.mall] || 0) + 1; });
     var list = [['', '전체 ' + DATA.items.length, 1e9]];
     Object.keys(MALL_STYLE).forEach(function (m) {
-      if (counts[m]) list.push([m, m + ' ' + counts[m], counts[m]]);
+      if (counts[m] >= CORE_MALL_MIN) list.push([m, m + ' ' + counts[m], counts[m]]);
     });
     list.sort(function (a, b) { return b[2] - a[2]; });
     box.innerHTML = '';
@@ -499,22 +535,80 @@
       });
       box.appendChild(b);
     });
+    /* 나머지 브랜드 전체는 브랜드관(49몰 그리드)으로 */
+    var more = el('a', 'chip chip-all');
+    more.href = '#boutiques';
+    more.textContent = '브랜드관 ' + DATA.malls.length + '몰 ›';
+    more.setAttribute('aria-label', '오늘 문 연 제휴몰 브랜드관으로 이동');
+    more.addEventListener('click', function (e) {
+      e.preventDefault();
+      var sec = $('boutiques');
+      if (!sec) return;
+      var liftH = $('lift') ? $('lift').offsetHeight : 56;
+      window.scrollTo({ top: Math.max(0, sec.getBoundingClientRect().top + window.pageYOffset - liftH - 8), behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+    box.appendChild(more);
   }
 
   /* ── 층별 매장 ──────────────────────────── */
+  /* 그 층에서 오늘 할인율이 제일 큰 상품 (없으면 MD 추천 대표 상품) */
+  function topDeal(items) {
+    var arr = items || [];
+    var rated = arr.filter(function (i) { return i && i.price && i.rate && i.rate >= 10; });
+    if (rated.length) {
+      rated.sort(function (a, b) {
+        return (b.rate - a.rate) || ((b.hot ? 1 : 0) - (a.hot ? 1 : 0)) || ((b.orig || 0) - (a.orig || 0));
+      });
+      return { it: rated[0], kind: 'sale' };
+    }
+    var hot = arr.filter(function (i) { return i && i.hot; });
+    if (hot.length) return { it: hot[0], kind: 'md' };
+    var priced = arr.filter(function (i) { return i && i.price > 0; }).sort(function (a, b) { return b.price - a.price; });
+    if (priced.length) return { it: priced[0], kind: 'md' };
+    return { it: arr[0], kind: 'md' };
+  }
+
   function staffBubbleHTML(fid, items) {
     var st = STAFF[fid];
-    var top = items.slice().sort(function (a, b) {
-      return ((b.rate || 0) * (b.hot ? 1.2 : 1)) - ((a.rate || 0) * (a.hot ? 1.2 : 1));
-    })[0];
-    var line = st ? String(st.hello[0]).split('. ')[0] + '.' : '';
+    var pick = topDeal(items);
+    var line = st ? String(st.hello[0]).split('. ')[0] : '';
+    if (line && !/[.!?]$/.test(line)) line += '.';
     if (fid === '5F') line = '무료 워크지·템플릿만 따로 모아 봤어요.';
-    if (fid === 'B1F') line = '오늘 골드박스랑 간편식 특가만 모았어요.';
-    if (top) {
-      line += ' 인기 1순위는 <a href="' + esc(top.url) + '" target="_blank" rel="noopener sponsored">' +
+    if (fid === 'B1F') line = '오늘 골드박스 가전과 간편식·건강식품 특가만 모았어요.';
+    if (pick && pick.it) {
+      var top = pick.it;
+      line += (pick.kind === 'sale' ? ' 오늘 할인 제일 큰 상품은 ' : ' 오늘 MD 추천 대표 상품은 ') +
+        '<a href="' + esc(top.url) + '" target="_blank" rel="noopener sponsored">' +
         '「' + esc(shortName(top.name)) + '」</a> ' + priceShort(top);
     }
     return '<p>' + line + '</p>';
+  }
+
+  /* AI 점원이 짚어 주는 '오늘 제일 큰 할인' 강조 카드 */
+  function pickCardHTML(pick, withFloor) {
+    if (!pick || !pick.it) return '';
+    var it = pick.it;
+    var st = MALL_STYLE[it.mall] || { color: '#B99442', mark: (it.mall || '?').charAt(0) };
+    var sale = pick.kind === 'sale';
+    var hasPrice = it.price != null && it.price > 0;
+    var deal = '';
+    if (hasPrice) {
+      if (it.rate && it.rate >= 10) deal += '<b class="pk-rate">-' + it.rate + '%</b>';
+      deal += '<b class="pk-price">' + money(it.price) + '<span>원</span></b>';
+      if (it.orig && it.orig > it.price) deal += '<s>' + money(it.orig) + '원</s>';
+    } else if (isFreeItem(it)) {
+      deal = '<span class="pk-free">무료</span>';
+    } else {
+      deal = '<span class="pk-benefit">' + esc(benefitText(it)) + '</span>';
+    }
+    return '<a class="pick' + (sale ? ' pick-sale' : '') + '" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored" style="--mc:' + st.color + '">' +
+      '<span class="pick-thumb">' + (it.img ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">' : '') + '</span>' +
+      '<span class="pick-body">' +
+        '<span class="pick-badge">' + (sale ? '🔥 오늘 할인 제일 큰 상품' : '✨ MD 추천 대표 상품') + '</span>' +
+        '<span class="pick-name">' + (withFloor ? '<em>' + esc(it.floor) + '</em> ' : '') + esc(it.name) + '</span>' +
+        '<span class="pick-deal">' + deal + '<span class="pick-cta">' + (sale ? '핫딜 보기' : '추천 보기') + ' ›</span></span>' +
+      '</span>' +
+    '</a>';
   }
 
   function renderHalls() {
@@ -553,6 +647,10 @@
         '<button type="button" class="fs-ask" data-staff="' + fid + '">추천</button>';
       stage.appendChild(staffRow);
 
+      /* AI 점원이 짚어 주는 오늘 제일 큰 할인 상품 강조 카드 */
+      var fp = topDeal(items.length ? items : pool);
+      var fpHtml = pickCardHTML(fp, false);
+      if (fpHtml) stage.appendChild(el('div', 'floor-pick', fpHtml));
       /* 이 층의 세부 카테고리 칩 */
       var cats = [];
       pool.forEach(function (i) {
@@ -1123,6 +1221,9 @@
           '<span class="cp-go" aria-hidden="true">›</span>' +
         '</a>' +
         '<div class="cp-codes">' + codes + '</div>' +
+        '<a class="cp-cta" href="' + esc(c.url) + '" target="_blank" rel="noopener sponsored">' +
+          '<span>' + esc(c.mall) + ' 바로가기</span><b aria-hidden="true">›</b>' +
+        '</a>' +
         '<p class="cp-note">' + esc(c.period || '') + (c.note ? ' · ' + esc(c.note) : '') + '</p>' +
       '</div>';
     }).join('');
@@ -1315,10 +1416,62 @@
       ' · 페이지 갱신 ' + DATA.updated;
   }
 
+  /* v6 오버레이(data.v6.json) — build_data.py가 data.json을 다시 생성해도 정리를 유지한다 */
+  function applyV6(d, p) {
+    if (!d || !d.items) return d;
+    if (p) {
+      if (p.drop && p.drop.length) {
+        var dropped = d.items.filter(function (it) {
+          return p.drop.some(function (x) { return x.floor === it.floor && x.name === it.name; });
+        });
+        if (dropped.length) d.items = d.items.filter(function (it) { return dropped.indexOf(it) < 0; });
+      }
+      if (p.img) {
+        d.items.forEach(function (it) {
+          var v = p.img[it.name];
+          if (v) it.img = v;
+        });
+      }
+      if (p.benefit) {
+        d.items.forEach(function (it) {
+          var v = p.benefit[it.name];
+          if (v && (it.price == null || it.price === 0)) it.benefit = v;
+        });
+      }
+      if (p.floorPatch && d.floors) {
+        d.floors.forEach(function (f) {
+          var q = p.floorPatch[f.id];
+          if (q) { if (q.sub) f.sub = q.sub; if (q.desc) f.desc = q.desc; }
+        });
+      }
+      if (p.mallDesc && d.malls) {
+        d.malls.forEach(function (m) { if (p.mallDesc[m.name]) m.desc = p.mallDesc[m.name]; });
+      }
+    }
+    /* 안전망: 같은 상품 이름이 두 번 진열되면 B1F가 아닌 원 층만 남긴다 */
+    var byName = {};
+    d.items.forEach(function (it) { (byName[it.name] = byName[it.name] || []).push(it); });
+    var dropIdx = {};
+    Object.keys(byName).forEach(function (name) {
+      var arr = byName[name];
+      if (arr.length < 2) return;
+      var keep = arr.filter(function (x) { return x.floor !== 'B1F'; })[0] || arr[0];
+      arr.forEach(function (x) { if (x !== keep) dropIdx[d.items.indexOf(x)] = 1; });
+    });
+    d.items = d.items.filter(function (it, i) { return !dropIdx[i]; });
+    return d;
+  }
+
   fetch('data.json', { cache: 'no-cache' })
     .then(function (r) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
+    })
+    .then(function (d) {
+      return fetch('data.v6.json', { cache: 'no-cache' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; })
+        .then(function (p) { return applyV6(d, p); });
     })
     .then(function (d) {
       DATA = d;
@@ -1337,6 +1490,9 @@
       renderCoupons();
       renderPromo();
       renderSources();
+      var lp = topDeal(d.items);
+      var lpBox = $('lobbyPick');
+      if (lpBox) lpBox.innerHTML = pickCardHTML(lp, false);
       setMode(false);
       setFloor('lobby');
       updateShaft();

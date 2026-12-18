@@ -1073,3 +1073,94 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
   -webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 100%);
   mask-image:linear-gradient(180deg,#000 40%,transparent 100%);opacity:.3}
 .cut-row-ev .cut-no{background:linear-gradient(90deg,#FDF1EC,#F7DDD2);color:#9A4A4A;font-size:11px}
+
+/* ══════════════════════════════════════════════
+   v18 구매전환 디테일 — 할인 강조 · 혜택 배지 · CTA · AI 점원 추천 카드
+   ══════════════════════════════════════════════ */
+.showcase{transition:transform .14s ease, box-shadow .18s ease, border-color .18s ease;-webkit-tap-highlight-color:transparent}
+.showcase .case img{transition:transform .28s ease}
+.showcase:active{transform:scale(.982);box-shadow:0 4px 10px -10px rgba(122,92,48,.85)}
+.showcase:active .case img{transform:scale(.99)}
+@media (hover:hover){
+  .showcase:hover{transform:translateY(-3px);border-color:rgba(226,84,52,.42);box-shadow:0 16px 26px -16px rgba(122,60,30,.62)}
+  .showcase:hover .case img{transform:scale(1.045)}
+  .showcase:hover .case-cta{filter:brightness(1.07)}
+  .showcase:hover .case-cta i{transform:translateX(2px)}
+  .showcase:hover .case-name{color:#B8371F}
+}
+/* 할인율 뱃지 — 50% 이상 핫딜은 코랄/레드로 강하게 */
+.seal.is-hot{width:44px;height:44px;font-size:14.5px;letter-spacing:-.03em;
+  background:radial-gradient(circle at 32% 26%,#FF8A6E,#F03A24 58%,#C41D0E);
+  border:1.5px solid #FFE2D6;
+  box-shadow:0 6px 14px -4px rgba(210,48,20,.7), inset 0 1px 1px rgba(255,255,255,.55)}
+.showcase.is-hotdeal{border-color:rgba(236,88,56,.45);background:linear-gradient(180deg,#FFFBF8,#FFF3EC)}
+.showcase.is-hotdeal .case{border-color:rgba(236,88,56,.3)}
+
+/* 가격 줄: 할인가 + 취소선 원가 + 할인액 칩 */
+.tag .pr{font-size:18.5px;font-weight:800;letter-spacing:-.03em;color:#1A1715;flex:0 0 auto}
+.tag .pr .won{font-size:12px;font-weight:700;margin-left:1px;color:#1A1715}
+.tag .orig{font-size:12px;color:#90867A;font-weight:500;margin-left:5px;text-decoration:line-through;flex:0 0 auto}
+.showcase.is-hotdeal .tag .pr,.showcase.is-hotdeal .tag .pr .won{color:#E0352B}
+.tag .save{display:inline-flex;align-items:center;margin-top:4px;font-size:10.5px;font-weight:800;letter-spacing:-.01em;color:#fff;
+  background:linear-gradient(135deg,#FF6A4A,#E0352B);border-radius:999px;padding:2px 8px;
+  box-shadow:0 3px 7px -4px rgba(210,55,30,.75)}
+
+/* 가격 없는 카드 → 혜택 배지 */
+.benefit{display:inline-flex;align-items:center;gap:4px;max-width:100%;font-size:13px;font-weight:800;letter-spacing:-.015em;line-height:1.18;
+  color:#fff;background:linear-gradient(135deg,#FF6A45,#DE3A22);padding:6px 10px;border-radius:10px;
+  box-shadow:0 5px 11px -6px rgba(200,60,30,.78);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.benefit i{font-style:normal;flex:0 0 auto;font-size:9.5px;font-weight:800;letter-spacing:.02em;background:rgba(255,255,255,.26);padding:1px 4px;border-radius:4px}
+.benefit.best{background:linear-gradient(135deg,#6E5BF6,#4A3BD4);box-shadow:0 5px 11px -6px rgba(70,50,200,.7)}
+.benefit.free{background:linear-gradient(135deg,#1FB874,#0E8C56);box-shadow:0 5px 11px -6px rgba(14,140,86,.7)}
+.benefit.info{background:linear-gradient(135deg,#D4A24A,#A97B2B);box-shadow:0 5px 11px -6px rgba(160,110,30,.7)}
+
+/* 카드 하단 CTA */
+.case-cta{display:flex;align-items:center;justify-content:center;gap:4px;margin-top:9px;height:31px;border-radius:10px;
+  font-size:12.5px;font-weight:800;letter-spacing:.01em;color:#fff;
+  background:linear-gradient(180deg,#3A332C,#1E1915);box-shadow:0 6px 10px -8px rgba(0,0,0,.65), inset 0 1px 0 rgba(255,255,255,.16)}
+.case-cta i{font-style:normal;font-size:14px;line-height:1;transition:transform .16s}
+.case-cta.is-hot{background:linear-gradient(180deg,#FF6A44,#DD2F1A);box-shadow:0 7px 12px -7px rgba(208,45,20,.72), inset 0 1px 0 rgba(255,255,255,.28)}
+.case-cta.is-benefit{background:linear-gradient(180deg,#C4651F,#A64C12);box-shadow:0 7px 12px -7px rgba(160,70,20,.7), inset 0 1px 0 rgba(255,255,255,.24)}
+.case-cta.is-free{background:linear-gradient(180deg,#1FB874,#0E8C56);box-shadow:0 7px 12px -7px rgba(14,140,86,.7), inset 0 1px 0 rgba(255,255,255,.24)}
+
+/* 검색창 아래 필터 칩 — 핵심 몰 + 브랜드관 링크 */
+.chip-all{display:inline-flex;align-items:center;gap:2px;flex:0 0 auto;text-decoration:none;
+  border:1px dashed #C9A66B;background:rgba(255,253,248,.6);color:#7A5C2C;font-weight:800}
+.chip-all:active{transform:translateY(1px)}
+
+/* 할인코드 카드 — 복사 후 바로가기 CTA */
+.cp-cta{display:flex;align-items:center;justify-content:center;gap:5px;margin-top:10px;height:42px;border-radius:11px;text-decoration:none;
+  background:linear-gradient(180deg,#F0593B,#D4351B);color:#fff;font-size:14px;font-weight:800;letter-spacing:.01em;
+  box-shadow:0 9px 14px -10px rgba(200,55,25,.85), inset 0 1px 0 rgba(255,255,255,.3);transition:transform .12s, filter .12s}
+.cp-cta b{font-family:var(--serif);font-size:17px;line-height:1}
+.cp-cta:active{transform:translateY(1px);filter:brightness(.97)}
+@media (hover:hover){.cp-cta:hover{filter:brightness(1.06)}}
+
+/* AI 점원 추천 강조 카드 (로비·각 층 상단) */
+.lobby-pick{grid-column:1/-1;padding:2px 0 0}
+.floor-pick{position:relative;z-index:1;padding:9px 14px 0}
+.pick{position:relative;display:flex;align-items:center;gap:11px;padding:10px 12px 10px 10px;border-radius:16px;text-decoration:none;color:#2B2520;
+  background:linear-gradient(135deg,#FFF8EF,#FFE7D6);border:1.5px solid #F0B48F;
+  box-shadow:0 14px 22px -18px rgba(160,70,30,.8), inset 0 1px 0 rgba(255,255,255,.85);
+  transition:transform .14s ease, box-shadow .18s ease}
+.pick.pick-sale{background:linear-gradient(135deg,#FFF3EC,#FFD6C3);border-color:#F1764D;
+  box-shadow:0 14px 24px -16px rgba(210,70,30,.75), inset 0 1px 0 rgba(255,255,255,.85)}
+.pick:active{transform:scale(.985)}
+@media (hover:hover){.pick:hover{transform:translateY(-2px);box-shadow:0 18px 26px -16px rgba(190,70,30,.6)}}
+.pick-thumb{flex:0 0 auto;width:66px;height:66px;border-radius:12px;overflow:hidden;background:#fff;border:1px solid rgba(200,120,80,.35);box-shadow:0 5px 10px -8px rgba(120,60,30,.7)}
+.pick-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.pick-body{min-width:0;display:flex;flex-direction:column;gap:3px;flex:1}
+.pick-badge{align-self:flex-start;font-size:10px;font-weight:800;letter-spacing:.01em;color:#fff;
+  background:linear-gradient(135deg,#FF6A3D,#DE2E18);padding:2.5px 8px;border-radius:999px;
+  box-shadow:0 3px 6px -4px rgba(200,50,20,.7)}
+.pick-name{font-size:14.5px;font-weight:800;line-height:1.3;color:#1A1715;letter-spacing:-.01em;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.pick-name em{font-style:normal;font-size:11px;font-weight:800;color:#B84A2A;background:#FFE4D4;border-radius:4px;padding:0 4px;margin-right:2px}
+.pick-deal{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap}
+.pick-deal .pk-rate{font-size:15px;font-weight:800;color:#D82D17;letter-spacing:-.02em}
+.pick-deal .pk-price{font-size:17px;font-weight:800;color:#1A1715;letter-spacing:-.02em}
+.pick-deal .pk-price span{font-size:11px;font-weight:700;margin-left:1px}
+.pick-deal s{font-size:11.5px;color:#90867A}
+.pick-deal .pk-free{font-size:14px;font-weight:800;color:#0E8C56}
+.pick-deal .pk-benefit{font-size:13px;font-weight:800;color:#B5371F}
+.pick-cta{margin-left:auto;flex:0 0 auto;font-size:12.5px;font-weight:800;color:#C1361F;white-space:nowrap}
