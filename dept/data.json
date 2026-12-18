@@ -22,7 +22,7 @@
    "label": "2F",
    "name": "패션·의류관",
    "sub": "무신사 · 아우터 · 팬츠 · 잡화",
-   "desc": "무신사 스탠다드와 브랜드 아우터·팬츠·니트·잡화를 종류별로. 후기 많은 핏부터 보여 드릴게요.",
+   "desc": "무신사 스탠다드와 노스페이스·블랙야크·아크테릭스 같은 아웃도어 브랜드의 아우터·팬츠·니트·잡화를 종류별로. 후기 많은 핏부터 보여 드릴게요.",
    "emoji": "🧥"
   },
   {
@@ -2102,6 +2102,104 @@
    "hot": false,
    "note": "평점 4.9 · 후기 87",
    "category": "잡화"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "N254WDW870 여성 패딩 하이넥 구스다운 점퍼 BLACK",
+   "price": 184240,
+   "orig": 329000,
+   "rate": 44,
+   "img": "https://image.msscdn.net/images/goods_img/20250723/5267308/5267308_17621291372005_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/NK86NkVX",
+   "tag": "내셔널지오그래픽",
+   "hot": false,
+   "note": "쿠폰 적용가 · 평점 4.8 · 후기 65",
+   "category": "아우터"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "7MF5480 공용 폴라텍 빈티지플리스 하프 집업 티셔츠",
+   "price": 75340,
+   "orig": 129000,
+   "rate": 42,
+   "img": "https://image.msscdn.net/images/goods_img/20260915/7337033/7337033_17900619369401_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/8pqG1lTo",
+   "tag": "네파",
+   "hot": false,
+   "note": "쿠폰 적용가 · 평점 4.7 · 후기 3",
+   "category": "아우터"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "NJ3NS62A 남성 엘도라 EX 온볼 패딩 자켓 BLACK",
+   "price": 172080,
+   "orig": 239000,
+   "rate": 28,
+   "img": "https://image.msscdn.net/images/goods_img/20261016/7539666/7539666_17945485512473_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/BcdHuTUQ",
+   "tag": "노스페이스",
+   "hot": false,
+   "note": "쿠폰 적용가 · 평점 4.9 · 후기 171",
+   "category": "아우터"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "NJ3NS55A 남성 알토르 온볼 패딩 자켓 BLACK",
+   "price": 229000,
+   "orig": 249000,
+   "rate": 8,
+   "img": "https://image.msscdn.net/images/goods_img/20260827/7187463/7187463_17908250746551_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/NHijh4fI",
+   "tag": "노스페이스",
+   "hot": false,
+   "note": "무신사단독 · 쿠폰 적용가 · 평점 4.9 · 후기 153",
+   "category": "아우터"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "공용 다이아퓨즈 다운자켓#3 (4color)",
+   "price": 402620,
+   "orig": 499000,
+   "rate": 19,
+   "img": "https://image.msscdn.net/images/goods_img/20261008/7480235/7480235_17933207943819_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/zov79Ea9",
+   "tag": "블랙야크",
+   "hot": false,
+   "note": "최저가 도전 · 평점 4.9 · 후기 36",
+   "category": "아우터"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "공용 클라이밍 스톤마스터 다운자켓#3 (5color)",
+   "price": 339000,
+   "orig": 399000,
+   "rate": 15,
+   "img": "https://image.msscdn.net/images/goods_img/20260727/6929984/6929984_17854600289540_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/ix7yItNA",
+   "tag": "블랙야크",
+   "hot": false,
+   "note": "최저가 도전 · 평점 4.9 · 후기 230",
+   "category": "아우터"
+  },
+  {
+   "floor": "2F",
+   "mall": "무신사",
+   "name": "아톰 SV 후디 남성 - BLACK / AJQFM09902",
+   "price": 541500,
+   "orig": 570000,
+   "rate": 5,
+   "img": "https://image.msscdn.net/images/goods_img/20261012/7491550/7491550_17921268779075_500.jpg",
+   "url": "https://www.musinsa.com/curator/goods/N7Kxh9RC",
+   "tag": "아크테릭스",
+   "hot": false,
+   "note": "평점 5.0 · 후기 64",
+   "category": "아우터"
   }
  ],
  "malls": [
@@ -2115,7 +2213,7 @@
   },
   {
    "name": "무신사",
-   "desc": "무탠다드·브랜드 25선 큐레이터",
+   "desc": "무탠다드·브랜드 32선 큐레이터",
    "url": "https://eunhee-log.github.io/eunhee-pay-calc/musinsa/",
    "color": "#1a1a1a",
    "tag": "전체관",
@@ -2281,6 +2379,10 @@
   },
   {
    "name": "시트 신규 12건",
+   "date": "2026-12-18"
+  },
+  {
+   "name": "시트 신규 7건",
    "date": "2026-12-18"
   }
  ],
