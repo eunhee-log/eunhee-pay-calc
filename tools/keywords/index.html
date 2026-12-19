@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex,nofollow">
+<title>블로그 키워드 스튜디오</title>
+<style>
+  :root{
+    --bg:#FAF6EA; --card:#FFFDF7; --ink:#182034; --ink2:#6E6A5E; --line:#E6DCC4;
+    --gold:#B9871F; --gold2:#F4E4BA; --goldline:#E4CE94;
+    --stamp:#BE3B2B; --green:#1E7355; --green2:#E4F1EA; --blue:#3A5BA0;
+    --shadow:0 1px 2px rgba(24,32,52,.05), 0 12px 30px -22px rgba(24,32,52,.55);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0F1219; --card:#191D27; --ink:#F3EBD9; --ink2:#A9A392; --line:#2C3140;
+      --gold:#E9C175; --gold2:#2C2415; --goldline:#4A3D22;
+      --stamp:#FF907C; --green:#6ED0A8; --green2:#14251F; --blue:#94B0E8;
+      --shadow:none;
+    }
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(120% 60% at 50% -20%, rgba(185,135,31,.16), transparent 60%),
+      var(--bg);
+    color:var(--ink); font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:15px; line-height:1.55; -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(30px + env(safe-area-inset-bottom));
+  }
+  .mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums}
+  a{color:inherit}
+  button{font-family:inherit}
+
+  header{padding-top:env(safe-area-inset-top)}
+  .topin{max-width:920px;margin:0 auto;padding:18px 18px 6px}
+  .brandline{display:flex;align-items:center;gap:12px}
+  .mark{
+    width:44px;height:44px;border-radius:14px;flex:0 0 auto;
+    background:linear-gradient(150deg,#F6D98B,#C9962C 60%,#8E6414);
+    color:#3A2708;font-family:Jua,sans-serif;font-size:22px;line-height:44px;text-align:center;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.6), 0 6px 16px -8px rgba(185,135,31,.9);
+  }
+  .kicker{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.16em;color:var(--ink2);display:block;margin-bottom:1px}
+  h1{font-family:Jua,Pretendard,sans-serif;font-weight:400;font-size:24px;line-height:1.15;margin:0;letter-spacing:-.01em}
+  .engine{
+    display:inline-flex;align-items:center;gap:6px;margin-top:10px;
+    font-size:11.5px;color:var(--ink2);border:1px dashed var(--line);border-radius:999px;
+    padding:4px 10px;background:var(--card);
+  }
+  .engine i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block}
+  .engine.live i{background:var(--green)}
+
+  main{max-width:920px;margin:0 auto;padding:8px 18px 0;min-width:0}
+
+  .seed{margin-top:14px}
+  .field{display:flex;gap:8px;align-items:stretch}
+  .field input{
+    flex:1;min-width:0;background:var(--card);border:1.5px solid var(--line);color:var(--ink);
+    border-radius:14px;padding:14px 15px;font-size:16px;outline:none;transition:.18s;
+  }
+  .field input:focus{border-color:var(--gold);box-shadow:0 0 0 4px var(--gold2)}
+  .field input::placeholder{color:var(--ink2);opacity:.8;font-size:14px}
+  .field button{
+    flex:0 0 auto;border:0;border-radius:14px;padding:0 20px;font-size:15px;font-weight:700;
+    background:linear-gradient(160deg,#E4BE62,#B9871F);color:#2A1D05;cursor:pointer;
+    box-shadow:0 8px 20px -12px rgba(185,135,31,.9);transition:.15s;
+  }
+  .field button:active{transform:translateY(1px)}
+  .field button[disabled]{opacity:.6;cursor:default}
+  .seeds{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+  .seeds button{
+    border:1px solid var(--line);background:transparent;color:var(--ink2);border-radius:8px;
+    padding:5px 9px;font-size:12px;cursor:pointer;
+  }
+  .seeds button:hover{border-color:var(--gold);color:var(--ink)}
+
+  .status{margin:16px 0 0}
+  .loading{border:1px dashed var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+  .loading b{font-size:13.5px;display:block;margin-bottom:8px}
+  .steps{display:grid;gap:6px;font-size:12px;color:var(--ink2)}
+  .steps div{display:flex;gap:8px;align-items:center}
+  .dot{width:6px;height:6px;border-radius:50%;background:var(--line);display:inline-block}
+  .steps div.on .dot{background:var(--gold);animation:blink 1s infinite}
+  @keyframes blink{50%{opacity:.25}}
+  .err{border:1px solid var(--stamp);border-radius:14px;padding:13px 15px;background:var(--card);font-size:13px}
+  .err b{display:block;margin-bottom:3px}
+  .note{
+    border-left:3px solid var(--gold);background:var(--card);border-radius:0 12px 12px 0;
+    padding:10px 13px;font-size:12.5px;color:var(--ink2);margin:14px 0 0;line-height:1.6;
+  }
+  .note b{color:var(--ink)}
+
+  .summary{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 15px;box-shadow:var(--shadow)}
+  .s3{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}
+  .s3 div{padding:4px 2px}
+  .s3 b{display:block;font-family:"JetBrains Mono",monospace;font-size:19px;line-height:1.2;letter-spacing:-.03em}
+  .s3 span{font-size:11px;color:var(--ink2)}
+  .s3 .hi{color:var(--gold)}
+  .engnote{margin:10px 0 0;font-size:11.5px;color:var(--ink2);line-height:1.55;border-top:1px dashed var(--line);padding-top:9px}
+  .engnote b{color:var(--ink)}
+
+  .chips{display:flex;gap:6px;margin:14px 0 10px;overflow-x:auto;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:transparent;color:var(--ink2);border-radius:999px;padding:6px 11px;font-size:12px;cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+
+  .cards{display:grid;gap:10px}
+  @media(min-width:760px){ .cards{grid-template-columns:1fr 1fr} }
+  .cards > .empty{grid-column:1/-1}
+
+  .kw{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+  .kw.top{border-color:var(--goldline)}
+  .kw.top::before{
+    content:"1순위 후보";position:absolute;left:0;top:0;background:var(--gold);color:#2A1D05;
+    font-size:9.5px;font-weight:800;letter-spacing:.08em;padding:2px 8px 2px 7px;border-radius:0 0 8px 0;z-index:2;
+  }
+  .head{
+    width:100%;background:transparent;border:0;text-align:left;color:inherit;cursor:pointer;
+    display:flex;align-items:center;gap:11px;padding:13px 13px 9px;
+  }
+  .kw.top .head{padding-top:22px}
+  .seal{
+    flex:0 0 auto;width:50px;height:50px;border-radius:50%;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:conic-gradient(var(--gold) var(--pct,40%), var(--line) 0);
+    position:relative;
+  }
+  .seal::after{content:"";position:absolute;inset:4px;border-radius:50%;background:var(--card)}
+  .seal b{position:relative;z-index:1;font-family:"JetBrains Mono",monospace;font-size:16px;line-height:1;letter-spacing:-.04em}
+  .seal span{position:relative;z-index:1;font-size:8px;color:var(--ink2);margin-top:1px}
+  .nm{min-width:0;flex:1}
+  .grade{
+    font-family:"JetBrains Mono",monospace;font-size:9.5px;font-weight:700;
+    border:1px solid currentColor;border-radius:4px;padding:1px 4px;vertical-align:2px;margin-right:5px;
+  }
+  .g-S .grade{color:var(--stamp)} .g-A .grade{color:var(--gold)}
+  .g-B .grade{color:var(--blue)} .g-C .grade{color:var(--ink2)}
+  .nm h3{display:inline;font-size:15.5px;letter-spacing:-.01em;margin:0;line-height:1.35}
+  .mini{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}
+  .mini span{font-size:10.5px;color:var(--ink2);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+  .mini .sig{color:var(--ink)}
+  .arrow{color:var(--ink2);font-size:11px;transition:.2s;flex:0 0 auto}
+  .kw[open] .arrow{transform:rotate(180deg)}
+
+  .gauges{padding:0 14px 11px 14px;display:grid;gap:5px}
+  .bar{height:4px;border-radius:3px;background:var(--line);overflow:hidden;position:relative}
+  .bar i{display:block;height:100%;border-radius:3px;background:var(--gold)}
+  .bar.sat i{background:var(--stamp);opacity:.75}
+  .glabel{display:flex;justify-content:space-between;font-size:10.5px;color:var(--ink2);margin-bottom:2px}
+  .glabel b{font-family:"JetBrains Mono",monospace;color:var(--ink);font-weight:600}
+
+  .detail{display:none;border-top:1px dashed var(--line);padding:11px 14px 13px;background:linear-gradient(180deg,transparent,rgba(185,135,31,.05))}
+  .kw.open .detail{display:block}
+  .serial{font-size:9.5px;color:var(--ink2);letter-spacing:.04em;margin:0 0 9px}
+  .tlist{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:7px}
+  .tlist li{display:flex;gap:7px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:7px 8px 7px 10px}
+  .tlist .idx{font-family:"JetBrains Mono",monospace;font-size:10px;color:var(--gold);flex:0 0 auto}
+  .tlist .t{flex:1;min-width:0;font-size:12.5px;line-height:1.4}
+  .tlist button{
+    flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink2);
+    border-radius:6px;font-size:10.5px;padding:3px 6px;cursor:pointer;
+  }
+  .tlist button:active{background:var(--gold2)}
+  .acts{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+  .btn{border:1px solid var(--line);background:transparent;color:var(--ink2);border-radius:8px;padding:6px 9px;font-size:11.5px;cursor:pointer}
+  .btn[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#2A1D05;font-weight:700}
+  .go{
+    margin-left:auto;text-decoration:none;background:var(--ink);color:var(--bg);border-radius:8px;
+    padding:7px 11px;font-size:11.5px;font-weight:700;white-space:nowrap;
+  }
+
+  .empty{
+    text-align:center;border:1px dashed var(--line);border-radius:16px;background:var(--card);
+    padding:26px 18px;color:var(--ink2);font-size:13px;
+  }
+  .empty b{display:block;color:var(--ink);font-size:15px;margin-bottom:6px;font-family:Jua,sans-serif;font-weight:400}
+  .empty .big{font-size:30px;line-height:1;margin-bottom:10px}
+
+  footer{max-width:920px;margin:26px auto 0;padding:0 18px;font-size:11px;color:var(--ink2);line-height:1.7}
+  footer b{color:var(--ink)}
+  .toast{
+    position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,18px);
+    background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-size:12.5px;
+    opacity:0;pointer-events:none;transition:.22s;z-index:50;white-space:nowrap;max-width:90vw;
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+  .pick-bar{
+    position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translate(-50%,120%);
+    width:min(520px,calc(100vw - 24px));background:#18181b;color:#fff;
+    border-radius:16px;padding:11px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);transition:.25s;z-index:55;
+  }
+  .pick-bar.on{transform:translate(-50%,0)}
+  .pick-info{min-width:0;flex:1}
+  .pick-info small{display:block;font-size:10.5px;opacity:.72}
+  .pick-info b{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pick-go{
+    flex-shrink:0;background:#d97706;color:#fff;text-decoration:none;
+    font-size:12.5px;font-weight:700;padding:9px 13px;border-radius:11px;white-space:nowrap;
+    border:0;font-family:inherit;cursor:pointer;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="topin">
+    <div class="brandline">
+      <div class="mark">金</div>
+      <div>
+        <span class="kicker">NAVER KEYWORD LAB · 실측 자동완성</span>
+        <h1>블로그 키워드 스튜디오</h1>
+      </div>
+    </div>
+    <div class="engine" id="engine"><i></i><span>검색광고 API 미연결 · 수요·포화는 추정</span></div>
+  </div>
+</header>
+
+<main>
+  <section class="seed">
+    <form class="field" id="form" autocomplete="off">
+      <input id="q" type="search" inputmode="search" placeholder="시드 키워드 (예: 5세 한글, 주말농장)" aria-label="시드 키워드">
+      <button type="submit" id="go">분석</button>
+    </form>
+    <div class="seeds" id="seeds"></div>
+  </section>
+
+  <div class="status" id="status"></div>
+  <div id="out"></div>
+
+  <footer>
+    <p><b>읽는 법</b> · 연관 키워드는 네이버 자동완성을 <b>지금 실제로</b> 불러온 값이에요. 수요·포화·황금지수는 검색광고 API 키가 없을 때 자동완성 위치·폭과 경쟁/니치 수식어로 계산한 <b>추정</b>이라, 등급은 '이번 분석 안에서의 순위'로 봐 주세요.</p>
+    <p><b>황금지수</b> = 수요 × (100 − 포화) ÷ 100, 롱테일 가점 포함. S≥68 · A≥56 · B≥42.</p>
+    <p>이 페이지는 웹판이라 네이버 자동완성은 브라우저에서 바로 불러오고, 검색광고 실측과 뉴스 온도는 빠져요. 수요·포화는 자동완성으로 계산한 추정치예요.</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast"></div>
+<div class="pick-bar" id="pickBar">
+  <div class="pick-info">
+    <small>선택한 키워드</small>
+    <b id="pickTitle">키워드를 골라 주세요</b>
+  </div>
+  <button type="button" class="pick-go" id="pickGo">요청 문구 복사</button>
+</div>
+
+<script>window.initialData = {"seeds":["주말농장","겨울 살림","5세 한글","연말정산","실내 채소","어린이집 준비물"],"last":{"cached":false,"engine":{"ads_api":false,"ads_note":"검색광고 API 키 없음 · 수요·포화는 자동완성 기반 추정","autocomplete":"naver"},"fetched_at":1796999139,"keywords":[{"demand":92,"grade":"B","head":false,"intent":"탐색형","kw":"실내 채소 수경 재배","saturation":46,"score":53,"source":"estimate","titles":["실내 채소 수경 재배 3주 해보고 남은 것만 정리했어요","실내 채소 수경 재배 이거 모르고 시작하면 시간만 버려요","실내 채소 수경 재배 초보가 가장 먼저 확인할 3가지","실내 채소 수경 재배 12월에 준비한다면 이 순서대로","실내 채소 수경 재배 직접 해보니 좋았던 점과 아쉬웠던 점"],"volume":"매우 넓음"},{"demand":98,"grade":"B","head":false,"intent":"탐색형","kw":"실내 채소 키우기","saturation":48,"score":51,"source":"estimate","titles":["실내 채소 키우기 3주 해보고 남은 것만 정리했어요","실내 채소 키우기 이거 모르고 시작하면 시간만 버려요","실내 채소 키우기 초보가 가장 먼저 확인할 3가지","실내 채소 키우기 12월에 준비한다면 이 순서대로","실내 채소 키우기 직접 해보니 좋았던 점과 아쉬웠던 점"],"volume":"매우 넓음"},{"demand":98,"grade":"B","head":false,"intent":"탐색형","kw":"실내 채소 재배","saturation":50,"score":49,"source":"estimate","titles":["실내 채소 재배 3주 해보고 남은 것만 정리했어요","실내 채소 재배 이거 모르고 시작하면 시간만 버려요","실내 채소 재배 초보가 가장 먼저 확인할 3가지","실내 채소 재배 12월에 준비한다면 이 순서대로","실내 채소 재배 직접 해보니 좋았던 점과 아쉬웠던 점"],"volume":"매우 넓음"},{"demand":61,"grade":"C","head":true,"intent":"탐색형","kw":"실내 채소","saturation":70,"score":16,"source":"estimate","titles":["실내 채소 3주 해보고 남은 것만 정리했어요","실내 채소 이거 모르고 시작하면 시간만 버려요","실내 채소 초보가 가장 먼저 확인할 3가지","실내 채소 12월에 준비한다면 이 순서대로","실내 채소 직접 해보니 좋았던 점과 아쉬웠던 점"],"volume":"보통"}],"seed":"실내 채소","summary":{"collected":3,"hint":"","news":3,"related":3}},"seed":"실내 채소"};</script>
+<script>
+(function(){
+  const D = window.initialData || {};
+  const $ = s => document.querySelector(s);
+  const el = id => document.getElementById(id);
+  const S = { data:null, filter:'all', busy:false, pickText:'' };
+
+  const esc = s => String(s==null?'':s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const attr = s => esc(s).replace(/\n/g,' ');
+  const STAR = kw => 'ks:star:' + kw;
+
+  function toast(m){
+    const t = el('toast'); t.textContent = m; t.classList.add('on');
+    clearTimeout(toast._t); toast._t = setTimeout(()=>t.classList.remove('on'),1800);
+  }
+  function starred(kw){ try{ return localStorage.getItem(STAR(kw))==='1'; }catch(e){ return false; } }
+  function setStar(kw,on){ try{ on?localStorage.setItem(STAR(kw),'1'):localStorage.removeItem(STAR(kw)); }catch(e){} }
+
+  function copy(text){
+    const done = ()=>toast('복사했어요 ✓');
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ if(document.execCommand('copy')) done(); else toast('제목을 길게 눌러 복사해 주세요'); }
+    catch(e){ toast('제목을 길게 눌러 복사해 주세요'); }
+    document.body.removeChild(ta);
+  }
+
+  const GRADE_LABEL = {S:'황금', A:'좋음', B:'무난', C:'경쟁'};
+
+  function promptText(kw, title){
+    return '키워드 스튜디오에서 "' + kw + '" 키워드로 블로그 원고 써줘. 제목은 "' + title + '"로 하고, 도입 3줄은 검색 의도에 바로 답하게.';
+  }
+
+  function card(it, i, total){
+    const pct = Math.max(6, Math.min(100, it.score));
+    const star = starred(it.kw);
+    const titles = it.titles.map((t,j)=>
+      '<li><span class="idx">'+String(j+1).padStart(2,'0')+'</span>'
+      + '<span class="t">'+esc(t)+'</span>'
+      + '<button class="cp" data-copy="'+attr(t)+'">복사</button></li>').join('');
+    return ''
+    + '<article class="kw g-'+it.grade+(i===0?' top':'')+'" data-kw="'+attr(it.kw)+'">'
+    +   '<button class="head" aria-expanded="false">'
+    +     '<span class="seal" style="--pct:'+pct+'%"><b>'+it.score+'</b><span>지수</span></span>'
+    +     '<span class="nm">'
+    +       '<span class="grade">'+it.grade+'</span><h3>'+esc(it.kw)+'</h3>'
+    +       '<span class="mini"><span class="sig">'+(it.source==='searchad'?'월간 ':'수요 ')+esc(it.volume)+'</span>'
+    +         '<span>'+esc(it.intent)+'</span>'
+    +         (it.source==='searchad' ? '<span style="color:var(--green);border-color:currentColor">검색량 실측</span>' : '<span>추정</span>')
+    +       '</span>'
+    +     '</span>'
+    +     '<span class="arrow">▾</span>'
+    +   '</button>'
+    +   '<div class="gauges">'
+    +     '<div><div class="glabel"><span>포화지수 <b>'+it.saturation+'</b></span><span>낮을수록 좋아요</span></div>'
+    +       '<div class="bar sat"><i style="width:'+it.saturation+'%"></i></div></div>'
+    +   '</div>'
+    +   '<div class="detail">'
+    +     '<p class="serial mono">No. '+(D.stamp||'2026-1211')+'-'+String(i+1).padStart(2,'0')+' · 자동완성 실측 · 수요·포화 '+(it.source==='searchad'?'실측':'추정')+'</p>'
+    +     '<ul class="tlist">'+titles+'</ul>'
+    +     '<div class="acts">'
+    +       '<button class="btn st" aria-pressed="'+star+'">'+(star?'★ 저장됨':'☆ 저장')+'</button>'
+    +       '<button class="btn cpkw" data-copy="'+attr(it.kw)+'">키워드 복사</button>'
+    +       '<button type="button" class="go" data-pick="'+attr(it.kw)+'" data-title="'+attr(it.titles[0])+'">✍️ 이 키워드로 원고</button>'
+    +     '</div>'
+    +   '</div>'
+    + '</article>';
+  }
+
+  function render(){
+    const out = el('out');
+    const st = el('status');
+    if(!S.data){
+      st.innerHTML = '';
+      out.innerHTML = '<div class="empty"><div class="big">🔑</div><b>시드 키워드를 하나 넣어 보세요</b>'
+        + '네이버 자동완성에서 지금 사람들이 치는 연관어를 모아<br>저포화·고수요 후보와 제목 5종까지 만들어 드려요.</div>';
+      return;
+    }
+    st.innerHTML = '';
+    const d = S.data;
+    const list = d.keywords || [];
+    let view = list;
+    if(S.filter==='sa') view = list.filter(x=>x.grade==='S'||x.grade==='A');
+    if(S.filter==='star') view = list.filter(x=>starred(x.kw));
+
+    const newsStat = (typeof d.summary.news === 'number')
+      ? '<div><b class="hi">'+d.summary.news+'</b><span>최근 30일 뉴스</span></div>' : '';
+    let html = '<section class="summary">'
+      + '<div class="s3">'
+      +   '<div><b>'+list.length+'</b><span>연관 후보</span></div>'
+      +   newsStat
+      +   '<div><b>'+(d.summary.collected||0)+'</b><span>자동완성 수집</span></div>'
+      + '</div>'
+      + '<p class="engnote">'+(d.engine.ads_api
+            ? '<b>실측</b> · 검색광고 API로 월간 검색량·경쟁정도를 받아 계산했어요.'
+            : '<b>추정</b> · 수요·포화는 지금 불러온 네이버 자동완성 위치와 경쟁 수식어로 계산했어요.')
+      + '</p></section>';
+
+    if(d.summary.hint){
+      html += '<p class="note">'+esc(d.summary.hint)+'</p>';
+    }
+
+    html += '<div class="chips" id="chips">'
+      + '<button class="chip" data-f="all" aria-pressed="'+(S.filter==='all')+'">전체</button>'
+      + '<button class="chip" data-f="sa" aria-pressed="'+(S.filter==='sa')+'">S·A만</button>'
+      + '<button class="chip" data-f="star" aria-pressed="'+(S.filter==='star')+'">★ 저장</button>'
+      + '</div>';
+
+    html += '<div class="cards">' + (view.length
+      ? view.map((it,i)=>card(it, list.indexOf(it), list.length)).join('')
+      : '<div class="empty"><b>조건에 맞는 키워드가 없어요</b>필터를 풀거나 다른 시드를 넣어 보세요.</div>') + '</div>';
+
+    out.innerHTML = html;
+  }
+
+  // ---------------- 키워드 엔진 (웹판: 네이버 자동완성 JSONP + 추정 점수) ----------------
+  const HIGH_WORDS = ['추천','순위','가격','최저가','비교','총정리','베스트','best','효과','할인','구매','판매','종류','가성비','무료','사이트'];
+  const NICHE_WORDS = ['초보','실패','직접','우리','아이','개월','어린이집','집에서','비용','준비물','3주','일주일','아침','저녁','겨울','12월','5세','6세','엄마표','작은','혼자','처음'];
+  const BUY_WORDS = ['추천','가격','최저가','구매','할인','가성비','비교','순위','판매'];
+  const INFO_WORDS = ['방법','이유','원인','뜻','차이','정리','준비','루틴','후기','일기'];
+
+  let acSeq = 0;
+  function autocomplete(q, limit){
+    limit = limit || 10;
+    return new Promise(resolve => {
+      if(!q) return resolve([]);
+      const cb = '__ks_ac_' + (++acSeq);
+      const sc = document.createElement('script');
+      let done = false;
+      const finish = (out) => {
+        if(done) return; done = true;
+        clearTimeout(timer);
+        try{ delete window[cb]; }catch(e){ window[cb] = undefined; }
+        if(sc.parentNode) sc.parentNode.removeChild(sc);
+        resolve(out);
+      };
+      const timer = setTimeout(()=>finish([]), 4000);
+      window[cb] = function(data){
+        let out = [];
+        try{
+          const rows = ((data && data.items) || [[]])[0] || [];
+          rows.forEach(r => { if(r && typeof r[0] === 'string'){ const t = r[0].trim(); if(t) out.push(t); } });
+        }catch(e){}
+        finish(out.slice(0, limit));
+      };
+      sc.onerror = () => finish([]);
+      sc.src = 'https://ac.search.naver.com/nx/ac?q=' + encodeURIComponent(q)
+        + '&con=1&frm=nv&ans=2&r_format=json&_callback=' + cb
+        + '&r_enc=UTF-8&r_unicode=0&t_koreng=1&run=2&rev=4&q_enc=UTF-8&st=100';
+      document.head.appendChild(sc);
+    });
+  }
+
+  async function collect(seed){
+    const pair = await Promise.all([
+      autocomplete(seed, 10),
+      seed.length < 10 ? autocomplete(seed + ' ', 10) : Promise.resolve([])
+    ]);
+    const base = pair[0], spaced = pair[1];
+    const secondSrc = base.slice(0, 3).filter(k => k !== seed);
+    const views = {};
+    const add = (kw, kind, i) => { (views[kw] = views[kw] || []).push([kind, i]); };
+    base.forEach((kw, i) => add(kw, 'head', i));
+    spaced.forEach((kw, i) => add(kw, 'spaced', i));
+    const deeps = await Promise.all(secondSrc.map(async kw => [kw, await autocomplete(kw, 6)]));
+    deeps.forEach(p => p[1].forEach((kw, i) => add(kw, 'deep', i)));
+    const inSeed = Object.keys(views).filter(k => k.indexOf(seed) >= 0).length;
+    if(inSeed < 4 && seed.length >= 3 && seed.split(/\s+/).filter(Boolean).length === 1){
+      const pre = await autocomplete(seed.slice(0, -1), 10);
+      pre.forEach((kw, i) => { if(kw.indexOf(seed.slice(0, 2)) === 0) add(kw, 'prefix', i); });
+    }
+    return views;
+  }
+
+  function clampNum(v, lo, hi){
+    lo = (lo === undefined) ? 5 : lo; hi = (hi === undefined) ? 98 : hi;
+    return Math.max(lo, Math.min(hi, Math.round(v)));
+  }
+  function demandOf(kw, views){
+    const seen = views[kw] || [];
+    let best = 60;
+    seen.forEach(p => {
+      const kind = p[0], idx = p[1];
+      if(kind === 'head') best = Math.max(best, 98 - idx * 6);
+      else if(kind === 'spaced') best = Math.max(best, 74 - idx * 4);
+      else if(kind === 'prefix') best = Math.max(best, 52 - idx * 3);
+      else best = Math.max(best, 58 - idx * 3);
+    });
+    best += Math.min(10, 3 * (seen.length - 1));
+    if(kw.length <= 5) best += 4;
+    else if(kw.length >= 13) best -= 5;
+    return clampNum(best);
+  }
+  function saturationOf(kw, isHead){
+    let sat = 46;
+    sat += 7 * HIGH_WORDS.filter(w => kw.indexOf(w) >= 0).length;
+    sat -= 9 * NICHE_WORDS.filter(w => kw.indexOf(w) >= 0).length;
+    sat += Math.max(0, 10 - kw.length) * 2;
+    if(isHead) sat += 14;
+    return clampNum(sat, 8, 95);
+  }
+  function volumeBand(d){
+    if(d >= 85) return '매우 넓음';
+    if(d >= 68) return '넓음';
+    if(d >= 50) return '보통';
+    if(d >= 34) return '좁음';
+    return '아주 좁음';
+  }
+  function intentOf(kw){
+    if(BUY_WORDS.some(w => kw.indexOf(w) >= 0)) return '구매·비교형';
+    if(INFO_WORDS.some(w => kw.indexOf(w) >= 0)) return '정보형';
+    return '탐색형';
+  }
+  function gradeOf(score){
+    if(score >= 68) return 'S';
+    if(score >= 56) return 'A';
+    if(score >= 42) return 'B';
+    return 'C';
+  }
+  function titlesFor(kw, intent){
+    if(intent === '구매·비교형'){
+      return [kw + ' 고르기 전에 이 3개만 확인하세요', kw + ' 3개 비교해 보고 남은 하나', kw + ' 싸게 사려다 더 쓰는 이유', kw + ' 직접 써보고 아쉬웠던 점까지', kw + ' 살까 말까 고민될 때 보는 기준'];
+    }
+    if(intent === '정보형'){
+      return [kw + ', 3주 해보고 남은 것만 정리했어요', kw + ' 처음 시작할 때 하는 실수 3가지', kw + ' 순서만 바꿔도 절반이 줄어요', kw + ' 아이와 같이 해본 실제 기록', kw + ' 몰라서 손해 본 것들 정리'];
+    }
+    return [kw + ' 3주 해보고 남은 것만 정리했어요', kw + ' 이거 모르고 시작하면 시간만 버려요', kw + ' 초보가 가장 먼저 확인할 3가지', kw + ' 12월에 준비한다면 이 순서대로', kw + ' 직접 해보니 좋았던 점과 아쉬웠던 점'];
+  }
+
+  async function analyzeLocal(seed){
+    seed = seed.trim().slice(0, 40);
+    let views = {};
+    try{ views = await collect(seed); }catch(e){ views = {}; }
+
+    let kws = Object.keys(views).filter(k => k.indexOf(seed) >= 0);
+    if(kws.indexOf(seed) < 0) kws.unshift(seed);
+    if(kws.length < 4 && seed.split(/\s+/).filter(Boolean).length === 1){
+      const extra = Object.keys(views).filter(k => kws.indexOf(k) < 0 && (views[k] || []).some(p => p[0] === 'prefix'));
+      kws = kws.concat(extra.slice(0, 8));
+    }
+    kws = kws.filter(k => k.length >= 2 && k.length <= 34);
+
+    const items = kws.map(kw => {
+      const isHead = (kw === seed);
+      const demand = demandOf(kw, views);
+      const sat = saturationOf(kw, isHead);
+      let score = demand * (100 - sat) / 100.0;
+      if(kw.length >= seed.length + 5) score *= 1.07;
+      if(isHead) score *= 0.88;
+      score = clampNum(score, 3, 97);
+      const intent = intentOf(kw);
+      return {
+        kw: kw, demand: demand, saturation: sat, score: score,
+        grade: gradeOf(score), volume: volumeBand(demand), intent: intent,
+        source: 'estimate', head: isHead, titles: titlesFor(kw, intent)
+      };
+    });
+    items.sort((a, b) => (b.score - a.score) || (b.demand - a.demand));
+    const top = items.slice(0, 18);
+
+    return {
+      seed: seed,
+      engine: { autocomplete: 'naver', ads_api: false, ads_note: '검색광고 API 키 없음 · 수요·포화는 자동완성 기반 추정' },
+      summary: {
+        related: Math.max(0, top.length - 1),
+        collected: Object.keys(views).length,
+        news: null,
+        hint: (kws.length >= 3 ? '' : '이 조합은 네이버 자동완성 확장이 거의 없어요. 더 짧은 시드(예: \'겨울 살림\'→\'살림\')로도 한 번 돌려 보세요.')
+      },
+      keywords: top,
+      fetched_at: Math.floor(Date.now() / 1000)
+    };
+  }
+
+  function analyze(q){
+    if(S.busy) return;
+    if(!q){ toast('키워드를 먼저 넣어 주세요'); return; }
+    if(q.length > 40){ el('status').innerHTML = '<div class=\"err\"><b>키워드는 40자 이내로 넣어 주세요</b></div>'; return; }
+    S.busy = true;
+    el('go').disabled = true;
+    el('status').innerHTML = '<div class=\"loading\"><b>“'+esc(q)+'” 분석 중…</b>'
+      + '<div class=\"steps\">'
+      + '<div class=\"on\"><span class=\"dot\"></span>네이버 자동완성에 지금 물어보는 중</div>'
+      + '<div class=\"on\"><span class=\"dot\"></span>연관어 2차 확장</div>'
+      + '<div class=\"on\"><span class=\"dot\"></span>수요·포화 추정 점수 계산</div>'
+      + '</div></div>';
+
+    analyzeLocal(q)
+      .then(j => {
+        if(!j || j.error){ throw new Error((j && j.error) || '분석에 실패했어요'); }
+        S.data = j;
+        S.filter = 'all';
+        try{
+          localStorage.setItem('ks:last', JSON.stringify(j));
+          localStorage.setItem('ks:seed', q);
+        }catch(e){}
+        el('engine').className = 'engine' + (j.engine.ads_api ? ' live' : '');
+        el('engine').innerHTML = '<i></i><span>' + (j.engine.ads_api
+          ? '검색광고 연결 · 검색량 실측'
+          : '자동완성 실측 · 수요·포화 추정') + '</span>';
+        render();
+      })
+      .catch(err => {
+        el('status').innerHTML = '<div class=\"err\"><b>분석이 멈췄어요</b>'
+          + esc((err && err.message) || '네이버 자동완성을 불러오지 못했어요. 잠시 뒤 다시 눌러 주세요.') + '</div>';
+        toast('다시 시도해 주세요');
+      })
+      .then(()=>{ S.busy = false; el('go').disabled = false; });
+  }
+
+  // 이벤트
+  el('form').addEventListener('submit', e=>{
+    e.preventDefault();
+    const q = el('q').value.trim();
+    if(!q){ el('q').focus(); toast('키워드를 먼저 넣어 주세요'); return; }
+    analyze(q);
+    try{ sessionStorage.setItem('ks:tab','1'); }catch(err){}
+  });
+
+  el('seeds').addEventListener('click', e=>{
+    const b = e.target.closest('button'); if(!b) return;
+    el('q').value = b.textContent;
+    analyze(b.textContent);
+  });
+
+  el('out').addEventListener('click', e=>{
+    const chip = e.target.closest('.chip');
+    if(chip){ S.filter = chip.dataset.f; render(); return; }
+
+    const head = e.target.closest('.head');
+    if(head){
+      const art = head.closest('.kw');
+      const open = art.classList.toggle('open');
+      head.setAttribute('aria-expanded', String(open));
+      return;
+    }
+
+    const cp = e.target.closest('[data-copy]');
+    if(cp){ copy(cp.dataset.copy); return; }
+
+    const st = e.target.closest('.st');
+    if(st){
+      const kw = st.closest('.kw').dataset.kw;
+      const on = st.getAttribute('aria-pressed') !== 'true';
+      setStar(kw, on);
+      st.setAttribute('aria-pressed', String(on));
+      st.textContent = on ? '★ 저장됨' : '☆ 저장';
+      if(on) toast('저장했어요 ★');
+      if(S.filter === 'star') render();
+      return;
+    }
+
+    const pick = e.target.closest('[data-pick]');
+    if(pick){
+      try{ localStorage.setItem('ks:pick', JSON.stringify({kw:pick.dataset.pick, title:pick.dataset.title, at:Date.now()})); }catch(err){}
+      S.pickText = promptText(pick.dataset.pick, pick.dataset.title || '');
+      el('pickTitle').textContent = pick.dataset.pick;
+      el('pickBar').classList.add('on');
+      toast('아래 "요청 문구 복사"를 누르면 복사돼요!');
+    }
+  });
+
+  function copyText(text){
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('요청 문구를 복사했어요 · 피클 채팅에 붙여넣어 주세요'); }
+    catch(e){ toast('복사에 실패했어요'); }
+    document.body.removeChild(ta);
+  }
+  el('pickGo').addEventListener('click', ()=>{
+    if(!S.pickText){ toast('먼저 카드에서 ✍️를 눌러 주세요'); return; }
+    copyText(S.pickText);
+  });
+
+  // 시작
+  const seeds = D.seeds || ['5세 한글','주말농장','연말정산','겨울 등원','어린이집 준비물'];
+  el('seeds').innerHTML = seeds.slice(0,6).map(s=>'<button type="button">'+esc(s)+'</button>').join('');
+  try{
+    const last = localStorage.getItem('ks:last');
+    const seed = localStorage.getItem('ks:seed');
+    if(last){ S.data = JSON.parse(last); if(seed) el('q').value = seed; }
+    else if(D.last){ S.data = D.last; if(D.seed) el('q').value = D.seed; }
+  }catch(e){}
+  render();
+  if(S.data && S.data.engine && S.data.engine.ads_api){
+    el('engine').className = 'engine live';
+    el('engine').innerHTML = '<i></i><span>검색광고 연결 · 검색량 실측</span>';
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex,nofollow">
+<title>우리 아이 성장·검진 체크</title>
+<style>
+  :root{
+    --paper:#fbf7ee;
+    --paper2:#f4ecdd;
+    --card:#fffdf8;
+    --card2:#f7f1e4;
+    --ink:#2d4256;
+    --ink2:#48607a;
+    --muted:#8b8172;
+    --line:#e6dcc8;
+    --line2:#d8cbb2;
+    --sky:#8db8d4;
+    --sky-soft:#e6f0f6;
+    --coral:#d9694e;
+    --coral-soft:#fbe6df;
+    --mint:#3f8b73;
+    --mint-soft:#e2f0e9;
+    --gold:#c08a2e;
+    --gold-soft:#f8eed6;
+    --sans:"Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+    --serif:"Hahmlet", "Pretendard", Georgia, serif;
+    --display:"Jua", "Pretendard", system-ui, sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+    --on-mint:#ffffff;
+    --on-sky:#ffffff;
+    --on-coral:#ffffff;
+    --shadow:0 1px 0 rgba(255,255,255,.9) inset, 0 8px 20px rgba(96,78,44,.09);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#131719;
+      --paper2:#171d20;
+      --card:#1e2529;
+      --card2:#242c31;
+      --ink:#eef2f6;
+      --ink2:#c6d2dd;
+      --muted:#95a0aa;
+      --line:#2e3a40;
+      --line2:#3b474e;
+      --sky:#9fcbe6;
+      --sky-soft:#1c2c36;
+      --coral:#ff9a7e;
+      --coral-soft:#3a2722;
+      --mint:#84d3b8;
+      --mint-soft:#1c332b;
+      --gold:#e7bd6f;
+      --gold-soft:#332a1a;
+      --on-mint:#0e1f1b;
+      --on-sky:#0d1a22;
+      --on-coral:#2a140d;
+      --shadow:0 0 0 1px rgba(255,255,255,.03), 0 12px 26px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  html{background:var(--paper)}
+  body{
+    font-family:var(--sans);color:var(--ink);
+    background:
+      radial-gradient(90% 40% at 50% 0%, color-mix(in srgb, var(--sky) 16%, transparent), transparent 70%),
+      linear-gradient(180deg, var(--paper) 0%, var(--paper2) 100%);
+    background-attachment:fixed;
+    min-height:100vh;padding-bottom:calc(28px + env(safe-area-inset-bottom));
+    -webkit-font-smoothing:antialiased;letter-spacing:-.01em;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 13px}
+
+  /* ---------------- 표지 ---------------- */
+  .cover{
+    margin:0 -13px 14px;padding:16px 15px 0;
+    background:linear-gradient(180deg, var(--card) 0%, var(--paper) 100%);
+    border-bottom:1px solid var(--line);
+    border-radius:0 0 22px 22px;
+    box-shadow:0 10px 22px rgba(96,78,44,.08);
+  }
+  .kick{display:flex;align-items:center;gap:6px;margin:0;font-size:11px;font-weight:700;color:var(--sky);letter-spacing:.02em}
+  .kick .ln{flex:1;height:1px;background:var(--line)}
+  h1{
+    margin:4px 0 3px;font-family:var(--display);font-weight:400;
+    font-size:clamp(22px,6.4vw,29px);letter-spacing:-.02em;line-height:1.2;
+  }
+  .cover .desc{margin:0 0 12px;font-size:12px;color:var(--muted);line-height:1.5}
+  .tabs{display:flex;gap:6px;align-items:flex-end}
+  .tab{
+    position:relative;border:1px solid var(--line);border-bottom:0;
+    background:var(--card2);color:var(--muted);
+    font-family:var(--display);font-size:14px;padding:8px 20px 9px;cursor:pointer;
+    border-radius:12px 12px 0 0;letter-spacing:.01em;
+  }
+  .tab .n{font-family:var(--mono);font-size:9px;color:var(--muted);display:block;letter-spacing:.06em}
+  .tab[aria-selected="true"]{
+    background:var(--card);color:var(--ink);border-color:var(--line);
+    box-shadow:0 -3px 0 var(--sky) inset;padding-bottom:11px;margin-bottom:-1px;
+  }
+  .tab[aria-selected="true"] .n{color:var(--sky)}
+
+  section{min-width:0}
+  .panel{
+    background:var(--card);border:1px solid var(--line);border-radius:15px;
+    padding:13px 13px 14px;box-shadow:var(--shadow);margin-bottom:12px;
+  }
+  .p-head{display:flex;align-items:center;gap:7px;margin-bottom:10px}
+  .p-head h2{margin:0;font-family:var(--display);font-weight:400;font-size:16px;letter-spacing:-.01em}
+  .p-head .badge{
+    margin-left:auto;font-size:10.5px;font-weight:700;padding:3px 8px;border-radius:999px;
+    background:var(--sky-soft);color:var(--sky);white-space:nowrap;
+  }
+
+  /* ---------------- 지금 ---------------- */
+  .now-top{display:flex;align-items:flex-start;gap:12px}
+  .age{flex:1;min-width:0}
+  .age .num{
+    font-family:var(--mono);font-size:clamp(26px,8vw,36px);font-weight:700;letter-spacing:-.05em;
+    line-height:1.05;color:var(--ink);font-variant-numeric:tabular-nums;
+  }
+  .age .num small{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--muted);letter-spacing:0;margin-left:4px}
+  .age .when{margin:5px 0 0;font-size:12px;color:var(--ink2);line-height:1.5}
+  .age .when b{color:var(--coral)}
+  .ring{flex:0 0 auto;width:78px;height:78px;position:relative}
+  .ring svg{transform:rotate(-90deg);display:block}
+  .ring .pct{
+    position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    font-family:var(--mono);font-size:16px;font-weight:700;color:var(--ink);letter-spacing:-.04em;
+  }
+  .ring .pct span{font-family:var(--sans);font-size:9px;font-weight:600;color:var(--muted);letter-spacing:0}
+
+  .birth-row{display:flex;align-items:center;gap:7px;margin-top:11px;flex-wrap:wrap}
+  .birth-row label{font-size:11px;font-weight:700;color:var(--muted)}
+  .birth-row input[type=date]{
+    font-family:var(--sans);font-size:12.5px;color:var(--ink);background:var(--card2);
+    border:1px solid var(--line2);border-radius:8px;padding:7px 9px;outline:none;min-width:0;
+  }
+  .birth-row .tip{font-size:10.5px;color:var(--muted)}
+
+  /* 성장 */
+  .grow{margin-top:12px;padding-top:11px;border-top:1px dashed var(--line2)}
+  .grow-head{display:flex;align-items:baseline;gap:7px}
+  .grow-head b{font-size:13px}
+  .grow-head .last{font-family:var(--mono);font-size:12px;color:var(--ink2);letter-spacing:-.03em}
+  .grow-head .bmi{margin-left:auto;font-size:10.5px;color:var(--muted)}
+  .ruler{margin:8px 0 2px}
+  .ruler svg{width:100%;max-width:460px;height:auto;display:block;overflow:visible}
+  .grow-list{margin:4px 0 0;font-size:11.5px;color:var(--ink2)}
+  .grow-list .row{display:flex;align-items:center;gap:8px;padding:4px 0;border-bottom:1px dashed var(--line)}
+  .grow-list .row:last-child{border-bottom:0}
+  .grow-list .row i{font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--muted);letter-spacing:-.03em}
+  .grow-list .row span{flex:1}
+  .grow-list .row button{border:0;background:none;color:var(--line2);font-size:14px;cursor:pointer;padding:0 2px}
+  .grow-list .row button.arm{color:var(--coral);font-size:10px;font-weight:700}
+  .grow-add{display:none;gap:5px;margin-top:8px;grid-template-columns:1fr 1fr 1fr auto}
+  .grow-add.open{display:grid}
+  .grow-add input{
+    font-family:var(--sans);font-size:12px;color:var(--ink);background:var(--card2);
+    border:1px solid var(--line2);border-radius:7px;padding:7px 6px;outline:none;min-width:0;width:100%;
+  }
+  .grow-add button{
+    border:0;border-radius:7px;background:var(--sky);color:var(--on-sky);font-size:12px;font-weight:700;
+    padding:0 10px;cursor:pointer;font-family:var(--sans);
+  }
+  .add-mini{
+    margin-top:8px;border:1px dashed var(--line2);background:var(--card2);color:var(--ink2);
+    border-radius:8px;font-size:11.5px;font-weight:700;padding:7px 10px;cursor:pointer;width:100%;
+  }
+
+  /* ---------------- 타임라인 ---------------- */
+  .note-box{
+    background:var(--gold-soft);border:1px solid color-mix(in srgb, var(--gold) 30%, transparent);
+    border-radius:10px;padding:9px 11px;font-size:11px;line-height:1.6;color:var(--ink2);margin-bottom:11px;
+  }
+  .note-box b{color:var(--gold)}
+  .tl{position:relative;padding-left:19px}
+  .tl::before{content:"";position:absolute;left:5.5px;top:6px;bottom:10px;width:2px;background:var(--line);border-radius:2px}
+  .tl-item{position:relative;padding:0 0 11px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-item::before{
+    content:"";position:absolute;left:-17.5px;top:5px;width:9px;height:9px;border-radius:50%;
+    background:var(--card);border:2px solid var(--line2);
+  }
+  .tl-item.past::before{border-color:var(--mint);background:var(--mint)}
+  .tl-item.missed::before{border-color:var(--gold);background:var(--card)}
+  .tl-item.missed .pill{background:var(--gold-soft);color:var(--gold)}
+  .tl-item.now::before{background:var(--coral);border-color:var(--coral);box-shadow:0 0 0 4px var(--coral-soft)}
+  .tl-item.next::before{border-color:var(--sky)}
+  .tl-top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .tl-top .nm{font-size:13px;font-weight:700;color:var(--ink)}
+  .tl-top .win{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:-.03em}
+  .tl-top .pill{
+    margin-left:auto;font-size:9.5px;font-weight:700;padding:2px 7px;border-radius:999px;
+    background:var(--card2);color:var(--muted);white-space:nowrap;
+  }
+  .tl-item.now .pill{background:var(--coral);color:var(--on-coral)}
+  .tl-item.past .pill{background:var(--mint-soft);color:var(--mint)}
+  .tl-body{margin:3px 0 0;font-size:11.5px;line-height:1.55;color:var(--ink2)}
+  .tl-body .sub{color:var(--muted);font-size:10.5px}
+  .tl-check{
+    display:inline-flex;align-items:center;gap:5px;margin-top:5px;cursor:pointer;
+    font-size:11px;color:var(--muted);font-weight:600;
+  }
+  .tl-check input{
+    appearance:none;-webkit-appearance:none;width:16px;height:16px;border-radius:5px;
+    border:1.6px solid var(--line2);background:var(--card);position:relative;margin:0;cursor:pointer;
+  }
+  .tl-check input:checked{background:var(--mint);border-color:var(--mint)}
+  .tl-check input:checked::after{
+    content:"";position:absolute;left:4px;top:1px;width:5px;height:9px;
+    border:2px solid var(--on-mint);border-top:0;border-left:0;transform:rotate(42deg);
+  }
+  .tl-check input:checked + span{color:var(--mint)}
+  .stamp{
+    position:absolute;right:0;top:-2px;transform:rotate(-9deg);
+    font-family:var(--display);font-size:10px;color:var(--mint);border:1.5px solid var(--mint);
+    border-radius:5px;padding:1px 5px;opacity:.85;letter-spacing:.06em;pointer-events:none;
+  }
+
+  /* ---------------- 체크리스트 ---------------- */
+  .cats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:11px}
+  .catbar{background:var(--card2);border:1px solid var(--line);border-radius:9px;padding:7px 8px}
+  .catbar .lb{display:flex;justify-content:space-between;font-size:10.5px;font-weight:700;color:var(--ink2);margin-bottom:4px}
+  .catbar .lb i{font-style:normal;font-family:var(--mono);font-size:9.5px;color:var(--muted)}
+  .catbar .bar{height:4px;border-radius:3px;background:var(--line);overflow:hidden}
+  .catbar .bar i{display:block;height:100%;border-radius:3px;background:var(--sky);transition:width .25s}
+  .catbar.done .bar i{background:var(--mint)}
+  .ms-group{margin-bottom:10px}
+  .ms-group h3{
+    margin:0 0 3px;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.03em;
+    display:flex;align-items:center;gap:5px;
+  }
+  .ms-group h3 span{font-family:var(--mono);font-size:9.5px}
+  .ms{display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line);cursor:pointer}
+  .ms:last-child{border-bottom:0}
+  .ms input{
+    appearance:none;-webkit-appearance:none;flex:0 0 auto;width:18px;height:18px;border-radius:5px;
+    border:1.6px solid var(--line2);background:var(--card);position:relative;margin:1px 0 0;cursor:pointer;
+  }
+  .ms input:checked{background:var(--mint);border-color:var(--mint)}
+  .ms input:checked::after{
+    content:"";position:absolute;left:4.5px;top:1.5px;width:6px;height:10px;
+    border:2px solid var(--on-mint);border-top:0;border-left:0;transform:rotate(42deg);
+  }
+  .ms .tx{font-size:12px;line-height:1.5;color:var(--ink2)}
+  .ms input:checked ~ .tx{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line2)}
+  .ms .why{display:block;font-size:10px;color:var(--muted);margin-top:1px;text-decoration:none}
+
+  /* ---------------- 메모 ---------------- */
+  .memo textarea{
+    width:100%;border:1px solid var(--line2);border-radius:10px;background:
+      repeating-linear-gradient(180deg, transparent 0 25px, var(--line) 25px 26px);
+    font-family:var(--sans);font-size:13px;line-height:26px;color:var(--ink);
+    padding:8px 10px;resize:vertical;min-height:104px;outline:none;
+  }
+  .memo textarea:focus{border-color:var(--sky);box-shadow:0 0 0 3px var(--sky-soft)}
+  .memo .hint{margin:6px 0 0;font-size:10.5px;color:var(--muted)}
+
+  footer.note{
+    margin:2px 0 0;padding:12px 2px 0;font-size:11px;line-height:1.65;color:var(--muted);
+    border-top:1px dashed var(--line2);
+  }
+  footer.note a{color:var(--sky);font-weight:700;text-decoration:none}
+  footer.note .frow{display:flex;flex-wrap:wrap;gap:6px 14px;margin-bottom:7px}
+  .ask-link{background:none;border:0;padding:0;margin:0;cursor:pointer;color:var(--sky);font-family:inherit;font-size:inherit;font-weight:700}
+  .toast{
+    position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));
+    transform:translate(-50%,16px);background:var(--ink);color:var(--paper);
+    padding:10px 16px;border-radius:999px;font-size:12.5px;font-weight:600;
+    opacity:0;pointer-events:none;transition:.2s;z-index:80;max-width:90vw;text-align:center;
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  @media (min-width:880px){
+    .wrap{padding:0 24px}
+    .cover{margin:0 0 16px;padding:20px 26px 0;border-radius:0 0 26px 26px}
+    .cover .desc{font-size:12.5px}
+    .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+    .panel{margin-bottom:14px}
+    .cats{grid-template-columns:repeat(4,1fr)}
+    .now-top{gap:18px}
+    .ring{width:92px;height:92px}
+    .ring svg{width:92px;height:92px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="cover">
+    <p class="kick"><span>우리 아이 건강수첩</span><span class="ln"></span><span>2026</span></p>
+    <h1>우리 아이 성장·검진 체크</h1>
+    <p class="desc">영유아 건강검진 1~8차 타임라인과 발달 체크를 아이별로.</p>
+    <div class="tabs" role="tablist" aria-label="아이 선택">
+      <button class="tab" role="tab" data-kid="1" aria-selected="true"><span class="n">FIRST</span>첫째</button>
+      <button class="tab" role="tab" data-kid="2" aria-selected="false"><span class="n">SECOND</span>둘째</button>
+    </div>
+  </header>
+
+  <div id="nowPanel"></div>
+
+  <div class="grid2">
+    <section aria-label="검진 타임라인"><div class="panel" id="timeline"></div></section>
+    <section aria-label="발달 체크리스트"><div class="panel" id="list"></div></section>
+  </div>
+
+  <section aria-label="소아과 질문 메모">
+    <div class="panel">
+      <div class="p-head"><h2>소아과에서 물어볼 것</h2><span class="badge">자동 저장</span></div>
+      <div class="memo">
+        <textarea id="memo" placeholder="예: 밤에 이갈이 / 편식이 심해졌어요 / 8차 검진 예약은 언제쯤?"></textarea>
+        <p class="hint">검진 갈 때 이 화면을 그대로 보여 주면 돼요.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="note">
+    <div class="frow">
+      <button type="button" class="ask-link" data-ask="우리 아이 성장·검진 체크에서 영유아검진 문진표랑 예약 일정 확인해 줘">문진표·예약 일정 확인 요청</button>
+      <button type="button" class="ask-link" data-ask="우리 아이 성장·검진 체크 기록 보고 8차 검진 때 물어볼 것 정리해 줘">검진 질문 정리 요청</button>
+    </div>
+    <span style="display:block;margin-bottom:6px">요청 문구를 누르면 복사돼요. 피클 채팅에 붙여넣으면 돼요.</span>
+    검진 시기·항목은 국민건강보험공단 영유아건강검진 기준(2026년)이고, 발달 체크는 미국 CDC ‘Learn the Signs. Act Early.’ 5세 항목을 옮긴 거예요.
+    CDC는 5세까지 제공해서, 6세 항목은 8차 검진의 ‘취학 전 준비’ 교육 항목을 참고해 정리했어요(공식 체크리스트는 아니에요). 판정은 검진기관에서 확인해요.
+  </footer>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  function showToast(msg){
+    var t = document.getElementById("toast");
+    if(!t) return;
+    t.textContent = msg; t.classList.add("on");
+    clearTimeout(showToast._t);
+    showToast._t = setTimeout(function(){ t.classList.remove("on"); }, 1900);
+  }
+  function copyText(text){
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); showToast("요청 문구를 복사했어요 · 피클 채팅에 붙여넣어 주세요"); }
+    catch(e){ showToast("복사에 실패했어요"); }
+    document.body.removeChild(ta);
+  }
+  document.addEventListener("click", function(e){
+    var b = e.target.closest ? e.target.closest("[data-ask]") : null;
+    if(!b) return;
+    copyText(b.getAttribute("data-ask"));
+  });
+
+  var KID = function(slot, key){ return "kid." + slot + "." + key; };
+
+  var CHECKS = [
+    {n:"1차", from:0,  to:1,  win:"생후 14~35일", items:"문진·진찰, 키·몸무게·머리둘레, 건강교육(영양·수면·안전)"},
+    {n:"2차", from:4,  to:6,  win:"생후 4~6개월", items:"문진·진찰, 신체계측, 건강교육(안전·영양·수면·전자미디어)"},
+    {n:"3차", from:9,  to:12, win:"생후 9~12개월", items:"문진·진찰, 신체계측, 발달선별검사 시작, 건강교육"},
+    {n:"4차", from:18, to:24, win:"생후 18~24개월", items:"문진·진찰, 신체계측, 발달선별검사·상담", oral:"구강검진 18~29개월"},
+    {n:"5차", from:30, to:36, win:"생후 30~36개월", items:"문진·진찰, 신체계측(BMI), 발달선별검사·상담", oral:"구강검진 30~41개월"},
+    {n:"6차", from:42, to:48, win:"생후 42~48개월", items:"문진·진찰(귓속말검사), 신체계측, 발달선별검사", oral:"구강검진 42~53개월"},
+    {n:"7차", from:54, to:60, win:"생후 54~60개월", items:"문진·진찰(시력·청각), 신체계측(BMI), 발달선별검사·상담", oral:"구강검진 54~65개월"},
+    {n:"8차", from:66, to:71, win:"생후 66~71개월", items:"문진·진찰(예방접종 확인), 신체계측, 발달선별검사, 취학 전 준비", oral:""}
+  ];
+
+  var MS = [
+    {id:"s1", cat:"사회", text:"여럿이 하는 놀이에서 규칙을 따르거나 차례를 지킨다"},
+    {id:"s2", cat:"사회", text:"노래하고 춤추고 역할극을 보여 준다"},
+    {id:"s3", cat:"사회", text:"집안일을 간단히 돕는다 (양말 짝 맞추기, 식탁 닦기)"},
+    {id:"l1", cat:"언어", text:"두 가지 일이 있는 이야기를 들려준다"},
+    {id:"l2", cat:"언어", text:"책을 읽어 준 뒤 간단한 질문에 답한다"},
+    {id:"l3", cat:"언어", text:"세 번 이상 주고받으며 대화를 이어 간다"},
+    {id:"l4", cat:"언어", text:"간단한 운율(라임)을 알아듣고 쓴다"},
+    {id:"c1", cat:"인지", text:"10까지 센다"},
+    {id:"c2", cat:"인지", text:"1~5 중 가리키는 숫자의 이름을 말한다"},
+    {id:"c3", cat:"인지", text:"‘어제·내일·아침·밤’ 같은 시간 말을 쓴다"},
+    {id:"c4", cat:"인지", text:"활동에 5~10분 집중한다 (화면 제외)"},
+    {id:"c5", cat:"인지", text:"자기 이름의 글자를 몇 개 쓴다"},
+    {id:"c6", cat:"인지", text:"글자를 가리키면 몇 개 이름을 말한다"},
+    {id:"m1", cat:"신체", text:"단추를 몇 개 잠근다"},
+    {id:"m2", cat:"신체", text:"한 발로 깡충 뛴다"},
+    {id:"p1", cat:"취학", text:"자기 이름과 부모 이름을 말한다", why:"취학 전 준비 · 참고"},
+    {id:"p2", cat:"취학", text:"화장실을 혼자 다녀온다", why:"취학 전 준비 · 참고"},
+    {id:"p3", cat:"취학", text:"가위로 종이를 오린다", why:"취학 전 준비 · 참고"},
+    {id:"p4", cat:"취학", text:"1부터 20까지 센다", why:"취학 전 준비 · 참고"},
+    {id:"p5", cat:"취학", text:"자기 물건을 챙겨 가방에 넣는다", why:"취학 전 준비 · 참고"},
+    {id:"p6", cat:"취학", text:"줄을 서서 차례를 기다린다", why:"취학 전 준비 · 참고"},
+    {id:"p7", cat:"취학", text:"10분 정도 앉아서 활동한다", why:"취학 전 준비 · 참고"},
+    {id:"p8", cat:"취학", text:"하고 싶은 말을 또박또박 전한다", why:"취학 전 준비 · 참고"}
+  ];
+
+  var CATS = [
+    {key:"사회", color:"var(--sky)"},
+    {key:"언어", color:"var(--coral)"},
+    {key:"인지", color:"var(--gold)"},
+    {key:"신체", color:"var(--mint)"},
+    {key:"취학", color:"var(--ink2)"}
+  ];
+
+  var SEED_GROWTH = [];
+
+  var state = { kid:"1", rmArmed:null, growOpen:false };
+
+  function get(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+  function set(k,v){ try{ localStorage.setItem(k, v); }catch(e){} }
+  function readJSON(k){ try{ var v=localStorage.getItem(k); return v?JSON.parse(v):null; }catch(e){ return null; } }
+  function writeJSON(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+
+  function esc(s){
+    return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  }
+
+  var TODAY = new Date();
+  function pad(n){ return (n<10?"0":"")+n; }
+  function todayIso(){ return TODAY.getFullYear()+"-"+pad(TODAY.getMonth()+1)+"-"+pad(TODAY.getDate()); }
+
+  /* ---------------- 나이 ---------------- */
+  function birthOf(slot){ return get(KID(slot,"birth")) || ""; }
+
+  function monthsOld(birthIso){
+    if(!birthIso) return null;
+    var p = birthIso.split("-");
+    if(p.length < 2) return null;
+    var by = +p[0], bm = +p[1], bd = p[2] ? +p[2] : 1;
+    var months = (TODAY.getFullYear()-by)*12 + (TODAY.getMonth()+1-bm);
+    if(TODAY.getDate() < bd) months -= 1;
+    return Math.max(0, months);
+  }
+
+  function ageLabel(m){
+    if(m===null) return { big:"5~6", small:"세", when:"" };
+    var y = Math.floor(m/12), mo = m%12;
+    return { big:String(y), small:"세 " + mo + "개월", when:"" };
+  }
+
+  /* ---------------- 성장 기록 ---------------- */
+  function growthIds(slot){
+    var pref = KID(slot,"grow."), ids = [], i, k;
+    try{
+      for(i=0;i<localStorage.length;i++){
+        k = localStorage.key(i);
+        if(k && k.indexOf(pref)===0) ids.push(k.slice(pref.length));
+      }
+    }catch(e){}
+    return ids;
+  }
+  function records(slot){
+    var ids = growthIds(slot), out = [], i, r, hasSeedKey = false;
+    for(i=0;i<ids.length;i++){
+      if(ids[i]==="seed") hasSeedKey = true;
+      r = readJSON(KID(slot,"grow.")+ids[i]);
+      if(r && !r.deleted) out.push(r);
+    }
+    if(!hasSeedKey && SEED_GROWTH.length){
+      out.push({id:"seed", date:SEED_GROWTH[0].date, h:SEED_GROWTH[0].h, w:SEED_GROWTH[0].w, seed:true});
+    }
+    out.sort(function(a,b){ return a.date < b.date ? 1 : (a.date > b.date ? -1 : 0); });
+    return out;
+  }
+  function latest(slot){
+    var r = records(slot);
+    return r.length ? r[0] : null;
+  }
+  function bmi(h,w){
+    if(!h || !w) return null;
+    var m = h/100;
+    return (w/(m*m));
+  }
+
+  /* ---------------- 렌더: 지금 ---------------- */
+  function currentCheck(m){
+    if(m===null) return null;
+    for(var i=0;i<CHECKS.length;i++){
+      if(m >= CHECKS[i].from && m <= CHECKS[i].to) return CHECKS[i];
+    }
+    // 다음 검진
+    for(i=0;i<CHECKS.length;i++){ if(m < CHECKS[i].from) return CHECKS[i]; }
+    return null;
+  }
+
+  function renderNow(){
+    var slot = state.kid;
+    var birth = birthOf(slot);
+    var m = monthsOld(birth);
+    var age = ageLabel(m);
+    var cur = currentCheck(m);
+    var chkDone = 0;
+    CHECKS.forEach(function(c){ if(get(KID(slot,"chk."+c.n))==="1") chkDone++; });
+    var msDone = 0;
+    MS.forEach(function(x){ if(get(KID(slot,"ms."+x.id))==="1") msDone++; });
+    var pct = Math.round(msDone/MS.length*100);
+
+    var R = 34, C = 2*Math.PI*R;
+    var ringColor = pct>=80 ? "var(--mint)" : (pct>=40 ? "var(--sky)" : "var(--line2)");
+
+    var when;
+    if(m===null){
+      when = "생년월일을 넣으면 <b>지금 받을 검진</b>이 바로 나와요. (2026년 12월 기준 만 5~6세)";
+    }else if(m > 71){
+      when = "영유아검진 대상 기간(71개월)이 지났어요. 초등 입학 전 <b>취학 전 준비</b>를 챙겨 주세요.";
+    }else if(cur){
+      var idx = CHECKS.indexOf(cur);
+      var ongoing = (m >= cur.from && m <= cur.to);
+      when = (ongoing
+        ? "<b>" + cur.n + " 검진 시기</b>예요 · " + cur.win
+        : "다음은 <b>" + cur.n + " 검진</b> · " + cur.win) +
+        " · 완료 " + chkDone + "/8";
+    }else{
+      when = "검진 시기를 확인해 주세요.";
+    }
+
+    var lat = latest(slot);
+    var b = lat ? bmi(lat.h, lat.w) : null;
+    var ruler = lat ? rulerSVG(lat.h) : "";
+
+    var rows = records(slot).slice(0,4).map(function(r){
+      var armed = state.rmArmed === (slot+"-"+r.id);
+      return '<div class="row"><i>' + esc(r.date.slice(2).replace(/-/g,".")) + '</i>' +
+        '<span>' + (r.h?r.h + "cm":"—") + ' · ' + (r.w?r.w + "kg":"—") + '</span>' +
+        '<button data-grow-rm="' + esc(r.id) + '" class="' + (armed?"arm":"") + '">' + (armed?"삭제?":"×") + '</button></div>';
+    }).join("");
+
+    document.getElementById("nowPanel").innerHTML =
+      '<section aria-label="지금 시기"><div class="panel">' +
+        '<div class="now-top">' +
+          '<div class="age">' +
+            '<div class="num">' + esc(age.big) + '<small>' + esc(age.small) + '</small></div>' +
+            '<p class="when">' + when + '</p>' +
+          '</div>' +
+          '<div class="ring" aria-label="발달 체크 ' + pct + '%">' +
+            '<svg width="78" height="78" viewBox="0 0 78 78">' +
+              '<circle cx="39" cy="39" r="' + R + '" fill="none" stroke="var(--line)" stroke-width="7"/>' +
+              '<circle cx="39" cy="39" r="' + R + '" fill="none" stroke="' + ringColor + '" stroke-width="7" ' +
+                'stroke-linecap="round" stroke-dasharray="' + (C*pct/100).toFixed(1) + ' ' + C.toFixed(1) + '"/>' +
+            '</svg>' +
+            '<div class="pct">' + pct + '%<span>발달 체크</span></div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="birth-row">' +
+          '<label for="birth">생년월일</label>' +
+          '<input type="date" id="birth" value="' + esc(birth) + '">' +
+          '<span class="tip">' + (birth ? "월 단위로 계산해요" : "넣어 두면 시기가 자동으로 맞춰져요") + '</span>' +
+        '</div>' +
+        '<div class="grow">' +
+          '<div class="grow-head"><b>성장 기록</b>' +
+            (lat ? '<span class="last">' + [lat.h?lat.h+'cm':null, lat.w?lat.w+'kg':null].filter(Boolean).join(' · ') + '</span>' : '') +
+            (b ? '<span class="bmi">BMI ' + b.toFixed(1) + '</span>' : '') +
+          '</div>' +
+          ruler +
+          '<div class="grow-list">' + rows + '</div>' +
+          '<form class="grow-add' + (state.growOpen?" open":"") + '" id="growForm">' +
+            '<input type="date" id="gDate" aria-label="측정일" value="' + todayIso() + '">' +
+            '<input type="number" id="gH" step="0.1" inputmode="decimal" placeholder="키 cm" aria-label="키">' +
+            '<input type="number" id="gW" step="0.1" inputmode="decimal" placeholder="몸무게 kg" aria-label="몸무게">' +
+            '<button type="submit">저장</button>' +
+          '</form>' +
+          '<button class="add-mini" id="growToggle">' + (state.growOpen ? "닫기" : "+ 오늘 키·몸무게 기록") + '</button>' +
+        '</div>' +
+      '</div></section>';
+  }
+
+  function rulerSVG(h){
+    var min = 85, max = 125;
+    var w = 320, ht = 54, pad = 8;
+    var x0 = pad, x1 = w-pad;
+    var px = function(v){ return x0 + (v-min)/(max-min)*(x1-x0); };
+    var ticks = "";
+    for(var v=min; v<=max; v++){
+      var x = px(v);
+      var major = (v%5===0);
+      var yTop = major ? 26 : 31;
+      ticks += '<line x1="' + x.toFixed(1) + '" y1="' + yTop + '" x2="' + x.toFixed(1) + '" y2="38" stroke="var(--line2)" stroke-width="' + (major?1.4:0.9) + '"/>';
+      if(major) ticks += '<text x="' + x.toFixed(1) + '" y="' + (yTop-4) + '" font-size="8" fill="var(--muted)" text-anchor="middle" font-family="JetBrains Mono, monospace">' + v + '</text>';
+    }
+    var hx = px(Math.max(min, Math.min(max, h)));
+    var over = h > max ? '<text x="' + (x1-2) + '" y="16" font-size="9" fill="var(--coral)" text-anchor="end" font-family="JetBrains Mono, monospace">' + h + 'cm</text>' : '';
+    return '<div class="ruler"><svg viewBox="0 0 ' + w + ' ' + ht + '" role="img" aria-label="최근 키 ' + h + 'cm">' +
+      '<line x1="' + x0 + '" y1="38" x2="' + x1 + '" y2="38" stroke="var(--line2)" stroke-width="2"/>' +
+      ticks +
+      '<line x1="' + hx.toFixed(1) + '" y1="8" x2="' + hx.toFixed(1) + '" y2="44" stroke="var(--coral)" stroke-width="2"/>' +
+      '<circle cx="' + hx.toFixed(1) + '" cy="8" r="3.2" fill="var(--coral)"/>' +
+      (over ? '' : '<text x="' + hx.toFixed(1) + '" y="52" font-size="9" fill="var(--coral)" text-anchor="middle" font-family="JetBrains Mono, monospace">' + h + '</text>') +
+      over +
+    '</svg></div>';
+  }
+
+  /* ---------------- 렌더: 타임라인 ---------------- */
+  function renderTimeline(){
+    var slot = state.kid;
+    var m = monthsOld(birthOf(slot));
+    var html = '<div class="p-head"><h2>영유아 건강검진</h2><span class="badge">2026 기준</span></div>' +
+      '<div class="note-box"><b>2021년부터 8차로 늘었어요.</b> 예전 6차(54~60개월)가 지금은 <b>7차</b>, 예전 7차(66~71개월)가 지금은 <b>8차</b>예요. 구강검진은 4회(18~65개월).</div>' +
+      '<div class="tl">';
+
+    CHECKS.forEach(function(c){
+      var done = get(KID(slot,"chk."+c.n))==="1";
+      var cls = "tl-item";
+      var pill = "";
+      if(done){ cls += " past"; pill = "받았어요"; }
+      else if(m!==null && m > c.to){ cls += " past missed"; pill = "지난 시기"; }
+      else if(m!==null && m >= c.from && m <= c.to){ cls += " now"; pill = "지금!"; }
+      else if(m!==null && m < c.from){ cls += " next"; pill = "예정"; }
+      else if(m===null && (c.n==="7차" || c.n==="8차")){ cls += " now"; pill = "5~6세 시기"; }
+      else { pill = "—"; }
+
+      html += '<div class="' + cls + '">' +
+        '<div class="tl-top">' +
+          '<span class="nm">' + c.n + ' 검진</span>' +
+          '<span class="win">' + c.win + '</span>' +
+          '<span class="pill">' + pill + '</span>' +
+        '</div>' +
+        '<p class="tl-body">' + c.items + (c.oral ? '<br><span class="sub">+ ' + c.oral + '</span>' : '') + '</p>' +
+        '<label class="tl-check"><input type="checkbox" data-chk="' + c.n + '" ' + (done?"checked":"") + '><span>받았어요</span></label>' +
+      '</div>';
+    });
+    html += '</div>';
+    document.getElementById("timeline").innerHTML = html;
+  }
+
+  /* ---------------- 렌더: 발달 체크 ---------------- */
+  function renderList(){
+    var slot = state.kid;
+    var html = '<div class="p-head"><h2>발달 체크리스트</h2><span class="badge">CDC 5세 + 취학 준비</span></div>';
+
+    html += '<div class="cats">';
+    CATS.forEach(function(c){
+      var items = MS.filter(function(x){ return x.cat===c.key; });
+      var done = items.filter(function(x){ return get(KID(slot,"ms."+x.id))==="1"; }).length;
+      var pct = items.length ? Math.round(done/items.length*100) : 0;
+      html += '<div class="catbar' + (pct===100?" done":"") + '" data-cat="' + c.key + '">' +
+        '<div class="lb"><span>' + c.key + '</span><i>' + done + '/' + items.length + '</i></div>' +
+        '<div class="bar"><i style="width:' + pct + '%;background:' + c.color + '"></i></div>' +
+      '</div>';
+    });
+    html += '</div>';
+
+    CATS.forEach(function(c){
+      var items = MS.filter(function(x){ return x.cat===c.key; });
+      if(!items.length) return;
+      html += '<div class="ms-group"><h3>' + c.key + ' <span>' + items.length + '</span></h3>';
+      items.forEach(function(x){
+        var on = get(KID(slot,"ms."+x.id))==="1";
+        html += '<label class="ms"><input type="checkbox" data-ms="' + x.id + '" ' + (on?"checked":"") + '>' +
+          '<span class="tx">' + esc(x.text) + (x.why ? '<span class="why">' + esc(x.why) + '</span>' : '') + '</span></label>';
+      });
+      html += '</div>';
+    });
+    html += '<p style="margin:6px 0 0;font-size:10.5px;color:var(--muted);line-height:1.5">' +
+      'CDC 기준은 “대부분(75% 이상) 아이가 이 나이까지 하는 것”이에요. 못 하는 항목이 있어도 바로 문제는 아니고, 검진 때 이야기하면 돼요.</p>';
+
+    document.getElementById("list").innerHTML = html;
+  }
+
+  function refreshProgress(){
+    var slot = state.kid;
+    var msDone = 0;
+    MS.forEach(function(x){ if(get(KID(slot,"ms."+x.id))==="1") msDone++; });
+    var pct = Math.round(msDone/MS.length*100);
+    var ring = document.querySelector(".ring");
+    if(ring){
+      var R = 34, C = 2*Math.PI*R;
+      var circle = ring.querySelectorAll("circle")[1];
+      if(circle){
+        circle.setAttribute("stroke-dasharray", (C*pct/100).toFixed(1) + " " + C.toFixed(1));
+        circle.setAttribute("stroke", pct>=80 ? "var(--mint)" : (pct>=40 ? "var(--sky)" : "var(--line2)"));
+      }
+      var pEl = ring.querySelector(".pct");
+      if(pEl) pEl.innerHTML = pct + '%<span>발달 체크</span>';
+    }
+    CATS.forEach(function(c){
+      var items = MS.filter(function(x){ return x.cat===c.key; });
+      var done = items.filter(function(x){ return get(KID(slot,"ms."+x.id))==="1"; }).length;
+      var p = items.length ? Math.round(done/items.length*100) : 0;
+      var bar = document.querySelector('.catbar[data-cat="' + c.key + '"]');
+      if(!bar) return;
+      var cnt = bar.querySelector("i");
+      if(cnt) cnt.textContent = done + "/" + items.length;
+      var fill = bar.querySelector(".bar i");
+      if(fill) fill.style.width = p + "%";
+      bar.classList.toggle("done", p===100);
+    });
+  }
+
+  function renderMemo(){
+    var v = get(KID(state.kid,"memo"));
+    var ta = document.getElementById("memo");
+    if(ta.value !== (v || "")) ta.value = v || "";
+  }
+
+  function renderAll(){
+    renderNow();
+    renderTimeline();
+    renderList();
+    renderMemo();
+    Array.prototype.forEach.call(document.querySelectorAll(".tab"), function(t){
+      t.setAttribute("aria-selected", t.getAttribute("data-kid")===state.kid ? "true":"false");
+    });
+  }
+
+  /* ---------------- 이벤트 ---------------- */
+  document.querySelector(".tabs").addEventListener("click", function(e){
+    var t = e.target.closest ? e.target.closest(".tab") : null;
+    if(!t) return;
+    state.kid = t.getAttribute("data-kid");
+    state.rmArmed = null;
+    renderAll();
+  });
+
+  document.addEventListener("change", function(e){
+    var t = e.target;
+    if(t.id === "birth"){
+      set(KID(state.kid,"birth"), t.value);
+      renderAll();
+      return;
+    }
+    if(t.matches && t.matches("[data-chk]")){
+      set(KID(state.kid,"chk."+t.getAttribute("data-chk")), t.checked ? "1" : "0");
+      renderNow(); renderTimeline();
+      return;
+    }
+    if(t.matches && t.matches("[data-ms]")){
+      set(KID(state.kid,"ms."+t.getAttribute("data-ms")), t.checked ? "1" : "0");
+      refreshProgress();
+    }
+  });
+
+  document.addEventListener("click", function(e){
+    var t = e.target;
+
+    if(t.id === "growToggle"){
+      state.growOpen = !state.growOpen;
+      renderNow();
+      if(state.growOpen){ setTimeout(function(){ var g=document.getElementById("gH"); if(g) g.focus(); }, 60); }
+      return;
+    }
+
+    var rm = t.closest ? t.closest("[data-grow-rm]") : null;
+    if(rm){
+      var id = rm.getAttribute("data-grow-rm");
+      var key = state.kid + "-" + id;
+      if(state.rmArmed !== key){
+        state.rmArmed = key;
+        renderNow();
+        return;
+      }
+      var rec = readJSON(KID(state.kid,"grow.")+id);
+      if(!rec){ rec = {id:id}; }
+      rec.deleted = true;
+      writeJSON(KID(state.kid,"grow.")+id, rec);
+      state.rmArmed = null;
+      renderNow();
+    }
+  });
+
+  document.addEventListener("submit", function(e){
+    if(e.target && e.target.id === "growForm"){
+      e.preventDefault();
+      var d = document.getElementById("gDate").value || todayIso();
+      var h = parseFloat(document.getElementById("gH").value);
+      var w = parseFloat(document.getElementById("gW").value);
+      if(!h && !w) return;
+      var id = String(Date.now());
+      writeJSON(KID(state.kid,"grow.")+id, {id:id, date:d, h:h||0, w:w||0});
+      state.growOpen = false;
+      renderNow();
+    }
+  });
+
+  var memoTimer = null;
+  document.getElementById("memo").addEventListener("input", function(){
+    var v = this.value;
+    var slot = state.kid;
+    clearTimeout(memoTimer);
+    memoTimer = setTimeout(function(){ set(KID(slot,"memo"), v); }, 500);
+  });
+
+  renderAll();
+})();
+</script>
+</body>
+</html>
