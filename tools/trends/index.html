@@ -447,13 +447,13 @@
         html += items.map((it,i)=>card(it,i)).join('');
       }
     } else {
-      html += '<div class="sect"><h2>📰 소비자원·육아 핫토픽</h2><small>공식 기관에서 확인할 것 + 실시간 기사</small></div>';
+      html += '<div class="sect"><h2>📰 소비자원·육아 핫토픽</h2><small>공식 기관에서 확인할 것</small></div>';
       const hs = hot.filter(matches);
       if(!hs.length) html += '<div class="state"><b>조건에 맞는 핫토픽이 없어요</b></div>';
       else html += hs.map(hotCard).join('');
 
       html += '<div class="sect"><h2>실시간 뉴스</h2><small id="newsMeta">'
-           + (S.newsLoading ? '받아오는 중…' : (S.newsAt ? new Date(S.newsAt*1000).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'}) + ' 기준' : '지금은 못 받아왔어요'))
+           + (S.newsLoading ? '받아오는 중…' : (S.newsAt ? new Date(S.newsAt*1000).toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'}) + ' 기준' : '웹판에서는 볼 수 없어요'))
            + '</small></div>';
 
       if(S.newsLoading){
