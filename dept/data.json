@@ -1759,10 +1759,10 @@
    "price_label": "무료",
    "price": 0,
    "img": "assets/thumbs/t35.webp",
-   "url": "https://litt.ly/eunhee_log",
-   "tag": "무료 PDF · 바로 다운로드",
+   "url": "https://eunhee-log.github.io/urijip-video/worksheets/urijip-english-worksheet.pdf",
+   "tag": "무료 PDF · 직링크",
    "hot": false,
-   "note": "결제·주소 입력 없이 바로 받기",
+   "note": "PDF 직링크 · 결제·주소 입력 없이 바로 열기",
    "orig": null,
    "category": "무료 워크지",
    "benefit": "무료 PDF"
@@ -1774,10 +1774,10 @@
    "price_label": "무료",
    "price": 0,
    "img": "assets/thumbs/t36.webp",
-   "url": "https://litt.ly/eunhee_log",
-   "tag": "무료 PDF · 바로 다운로드",
+   "url": "https://eunhee-log.github.io/urijip-video/worksheets/urijip-picture-diary-10p.pdf",
+   "tag": "무료 PDF · 직링크",
    "hot": false,
-   "note": "결제·주소 입력 없이 바로 받기",
+   "note": "PDF 직링크 · 결제·주소 입력 없이 바로 열기",
    "orig": null,
    "category": "무료 워크지",
    "benefit": "무료 PDF"
@@ -2536,7 +2536,7 @@
    "src": "linkprice"
   },
   {
-   "floor": "5F",
+   "floor": "4F",
    "mall": "샥즈",
    "name": "샥즈 연말 감사제 — 선착순 사은품 · 소원 작성 시 3,000P",
    "price": null,
@@ -2544,10 +2544,10 @@
    "price_label": "선착순 사은품",
    "img": "",
    "url": "https://click.linkprice.com/click.php?m=shockzkr&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fpages%2Fend-of-year-festival",
-   "tag": "샥즈 · 연말 감사제",
+   "tag": "샥즈 · 가전",
    "hot": true,
    "note": "오픈런 구매 순서 사은품 · 회원 포인트 3,000P",
-   "category": "디지털",
+   "category": "가전",
    "src": "linkprice",
    "period": "2026.12.14 ~ 2026.12.24"
   },
@@ -2916,6 +2916,292 @@
    "category": "식품·간식",
    "price_label": "베스트",
    "src": "3hoursahead"
+  },
+  {
+   "floor": "3F",
+   "mall": "네이버",
+   "name": "닥터웰스 노시부 석션팁 호환 한일포근 아기 콧물 PC 흡입기 코쏙팁 1호",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/GUT2pcth",
+   "tag": "네이버 · 육아용품",
+   "hot": false,
+   "note": "",
+   "category": "육아용품",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "3F",
+   "mall": "네이버",
+   "name": "띵커보드 피규어장식장 진열장 케이스 보관함 전시장 정리함 레고 단일형",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/xHEvu1cF",
+   "tag": "네이버 · 유아완구",
+   "hot": false,
+   "note": "",
+   "category": "유아완구",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "2F",
+   "mall": "네이버",
+   "name": "3켤레 프리미엄 캐시미어 울양말 따뜻한 겨울 발열 방한 양말",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/xCjOcCNQ",
+   "tag": "네이버 · 잡화",
+   "hot": false,
+   "note": "",
+   "category": "잡화",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "4F",
+   "mall": "네이버",
+   "name": "백화상점 클위너 바르는 곰팡이 제거제 벽지 벽 베란다 화장실 욕실 실리콘 300g",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/xPYnjlnx",
+   "tag": "네이버 · 생활용품",
+   "hot": false,
+   "note": "",
+   "category": "생활용품",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "B1F",
+   "mall": "네이버",
+   "name": "늘보 과메기 포항 구룡포 꽁치 청어 야채세트",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/G3vEsHfF",
+   "tag": "네이버 · 식품·간식",
+   "hot": false,
+   "note": "",
+   "category": "식품·간식",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "1F",
+   "mall": "네이버",
+   "name": "헤트라스 프리미엄 칫솔 부드러운 이중미세모 칫솔 21개입 혀클리너 칫솔캡",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/GLhqGMKE",
+   "tag": "네이버 · 헤어·바디",
+   "hot": false,
+   "note": "",
+   "category": "헤어·바디",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "B1F",
+   "mall": "네이버",
+   "name": "가이아 클래식 항공 직수입 고폴리페놀 올리브유 엑스트라버진 올리브오일 500ml",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/GEdEjwFl",
+   "tag": "네이버 · 식품·간식",
+   "hot": false,
+   "note": "",
+   "category": "식품·간식",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "4F",
+   "mall": "네이버",
+   "name": "일본 이심 eSIM 도쿄 삿포로 후쿠오카 오사카 5G KDDI 무제한데이터 4일",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/FuNdA9y6",
+   "tag": "네이버 · 여행",
+   "hot": false,
+   "note": "",
+   "category": "여행",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "4F",
+   "mall": "네이버",
+   "name": "중국 이심 eSIM VPN불필요 충칭 칭따오 상하이 장가계 CMCC 완전 무제한 1일",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://naver.me/FgE7JAAb",
+   "tag": "네이버 · 여행",
+   "hot": false,
+   "note": "",
+   "category": "여행",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "4F",
+   "mall": "쿠팡",
+   "name": "탐사 포켓용 핫팩 90g 50개",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBwVUCoWGW",
+   "tag": "쿠팡 · 난방·방한",
+   "hot": false,
+   "note": "겨울·연말 추천템",
+   "category": "난방·방한",
+   "src": "sheetdb",
+   "price_label": "겨울·연말 추천템"
+  },
+  {
+   "floor": "4F",
+   "mall": "쿠팡",
+   "name": "1.2L 듀얼 미스트 무드등 탁상용 미니 가습기",
+   "price": 13260,
+   "orig": null,
+   "rate": 47,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBwY6Iou0O",
+   "tag": "쿠팡 · 가습·계절가전",
+   "hot": false,
+   "note": "WHAREIDI 무선 가습기 (13,260원 / 47%)",
+   "category": "가습·계절가전",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "4F",
+   "mall": "쿠팡",
+   "name": "깔끔 정리 레고형 자석 수납함 세트 4색",
+   "price": 8980,
+   "orig": null,
+   "rate": 71,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBw2sWRZ7c",
+   "tag": "쿠팡 · 정리·수납",
+   "hot": false,
+   "note": "에버리즈 블록형 자석 수납함 4색 (8,980원 / 71%)",
+   "category": "정리·수납",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "3F",
+   "mall": "쿠팡",
+   "name": "여아 방한 곰돌이 원피스 아기 아동 크리스마스옷",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBwJncg3TU",
+   "tag": "쿠팡 · 겨울 아동복",
+   "hot": false,
+   "note": "콩지키즈 핑크베어 원피스 패딩 퀄팅",
+   "category": "겨울 아동복",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "3F",
+   "mall": "쿠팡",
+   "name": "유아 어린이 소꿉놀이 싱크대 설거지 주방놀이 장난감",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBw4LxQjEy",
+   "tag": "쿠팡 · 유아완구",
+   "hot": false,
+   "note": "",
+   "category": "유아완구",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "3F",
+   "mall": "쿠팡",
+   "name": "유아 아동 테트리스 블록 퍼즐 큐브 장난감 완구",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBxbyBMAr6",
+   "tag": "쿠팡 · 유아완구",
+   "hot": false,
+   "note": "",
+   "category": "유아완구",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "1F",
+   "mall": "쿠팡",
+   "name": "카밀 핸드 앤 네일 크림 클래식 100ml × 5개 세트",
+   "price": 13200,
+   "orig": null,
+   "rate": 63,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBw98OOm04",
+   "tag": "쿠팡 · 핸드케어",
+   "hot": false,
+   "note": "13,200원 / 63%",
+   "category": "핸드케어",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "1F",
+   "mall": "쿠팡",
+   "name": "100시간 지속 보습 바디로션",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBxjKiGScu",
+   "tag": "쿠팡 · 바디보습",
+   "hot": false,
+   "note": "",
+   "category": "바디보습",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "B1F",
+   "mall": "쿠팡",
+   "name": "허쉬 오리지널 핫초코분말",
+   "price": 9160,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBxdutpOyy",
+   "tag": "쿠팡 · 식품·음료",
+   "hot": false,
+   "note": "450g (9,160원)",
+   "category": "식품·음료",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "B1F",
+   "mall": "쿠팡",
+   "name": "송영철공작소 더 진한 쌍화차",
+   "price": null,
+   "orig": null,
+   "rate": null,
+   "img": "",
+   "url": "https://link.coupang.com/a/jBxh9gXgI0",
+   "tag": "쿠팡 · 건강·차",
+   "hot": false,
+   "note": "",
+   "category": "건강·차",
+   "src": "sheetdb"
   }
  ],
  "malls": [
@@ -3396,6 +3682,10 @@
   {
    "name": "세시간전 제휴링크 20곳(토스쇼핑 제외)",
    "date": "2026-12-18"
+  },
+  {
+   "name": "시트 상품·프로모션 DB 자동반영",
+   "date": "2026-12-19"
   }
  ],
  "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 카카오 선물하기, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가), 링크프라이스(이마트몰·하이마트·G마켓·롯데온·토스쇼핑·윙잇·케이케이데이·아고다·더블유컨셉·뉴퍼마켓·샥즈·네이처리퍼블릭·대상웰라이프 등) 세시간전(3hoursahead: 맥·에스티 로더·바비 브라운·조 말론 런던·라 메르·LFmall·여기어때·캡컷·컬리·교보문고·예스24·하이마트·아고다·마이리얼트립·클룩·트립닷컴·야놀자·더블유컨셉·클리오·G마켓·컬리) 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
@@ -3708,16 +3998,61 @@
    "url": "https://newtip.net/click.php?m=kkday&a=A100712368&l=9999&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2Fproductlist"
   },
   {
+   "id": "cp-kkday-bye",
+   "mall": "케이케이데이",
+   "floor": "4F",
+   "title": "2026 마지막 세일 — 해외여행 8% 쿠폰",
+   "period": "사용 12/15~12/31 · 출발 12/15~2027/1/31",
+   "note": "최소 결제 10만원 · 최대 3만원",
+   "codes": [
+    [
+     "해외여행 8% · 최소 10만원 이상 결제",
+     "KK26BYE"
+    ]
+   ],
+   "url": "https://newtip.net/click.php?m=kkday&a=A100712368&l=9999&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2Fproductlist"
+  },
+  {
    "id": "cp-agoda",
    "mall": "아고다",
    "floor": "4F",
    "title": "12월 호텔 할인코드 — 해외 12% · 간편결제 11%",
    "period": "예약 2026.12.01 ~ 2026.12.31",
-   "note": "간편결제 11% 최대 $100 · 국내 숙소 웹 5%",
+   "note": "간편결제 11% 최대 $100 · 투숙 ~2027.2.28",
    "codes": [
     [
-     "해외 호텔 12% · 최대 $30",
+     "해외 호텔 12% · 최대 $30 · 투숙 ~2027.6.30",
      "LP12AGD2"
+    ]
+   ],
+   "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu="
+  },
+  {
+   "id": "cp-agoda-early",
+   "mall": "아고다",
+   "floor": "4F",
+   "title": "얼리버드 할인코드 — 2027년 상반기 숙소 12%",
+   "period": "예약 2026.12.01 ~ 2026.12.31",
+   "note": "최대 $50 · 투숙 2027.1.1~6.30",
+   "codes": [
+    [
+     "얼리버드 12% · 최대 $50 · 투숙 2027.1.1~6.30",
+     "EARLY12AGD2"
+    ]
+   ],
+   "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu="
+  },
+  {
+   "id": "cp-agoda-kr",
+   "mall": "아고다",
+   "floor": "4F",
+   "title": "국내 숙소 전용 할인코드 — 웹 전용 5%",
+   "period": "예약 2026.12.01 ~ 2026.12.31",
+   "note": "국내 숙소 · 웹 전용(앱 불가)",
+   "codes": [
+    [
+     "국내 숙소 5% · 웹 전용(앱 불가)",
+     "LPAGDKR10"
     ]
    ],
    "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu="

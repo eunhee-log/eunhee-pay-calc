@@ -1,58 +1,7 @@
 {
  "version": 6,
  "note": "v6 구매전환 개선 오버레이 — build_data.py가 data.json을 다시 만들어도 app.js가 이 파일을 덮어 적용한다",
- "drop": [
-  {
-   "floor": "B1F",
-   "name": "세미 부츠 컷 히든 밴딩 슬랙스 [브라운]",
-   "url": "https://www.musinsa.com/curator/goods/yfTUpRrX"
-  },
-  {
-   "floor": "B1F",
-   "name": "라이트웨이트 세미 와이드 히든 밴딩 슬랙스 [다크 그레이]",
-   "url": "https://www.musinsa.com/curator/goods/YLcIqdiC"
-  },
-  {
-   "floor": "B1F",
-   "name": "[빅토리아 울] 미니멀 리브드 크루 넥 니트 [블랙]",
-   "url": "https://www.musinsa.com/curator/goods/rsljHJ1N"
-  },
-  {
-   "floor": "B1F",
-   "name": "[빅토리아 울] 리브드 후디드 니트 집업 [블랙]",
-   "url": "https://www.musinsa.com/curator/goods/n5kOLrSz"
-  },
-  {
-   "floor": "B1F",
-   "name": "우먼즈 데일리 푸퍼 숏 패딩 재킷 [아이보리]",
-   "url": "https://www.musinsa.com/curator/goods/Fi5A8UCY"
-  },
-  {
-   "floor": "B1F",
-   "name": "우먼즈 헤비웨이트 속기모 하이 웨이스트 와이드 히든 밴딩 슬랙스 [블랙]",
-   "url": "https://www.musinsa.com/curator/goods/a3EIVUEK"
-  },
-  {
-   "floor": "B1F",
-   "name": "파르페by알레르망 국내 제조 알러지케어 페이드 다운필 차렵이불 세트",
-   "url": "https://link.coupang.com/a/jxyc3WJ2Wa"
-  },
-  {
-   "floor": "B1F",
-   "name": "폴햄 남성용 무브 덕다운 숏 패딩 PHF4JP1760",
-   "url": "https://link.coupang.com/a/jwfq78d8rQ"
-  },
-  {
-   "floor": "4F",
-   "name": "마이디어 통돌이 세탁기 7kg 방문설치",
-   "url": "https://link.coupang.com/a/jxyc33TE5s"
-  },
-  {
-   "floor": "4F",
-   "name": "쿠첸 브레인 IH 전기압력밥솥 10인용",
-   "url": "https://link.coupang.com/a/jxyc4m8J2a"
-  }
- ],
+ "drop": [],
  "img": {
   "[박스특가]비비고 저염 사골곰탕 500g, 18개": "assets/thumbs/t00.webp",
   "마고발효마카 3개월 실속형 (120g × 3병) · 페루산 마카 100% 발효과립": "assets/thumbs/t01.webp",

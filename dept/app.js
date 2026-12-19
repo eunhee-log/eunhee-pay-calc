@@ -124,11 +124,21 @@
       'onerror="this.parentNode.classList.add(&quot;logo-fail&quot;)">' + fb;
   }
 
-  var ORDER = ['5F', '4F', '3F', '2F', '1F', 'B1F'];
-  var RANK = { 'lobby': -9, 'B1F': 0, '1F': 1, '2F': 2, '3F': 3, '4F': 4, '5F': 5, 'EV': 6 };
+  /* 2026-12-19 개편 — 층 표시 순서: 1F 뷰티 → B1 식품 → 2F 패션 → 3F 유아 → 4F 리빙 → 5F 문화(맨 아래) */
+  var ORDER = ['1F', 'B1F', '2F', '3F', '4F', '5F'];
+  /* 엘리베이터 이동 순서 (버튼·단면도와 같은 차례) */
+  var LIFT_SEQ = ['1F', 'B1F', '2F', '3F', '4F', '5F', 'EV'];
+  var RANK = { 'lobby': 0, '1F': 1, 'B1F': 2, '2F': 3, '3F': 4, '4F': 5, '5F': 6, 'EV': 7 };
   var FLOOR_SHORT = {
-    'B1F': '식품·핫딜', '1F': '뷰티·잡화', '2F': '패션관',
-    '3F': '키즈·유아', '4F': '리빙·여행', '5F': '문화센터', 'EV': '이벤트홀'
+    'B1F': '식품', '1F': '뷰티', '2F': '패션',
+    '3F': '유아', '4F': '리빙', '5F': '문화', 'EV': '행사'
+  };
+  /* 스크롤 정착 위치 — styles.css .hall 의 scroll-margin-top:124px 과 같은 값 */
+  var SCROLL_TOP = 124;
+  /* 엘리베이터 버튼 라벨 (층+카테고리 병기) */
+  var LIFT_LABEL = {
+    'EV': '🎪 행사', '1F': '1F 뷰티', 'B1F': 'B1 식품', '2F': '2F 패션',
+    '3F': '3F 유아', '4F': '4F 리빙', '5F': '5F 문화', 'lobby': 'L 로비'
   };
 
   var FLOOR_MORE = {
@@ -182,9 +192,9 @@
         '마감세일 옷도 이 층에 걸어 뒀어요. 오늘 안에 결정하셔야 해요.'
       ],
       quick: [
-        ['stockpile', '🏠 한 달 생필품 쟁이기'],
-        ['single_food', '🍚 자취·맞벌이 간편식'],
-        ['big_sale', '🔥 반값 이상 마감딜']
+        ['b1f_food', '🍚 간편식·간식'],
+        ['b1f_health', '💊 건강식품·차'],
+        ['b1f_big', '🔥 반값 이상 마감딜']
       ]
     },
     '1F': {
@@ -195,9 +205,9 @@
         '선물 찾으세요? 카카오 선물하기 코너에 1~2만 원대도 많이 있어요.'
       ],
       quick: [
-        ['dry_skin', '💧 겨울 보습·건조 고민'],
-        ['gift_20k', '🎁 부담 없는 1~2만 원 선물'],
-        ['award_pick', '🏆 실패 없는 어워즈 1위']
+        ['1f_skin', '💧 겨울 보습 스킨케어'],
+        ['1f_makeup', '💄 메이크업'],
+        ['1f_gift', '🎁 선물·잡화']
       ]
     },
     '2F': {
@@ -208,9 +218,9 @@
         '한 벌만 사도 되니까, 지금 제일 잘 나가는 것부터 보여 드릴게요.'
       ],
       quick: [
-        ['cold_wave', '❄️ 한파 출근룩 아우터'],
-        ['value_knit', '🧶 가성비 데일리 니트'],
-        ['season_off', '🏷 시즌오프 막차']
+        ['2f_outer', '❄️ 한파 아우터'],
+        ['2f_pants', '👖 팬츠'],
+        ['2f_knit', '🧶 니트·가디건']
       ]
     },
     '3F': {
@@ -221,9 +231,9 @@
         '이유식 턱받이랑 물티슈는 육아용품 코너에 모아 뒀어요.'
       ],
       quick: [
-        ['weekend_kids', '🏠 주말 아이랑 집콕 놀이'],
-        ['daycare', '🎒 등원·육아 필수템'],
-        ['free_work', '📄 인쇄 1분 무료 워크지']
+        ['3f_toys', '🧸 유아완구'],
+        ['3f_baby', '🍼 육아용품'],
+        ['3f_clothes', '🧥 아동복']
       ]
     },
     '4F': {
@@ -234,9 +244,9 @@
         '겨울 호캉스 찾으시면 숙소·티켓을 이 층에서 바로 보실 수 있어요.'
       ],
       quick: [
-        ['winter_home', '🛏 겨울 난방·침구 교체'],
-        ['weekend_trip', '✈️ 이번 달 호캉스 특가'],
-        ['big_check', '⚠️ 가전 살 때 체크할 것']
+        ['4f_living', '🧺 생활용품'],
+        ['4f_appliance', '🔌 가전'],
+        ['4f_trip', '✈️ 여행·숙소']
       ]
     },
     '5F': {
@@ -247,12 +257,69 @@
         '엄마표 영어·한글·경제놀이 자료를 한자리에서 보실 수 있어요.'
       ],
       quick: [
-        ['mom_eng', '🔤 엄마표 영어·한글'],
-        ['money_play', '🪙 아이 경제놀이 자료'],
-        ['work_tpl', '💻 일 줄여 주는 실무 템플릿']
+        ['5f_book', '📚 도서 베스트'],
+        ['5f_work', '📄 무료 워크지'],
+        ['5f_tpl', '💻 실무 템플릿·클래스']
       ]
     }
   };
+
+  /* 2026-12-19 컨시어지 빠른 칩 — 칩 하나가 "그 층 × 그 카테고리" 조건 하나와 1:1로 맞는다.
+     5F는 도서 베스트(도서·문구)로 표시한다. */
+  var QUICK_FILTER = {
+    'b1f_food':   { floor: 'B1F', cats: ['식품·간식', '식품·음료'], sort: 'rate',
+      say: 'B1F 식품·핫딜관의 간편식·간식 코너예요. 할인 폭 큰 것부터 보여 드릴게요.' },
+    'b1f_health': { floor: 'B1F', cats: ['건강식품', '건강·차'], sort: 'rate',
+      say: 'B1F 건강식품·차 코너예요. 겨울에 챙겨 먹기 좋은 것만 모았어요.' },
+    'b1f_big':    { floor: 'B1F', sort: 'rate', test: function (i) { return (i.price || 0) > 0 && (i.rate || 0) >= 50; },
+      say: 'B1F에서 오늘 반값 이상으로 떨어진 것만 골랐어요.' },
+    '1f_skin':    { floor: '1F', cats: ['스킨케어'], sort: 'rate',
+      say: '1F 뷰티관 스킨케어 코너예요. 건조한 겨울에 많이 나가는 보습·진정 라인부터 보여 드릴게요.' },
+    '1f_makeup':  { floor: '1F', cats: ['메이크업', '클렌징'], sort: 'rate',
+      say: '1F 메이크업·클렌징 코너예요. 쿠션·립처럼 손이 자주 가는 것부터 보여 드릴게요.' },
+    '1f_gift':    { floor: '1F', cats: ['선물·잡화'], sort: 'rate',
+      say: '1F 선물·잡화 코너예요. 부담 없는 선물을 찾으실 때 여기부터 보세요.' },
+    '2f_outer':   { floor: '2F', cats: ['아우터'], sort: 'rate',
+      say: '2F 패션관 아우터 코너예요. 한파 출근룩으로 입기 좋은 것부터 골랐어요.' },
+    '2f_pants':   { floor: '2F', cats: ['팬츠'], sort: 'rate',
+      say: '2F 팬츠 코너예요. 핏이 중요하니 후기 많은 것부터 보여 드릴게요.' },
+    '2f_knit':    { floor: '2F', cats: ['니트·가디건'], sort: 'rate',
+      say: '2F 니트·가디건 코너예요. 겨울엔 이 코너가 제일 붐벼요.' },
+    '3f_toys':    { floor: '3F', cats: ['유아완구'], sort: 'rate',
+      say: '3F 유아완구 코너예요. 주말에 아이랑 집에서 놀기 좋은 것부터 보여 드릴게요.' },
+    '3f_baby':    { floor: '3F', cats: ['육아용품'], sort: 'rate',
+      say: '3F 육아용품 코너예요. 등원·육아에 매일 쓰는 필수템만 모았어요.' },
+    '3f_clothes': { floor: '3F', cats: ['아동복', '겨울 아동복'], sort: 'rate',
+      say: '3F 아동복 코너예요. 겨울 아동복부터 골라 보세요.' },
+    '4f_living':  { floor: '4F', cats: ['생활용품'], sort: 'rate',
+      say: '4F 리빙관 생활용품 코너예요. 세제·주방은 묶음이 싸요.' },
+    '4f_appliance': { floor: '4F', cats: ['가전'], sort: 'rate',
+      say: '4F 가전 코너예요. 세탁기·밥솥 같은 큰 건 방문설치 여부를 확인하고 담으세요.' },
+    '4f_trip':    { floor: '4F', cats: ['여행'], sort: 'rate',
+      say: '4F 여행 코너예요. 숙소·티켓·eSIM 특가를 한자리에서 보실 수 있어요.' },
+    '5f_book':    { floor: '5F', cats: ['도서·문구'],
+      say: '5F 도서 베스트 코너예요. 교보문고·예스24의 오늘 베스트셀러를 모았어요.' },
+    '5f_work':    { floor: '5F', cats: ['무료 워크지'],
+      say: '5F 무료 워크지 코너예요. 인쇄해서 바로 쓰는 자료만 모았어요.' },
+    '5f_tpl':     { floor: '5F', cats: ['템플릿·클래스'], sort: 'rate',
+      say: '5F 실무 템플릿·클래스 코너예요. 일 줄여 주는 자료만 골랐어요.' }
+  };
+  function quickFilterRec(kind) {
+    var qf = QUICK_FILTER[kind];
+    if (!qf) return null;
+    var pool = DATA.items.filter(function (i) {
+      if (qf.floor && i.floor !== qf.floor) return false;
+      if (qf.cats && qf.cats.indexOf(i.category) < 0) return false;
+      if (qf.test && !qf.test(i)) return false;
+      return true;
+    });
+    if (qf.sort === 'rate') pool = rateSort(pool);
+    else {
+      pool = pool.slice().sort(function (a, b) { return ((b.hot ? 3 : 0) + (b.rate || 0)) - ((a.hot ? 3 : 0) + (a.rate || 0)); });
+    }
+    var label = LIFT_LABEL[qf.floor] || qf.floor;
+    return { say: qf.say + ' <b>' + esc(label) + '</b> · ' + pool.length + '개', items: pick(pool, 6) };
+  }
 
   var LOBBY_LINES = {
     'lobby': '어서 오세요, 더모아 백화점입니다! 오늘 특가는 <b>B1F 행사장</b>에 있어요.',
@@ -261,7 +328,7 @@
     '2F': '2층 패션·의류관이에요. 무신사 <b>아우터·팬츠·니트</b>를 종류별로 모았어요.',
     '3F': '3층 키즈·유아관이에요. 완구·아동복·도서·육아용품으로 <b>나눠</b> 진열했어요.',
     '4F': '4층 리빙·가전·여행관이에요. <b>세탁기·밥솥</b>부터 겨울 호캉스까지 있어요.',
-    '5F': '5층 문화센터예요. <b>무료 워크지</b>와 템플릿을 바로 받아 가세요.',
+    '5F': '5층 문화센터예요. <b>무료 워크지</b>·실무 템플릿과 <b>도서 베스트</b>를 모았어요.',
     'EV': '🎪 이벤트홀이에요. 이번 주 <b>세일전·기획전</b>과 <b>할인코드</b>를 한곳에 모았어요.'
   };
 
@@ -360,10 +427,21 @@
     return '가격 보기';
   }
   /* v18 구매전환 — 가격 없는 카드는 혜택 배지, 0원은 무료 배지 */
+  function isJunkText(s) {
+    return !s || /^(검색\s*결과\s*링크|.*제휴\s*링크)$/.test(String(s).trim());
+  }
   function benefitText(it) {
     if (it.benefit) return it.benefit;
-    if (it.price_label) return it.price_label;
-    return '특가 확인';
+    if (it.price_label && !isJunkText(it.price_label)) return it.price_label;
+    return '체감가 확인';
+  }
+  /* 가격이 없는 항목의 '체감 가격' 안내 배지 — 판매처에서 쿠폰·적립을 뺀 결제가를 확인하라는 뜻 */
+  function benefitBadgeHTML(it) {
+    var bt = benefitText(it);
+    if (bt === '체감가 확인') {
+      return '<span class="benefit info is-feel"><i>체감가</i>확인</span>';
+    }
+    return '<span class="benefit ' + benefitKind(it) + '"><i>혜택</i>' + esc(bt) + '</span>';
   }
   function benefitKind(it) {
     var b = benefitText(it);
@@ -379,7 +457,7 @@
       return '<span class="benefit free"><i>무료</i>' + esc(rest || '바로 받기') + '</span>';
     }
     if (!it.price) {
-      return '<span class="benefit ' + benefitKind(it) + '"><i>혜택</i>' + esc(benefitText(it)) + '</span>';
+      return benefitBadgeHTML(it);
     }
     var s = '<b class="pr">' + money(it.price) + '<span class="won">원</span></b>';
     var save = 0;
@@ -392,7 +470,7 @@
   }
   function ctaInfo(it) {
     if (isFreeItem(it)) return ['무료로 받기', 'is-free'];
-    if (!it.price) return ['혜택 확인', 'is-benefit'];
+    if (!it.price) return ['체감가 확인', 'is-benefit'];
     if (it.rate && it.rate >= 50) return ['할인가 확인', 'is-hot'];
     return ['할인가 확인', ''];
   }
@@ -426,7 +504,7 @@
       ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">'
       : '';
     var mallLine = (withFloor ? it.floor + ' · ' : '') + it.mall;
-    var reason = it.reason || it.note || '';
+    var reason = it.reason || (isJunkText(it.note) ? '' : it.note) || '';
     var reasonHTML = reason
       ? (it.reason ? '<span class="case-reason">' + esc(reason) + '</span>' : '<span class="case-note">' + esc(reason) + '</span>')
       : '';
@@ -454,7 +532,7 @@
       : (it.tag && it.tag.indexOf(it.mall) === 0 ? it.tag : (it.mall + (it.tag ? ' · ' + it.tag : '')));
     var price;
     if (it.price_label === '무료' || it.price === 0) price = '<span class="free">무료</span>';
-    else if (it.price == null) price = '<span class="benefit ' + benefitKind(it) + '"><i>혜택</i>' + esc(benefitText(it)) + '</span>';
+    else if (it.price == null) price = benefitBadgeHTML(it);
     else price = '<b>' + money(it.price) + '<span class="won">원</span></b>' +
       (it.orig && it.orig > it.price ? '<s>' + money(it.orig) + '원</s>' : '');
     return '<div class="counter-wrap">' +
@@ -683,7 +761,7 @@
     var pick = topDeal(items);
     var line = st ? String(st.hello[0]).split('. ')[0] : '';
     if (line && !/[.!?]$/.test(line)) line += '.';
-    if (fid === '5F') line = '무료 워크지·템플릿만 따로 모아 봤어요.';
+    if (fid === '5F') line = '무료 워크지·템플릿과 도서 베스트를 모아 봤어요.';
     if (fid === 'B1F') line = '오늘 골드박스 가전과 간편식·건강식품 특가만 모았어요.';
     if (pick && pick.it) {
       var top = pick.it;
@@ -721,6 +799,63 @@
     '</a>';
   }
 
+  /* ── 로비 안내: 12.19 업데이트·큐레이션 문구 + Top 3 MD 한 줄 코멘트 (2026-12-19) ── */
+  function renderLobbyNote() {
+    var box = $('lobbyNote');
+    if (!box || !DATA) return;
+    var d = (DATA.updated || '').split('-');
+    var dayTxt = d.length === 3 ? ((+d[1]) + '.' + (+d[2])) : DATA.updated;
+    var up = box.querySelector('.ln-upd');
+    if (up) {
+      up.innerHTML = '<b>' + esc(dayTxt) + '</b> 업데이트 · 큐레이터가 직접 고른 <b>' + DATA.items.length +
+        '선</b>을 층별로 진열했어요. 매일 아침 새로고침됩니다.';
+    }
+  }
+
+  function mdComment(it, kind) {
+    if (it.reason) return it.reason;
+    var fl = (LIFT_LABEL[it.floor] || it.floor || '');
+    if (kind === 'sale' && it.rate) return '오늘 ' + fl + '에서 할인율이 제일 높아요';
+    if (it.hot) return '오늘 ' + fl + '에서 제일 많이 찾는 대표 특가예요';
+    if (it.price) return '오늘 ' + fl + '에서 먼저 보여 드리는 추천 상품이에요';
+    return '오늘 ' + fl + '에서 큐레이터가 먼저 짚은 상품이에요';
+  }
+
+  function renderLobbyMd3(items) {
+    var list = $('lobbyMdList');
+    if (!list) return;
+    var cands = [];
+    ORDER.forEach(function (fid) {
+      var its = items.filter(function (i) { return i.floor === fid; });
+      if (!its.length) return;
+      var p = topDeal(its);
+      if (p && p.it) cands.push(p);
+    });
+    function score(p) {
+      return (p.kind === 'sale' ? 100 + (p.it.rate || 0) : 0) + (p.it.hot ? 40 : 0) + (p.it.rate || 0) / 10;
+    }
+    cands.sort(function (a, b) { return score(b) - score(a); });
+    list.innerHTML = cands.slice(0, 3).map(function (p, i) {
+      var it = p.it;
+      var st = MALL_STYLE[it.mall] || { color: '#B99442', emoji: '🏬' };
+      var deal = it.price
+        ? money(it.price) + '원' + (it.rate && it.rate >= 10 ? ' <em>-' + it.rate + '%</em>' : '')
+        : (isFreeItem(it) ? '무료' : '<em>체감가 확인</em>');
+      return '<li class="lmd-row">' +
+        '<a class="lmd-item" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored">' +
+          '<span class="lmd-rank">' + (i + 1) + '</span>' +
+          '<span class="lmd-thumb" style="--mc:' + st.color + '">' +
+            (it.img ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="">' : '<span aria-hidden="true">' + st.emoji + '</span>') +
+          '</span>' +
+          '<span class="lmd-body"><b class="lmd-name">' + esc(shortName(it.name)) + '</b>' +
+            '<span class="lmd-deal">' + deal + ' · ' + esc(it.floor) + '</span></span>' +
+          '<span class="lmd-go" aria-hidden="true">›</span>' +
+        '</a>' +
+        '<p class="lmd-note"><span aria-hidden="true">💬</span> ' + esc(mdComment(it, p.kind)) + '</p>' +
+      '</li>';
+    }).join('');
+  }
+
   function renderHalls() {
     var box = $('floors');
     box.innerHTML = '';
@@ -743,6 +878,7 @@
         '<span class="hall-no">' + f.label + '</span>' +
         '<div class="hall-name"><h2>' + esc(f.name) + '</h2>' +
           '<p>' + esc(f.sub) + '</p></div>' +
+        '<button type="button" class="hall-link" data-copylink="' + fid + '" aria-label="' + esc(f.label + ' ' + f.name) + ' 링크 복사"><span aria-hidden="true">🔗</span><em>링크 복사</em></button>' +
         '<span class="hall-count">' + (state.mall ? items.length : total) + '개</span>';
       stage.appendChild(head);
       stage.appendChild(el('div', 'hall-led'));
@@ -844,7 +980,7 @@
     var car = $('shaftCar');
     var body = $('cutBody');
     if (!car || !body) return;
-    var fid = state.current === 'lobby' ? '5F' : state.current;
+    var fid = state.current === 'lobby' ? ORDER[0] : state.current;
     var row = cutRows.filter(function (r) { return r.id === fid; })[0];
     if (!row) return;
     var carH = car.offsetHeight || 52;
@@ -880,8 +1016,7 @@
     if (fid !== 'lobby') {
       var sec = document.getElementById('f-' + fid);
       if (!sec) return;
-      var liftH = $('lift') ? $('lift').offsetHeight : 56;
-      y = sec.getBoundingClientRect().top + window.pageYOffset - liftH - 8;
+      y = sec.getBoundingClientRect().top + window.pageYOffset - SCROLL_TOP;
     }
     var root = document.documentElement;
     root.style.scrollBehavior = 'auto';
@@ -914,9 +1049,9 @@
     var doors = $('doors');
     var dl = $('doorLed');
     var dn = $('doorName');
-    var from = (state.current === 'lobby' || RANK[state.current] == null) ? null : RANK[state.current];
-    var to = fid === 'lobby' ? null : RANK[fid];
-    if (dl) dl.textContent = state.current === 'lobby' ? 'L' : state.current;
+    var from = (state.current === 'lobby' || RANK[state.current] == null) ? null : LIFT_SEQ.indexOf(state.current);
+    var to = fid === 'lobby' ? null : LIFT_SEQ.indexOf(fid);
+    if (dl) dl.textContent = state.current === 'lobby' ? 'L' : (state.current || 'L');
     if (dn) dn.textContent = floorName(fid);
     doors.classList.remove('is-open');
     doors.classList.add('is-travel');
@@ -931,11 +1066,7 @@
           cur = to;
           clearInterval(timer);
         }
-        if (dl) {
-          if (cur <= 0) dl.textContent = 'B1F';
-          else if (cur >= 6) dl.textContent = 'EV';
-          else dl.textContent = cur + 'F';
-        }
+        if (dl) dl.textContent = LIFT_SEQ[cur] || '';
       }, 85);
     } else if (dl) {
       dl.textContent = fid === 'lobby' ? 'L' : fid;
@@ -1266,6 +1397,8 @@
   function recommend(kind) {
     var all = DATA.items;
     var floor = state.sheetFloor;
+    var qrec = quickFilterRec(kind);
+    if (qrec) return qrec;
     var byFloor = function (f) { return rateSort(all.filter(function (i) { return i.floor === f; })); };
     var byMall = function (m) { return rateSort(all.filter(function (i) { return i.mall === m; })); };
     var byCat = function () {
@@ -1590,11 +1723,10 @@
     return p;
   }
 
-  var EV_OPEN = 4;
   function renderEvents() {
-    var grid = $('evGrid');
-    if (!grid || !DATA.events) return;
-    grid.innerHTML = DATA.events.map(function (ev) {
+    var track = $('evTrack');
+    if (!track || !DATA.events) return;
+    track.innerHTML = DATA.events.map(function (ev) {
       var st = MALL_STYLE[ev.mall] || { color: '#C9A66B', mark: (ev.mall || '?').charAt(0) };
       var chip = ev.badge || ev.kicker || '';
       var per = shortPeriod(ev);
@@ -1605,6 +1737,7 @@
           ddayLabel(ev.until) +
         '</span>' +
         '<span class="ev-title">' + esc(ev.title) + '</span>' +
+        (ev.desc ? '<span class="ev-desc">' + esc(ev.desc) + '</span>' : '') +
         '<span class="ev-foot">' +
           (chip ? '<span class="ev-badge">' + esc(chip) + '</span>' : '') +
           (per ? '<span class="ev-period">' + esc(per) + '</span>' : '') +
@@ -1614,32 +1747,50 @@
     }).join('');
     var c = $('evCount');
     if (c) c.textContent = DATA.events.length + '개';
-    var more = $('evMore');
-    if (more) {
-      var extra = Math.max(0, DATA.events.length - EV_OPEN);
-      more.hidden = extra === 0;
-      more.textContent = '이벤트 더보기 (' + extra + '개) ▾';
-      more.setAttribute('aria-expanded', 'false');
-      grid.classList.add('is-clamped');
+    var pos = $('evPos'), prog = $('evProg');
+    function paint() {
+      var cards = track.querySelectorAll('.ev-card');
+      if (!cards.length) return;
+      var tr = track.getBoundingClientRect();
+      var mid = tr.left + tr.width / 2, best = 0, dist = 1e9;
+      for (var i = 0; i < cards.length; i++) {
+        var r = cards[i].getBoundingClientRect();
+        var dd = Math.abs((r.left + r.right) / 2 - mid);
+        if (dd < dist) { dist = dd; best = i; }
+      }
+      if (pos) pos.textContent = (best + 1) + ' / ' + cards.length;
+      if (prog) prog.style.width = Math.max(6, Math.round(((best + 1) / cards.length) * 100)) + '%';
     }
+    track._paint = paint;
+    if (!track._evBound) {
+      track._evBound = true;
+      track.addEventListener('scroll', function () {
+        if (track._raf) cancelAnimationFrame(track._raf);
+        track._raf = requestAnimationFrame(paint);
+      }, { passive: true });
+      window.addEventListener('resize', function () { paint(); });
+    }
+    requestAnimationFrame(paint);
   }
 
   function renderCoupons() {
     var box = $('cpList');
     if (!box || !DATA.coupons) return;
+    var codeCnt = 0, codeList = [];
     box.innerHTML = DATA.coupons.map(function (c) {
-      /* 할인코드는 대표 1개만 — 복사하고 바로 이동 */
+      /* 할인코드 카드 1장 = 대표 코드 1개 — 복사하고 바로 이동 (카드는 기본 접힘 바 안에) */
       var code = (c.codes && c.codes[0]) || null;
+      if (code) { codeCnt++; codeList.push(code[1]); }
       var codeHtml = code ? '<div class="cp-code">' +
-          '<span class="cp-cond">' + esc(code[0]) + '</span>' +
           '<button type="button" class="cp-btn" data-copy="' + esc(code[1]) + '"><b>' + esc(code[1]) + '</b><i>복사</i></button>' +
+          '<span class="cp-cond">' + esc(code[0]) + '</span>' +
         '</div>' : '';
       var cta = code
         ? '<a class="cp-cta" href="' + esc(c.url) + '" target="_blank" rel="noopener sponsored" data-copy-go="' + esc(code[1]) + '">' +
             '<span>코드 복사 후 이동</span><b aria-hidden="true">→</b></a>'
         : '<a class="cp-cta" href="' + esc(c.url) + '" target="_blank" rel="noopener sponsored">' +
             '<span>할인가 확인</span><b aria-hidden="true">→</b></a>';
-      return '<div class="cp-card">' +
+      return '<div class="cp-card" data-code-id="' + esc(code ? code[1] : c.id) + '">' +
         '<a class="cp-head" href="' + esc(c.url) + '" target="_blank" rel="noopener sponsored">' +
           '<span class="cp-mall">' + esc(c.mall) + '</span>' +
           '<span class="cp-name">' + esc(c.title) + '</span>' +
@@ -1649,6 +1800,10 @@
         '<p class="cp-note">' + esc(c.period || '') + (c.note ? ' · ' + esc(c.note) : '') + '</p>' +
       '</div>';
     }).join('');
+    var cnt = $('cpCount');
+    if (cnt) cnt.textContent = codeCnt + '종';
+    var bc = $('cpBarCodes');
+    if (bc) bc.textContent = codeList.join(' · ');
   }
 
   var toastTimer = null;
@@ -1673,6 +1828,21 @@
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(code).catch(function () { fallbackCopy(code); });
     } else { fallbackCopy(code); }
+  }
+
+  /* 내 찜 목록 복사 — 상품명·가격·링크를 한 번에 */
+  function copyWishList() {
+    var all = searchPool().filter(function (it) { return WISH.has(itemId(it)); });
+    if (!all.length) { toast('아직 찜한 상품이 없어요 — 카드 왼쪽 위 ♡를 눌러 담아 보세요'); return; }
+    var lines = ['[더모아 백화점] 내 찜 목록 ' + all.length + '개'];
+    all.forEach(function (it, i) {
+      lines.push((i + 1) + '. ' + it.name + (it.price ? ' — ' + money(it.price) + '원' : '') + ' — ' + it.url);
+    });
+    var text = lines.join('\n');
+    function done() { toast('찜 목록 ' + all.length + '개를 복사했어요'); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
   }
 
   function copyCode(btn) {
@@ -1764,6 +1934,17 @@
         if (gc) { copyRaw(gc); toast(gc + ' 복사됨 — 결제창에 붙여넣으세요'); }
         return;
       }
+      var cl = e.target.closest('[data-copylink]');
+      if (cl) {
+        e.preventDefault();
+        var cf = cl.getAttribute('data-copylink');
+        var curl = location.origin + location.pathname + '#f-' + cf;
+        copyRaw(curl);
+        cl.classList.add('is-copied');
+        setTimeout(function () { cl.classList.remove('is-copied'); }, 1400);
+        toast((LIFT_LABEL[cf] || cf) + ' 층 링크가 복사됐어요');
+        return;
+      }
       var st = e.target.closest('[data-staff]');
       if (st) { e.preventDefault(); openSheet(st.getAttribute('data-staff')); return; }
       var fl = e.target.closest('.lbtn, .lbtn-lobby, .cut-row');
@@ -1786,11 +1967,22 @@
     });
 
     var evMore = $('evMore');
-    if (evMore) evMore.addEventListener('click', function () {
-      var grid = $('evGrid');
-      var opened = !grid.classList.toggle('is-clamped');
-      evMore.textContent = opened ? '접기 ▴' : '이벤트 더보기 (' + Math.max(0, DATA.events.length - EV_OPEN) + '개) ▾';
-      evMore.setAttribute('aria-expanded', opened ? 'true' : 'false');
+    var cpBar = $('cpBar');
+    if (cpBar) cpBar.addEventListener('click', function () {
+      var list = $('cpList');
+      if (!list) return;
+      var open = list.hidden;
+      list.hidden = !open;
+      cpBar.setAttribute('aria-expanded', open ? 'true' : 'false');
+      cpBar.classList.toggle('is-open', open);
+      var go = $('cpBarGo');
+      if (go) go.textContent = open ? '접기 ▴' : '펼치기 ▾';
+    });
+    var wcp = $('wishCopy');
+    if (wcp) wcp.addEventListener('click', function () { copyWishList(); });
+    window.addEventListener('hashchange', function () {
+      var hm = (location.hash || '').match(/^#f-([A-Za-z0-9]+)$/);
+      if (hm && document.getElementById('f-' + hm[1])) rideTo(hm[1]);
     });
 
     $('cgForm').addEventListener('submit', function (e) {
@@ -1845,7 +2037,7 @@
         ticking = false;
         if (state.riding) return;
         var liftH = $('lift') ? $('lift').offsetHeight : 56;
-        var y = window.pageYOffset + liftH + 30;
+        var y = window.pageYOffset + SCROLL_TOP + 12;
         var fid = 'lobby';
         document.querySelectorAll('.hall').forEach(function (sec) {
           var top = sec.getBoundingClientRect().top + window.pageYOffset;
@@ -1942,14 +2134,15 @@
       renderCoupons();
       renderPromo();
       renderSources();
-      var lp = topDeal(d.items);
-      var lpBox = $('lobbyPick');
-      if (lpBox) lpBox.innerHTML = pickCardHTML(lp, false);
+      renderLobbyNote();
+      renderLobbyMd3(d.items);
       setMode(false);
       setFloor('lobby');
       updateShaft();
       bind();
       setTimeout(updateShaft, 300);
+      var hm = (location.hash || '').match(/^#f-([A-Za-z0-9]+)$/);
+      if (hm && document.getElementById('f-' + hm[1])) setTimeout(function () { rideTo(hm[1]); }, 420);
     })
     .catch(function (e) {
       var f = $('floors');

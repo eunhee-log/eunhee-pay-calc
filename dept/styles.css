@@ -221,32 +221,37 @@ button{font:inherit;cursor:pointer;color:inherit}
 .lift-dir{font-size:8px;color:#C7B187;flex:0 0 auto;opacity:.9;transition:.2s}
 .lift-dir.is-up{transform:rotate(-90deg);color:#B08A4C;opacity:1}
 .lift-dir.is-down{transform:rotate(90deg);color:#B08A4C;opacity:1}
-.lift-btns{display:flex;align-items:center;gap:5px;margin-left:auto;min-width:0}
+.lift-btns{display:flex;align-items:center;gap:6px;margin-left:auto;min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:3px 0;scroll-snap-type:x proximity}
+.lift-btns::-webkit-scrollbar{display:none}
 .lbtn{
-  flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid #DCC8A2;
-  background:radial-gradient(circle at 34% 26%,#FFFFFF,#F8F1E4 40%,#EBDCC3 76%,#DCC9A9 100%);
-  color:#4A3A20;font-size:12px;font-weight:800;letter-spacing:.02em;
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;height:40px;padding:0 11px 0 8px;border-radius:999px;scroll-snap-align:start;
+  border:1px solid #DCC8A2;white-space:nowrap;
+  background:radial-gradient(circle at 30% 20%,#FFFFFF,#F8F1E4 45%,#EBDCC3 100%);
+  color:#4A3A20;font-size:11.5px;font-weight:800;letter-spacing:.01em;line-height:1;
   box-shadow:0 2px 4px -2px rgba(120,90,40,.45), inset 0 1px 1px #fff;
   transition:box-shadow .18s, color .18s, transform .08s, background .18s;
-  display:grid;place-items:center;padding:0;
 }
-.lbtn-b{font-size:10px}
-.lbtn:active{transform:scale(.94)}
+.lbtn b{font-family:"Courier New",monospace;font-size:11px;font-weight:800;letter-spacing:0;padding:3px 5px;border-radius:6px;background:rgba(201,166,107,.22)}
+.lbtn span{font-size:11.5px;font-weight:800}
+.lbtn:active{transform:scale(.95)}
 .lbtn.is-on{
   color:#4E3A15;
   background:radial-gradient(circle at 34% 26%,#FFF8E5,#F7E3B8 42%,#E0C187 78%,#C9A66B 100%);
   border-color:#C9A66B;
   box-shadow:0 0 0 1px rgba(201,166,107,.55), 0 0 14px rgba(201,166,107,.55), inset 0 1px 2px #fff;
 }
+.lbtn.is-on b{background:rgba(255,255,255,.55)}
 .lbtn-lobby{
-  flex:0 0 auto;height:30px;padding:0 11px;border-radius:999px;border:1px solid #DCC8A2;
-  background:linear-gradient(180deg,#FFFDF8,#F6EDDD);color:#6B5430;
-  font-size:11px;font-weight:800;letter-spacing:.02em;
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:4px;height:40px;padding:0 11px 0 8px;border-radius:999px;border:1px solid #DCC8A2;white-space:nowrap;
+  background:linear-gradient(180deg,#FFFDF8,#F6EDDD);color:#6B5430;font-size:11.5px;font-weight:800;letter-spacing:.01em;
   box-shadow:inset 0 1px 0 #fff;
 }
+.lbtn-lobby b{font-family:"Courier New",monospace;font-size:11px;padding:3px 5px;border-radius:6px;background:rgba(201,166,107,.22)}
+.lbtn-lobby span{font-size:11.5px;font-weight:800}
 .lbtn-lobby.is-on{color:#4E3A15;background:linear-gradient(180deg,#F9EACA,#E3C592);border-color:#C9A66B;box-shadow:0 0 12px rgba(201,166,107,.5)}
-.lbtn-ev{font-size:13px;line-height:1;background:radial-gradient(circle at 34% 26%,#FFF6EE,#FBE3D2 40%,#F1C9B6 76%,#E2B298 100%);border-color:#E0B89C}
-.lbtn-ev.is-on{background:radial-gradient(circle at 34% 26%,#FFF3E4,#FBD8BE 42%,#EFB791 78%,#D99B78 100%);border-color:#D99B78;box-shadow:0 0 0 1px rgba(217,155,120,.55), 0 0 14px rgba(217,155,120,.55), inset 0 1px 2px #fff}
+.lbtn-ev{background:radial-gradient(circle at 30% 20%,#FFF6EE,#FBE3D2 44%,#F1C9B6 100%);border-color:#E0B89C}
+.lbtn-ev b{background:rgba(226,178,152,.32)}
+.lbtn-ev.is-on{background:radial-gradient(circle at 30% 20%,#FFF3E4,#FBD8BE 44%,#EFB791 100%);border-color:#D99B78;box-shadow:0 0 0 1px rgba(217,155,120,.55), 0 0 14px rgba(217,155,120,.55), inset 0 1px 2px #fff}
 
 /* ── 공통 섹션 머리 ───────────────────────── */
 .sec-head{
@@ -518,7 +523,7 @@ button{font:inherit;cursor:pointer;color:inherit}
 .bt-note b{color:#7C5B29;font-weight:800}
 
 /* ── 층별 매장 ─────────────────────────────── */
-.hall{max-width:760px;margin:26px auto 0;padding:0 12px;scroll-margin-top:calc(var(--lift-h) + var(--rail-h) + 10px)}
+.hall{max-width:760px;margin:26px auto 0;padding:0 12px;scroll-margin-top:124px}
 .hall-stage{
   position:relative;overflow:hidden;border-radius:20px;
   background:var(--wall);color:var(--fg);
@@ -977,7 +982,7 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
   .lobby-say{max-width:420px}
   .topbar{font-size:8px}
   .led{font-size:21px}
-  .lbtn{width:34px;height:34px;font-size:12px}
+  .lbtn,.lbtn-lobby{height:40px}
   .lift-in{height:60px}
   :root{--lift-h:60px}
   .cut-scene{height:60px}
@@ -998,8 +1003,8 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
 @media (max-width:374px){
   .lift-in{gap:6px;padding:8px 9px}
   .lift-btns{gap:4px}
-  .lbtn{width:28px;height:28px;font-size:10.5px}
-  .lbtn-lobby{padding:0 7px;font-size:8px}
+  .lbtn,.lbtn-lobby{height:40px;padding:0 9px 0 7px;font-size:10.5px}
+  .lbtn span,.lbtn-lobby span{font-size:10.5px}
   .led{font-size:17px}
   .led-box{min-width:46px;height:34px}
   .wordmark{font-size:23px}
@@ -1230,3 +1235,134 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
 .pick-deal .pk-free{font-size:14px;font-weight:800;color:#0E8C56}
 .pick-deal .pk-benefit{font-size:13px;font-weight:800;color:#B5371F}
 .pick-cta{margin-left:auto;flex:0 0 auto;font-size:12.5px;font-weight:800;color:#C1361F;white-space:nowrap}
+
+/* ══════════════════════════════════════════════
+   v21 (2026-12-19) UI/UX 개편 — 층 순서·엘리베이터 라벨·이벤트홀 캐러셀·할인코드 접힘 바·컨시어지·터치 40px+
+   ══════════════════════════════════════════════ */
+
+/* ── 로비 상단 고정 제휴 고지 한 줄 ─────────── */
+.lobby-disclosure{
+  position:relative;z-index:4;margin:0;padding:7px 12px;text-align:center;
+  font-size:clamp(9px,2.55vw,11px);line-height:1.4;letter-spacing:.01em;color:#6E5320;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  background:linear-gradient(180deg,#FFF9EC,#F8EFDD);border-bottom:1px solid #EBD8B5;
+}
+.lobby-disclosure b{color:#8A5A18;font-weight:800}
+
+/* ── 로비 안내: 12.19 업데이트·큐레이션 문구 + 체감 가격 안내 ── */
+.lobby-note{grid-column:1/-1;display:flex;flex-direction:column;gap:5px;margin:2px 0 0}
+.lobby-note p{margin:0;font-size:11.5px;line-height:1.5;color:#6B5A3A;word-break:keep-all}
+.lobby-note .ln-upd b{color:#8A5A18;font-weight:800}
+.lobby-note .ln-feel{
+  font-size:11px;color:#7A6A52;background:rgba(255,255,255,.6);
+  border:1px dashed #E3D2B4;border-radius:9px;padding:4px 9px;
+}
+.lobby-note .ln-feel b{color:#8A5A18;font-weight:800}
+
+/* ── Top 3 MD 한 줄 코멘트 ───────────────────── */
+.lobby-md{grid-column:1/-1;margin-top:6px;padding:10px 11px 4px;border-radius:16px;
+  background:linear-gradient(180deg,#FFFDF8,#FBF4E7);border:1px solid #EBDDC5;
+  box-shadow:0 14px 24px -22px rgba(122,92,48,.7)}
+.lmd-head{display:flex;align-items:baseline;gap:6px;margin:0 0 4px;font-family:var(--serif);font-size:14px;letter-spacing:.02em;color:#3D3833;font-weight:700}
+.lmd-head b{color:#B4763A}
+.lmd-head span{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.01em;color:#8A7A62;font-weight:700}
+.lmd-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.lmd-row{padding:8px 0 7px;border-top:1px solid rgba(201,166,107,.22)}
+.lmd-row:first-child{border-top:0}
+.lmd-item{display:flex;align-items:center;gap:9px;min-width:0}
+.lmd-rank{flex:0 0 auto;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;
+  font-family:var(--serif);font-size:11px;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,#D9B06A,#B07E35);box-shadow:0 2px 5px -3px rgba(120,80,20,.7)}
+.lmd-row:nth-child(1) .lmd-rank{background:linear-gradient(135deg,#E7B84B,#C18413)}
+.lmd-thumb{flex:0 0 auto;width:42px;height:42px;border-radius:10px;overflow:hidden;display:grid;place-items:center;
+  background:#fff;border:1px solid #E8D8BC;font-size:18px}
+.lmd-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.lmd-body{min-width:0;flex:1;display:flex;flex-direction:column;gap:1px}
+.lmd-name{font-size:13px;font-weight:800;color:#1A1715;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lmd-deal{font-size:11.5px;color:#6B5A3A;font-weight:700}
+.lmd-deal em{font-style:normal;color:#C1361F;font-weight:800}
+.lmd-go{flex:0 0 auto;font-size:16px;color:#B08A6A}
+.lmd-note{margin:4px 0 0 29px;font-size:11.5px;line-height:1.45;color:#6B5430;word-break:keep-all}
+.lmd-note span{font-size:11px}
+
+/* ── 층별 링크 복사 버튼 ────────────────────── */
+.hall-link{
+  flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;gap:3px;
+  min-width:40px;height:40px;padding:0 10px;border-radius:999px;
+  border:1px solid var(--line-hall);background:var(--chip-bg,rgba(255,255,255,.6));
+  color:var(--fg);font-size:11px;font-weight:800;letter-spacing:.01em;white-space:nowrap;
+}
+.hall-link em{font-style:normal;font-size:10.5px}
+.hall-link span{font-size:13px;line-height:1}
+.hall-link:active{transform:translateY(1px)}
+.hall-link.is-copied{background:#EEF6E8;border-color:#B9D3A8;color:#2E5B23}
+
+/* ── 이벤트홀: 기획전 가로 스와이프 캐러셀 ────── */
+.ev-track{
+  display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  padding:2px 2px 10px;margin:0 -2px;
+}
+.ev-track::-webkit-scrollbar{display:none}
+.ev-track .ev-card{flex:0 0 84%;max-width:340px;scroll-snap-align:center;min-height:150px}
+.ev-desc{font-size:11px;line-height:1.5;color:#6E5A52;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ev-nav{display:flex;align-items:center;gap:8px;margin:2px 0 4px}
+.ev-pos{font-size:11.5px;font-weight:800;color:#8A5560;letter-spacing:.02em;white-space:nowrap}
+.ev-prog{flex:1;height:3px;border-radius:999px;background:rgba(180,74,80,.16);overflow:hidden}
+.ev-prog i{display:block;height:100%;width:6%;border-radius:999px;background:linear-gradient(90deg,#D99B78,#C1544A);transition:width .2s}
+.ev-hint{margin-left:auto;font-size:10.5px;color:#8A6E72;white-space:nowrap}
+
+/* ── 할인코드 5종: 기본 접힘 한 줄 바 ─────────── */
+.cp-wrap{margin-top:10px}
+.cp-bar{
+  display:flex;align-items:center;gap:7px;width:100%;min-height:44px;padding:0 12px;
+  border-radius:12px;border:1px dashed #D9A98A;background:linear-gradient(135deg,#FFF9F0,#FDEFE3);
+  color:#6E2C3A;text-align:left;
+}
+.cp-bar:active{transform:translateY(1px)}
+.cp-bar-ic{flex:0 0 auto;font-size:14px;line-height:1}
+.cp-bar-t{flex:0 0 auto;font-size:13px;font-weight:800;letter-spacing:.01em;white-space:nowrap}
+.cp-bar-t b{color:#B5371F}
+.cp-bar-codes{flex:1 1 auto;min-width:0;font-size:10.5px;font-weight:700;color:#8A6E5A;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:0}
+.cp-bar-go{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#9C5B3F;white-space:nowrap}
+.cp-bar.is-open{border-style:solid;border-radius:12px 12px 0 0}
+.cp-list{padding:10px 2px 0}
+.cp-list[hidden]{display:none}
+.cp-card:first-child{margin-top:2px}
+
+/* ── 가격 없는 항목 '체감가' 배지 ─────────────── */
+.benefit.is-feel{background:linear-gradient(135deg,#C98B3F,#9A6420);box-shadow:0 5px 11px -6px rgba(160,110,30,.7)}
+.benefit.is-feel i{background:rgba(255,255,255,.3)}
+
+/* ── 내 찜 목록 복사 칩 ─────────────────────── */
+.wish-copy{flex:0 0 auto;min-height:40px;border-style:dashed;border-color:#D9A98A;background:rgba(255,251,244,.85);color:#7A4A2A}
+
+/* ── 터치 영역 40px+ : 찜 · 닫기 · 점 ─────────── */
+.wish-btn{width:40px;height:40px;top:9px;left:9px;font-size:18px}
+.wish-btn.wish-btn-row{width:40px;height:40px;right:6px;font-size:18px;top:50%;left:auto}
+.cg-close{width:40px;height:40px;font-size:15px}
+.cg-chip{min-height:40px;padding:8px 14px}
+.promo-dot{
+  width:40px;height:40px;border-radius:0;background:none;border:0;padding:0;
+  display:grid;place-items:center;
+}
+.promo-dot::before{content:"";display:block;width:6px;height:6px;border-radius:50%;background:#DFCFB4;transition:.2s}
+.promo-dot.is-on{width:40px;border-radius:0;background:none}
+.promo-dot.is-on::before{width:18px;border-radius:999px;background:linear-gradient(90deg,#D99B78,#C97C5B)}
+.promo-dots{gap:0;padding:0 0 0}
+.cp-btn{min-height:40px;padding:6px 10px}
+.cp-cond{flex:1 1 auto}
+/* v21 보정: 체감가 배지가 한 줄에 들어가도록 + 찜 버튼과 겹치지 않게 카운터 오른쪽 여백 */
+.benefit.is-feel{white-space:nowrap}
+.counter-wrap>.counter{padding-right:54px}
+.counter-price .benefit{white-space:nowrap;font-size:12px;padding:5px 8px}
+/* v21 보정: 빠른 조건 줄 — 라벨·찜 목록 복사 버튼이 윗줄, 칩은 아랫줄 전체 폭 */
+.q-bar{flex-wrap:wrap;align-items:center}
+.q-bar .sit-lab{order:1}
+.q-bar .sit-row{order:3;flex:1 1 100%}
+.q-bar .wish-copy{order:2;margin-left:auto}
+/* v21 보정: 이벤트 카드 아래줄 배지가 잘리지 않게 줄바꿈 허용 */
+.ev-track .ev-foot{flex-wrap:wrap;row-gap:4px}
+.ev-track .ev-badge{max-width:100%;white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all;line-height:1.35}
+.ev-track .ev-go{margin-left:auto}

@@ -4,16 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>더모아 백화점 (THE MOA) — 층별로 모은 오늘특가</title>
-<meta name="description" content="햇살 드는 크림빛 로비에서 엘리베이터를 타고 5F 문화센터부터 B1F 식품·핫딜관, 그리고 🎪 이벤트홀까지. 1F 뷰티·잡화, 2F 패션, 3F 키즈, 4F 리빙·가전·여행 — 무신사·쿠팡·올리브영·맥·에스티 로더·LFmall·여기어때·컬리·하이마트·G마켓·교보문고·예스24 등 제휴 특가 200선과 이번 주 세일전·기획전 16종을 백화점 층별 매장으로 모았습니다.">
+<meta name="description" content="햇살 드는 크림빛 로비에서 엘리베이터를 타고 1F 뷰티 → B1 식품 → 2F 패션 → 3F 유아 → 4F 리빙 → 5F 문화, 그리고 🎪 이벤트홀까지. 무신사·쿠팡·올리브영·맥·에스티 로더·LFmall·여기어때·컬리·하이마트·G마켓·교보문고·예스24·네이버 브랜드커넥트 등 제휴 특가 219선과 이번 주 세일전·기획전 16종, 제휴 할인코드 5종을 백화점 층별 매장으로 모았습니다.">
 <meta name="theme-color" content="#FAF7F2">
 <meta property="og:type" content="website">
 <meta property="og:title" content="더모아 백화점 (THE MOA) — 층별로 모은 오늘특가">
-<meta property="og:description" content="B1F 행사장부터 5F 문화센터까지. 더모아 백화점에 들어와 엘리베이터로 층별 매장을 구경하세요.">
+<meta property="og:description" content="1F 뷰티·B1 식품·2F 패션·3F 유아·4F 리빙·5F 문화까지, 제휴 특가 219선과 기획전 16종·할인코드 5종을 층별로 모은 더모아 백화점. 엘리베이터로 층별 매장을 구경하세요.">
 <meta property="og:image" content="https://eunhee-log.github.io/eunhee-pay-calc/dept/hero.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23FAF7F2'/%3E%3Crect x='6' y='6' width='88' height='88' rx='19' fill='none' stroke='%23C9A66B' stroke-width='2'/%3E%3Ctext x='50' y='69' font-size='52' text-anchor='middle' fill='%23C9A66B' font-family='Georgia,serif'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preload" as="image" href="hero.webp" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=20">
+<link rel="stylesheet" href="styles.css?v=21">
 </head>
 <body>
 <a class="skip" href="#floors">층별 매장으로 바로 가기</a>
@@ -24,6 +24,8 @@
     <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
     <span class="spark s4"></span><span class="spark s5"></span><span class="spark s6"></span>
   </div>
+
+  <p class="lobby-disclosure" id="lobbyDisclosure">쿠팡 파트너스·올리브영 등 <b>제휴 링크</b>로 수수료를 받을 수 있지만 결제가에는 영향이 없어요</p>
 
   <div class="topbar">
     <span>SEOUL · SINCE 2026</span>
@@ -62,11 +64,18 @@
       </button>
     </div>
     <p class="lobby-bar" id="lobbyBar">
-      <span><b id="lbItems">200</b>선 진열</span><i></i>
+      <span><b id="lbItems">219</b>선 진열</span><i></i>
       <span><b id="lbFloors">6</b>개 층</span><i></i>
       <span><b id="lbMalls">49</b>개 제휴몰</span>
     </p>
-    <div class="lobby-pick" id="lobbyPick" aria-label="안내 데스크가 짚어 주는 오늘 제일 큰 할인 상품"></div>
+    <div class="lobby-note" id="lobbyNote">
+      <p class="ln-upd"><b>12.19</b> 업데이트 · 큐레이터가 직접 고른 <b>219선</b>을 층별로 진열했어요. 매일 아침 새로고침됩니다.</p>
+      <p class="ln-feel">가격이 표시되지 않은 상품은 쿠폰·적립을 뺀 <b>체감 가격</b>을 판매처에서 결제 전에 확인하세요.</p>
+    </div>
+    <div class="lobby-md" id="lobbyMd3">
+      <h3 class="lmd-head">오늘의 MD 추천 <b>Top 3</b><span>큐레이터 한 줄 코멘트</span></h3>
+      <ol class="lmd-list" id="lobbyMdList"></ol>
+    </div>
   </section>
 </header>
 
@@ -97,14 +106,14 @@
     </div>
     <div class="lift-dir" id="ledDir" aria-hidden="true">▶</div>
     <div class="lift-btns" role="group" aria-label="엘리베이터 층 선택">
-      <button type="button" class="lbtn lbtn-ev" data-floor="EV" aria-label="이벤트홀 — 이번 주 세일전·기획전">🎪</button>
-      <button type="button" class="lbtn" data-floor="5F" aria-label="5층 문화센터">5</button>
-      <button type="button" class="lbtn" data-floor="4F" aria-label="4층 리빙·가전·여행관">4</button>
-      <button type="button" class="lbtn" data-floor="3F" aria-label="3층 키즈·유아관">3</button>
-      <button type="button" class="lbtn" data-floor="2F" aria-label="2층 패션·의류관">2</button>
-      <button type="button" class="lbtn" data-floor="1F" aria-label="1층 뷰티·잡화·선물관">1</button>
-      <button type="button" class="lbtn lbtn-b" data-floor="B1F" aria-label="지하 1층 행사장·식품·핫딜관">B1</button>
-      <button type="button" class="lbtn-lobby" data-floor="lobby" aria-label="로비로 이동">로비</button>
+      <button type="button" class="lbtn lbtn-ev" data-floor="EV" aria-label="🎪 행사 — 이벤트홀, 이번 주 세일전·기획전"><b>🎪</b><span>행사</span></button>
+      <button type="button" class="lbtn" data-floor="1F" aria-label="1F 뷰티 — 1층 뷰티·잡화·선물관"><b>1F</b><span>뷰티</span></button>
+      <button type="button" class="lbtn lbtn-b" data-floor="B1F" aria-label="B1 식품 — 지하 1층 행사장·식품·핫딜관"><b>B1</b><span>식품</span></button>
+      <button type="button" class="lbtn" data-floor="2F" aria-label="2F 패션 — 2층 패션·의류관"><b>2F</b><span>패션</span></button>
+      <button type="button" class="lbtn" data-floor="3F" aria-label="3F 유아 — 3층 키즈·유아관"><b>3F</b><span>유아</span></button>
+      <button type="button" class="lbtn" data-floor="4F" aria-label="4F 리빙 — 4층 리빙·가전·여행관"><b>4F</b><span>리빙</span></button>
+      <button type="button" class="lbtn" data-floor="5F" aria-label="5F 문화 — 5층 문화센터"><b>5F</b><span>문화</span></button>
+      <button type="button" class="lbtn-lobby" data-floor="lobby" aria-label="L 로비 — 맨 위 로비로 이동"><b>L</b><span>로비</span></button>
     </div>
   </div>
 </div>
@@ -130,6 +139,7 @@
       <div class="sit-bar q-bar">
         <span class="sit-lab q-lab">빠른 조건</span>
         <div class="sit-row q-row" id="qRow" role="group" aria-label="빠른 조건 필터"></div>
+        <button type="button" class="sit-chip wish-copy" id="wishCopy" aria-label="내 찜 목록을 복사"><span class="sit-emoji" aria-hidden="true">📋</span>내 찜 목록 복사</button>
       </div>
       <div class="chips" id="mallchips" role="group" aria-label="제휴몰 필터"></div>
     </div>
@@ -174,11 +184,20 @@
       <div class="hall-led"></div>
       <p class="hall-desc">이번 주 <b>세일전·기획전</b>과 <b>제휴 할인코드</b>를 한곳에 모았어요.</p>
       <div class="hall-body">
-        <div class="ev-grid" id="evGrid"></div>
-        <button type="button" class="ev-more" id="evMore" aria-expanded="false">이벤트 더보기</button>
+        <div class="ev-track" id="evTrack" role="region" aria-label="이번 주 세일전·기획전 가로 스와이프"></div>
+        <div class="ev-nav">
+          <span class="ev-pos" id="evPos">1 / 16</span>
+          <span class="ev-prog" aria-hidden="true"><i id="evProg"></i></span>
+          <span class="ev-hint" aria-hidden="true">← 옆으로 넘기기 →</span>
+        </div>
         <div class="cp-wrap" id="cpWrap">
-          <h3 class="cp-title">🎟️ 이번 주 제휴 할인코드</h3>
-          <div id="cpList"></div>
+          <button type="button" class="cp-bar" id="cpBar" aria-expanded="false" aria-controls="cpList">
+            <span class="cp-bar-ic" aria-hidden="true">🎟️</span>
+            <span class="cp-bar-t">제휴 할인코드 <b id="cpCount">5종</b></span>
+            <span class="cp-bar-codes" id="cpBarCodes">LINKPR260530K · KK26BYE · LP12AGD2 · EARLY12AGD2 · LPAGDKR10</span>
+            <span class="cp-bar-go" id="cpBarGo" aria-hidden="true">펼치기 ▾</span>
+          </button>
+          <div id="cpList" class="cp-list" hidden></div>
         </div>
       </div>
     </div>
@@ -254,6 +273,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20"></script>
+<script src="app.js?v=21"></script>
 </body>
 </html>
