@@ -321,6 +321,14 @@ button{font:inherit;cursor:pointer;color:inherit}
 .sit-chip:active{transform:translateY(1px)}
 .sit-emoji{font-size:13px;line-height:1}
 
+/* 빠른 조건 필터 (2026-12-19) — 상황별 라인과 같은 모양·정렬 */
+.q-bar{margin-top:6px}
+.q-chip .sit-emoji{font-size:12.5px}
+.q-chip .qcnt{font-size:10.5px;font-weight:800;color:#B05A2B;margin-left:1px;font-variant-numeric:tabular-nums}
+.q-chip.is-on .qcnt{color:#7A5518}
+.q-chip.q-wish .sit-emoji{color:#D64545}
+.q-chip.q-wish.is-on .sit-emoji{color:#B5341F}
+
 /* 코드 복사 토스트 */
 .toast{
   position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);z-index:300;
@@ -598,6 +606,23 @@ button{font:inherit;cursor:pointer;color:inherit}
   transition:transform .12s;
 }
 .showcase:active{transform:translateY(1px)}
+.showcase-wrap{position:relative;display:flex;flex-direction:column;min-width:0}
+.showcase-wrap>.showcase{flex:1}
+.wish-btn{
+  position:absolute;top:14px;left:14px;z-index:5;width:30px;height:30px;padding:0;
+  display:grid;place-items:center;border-radius:50%;
+  border:1px solid rgba(201,166,107,.45);background:rgba(255,253,248,.92);
+  color:#9A7B45;font-size:15px;line-height:1;font-weight:800;
+  box-shadow:0 2px 6px -3px rgba(120,90,40,.55);cursor:pointer;
+  -webkit-tap-highlight-color:transparent;
+}
+.wish-btn.is-on{color:#D64545;border-color:#E8B4B4;background:#FFF5F5}
+.wish-btn:active{transform:scale(.92)}
+.case-reason{
+  display:block;margin:4px 0 2px;padding:3px 6px;border-radius:6px;
+  background:#FFF5EE;color:#7C332F;font-size:11.5px;line-height:1.35;font-weight:700;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
 .showcase::after{
   content:"";position:absolute;left:-4px;right:-4px;bottom:0;height:6px;border-radius:3px;
   background:var(--shelf,linear-gradient(180deg,#F0DCB6,#D3B488 55%,#BE9C6A));
@@ -637,12 +662,14 @@ button{font:inherit;cursor:pointer;color:inherit}
   border:1px solid rgba(255,235,225,.55);
 }
 .today{
-  position:absolute;z-index:2;left:6px;top:6px;
+  position:absolute;z-index:2;right:6px;top:6px;
   background:linear-gradient(180deg,#FFF3D8,#EACF9C);color:#6B4E1E;
   border:1px solid rgba(201,166,107,.7);
   font-size:10.5px;font-weight:800;letter-spacing:.04em;padding:3px 7px;border-radius:999px;
   box-shadow:0 2px 4px -3px rgba(120,90,40,.7);
 }
+.today.is-dday{background:#C93636;border-color:#B02C2C;color:#fff}
+.today.is-new{background:#2F6DF6;border-color:#2559CF;color:#fff}
 .case-body{padding:9px 2px 0;display:flex;flex-direction:column;flex:1}
 .case-mall{display:flex;align-items:center;gap:5px;min-width:0;font-size:11.5px;font-weight:700;color:#5C534A;letter-spacing:.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .case-mall-ico{flex:0 0 auto;width:18px;height:18px;display:grid;place-items:center;border-radius:5px;overflow:hidden;background:#fff;border:1px solid #EADCC4}
@@ -679,6 +706,10 @@ button{font:inherit;cursor:pointer;color:inherit}
 
 /* 카운터 진열 (사진 없는 상품) */
 .counter-list{display:flex;flex-direction:column;gap:0;margin-top:12px;border-top:1px solid rgba(160,130,80,.2)}
+.counter-wrap{position:relative}
+.counter-wrap>.counter{padding-right:44px}
+.wish-btn.wish-btn-row{top:50%;left:auto;right:8px;width:28px;height:28px;font-size:14px;transform:translateY(-50%)}
+.wish-btn.wish-btn-row:active{transform:translateY(-50%) scale(.92)}
 .counter{
   display:grid;grid-template-columns:38px minmax(0,1fr) auto;align-items:center;gap:10px;
   padding:12px 8px 12px 10px;border-bottom:1px solid rgba(160,130,80,.15);
@@ -887,6 +918,7 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
   border-left:1px solid #ECDFC9;border-top:1px solid #ECDFC9;transform:rotate(45deg);
 }
 .cg-say b{color:var(--terra)}
+.cg-say a{color:inherit;text-decoration:underline;text-underline-offset:2px}
 .cg-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
 .cg-chip{
   border:1px solid #EADDC5;background:#FFFEFB;border-radius:999px;
