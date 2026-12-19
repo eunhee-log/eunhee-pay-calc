@@ -1880,7 +1880,7 @@
         '<div class="hall-head">' +
           '<span class="hall-no">CP</span>' +
           '<div class="hall-name"><h2>🚀 쿠팡 특가관</h2>' +
-            '<p>쿠팡 파트너스 · 골드박스·로켓배송 오늘 특가 ' + cpItems().length + '선' + (upd ? ' · ' + esc(shortUpd(upd)) + ' 갱신' : '') + '</p></div>' +
+            '<p>골드박스·로켓배송 오늘 특가 ' + cpItems().length + '선' + (upd ? ' · ' + esc(shortUpd(upd)) + ' 갱신' : '') + '</p></div>' +
           '<button type="button" class="hall-link" data-copylink="CP" aria-label="쿠팡 특가관 링크 복사"><span aria-hidden="true">🔗</span><em>링크 복사</em></button>' +
           '<span class="hall-count" id="cpHallCount">' + list.length + '개</span>' +
         '</div>' +
@@ -1919,7 +1919,7 @@
         '<div class="hall-head">' +
           '<span class="hall-no">MS</span>' +
           '<div class="hall-name"><h2>🖤 무신사관</h2>' +
-            '<p>' + esc(camp.title || '무신사 큐레이터 추천샵') + (camp.period ? ' · ' + esc(camp.period) : '') + ' · 무신사 큐레이터</p></div>' +
+            '<p>' + esc(camp.title || '무신사 큐레이터 추천샵') + (camp.period ? ' · ' + esc(camp.period) : '') + '</p></div>' +
           '<button type="button" class="hall-link" data-copylink="MS" aria-label="무신사관 링크 복사"><span aria-hidden="true">🔗</span><em>링크 복사</em></button>' +
           '<span class="hall-count" id="msCount">' + list.length + '개</span>' +
         '</div>' +
