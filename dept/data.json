@@ -2343,15 +2343,15 @@
   {
    "floor": "4F",
    "mall": "하이마트",
-   "name": "하이마트 연말 총결산 세일 ! — TV 광고 상품 할인",
+   "name": "하이마트 연말 총결산 세일",
    "price": null,
    "orig": null,
-   "price_label": "최대 23만원 쿠폰",
+   "price_label": "최대 600만 할인",
    "img": "",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
    "tag": "하이마트 · 연말 총결산",
    "hot": true,
-   "note": "LG 연말 결산 FESTA · 모바일 대전 · 겨울 난방 가전 40%",
+   "note": "선물·난방가전, 이사·혼수",
    "category": "가전",
    "src": "linkprice",
    "period": "2026.12.01 ~ 2026.12.31"
@@ -2507,15 +2507,15 @@
   {
    "floor": "4F",
    "mall": "아고다",
-   "name": "아고다 12월 12% 할인코드 — 얼리버드 최대 $50",
+   "name": "아고다 12월 호텔 할인코드",
    "price": null,
    "orig": null,
-   "price_label": "얼리버드 12%",
+   "price_label": "해외 12% · 간편결제 11%",
    "img": "",
    "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu=",
    "tag": "아고다 · 12월 할인코드",
    "hot": false,
-   "note": "EARLY12AGD1 · LP12AGD1 · LPAGDKR10(국내 5%)",
+   "note": "LP12AGD2 · 연말·내년 숙소",
    "category": "여행",
    "src": "linkprice",
    "period": "예약 2026.12.01 ~ 2026.12.31"
@@ -2887,18 +2887,19 @@
   {
    "floor": "B1F",
    "mall": "컬리",
-   "name": "컬리 공식몰 — 신선식품·마켓컬리",
+   "name": "컬리 홀리데이마켓",
    "price": null,
    "orig": null,
    "rate": null,
    "img": "",
    "url": "https://3ha.in/r/1116704",
-   "tag": "컬리 · 신선식품",
-   "hot": false,
-   "note": "컬리 공식몰 메인 연결 · 신선식품 새벽배송",
+   "tag": "컬리 · 홀리데이마켓",
+   "hot": true,
+   "note": "크리스마스 홈파티·선물 준비",
    "category": "식품·간식",
-   "price_label": "공식몰",
-   "src": "3hoursahead"
+   "price_label": "최대 74% + 15% 쿠폰",
+   "src": "3hoursahead",
+   "period": "~2026.12.25"
   },
   {
    "floor": "B1F",
@@ -3209,7 +3210,7 @@
   },
   {
    "name": "아고다",
-   "desc": "호텔 예약 12% 할인코드",
+   "desc": "호텔 12% · 간편결제 11% 할인코드",
    "url": "https://lpweb.kr/click.php?m=agoda&a=A100712368&l=0000",
    "color": "#F03C56",
    "tag": "호텔",
@@ -3335,7 +3336,7 @@
   },
   {
    "name": "컬리",
-   "desc": "신선식품 새벽배송",
+   "desc": "홀리데이마켓 최대 74% + 15% 쿠폰",
    "url": "https://3ha.in/r/1116704",
    "color": "#5F0080",
    "tag": "식품",
@@ -3400,26 +3401,6 @@
  "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 카카오 선물하기, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가), 링크프라이스(이마트몰·하이마트·G마켓·롯데온·토스쇼핑·윙잇·케이케이데이·아고다·더블유컨셉·뉴퍼마켓·샥즈·네이처리퍼블릭·대상웰라이프 등) 세시간전(3hoursahead: 맥·에스티 로더·바비 브라운·조 말론 런던·라 메르·LFmall·여기어때·캡컷·컬리·교보문고·예스24·하이마트·아고다·마이리얼트립·클룩·트립닷컴·야놀자·더블유컨셉·클리오·G마켓·컬리) 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
  "events": [
   {
-   "id": "lp-1096",
-   "title": "하이마트 연말 총결산 세일 !",
-   "mall": "하이마트",
-   "floor": "4F",
-   "kicker": "연말 총결산",
-   "badge": "최대 23만원 쿠폰",
-   "desc": "TV 광고 상품 할인부터 LG 연말 결산 FESTA, 모바일 대전, 연말 선물가전 세일, 닌텐도 홀리데이, 난방가전 세일까지 — 연말 가전 특가를 한 번에.",
-   "highlights": [
-    "LG 연말 결산 FESTA — 최대 23만원 쿠폰팩",
-    "모바일 대전 — L.POINT 20만 P",
-    "연말 선물가전 세일 — 매일 선착순 쿠폰",
-    "닌텐도 홀리데이 — Switch2 특가",
-    "난방가전 세일 — 최대 40% 특가"
-   ],
-   "period": "2026.12.01 ~ 2026.12.31",
-   "until": "2026-12-31",
-   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
-   "source": "링크프라이스 기획전"
-  },
-  {
    "id": "lp-1106",
    "title": "샥즈 연말 감사제",
    "mall": "샥즈",
@@ -3435,6 +3416,62 @@
    "period": "2026.12.14 ~ 2026.12.24",
    "until": "2026-12-24",
    "url": "https://click.linkprice.com/click.php?m=shockzkr&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fpages%2Fend-of-year-festival",
+   "source": "링크프라이스 기획전"
+  },
+  {
+   "id": "moa-kurly-holiday",
+   "title": "컬리 홀리데이마켓",
+   "mall": "컬리",
+   "floor": "B1F",
+   "kicker": "HOLIDAY MARKET",
+   "badge": "최대 74% + 15% 쿠폰",
+   "desc": "선물용 홀리데이 에디션, 홈파티 RMR, 크리스마스 식기 등 2,500여 상품 최대 74% 할인 + 최대 15% 할인 선물·파티 쿠폰.",
+   "highlights": [
+    "2,500여 홀리데이 상품 최대 74% 할인",
+    "선물·파티 쿠폰 최대 15%",
+    "홀리데이 에디션·홈파티 RMR·크리스마스 식기"
+   ],
+   "period": "~2026.12.25",
+   "until": "2026-12-25",
+   "url": "https://3ha.in/r/1116704",
+   "source": "컬리 뉴스룸 · 세시간전 제휴"
+  },
+  {
+   "id": "moa-agoda-code",
+   "title": "아고다 12월 호텔 할인코드",
+   "mall": "아고다",
+   "floor": "4F",
+   "kicker": "AGODA HOTEL CODE",
+   "badge": "해외 12% · 간편결제 11%",
+   "desc": "12월 호텔 할인코드 — 간편결제(네이버페이·카카오페이·토스페이) 11% 할인(최대 100 USD, 투숙 ~2027-02-28) · 해외 호텔 LP12AGD2 12%(최대 $30, 투숙 ~2027-06-30) · 얼리버드 EARLY12AGD2 12%(최대 $50, 투숙 2027-01-01~06-30) · 국내 숙소 웹 전용 LPAGDKR10 5%(앱 불가). 12.12 연말 세일은 12/18 종료.",
+   "highlights": [
+    "간편결제 11% — 네이버페이·카카오페이·토스페이 · 최대 100 USD · 투숙 ~2027.2.28",
+    "해외 호텔 12% — LP12AGD2 · 최대 $30 · 투숙 ~2027.6.30",
+    "얼리버드 12% — EARLY12AGD2 · 최대 $50 · 투숙 2027.1.1~6.30",
+    "국내 숙소 웹 전용 5% — LPAGDKR10 · 앱 불가"
+   ],
+   "period": "2026.12.01 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu=",
+   "source": "링크프라이스 할인코드"
+  },
+  {
+   "id": "lp-1096",
+   "title": "하이마트 연말 총결산 세일",
+   "mall": "하이마트",
+   "floor": "4F",
+   "kicker": "연말 총결산",
+   "badge": "다품목 최대 600만 할인",
+   "desc": "이사·혼수용 대형가전 다품목 구매 시 최대 600만원 할인(LG 연말 결산 FESTA)부터 선물가전·겨울 난방가전 할인·사은품 증정까지 — 하이마트 12월 연말 총결산 세일.",
+   "highlights": [
+    "LG 연말 결산 FESTA — 다품목 구매 시 최대 600만원 할인",
+    "닌텐도 스위치2·다이슨 에어랩 등 선물가전 할인·사은품",
+    "겨울 난방가전 할인·사은품 증정",
+    "모바일 대전 — L.POINT 20만 P"
+   ],
+   "period": "2026.12.01 ~ 2026.12.31",
+   "until": "2026-12-31",
+   "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
    "source": "링크프라이스 기획전"
   },
   {
@@ -3659,29 +3696,13 @@
    "id": "cp-kkday",
    "mall": "케이케이데이",
    "floor": "4F",
-   "title": "12월 링크프라이스 단독 할인코드",
-   "period": "2026.12.01 ~ 2026.12.31",
-   "note": "예약 12/1~12/31 · 여행 12/1~2027/3/31",
+   "title": "12월 링크프라이스 단독 할인코드 — 최대 3만원",
+   "period": "예약 12/1~12/31",
+   "note": "여행 12/1~2027/3/31",
    "codes": [
-    [
-     "10만원 이상 구매 시 7천원 할인",
-     "LINKPR26067K"
-    ],
     [
      "40만원 이상 구매 시 3만원 할인",
      "LINKPR260530K"
-    ],
-    [
-     "5만원 이상 구매 시 2천원 할인",
-     "KKWINTER2K"
-    ],
-    [
-     "10만원 이상 구매 시 5천원 할인",
-     "KKWINTER5K"
-    ],
-    [
-     "20만원 이상 구매 시 1만원 할인",
-     "KKWINTER10K"
     ]
    ],
    "url": "https://newtip.net/click.php?m=kkday&a=A100712368&l=9999&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2Fproductlist"
@@ -3690,21 +3711,13 @@
    "id": "cp-agoda",
    "mall": "아고다",
    "floor": "4F",
-   "title": "12월 12%, 최대 $50 할인코드",
+   "title": "12월 호텔 할인코드 — 해외 12% · 간편결제 11%",
    "period": "예약 2026.12.01 ~ 2026.12.31",
-   "note": "숙박 2027.01.01 ~ 2027.06.30",
+   "note": "간편결제 11% 최대 $100 · 국내 숙소 웹 5%",
    "codes": [
     [
-     "얼리버드 12% · 최대 $50",
-     "EARLY12AGD1"
-    ],
-    [
-     "해외 12% · 최대 $30",
-     "LP12AGD1"
-    ],
-    [
-     "국내 5% · 할인금액 제한 없음",
-     "LPAGDKR10"
+     "해외 호텔 12% · 최대 $30",
+     "LP12AGD2"
     ]
    ],
    "url": "https://newtip.net/click.php?m=agoda&a=A100712368&l=0000&tu="
@@ -3729,7 +3742,7 @@
    "kicker": "YEAR-END LUCKY",
    "emoji": "✈️",
    "title": "연말 럭키 호캉스 특가전",
-   "sub": "케이케이데이 해외여행 8% 쿠폰 · 아고다 호텔 12% 할인코드",
+   "sub": "케이케이데이 해외여행 8% 쿠폰 · 아고다 해외 12% · 간편결제 11%",
    "badge": "~12.31",
    "cta": "이벤트홀 보기",
    "url": "https://click.linkprice.com/click.php?m=kkday&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fpromo%2Fyearend-n-newyear",
@@ -3753,7 +3766,7 @@
    "kicker": "HI-MART YEAR END",
    "emoji": "🔌",
    "title": "하이마트 연말 총결산 세일",
-   "sub": "LG 최대 23만원 쿠폰팩 · 닌텐도 젤다 에디션 증정 · 난방 가전 40%",
+   "sub": "LG 다품목 최대 600만 할인 · 선물·난방가전 ~12.31",
    "badge": "~12.31",
    "cta": "4F 가전관 보기",
    "url": "https://click.linkprice.com/click.php?m=himart&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",

@@ -294,6 +294,41 @@ button{font:inherit;cursor:pointer;color:inherit}
   box-shadow:0 3px 8px -7px rgba(120,90,40,.9), inset 0 1px 0 #fff;
 }
 
+/* ── 최근 업데이트 시각 · 상황별 바로가기 칩 (2026-12-19) ── */
+.desk-upd{
+  margin-left:auto;display:inline-flex;align-items:center;gap:5px;flex:0 0 auto;
+  font-size:10.5px;font-weight:800;letter-spacing:.01em;color:#6B5A3A;
+  background:#FFF8EA;border:1px solid #EAD7B4;border-radius:999px;padding:3px 9px;white-space:nowrap;
+}
+.desk-upd::before{content:"";width:6px;height:6px;border-radius:50%;background:#49A26B;box-shadow:0 0 0 2px rgba(73,162,107,.18)}
+.sit-bar{display:flex;align-items:flex-start;gap:7px;margin-top:10px;min-width:0}
+.sit-lab{
+  flex:0 0 auto;font-size:10px;font-weight:800;letter-spacing:.04em;color:#8A6A3B;
+  background:#FFF3DC;border:1px solid #EAD4A8;border-radius:6px;padding:3px 6px;white-space:nowrap;
+}
+.sit-row{display:flex;flex-wrap:wrap;gap:5px;min-width:0;padding:1px 0}
+.sit-chip{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:3px;
+  border:1px solid #E3D4B9;background:#FFFDF8;color:#3D3833;
+  border-radius:999px;padding:6px 9px;font-size:12px;font-weight:800;letter-spacing:-.01em;
+}
+.sit-chip.is-on{
+  background:linear-gradient(180deg,#F9EBCE,#EBD3A6);border-color:#D3B27A;color:#5C4318;
+  box-shadow:0 3px 8px -7px rgba(120,90,40,.9), inset 0 1px 0 #fff;
+}
+.sit-chip.sit-ending{border-color:#E9B4A6;color:#9A3B2A;background:#FFF5EF}
+.sit-chip.sit-ending.is-on{background:linear-gradient(180deg,#FFE3D3,#F6C3A9);border-color:#E08E6E;color:#7A2D1C}
+.sit-chip:active{transform:translateY(1px)}
+.sit-emoji{font-size:13px;line-height:1}
+
+/* 코드 복사 토스트 */
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);z-index:300;
+  max-width:88vw;background:rgba(30,25,20,.93);color:#FFF6E8;font-size:12.5px;font-weight:700;
+  padding:9px 14px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .18s, transform .18s;
+}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+
 /* ── 건물 단면도 ───────────────────────────── */
 .cut{max-width:760px;margin:22px auto 0;padding:0 12px}
 .cut-body{
@@ -638,8 +673,8 @@ button{font:inherit;cursor:pointer;color:inherit}
 .tag .free{font-size:15px;font-weight:800;color:var(--terra)}
 .tag .lab{font-size:13.5px;font-weight:700;color:#3D3833}
 .c-period{
-  margin-top:5px;align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.02em;
-  color:#5C4A22;border:1px solid #E9D6AE;background:#FDF7E8;padding:2px 7px;border-radius:999px;
+  margin-top:4px;align-self:flex-start;font-size:10.5px;font-weight:700;letter-spacing:.01em;
+  color:#8A6A3B;padding:0;
 }
 
 /* 카운터 진열 (사진 없는 상품) */
@@ -1042,7 +1077,7 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
 .ev-hl li{position:relative;padding-left:9px;font-size:9px;line-height:1.45;color:#7A665C}
 .ev-hl li::before{content:"";position:absolute;left:1px;top:6px;width:3px;height:3px;border-radius:50%;background:#C9A66B}
 .ev-foot{display:flex;align-items:center;gap:7px;margin-top:auto;padding-top:2px}
-.ev-period{font-size:11.5px;font-weight:800;color:#5C4A22;border:1px solid #E9D6AE;background:#FDF7E8;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.ev-period{font-size:11.5px;font-weight:700;color:#6B5A3A;white-space:nowrap}
 .ev-go{margin-left:auto;font-size:13px;font-weight:800;color:#9C5B3F;white-space:nowrap}
 
 .ev-more{display:block;width:100%;margin:4px 0 2px;padding:12px 14px;border-radius:12px;border:1px solid rgba(180,74,80,.34);background:#FFFDF9;color:#6E2C3A;font-size:13.5px;font-weight:800;letter-spacing:.01em}
@@ -1101,14 +1136,13 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
 .tag .pr .won{font-size:12px;font-weight:700;margin-left:1px;color:#1A1715}
 .tag .orig{font-size:12px;color:#90867A;font-weight:500;margin-left:5px;text-decoration:line-through;flex:0 0 auto}
 .showcase.is-hotdeal .tag .pr,.showcase.is-hotdeal .tag .pr .won{color:#E0352B}
-.tag .save{display:inline-flex;align-items:center;margin-top:4px;font-size:10.5px;font-weight:800;letter-spacing:-.01em;color:#fff;
-  background:linear-gradient(135deg,#FF6A4A,#E0352B);border-radius:999px;padding:2px 8px;
-  box-shadow:0 3px 7px -4px rgba(210,55,30,.75)}
+/* 할인액은 배지 대신 가격 옆 한 줄 텍스트로 (카드 배지는 핵심 1개만) */
+.tag .save-txt{display:inline-flex;align-items:center;margin-top:4px;font-size:11px;font-weight:800;letter-spacing:-.01em;color:#B5341F}
 
 /* 가격 없는 카드 → 혜택 배지 */
 .benefit{display:inline-flex;align-items:center;gap:4px;max-width:100%;font-size:13px;font-weight:800;letter-spacing:-.015em;line-height:1.18;
   color:#fff;background:linear-gradient(135deg,#FF6A45,#DE3A22);padding:6px 10px;border-radius:10px;
-  box-shadow:0 5px 11px -6px rgba(200,60,30,.78);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  box-shadow:0 5px 11px -6px rgba(200,60,30,.78);white-space:normal;word-break:keep-all;text-align:left}
 .benefit i{font-style:normal;flex:0 0 auto;font-size:9.5px;font-weight:800;letter-spacing:.02em;background:rgba(255,255,255,.26);padding:1px 4px;border-radius:4px}
 .benefit.best{background:linear-gradient(135deg,#6E5BF6,#4A3BD4);box-shadow:0 5px 11px -6px rgba(70,50,200,.7)}
 .benefit.free{background:linear-gradient(135deg,#1FB874,#0E8C56);box-shadow:0 5px 11px -6px rgba(14,140,86,.7)}
