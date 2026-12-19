@@ -352,3 +352,15 @@ mark{
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
+
+/* ── 2026-12-19 더모아 백화점 통합몰 안내 배너 ── */
+.dept-banner{
+  display:flex;align-items:center;gap:7px;margin:0;padding:10px 14px;min-height:44px;
+  background:linear-gradient(180deg,#FFF8E9,#F6E7CC);border-bottom:1px solid #E3CDA4;
+  color:#5C4318;font-size:12.5px;line-height:1.35;font-weight:800;letter-spacing:-.01em;
+  text-align:left;text-decoration:none;
+}
+.dept-banner-ico{flex:0 0 auto;font-size:15px;line-height:1}
+.dept-banner-t{flex:1 1 auto;min-width:0}
+.dept-banner-go{flex:0 0 auto;font-size:14px;font-weight:800;color:#8A5A18}
+.dept-banner:active{filter:brightness(.98)}

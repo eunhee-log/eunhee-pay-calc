@@ -126,24 +126,32 @@
 
   /* 2026-12-19 개편 — 층 표시 순서: 1F 뷰티 → B1 식품 → 2F 패션 → 3F 유아 → 4F 리빙 → 5F 문화(맨 아래) */
   var ORDER = ['1F', 'B1F', '2F', '3F', '4F', '5F'];
+  /* 2026-12-19 통합 전용관 — 🚀 쿠팡 특가관 · 🖤 무신사관 (build_data.py가 coupang·musinsa data.json을 읽어 자동 반영) */
+  var EXTRA_HALLS = {
+    'CP': { label: '🚀 쿠팡 특가관', short: '쿠팡 특가관', no: 'CP' },
+    'MS': { label: '🖤 무신사관', short: '무신사관', no: 'MS' }
+  };
+  function floorTag(fid) { return EXTRA_HALLS[fid] ? EXTRA_HALLS[fid].short : fid; }
   /* 엘리베이터 이동 순서 (버튼·단면도와 같은 차례) */
-  var LIFT_SEQ = ['1F', 'B1F', '2F', '3F', '4F', '5F', 'EV'];
-  var RANK = { 'lobby': 0, '1F': 1, 'B1F': 2, '2F': 3, '3F': 4, '4F': 5, '5F': 6, 'EV': 7 };
+  var LIFT_SEQ = ['1F', 'B1F', '2F', '3F', '4F', '5F', 'EV', 'CP', 'MS'];
+  var RANK = { 'lobby': 0, '1F': 1, 'B1F': 2, '2F': 3, '3F': 4, '4F': 5, '5F': 6, 'EV': 7, 'CP': 8, 'MS': 9 };
   var FLOOR_SHORT = {
     'B1F': '식품', '1F': '뷰티', '2F': '패션',
-    '3F': '유아', '4F': '리빙', '5F': '문화', 'EV': '행사'
+    '3F': '유아', '4F': '리빙', '5F': '문화', 'EV': '행사',
+    'CP': '쿠팡 특가', 'MS': '무신사'
   };
   /* 스크롤 정착 위치 — styles.css .hall 의 scroll-margin-top:124px 과 같은 값 */
   var SCROLL_TOP = 124;
   /* 엘리베이터 버튼 라벨 (층+카테고리 병기) */
   var LIFT_LABEL = {
     'EV': '🎪 행사', '1F': '1F 뷰티', 'B1F': 'B1 식품', '2F': '2F 패션',
-    '3F': '3F 유아', '4F': '4F 리빙', '5F': '5F 문화', 'lobby': 'L 로비'
+    '3F': '3F 유아', '4F': '4F 리빙', '5F': '5F 문화', 'lobby': 'L 로비',
+    'CP': '🚀 쿠팡 특가관', 'MS': '🖤 무신사관'
   };
 
   var FLOOR_MORE = {
     'B1F': [
-      { href: '../coupang/', label: '쿠팡 전체 특가 350개', cls: 'solid' },
+      { href: '#f-CP', label: '🚀 쿠팡 특가관 350선 보기', cls: 'solid', jump: 'CP' },
       { href: 'https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2F', label: 'CJ더마켓 특가 전체', cls: '' }
     ],
     '1F': [
@@ -151,15 +159,15 @@
       { href: 'https://gift.kakao.com/curator?input_channel_id=19950', label: '카카오 선물하기 큐레이터', cls: '' }
     ],
     '2F': [
-      { href: '../musinsa/', label: '무신사 전체관 보기', cls: 'solid' },
+      { href: '#f-MS', label: '🖤 무신사관 시즌오프 13선 보기', cls: 'solid', jump: 'MS' },
       { href: 'https://www.musinsa.com/campaign/mssp_26seasonoff/0', label: '시즌오프 최대 80% + 쿠폰', cls: '' }
     ],
     '3F': [
-      { href: '../coupang/', label: '쿠팡 육아·출산 전체', cls: 'solid' },
+      { href: '#f-CP', label: '🚀 쿠팡 육아 특가 보기', cls: 'solid', jump: 'CP', cpcat: '육아' },
       { href: 'https://moagool-momlab-kr.deed.page/', label: '맘스랩 놀이방 가기', cls: '' }
     ],
     '4F': [
-      { href: '../coupang/', label: '쿠팡 생활 특가 전체', cls: 'solid' },
+      { href: '#f-CP', label: '🚀 쿠팡 생활 특가 보기', cls: 'solid', jump: 'CP', cpcat: '생활' },
       { href: 'https://myrealt.rip/1Gagu0e', label: '마이리얼트립 새해 특가 쿠폰', cls: '' },
       { href: 'https://moagool-momlab-kr.deed.page/', label: '맘스랩', cls: 'light' }
     ],
@@ -180,6 +188,8 @@
       quick: [
         ['budget_10k', '🧾 1만 원 이하 알짜'],
         ['today_end', '⏰ 오늘 끝나는 딜만'],
+        ['cp_hall', '🚀 쿠팡 특가 350선'],
+        ['ms_hall', '🖤 무신사 시즌오프 13선'],
         ['free_kit', '📄 돈 안 드는 무료 혜택'],
         ['calc_tip', '🧮 체감가·단가 계산하기']
       ]
@@ -329,11 +339,14 @@
     '3F': '3층 키즈·유아관이에요. 완구·아동복·도서·육아용품으로 <b>나눠</b> 진열했어요.',
     '4F': '4층 리빙·가전·여행관이에요. <b>세탁기·밥솥</b>부터 겨울 호캉스까지 있어요.',
     '5F': '5층 문화센터예요. <b>무료 워크지</b>·실무 템플릿과 <b>도서 베스트</b>를 모았어요.',
-    'EV': '🎪 이벤트홀이에요. 이번 주 <b>세일전·기획전</b>과 <b>할인코드</b>를 한곳에 모았어요.'
+    'EV': '🎪 이벤트홀이에요. 이번 주 <b>세일전·기획전</b>과 <b>할인코드</b>를 한곳에 모았어요.',
+    'CP': '🚀 쿠팡 특가관이에요. <b>골드박스·로켓배송</b> 특가 350선을 매일 아침 새로 받아 진열해요.',
+    'MS': '🖤 무신사관이에요. 무신사 스탠다드 <b>겨울 시즌오프</b> 13선을 골라 봤어요.'
   };
 
   var won = new Intl.NumberFormat('ko-KR');
-  var state = { q: '', mall: '', sit: '', qmode: '', current: 'lobby', sheetFloor: 'lobby', greet: 0, riding: false, cat: {} };
+  var state = { q: '', mall: '', sit: '', qmode: '', current: 'lobby', sheetFloor: 'lobby', greet: 0, riding: false, cat: {},
+    cpCat: '전체', cpShown: 12, msCat: '전체', msWomen: false, resultShown: 48, resultSig: '' };
   var DATA = null;
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -469,6 +482,8 @@
     return s;
   }
   function ctaInfo(it) {
+    if (it.floor === 'CP') return ['쿠팡에서 보기', ''];
+    if (it.floor === 'MS') return ['무신사에서 보기', ''];
     if (isFreeItem(it)) return ['무료로 받기', 'is-free'];
     if (!it.price) return ['체감가 확인', 'is-benefit'];
     if (it.rate && it.rate >= 50) return ['할인가 확인', 'is-hot'];
@@ -498,16 +513,21 @@
     if (!rate) {
       if (isTodayEnd(it)) badge = '<span class="today is-dday">오늘마감</span>';
       else if (it.is_new) badge = '<span class="today is-new">NEW</span>';
-      else if (it.hot && hasPrice) badge = '<span class="today">오늘특가</span>';
+      else if (it.hot && hasPrice) badge = '<span class="today">' + esc(it.deal_badge || '오늘특가') + '</span>';
     }
     var img = it.img
       ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">'
       : '';
-    var mallLine = (withFloor ? it.floor + ' · ' : '') + it.mall;
-    var reason = it.reason || (isJunkText(it.note) ? '' : it.note) || '';
-    var reasonHTML = reason
-      ? (it.reason ? '<span class="case-reason">' + esc(reason) + '</span>' : '<span class="case-note">' + esc(reason) + '</span>')
-      : '';
+    var mallLine = withFloor
+      ? (EXTRA_HALLS[it.floor] ? EXTRA_HALLS[it.floor].label : it.floor + ' · ' + it.mall)
+      : it.mall;
+    var reasonHTML = '';
+    if (it.reason) {
+      reasonHTML += '<span class="case-reason">' + esc(it.reason) + '</span>';
+      if (it.note && !isJunkText(it.note)) reasonHTML += '<span class="case-note">' + esc(it.note) + '</span>';
+    } else if (it.note && !isJunkText(it.note)) {
+      reasonHTML = '<span class="case-note">' + esc(it.note) + '</span>';
+    }
     var cta = ctaInfo(it);
     return '<div class="showcase-wrap">' +
       wishBtnHTML(id, '') +
@@ -516,6 +536,7 @@
         '<span class="case-body">' +
           '<span class="case-mall"><span class="case-mall-ico" aria-hidden="true">' +
             mallIconHTML(it.mall, st.mark || (it.mall || '?').charAt(0)) + '</span>' + esc(mallLine) + '</span>' +
+          (it.brand ? '<span class="case-brand">' + esc(it.brand) + '</span>' : '') +
           '<span class="case-name">' + esc(it.name) + '</span>' +
           reasonHTML +
           '<span class="tag">' + dealHTML(it) + '</span>' +
@@ -573,6 +594,32 @@
 
   /* ── 단면도 ─────────────────────────────── */
   var cutRows = [];
+  /* 2026-12-19 통합 전용관 단면도 줄 — EV 아래, 층 위 */
+  function extraCutRows(ul) {
+    var defs = [
+      { id: 'CP', name: '🚀 쿠팡 특가관', brands: '쿠팡 파트너스 · 골드박스 · 로켓배송', n: cpItems().length },
+      { id: 'MS', name: '🖤 무신사관', brands: '무신사 큐레이터 · 시즌오프', n: msItems().length }
+    ];
+    defs.forEach(function (d) {
+      if (!d.n) return;
+      var b = el('button', 'cut-row');
+      b.type = 'button';
+      b.setAttribute('data-floor', d.id);
+      b.setAttribute('aria-label', d.name + '으로 이동');
+      b.innerHTML = '<span class="cut-no">' + d.id + '</span>' +
+        '<span class="cut-scene sc-' + d.id + '">' +
+          '<span class="cut-shelf" aria-hidden="true"></span>' +
+          '<span class="cut-name">' + d.name + '</span>' +
+          '<span class="cut-brands">' + d.brands + '</span>' +
+          '<span class="cut-go" aria-hidden="true">›</span>' +
+          '<span class="cut-count">' + d.n + '개</span>' +
+        '</span>';
+      var li = el('li');
+      li.appendChild(b);
+      ul.appendChild(li);
+      cutRows.push({ id: d.id, row: b });
+    });
+  }
   function renderCut() {
     var ul = $('cutList');
     ul.innerHTML = '';
@@ -601,6 +648,7 @@
       ul.appendChild(eli);
       cutRows.push({ id: 'EV', row: eb });
     }
+    extraCutRows(ul);
     ORDER.forEach(function (fid) {
       var f = DATA.floors.filter(function (x) { return x.id === fid; })[0];
       if (!f) return;
@@ -635,9 +683,16 @@
     box.innerHTML = '';
     DATA.malls.forEach(function (m) {
       var a = el('a', 'bt');
-      a.href = m.url;
-      a.target = '_blank';
-      a.rel = 'noopener sponsored';
+      var hallId = (m.name === '쿠팡' && cpItems().length) ? 'CP' : ((m.name === '무신사' && msItems().length) ? 'MS' : '');
+      if (hallId) {
+        a.href = '#f-' + hallId;
+        a.setAttribute('data-jump', hallId);
+        a.setAttribute('aria-label', m.name + ' ' + EXTRA_HALLS[hallId].short + '으로 이동');
+      } else {
+        a.href = m.url;
+        a.target = '_blank';
+        a.rel = 'noopener sponsored';
+      }
       a.style.setProperty('--mc', m.color);
       a.innerHTML =
         '<span class="bt-top"><b>' + esc(m.name) + '</b></span>' +
@@ -654,8 +709,9 @@
   function renderChips() {
     var box = $('mallchips');
     var counts = {};
-    DATA.items.forEach(function (i) { counts[i.mall] = (counts[i.mall] || 0) + 1; });
-    var list = [['', '전체 ' + DATA.items.length, 1e9]];
+    var allP = uniqueProductItems();
+    allP.forEach(function (i) { counts[i.mall] = (counts[i.mall] || 0) + 1; });
+    var list = [['', '전체 ' + allP.length, 1e9]];
     Object.keys(MALL_STYLE).forEach(function (m) {
       if (counts[m] >= CORE_MALL_MIN) list.push([m, m + ' ' + counts[m], counts[m]]);
     });
@@ -807,8 +863,11 @@
     var dayTxt = d.length === 3 ? ((+d[1]) + '.' + (+d[2])) : DATA.updated;
     var up = box.querySelector('.ln-upd');
     if (up) {
+      var extra = '';
+      if (cpItems().length) extra += ' <b>쿠팡 특가 ' + cpItems().length + '선</b>';
+      if (msItems().length) extra += (extra ? '·' : ' ') + '<b>무신사 ' + msItems().length + '선</b>';
       up.innerHTML = '<b>' + esc(dayTxt) + '</b> 업데이트 · 큐레이터가 직접 고른 <b>' + DATA.items.length +
-        '선</b>을 층별로 진열했어요. 매일 아침 새로고침됩니다.';
+        '선</b>을 층별로 진열' + (extra ? '하고,' + extra + '은 전용관에 모았어요.' : '했어요.') + ' 매일 아침 새로고침됩니다.';
     }
   }
 
@@ -952,8 +1011,13 @@
           more.forEach(function (m) {
             var a = el('a', 'more' + (m.cls ? ' ' + m.cls : ''));
             a.href = m.href;
-            a.target = '_blank';
-            a.rel = 'noopener sponsored';
+            if (m.jump) {
+              a.setAttribute('data-jump', m.jump);
+              if (m.cpcat) a.setAttribute('data-jump-cpcat', m.cpcat);
+            } else {
+              a.target = '_blank';
+              a.rel = 'noopener sponsored';
+            }
             a.innerHTML = m.label + ' <span aria-hidden="true">→</span>';
             row.appendChild(a);
           });
@@ -964,6 +1028,7 @@
       sec.appendChild(stage);
       box.appendChild(sec);
     });
+    renderExtraHalls();
     updateShaft();
   }
 
@@ -971,6 +1036,7 @@
   function floorName(fid) {
     if (fid === 'lobby') return '로비';
     if (fid === 'EV') return '🎪 이벤트홀';
+    if (EXTRA_HALLS[fid]) return EXTRA_HALLS[fid].label;
     var f = DATA && DATA.floors.filter(function (x) { return x.id === fid; })[0];
     return f ? f.label + ' ' + f.name : fid;
   }
@@ -1083,7 +1149,7 @@
 
   /* ── 검색 ───────────────────────────────── */
   function setMode(on) {
-    ['cut', 'boutiques', 'floors', 'f-EV', 'promo'].forEach(function (id) {
+    ['cut', 'boutiques', 'floors', 'extraHalls', 'f-EV', 'promo'].forEach(function (id) {
       var n = $(id);
       if (n) n.hidden = on;
     });
@@ -1102,7 +1168,24 @@
       };
     });
   }
-  function searchPool() { return DATA.items.concat(eventItems()); }
+  function cpData() { return (DATA && DATA.coupang) || {}; }
+  function msData() { return (DATA && DATA.musinsa) || {}; }
+  function cpItems() { return cpData().items || []; }
+  function cpReels() { return cpData().reels || []; }
+  function msItems() { return msData().items || []; }
+  function allProductItems() { return DATA.items.concat(cpItems(), cpReels(), msItems()); }
+  /* 목록 표시·카운트용 — 같은 이름·같은 링크의 중복(층별 상품과 쿠팡/무신사 전용관 상품)은 한 번만 */
+  function uniqueProductItems() {
+    var seen = {}, out = [];
+    allProductItems().forEach(function (it) {
+      var k = it.name + '|' + it.url;
+      if (seen[k]) return;
+      seen[k] = 1;
+      out.push(it);
+    });
+    return out;
+  }
+  function searchPool() { return allProductItems().concat(eventItems()); }
 
   /* ── 상황별 바로가기 · 마감 임박 (2026-12-19) ──────────── */
   var SITUATIONS = [
@@ -1174,10 +1257,15 @@
   }
   function updateQuickCounts() {
     if (!DATA) return;
+    var pool = uniqueProductItems();
     QUICK_OPT.concat(QUICK_BASE).forEach(function (q) {
-      var n = q.wish ? wishCount() : DATA.items.filter(q.test).length;
+      var n = q.wish ? wishCount() : pool.filter(q.test).length;
       document.querySelectorAll('[data-qcnt="' + q.id + '"]').forEach(function (b) { b.textContent = n; });
     });
+    var cpc = $('cpCountChip');
+    if (cpc) cpc.textContent = cpItems().length;
+    var msc = $('msCountChip');
+    if (msc) msc.textContent = msItems().length;
   }
   function dayUTC(y, mo, d) { return Date.UTC(y, mo - 1, d); }
   function toDay(s) {
@@ -1214,9 +1302,9 @@
         (cat === '도서·문구' && (mall === '교보문고' || mall === '예스24')) ||
         /닌텐도|레고/.test(hay);
     }
-    if (sit === 'living') return ['생활용품', '가전', '가구·침구', '식품·간식', '건강식품', '골드박스'].indexOf(cat) > -1;
+    if (sit === 'living') return ['생활용품', '가전', '가구·침구', '식품·간식', '건강식품', '골드박스', '생활', '육아'].indexOf(cat) > -1;
     if (sit === 'travel') return cat === '여행' || ['마이리얼트립', '아고다', '야놀자', '여기어때', '트립닷컴', '클룩', '케이케이데이'].indexOf(mall) > -1;
-    if (sit === 'beauty') return ['스킨케어', '메이크업', '헤어·바디', '클렌징', '아우터', '팬츠', '니트·가디건', '잡화', '기획전'].indexOf(cat) > -1;
+    if (sit === 'beauty') return ['스킨케어', '메이크업', '헤어·바디', '클렌징', '아우터', '팬츠', '니트·가디건', '잡화', '기획전', '슬랙스', '니트'].indexOf(cat) > -1;
     if (sit === 'ending') { var d = ddayOf(it); return d != null && d >= 0 && d <= 14; }
     return true;
   }
@@ -1240,13 +1328,19 @@
     return state.sit ? sitPool().filter(function (it) { return sitMatch(it, state.sit); }) : searchPool();
   }
 
+  function itemHay(it) {
+    var f = DATA.floors.filter(function (x) { return x.id === it.floor; })[0];
+    return (it.name + ' ' + (it.tag || '') + ' ' + it.mall + ' ' + (it.category || '') + ' ' +
+      (it.via || '') + ' ' + it.floor + ' ' + (it.note || '') + ' ' +
+      (it.price_label || '') + ' ' + (it.brand || '') + ' ' + (it.coupang_cat || '') + ' ' +
+      (it.badge || '') + ' ' + ((it.tags || []).join(' ')) + ' ' + (it.reason || '') + ' ' +
+      (EXTRA_HALLS[it.floor] ? EXTRA_HALLS[it.floor].label : '') + ' ' +
+      (f ? f.name + ' ' + f.sub : '')).toLowerCase();
+  }
   function matchItem(it, q) {
     if (state.mall && it.mall !== state.mall) return false;
     if (!q) return true;
-    var f = DATA.floors.filter(function (x) { return x.id === it.floor; })[0];
-    var hay = (it.name + ' ' + (it.tag || '') + ' ' + it.mall + ' ' + (it.category || '') + ' ' +
-      (it.via || '') + ' ' + it.floor + ' ' + (it.note || '') + ' ' +
-      (it.price_label || '') + ' ' + (f ? f.name + ' ' + f.sub : '')).toLowerCase();
+    var hay = itemHay(it);
     return q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) > -1; });
   }
 
@@ -1258,7 +1352,7 @@
     var hits = base.filter(function (it) { return matchItem(it, q); });
     var seen = {};
     hits = hits.filter(function (it) {
-      var k = it.name + '|' + it.url;
+      var k = state.qmode === 'wish' ? itemId(it) : (it.name + '|' + it.url);
       if (seen[k]) return false;
       seen[k] = 1;
       return true;
@@ -1280,17 +1374,21 @@
     else if (sit) title = sit.emoji + ' ' + sit.label;
     else if (qi) title = qi.emoji + ' ' + qi.label;
     else title = state.mall + ' 상품';
+    var total = hits.length;
+    var sig = [q, state.mall, state.sit, state.qmode].join('|');
+    if (state.resultSig !== sig) { state.resultSig = sig; state.resultShown = RESULT_PAGE; }
+    var slice = hits.slice(0, state.resultShown);
     $('result-title').textContent = title;
-    $('result-count').textContent = hits.length + '개' +
+    $('result-count').textContent = total + '개' +
       (state.mall && (q || sit || qi) ? ' · ' + state.mall : '') +
       (state.sit === 'ending' ? ' · 마감 빠른 순' : '');
     var html;
     if (state.sit === 'ending' || state.qmode === 'wish') {
       /* 마감 임박은 D-day 순, 찜한 상품은 찜한 것만 — 사진 유무와 상관없이 같은 카드로 진열한다 */
-      html = hits.map(function (it) { return showcaseHTML(it, true); }).join('');
+      html = slice.map(function (it) { return showcaseHTML(it, true); }).join('');
     } else {
-      var ph = hits.filter(function (i) { return i.img; });
-      var pl = hits.filter(function (i) { return !i.img; });
+      var ph = slice.filter(function (i) { return i.img; });
+      var pl = slice.filter(function (i) { return !i.img; });
       html = ph.map(function (it) { return showcaseHTML(it, true); }).join('');
       if (pl.length) {
         html += '<div class="counter-list" style="grid-column:1/-1;margin-top:2px">' +
@@ -1298,9 +1396,16 @@
       }
     }
     $('result-grid').innerHTML = html;
+    var rm = $('result-more');
+    if (rm) {
+      if (total > slice.length) {
+        rm.hidden = false;
+        rm.textContent = '더 보기 +' + Math.min(RESULT_PAGE, total - slice.length) + ' (' + slice.length + '/' + total + ')';
+      } else { rm.hidden = true; }
+    }
     var emptyBox = $('result-empty');
     if (emptyBox) {
-      emptyBox.hidden = hits.length > 0;
+      emptyBox.hidden = total > 0;
       emptyBox.textContent = (state.qmode === 'wish' && !q)
         ? '아직 찜한 상품이 없어요. 상품 카드 왼쪽 위 ♡를 눌러 담아 보세요.'
         : (state.qmode === 'free' && !q
@@ -1326,7 +1431,7 @@
     $('cgImg').alt = staff.name;
     $('cgRole').textContent = staff.role;
     $('cgName').textContent = staff.name;
-    var greet = String(staff.hello[state.greet++ % staff.hello.length]).replace('{count}', DATA ? DATA.items.length : '');
+    var greet = String(staff.hello[state.greet++ % staff.hello.length]).replace('{count}', DATA ? allProductItems().length : '');
     $('cgSay').innerHTML = '<b>' + esc(staff.name) + '</b> · ' + esc(greet);
     $('cgResults').innerHTML = '';
     renderQuick(staff.quick);
@@ -1409,6 +1514,16 @@
     if (kind === 'event') {
       return { say: '🎪 이벤트홀에 열린 이번 주 세일전·기획전이에요. 카드를 누르면 바로 이동하고, 층 버튼을 누르면 그 매장으로 모셔다 드려요.',
         items: pick(eventItems(), 8) };
+    }
+    if (kind === 'cp_hall') {
+      var gold = cpItems().filter(function (i) { return i.goldbox; });
+      var pop = cpItems().filter(function (i) { return i.popular && !i.goldbox; });
+      return { say: '🚀 <b>쿠팡 특가관</b>에는 오늘 골드박스 ' + gold.length + '선과 로켓배송 특가 ' + cpItems().length + '선이 있어요. 아래 <b>쿠팡 특가관</b> 버튼을 누르면 한 번에 볼 수 있어요.',
+        items: pick(gold.concat(pop), 6) };
+    }
+    if (kind === 'ms_hall') {
+      return { say: '🖤 <b>무신사관</b>에는 무신사 스탠다드 겨울 시즌오프 ' + msItems().length + '선이 있어요. 할인 폭 큰 것부터 골라 봤어요.',
+        items: pick(rateSort(msItems()), 6) };
     }
     if (kind === 'sale') {
       return { say: '오늘 할인율이 가장 센 네 가지예요. 층 버튼을 누르면 그 매장으로 모셔다 드릴게요.',
@@ -1657,7 +1772,7 @@
           '<span class="cg-txt"><b class="cg-name">' + esc(it.name) + '</b>' +
             '<small>' + esc(it.mall) + ' · <em>' + esc(priceShort(it)) + '</em>' + extra + '</small></span>' +
         '</a>' +
-        '<button type="button" class="cg-go" data-go="' + esc(it.floor) + '">' + esc(it.floor) + ' ›</button>' +
+        '<button type="button" class="cg-go" data-go="' + esc(it.floor) + '">' + esc(floorTag(it.floor)) + ' ›</button>' +
       '</div>';
     }).join('');
   }
@@ -1680,10 +1795,7 @@
     var q = String(text || '').trim();
     if (!q) return;
     var hits = pick(searchPool().filter(function (it) {
-      var f = DATA.floors.filter(function (x) { return x.id === it.floor; })[0];
-      var hay = (it.name + ' ' + (it.tag || '') + ' ' + it.mall + ' ' + (it.category || '') + ' ' +
-        (it.via || '') + ' ' + it.floor + ' ' + (it.note || '') + ' ' +
-        (it.price_label || '') + ' ' + (f ? f.name + ' ' + f.sub : '')).toLowerCase();
+      var hay = itemHay(it);
       return q.toLowerCase().split(/\s+/).every(function (w) { return hay.indexOf(w) > -1; });
     }));
     if (!hits.length) {
@@ -1695,6 +1807,162 @@
       renderItems(hits);
     }
     $('cgBody').scrollTop = 0;
+  }
+
+  /* ── 🚀 쿠팡 특가관 · 🖤 무신사관 (2026-12-19 통합 전용관) ───────────── */
+  var CP_PAGE = 12;
+  var RESULT_PAGE = 48;
+
+  function shortUpd(s) {
+    var m = String(s || '').match(/(\d{4})-(\d{1,2})-(\d{1,2})[ T](\d{1,2}:\d{2})/);
+    if (m) return (+m[2]) + '.' + (+m[3]) + ' ' + m[4];
+    var m2 = String(s || '').match(/(\d{4})-(\d{1,2})-(\d{1,2})/);
+    if (m2) return (+m2[2]) + '.' + (+m2[3]);
+    return s || '';
+  }
+  function inCpCat(it, cat) {
+    if (!cat || cat === '전체') return true;
+    if (cat === '골드박스') return !!it.goldbox;
+    if (cat === '인기템') return !!it.popular;
+    if (cat === '릴스 추천템') return !!it.reel_no;
+    return it.cat === cat;
+  }
+  function cpFiltered() {
+    if (state.mall && state.mall !== '쿠팡') return [];
+    var cat = state.cpCat || '전체';
+    if (cat === '릴스 추천템') return cpReels();
+    return cpItems().filter(function (it) { return inCpCat(it, cat); });
+  }
+  function cpCatCount(cat) {
+    if (state.mall && state.mall !== '쿠팡') return 0;
+    if (cat === '전체') return cpItems().length;
+    if (cat === '릴스 추천템') return cpReels().length;
+    return cpItems().filter(function (it) { return inCpCat(it, cat); }).length;
+  }
+  function msFiltered() {
+    if (state.mall && state.mall !== '무신사') return [];
+    var arr = msItems();
+    if (state.msCat && state.msCat !== '전체') arr = arr.filter(function (it) { return it.category === state.msCat; });
+    if (state.msWomen) arr = arr.filter(function (it) { return (it.tags || []).indexOf('우먼즈') > -1; });
+    return arr;
+  }
+  function msCatCount(cat) {
+    if (state.mall && state.mall !== '무신사') return 0;
+    if (!cat || cat === '전체') return msItems().length;
+    return msItems().filter(function (it) { return it.category === cat; }).length;
+  }
+
+  function cpHallHTML() {
+    var cpd = cpData();
+    if (!cpd.items || !cpd.items.length) return '';
+    var cats = (cpd.categories && cpd.categories.length ? cpd.categories : ['전체', '골드박스', '육아', '생활', '다이어트', '인기템']).slice();
+    if (cpReels().length && cats.indexOf('릴스 추천템') < 0) cats.push('릴스 추천템');
+    if (cats.indexOf(state.cpCat) < 0) state.cpCat = '전체';
+    var list = cpFiltered();
+    var shown = Math.min(state.cpShown || CP_PAGE, list.length);
+    var chips = cats.map(function (c) {
+      var n = cpCatCount(c);
+      var label = c === '릴스 추천템' ? '🎬 릴스 추천템' : c;
+      return '<button type="button" class="hcat cp-hcat' + (c === state.cpCat ? ' is-on' : '') + '" data-cpcat="' + esc(c) + '" aria-pressed="' + (c === state.cpCat ? 'true' : 'false') + '">' + esc(label) + ' ' + n + '</button>';
+    }).join('');
+    var gates = (cpd.gateways || []).map(function (g) {
+      return '<a class="cp-gate-chip" href="' + esc(g.url) + '" target="_blank" rel="noopener sponsored nofollow">' + esc(g.label) + ' <i aria-hidden="true">↗</i></a>';
+    }).join('');
+    var grid = list.slice(0, shown).map(function (it) { return showcaseHTML(it, false); }).join('');
+    var empty = list.length ? '' : '<p class="empty">' + (state.mall && state.mall !== '쿠팡' ? '고른 제휴몰에는 쿠팡 특가가 없어요. 전체 몰로 돌아가 보세요.' : '지금 보여 드릴 쿠팡 특가가 없어요.') + '</p>';
+    var moreBtn = list.length > shown
+      ? '<button type="button" class="more solid" id="cpMore">더 보기 +' + Math.min(CP_PAGE, list.length - shown) + ' (' + shown + '/' + list.length + ')</button>'
+      : '';
+    var lessBtn = '<button type="button" class="more light" id="cpLess"' + (shown > CP_PAGE ? '' : ' hidden') + '>접기</button>';
+    var upd = cpd.updated_at || '';
+    return '<section class="hall hall-cp" id="f-CP" data-floor="CP" aria-label="🚀 쿠팡 특가관 — 쿠팡 파트너스 특가">' +
+      '<div class="hall-stage">' +
+        '<div class="hall-head">' +
+          '<span class="hall-no">CP</span>' +
+          '<div class="hall-name"><h2>🚀 쿠팡 특가관</h2>' +
+            '<p>쿠팡 파트너스 · 골드박스·로켓배송 오늘 특가 ' + cpItems().length + '선' + (upd ? ' · ' + esc(shortUpd(upd)) + ' 갱신' : '') + '</p></div>' +
+          '<button type="button" class="hall-link" data-copylink="CP" aria-label="쿠팡 특가관 링크 복사"><span aria-hidden="true">🔗</span><em>링크 복사</em></button>' +
+          '<span class="hall-count" id="cpHallCount">' + list.length + '개</span>' +
+        '</div>' +
+        '<div class="hall-led"></div>' +
+        '<p class="hall-desc">쿠팡에서 지금 많이 나가는 <b>골드박스·로켓배송 특가</b>를 매일 아침 새로 받아 진열해요. 가격·재고는 쿠팡에서 실시간으로 바뀝니다.</p>' +
+        '<div class="hall-cats" role="group" aria-label="쿠팡 특가 카테고리">' + chips + '</div>' +
+        '<div class="hall-body">' +
+          (gates ? '<div class="cp-gates"><span class="cp-gates-lab">쿠팡 바로가기</span><div class="cp-gates-row">' + gates + '</div></div>' : '') +
+          '<div class="grid" id="cpGrid">' + grid + '</div>' + empty +
+          '<div class="more-row">' + moreBtn + lessBtn + '<a class="more light" href="../coupang/">쿠팡 특가 전체 페이지 →</a></div>' +
+        '</div>' +
+      '</div>' +
+    '</section>';
+  }
+
+  function msHallHTML() {
+    var msd = msData();
+    if (!msd.items || !msd.items.length) return '';
+    var camp = msd.campaign || {};
+    var cats = ['전체'];
+    msItems().forEach(function (it) { if (it.category && cats.indexOf(it.category) < 0) cats.push(it.category); });
+    if (cats.indexOf(state.msCat) < 0) state.msCat = '전체';
+    var list = msFiltered();
+    var womenN = msItems().filter(function (it) { return (it.tags || []).indexOf('우먼즈') > -1; }).length;
+    var chips = cats.map(function (c) {
+      return '<button type="button" class="hcat ms-hcat' + (c === state.msCat ? ' is-on' : '') + '" data-mscat="' + esc(c) + '" aria-pressed="' + (c === state.msCat ? 'true' : 'false') + '">' + esc(c) + ' ' + msCatCount(c) + '</button>';
+    }).join('');
+    if (womenN) {
+      chips += '<button type="button" class="hcat ms-hcat' + (state.msWomen ? ' is-on' : '') + '" data-mswomen="1" aria-pressed="' + (state.msWomen ? 'true' : 'false') + '">우먼즈만 ' + womenN + '</button>';
+    }
+    var grid = list.map(function (it) { return showcaseHTML(it, false); }).join('');
+    var empty = list.length ? '' : '<p class="empty">' + (state.mall && state.mall !== '무신사' ? '고른 제휴몰에는 무신사 상품이 없어요. 전체 몰로 돌아가 보세요.' : '조건에 맞는 무신사 상품이 없어요.') + '</p>';
+    var allUrl = camp.allUrl || 'https://www.musinsa.com/campaign/mssp_26seasonoff/0';
+    return '<section class="hall hall-ms" id="f-MS" data-floor="MS" aria-label="🖤 무신사관 — 무신사 큐레이터 추천샵">' +
+      '<div class="hall-stage">' +
+        '<div class="hall-head">' +
+          '<span class="hall-no">MS</span>' +
+          '<div class="hall-name"><h2>🖤 무신사관</h2>' +
+            '<p>' + esc(camp.title || '무신사 큐레이터 추천샵') + (camp.period ? ' · ' + esc(camp.period) : '') + ' · 무신사 큐레이터</p></div>' +
+          '<button type="button" class="hall-link" data-copylink="MS" aria-label="무신사관 링크 복사"><span aria-hidden="true">🔗</span><em>링크 복사</em></button>' +
+          '<span class="hall-count" id="msCount">' + list.length + '개</span>' +
+        '</div>' +
+        '<div class="hall-led"></div>' +
+        '<p class="hall-desc">' + esc(camp.title || '무신사 스탠다드 겨울 시즌오프') + (camp.headline ? ' — <b>' + esc(camp.headline) + '</b>' : '') + '. 아우터·슬랙스·니트 인기순으로 골랐어요.</p>' +
+        '<div class="ms-cta-row"><a class="ms-cta" href="' + esc(allUrl) + '" target="_blank" rel="noopener sponsored nofollow">전체 시즌오프 보기 <i aria-hidden="true">↗</i></a></div>' +
+        '<div class="hall-cats" role="group" aria-label="무신사 카테고리">' + chips + '</div>' +
+        '<div class="hall-body">' +
+          '<div class="grid" id="msGrid">' + grid + '</div>' + empty +
+          '<div class="more-row"><a class="more light" href="../musinsa/">무신사 추천샵 전체 페이지 →</a></div>' +
+        '</div>' +
+      '</div>' +
+    '</section>';
+  }
+
+  function renderExtraHalls() {
+    var box = $('extraHalls');
+    if (!box) return;
+    box.innerHTML = cpHallHTML() + msHallHTML();
+  }
+  function rerenderExtra(fid) {
+    var y = window.pageYOffset;
+    renderExtraHalls();
+    window.scrollTo(0, y);
+    setActive(fid);
+  }
+  function paintCpGrid() {
+    var grid = $('cpGrid');
+    if (!grid) return;
+    var list = cpFiltered();
+    var shown = Math.min(state.cpShown || CP_PAGE, list.length);
+    grid.innerHTML = list.slice(0, shown).map(function (it) { return showcaseHTML(it, false); }).join('');
+    var cnt = $('cpHallCount');
+    if (cnt) cnt.textContent = list.length + '개';
+    var more = $('cpMore');
+    if (more) {
+      if (list.length > shown) {
+        more.hidden = false;
+        more.textContent = '더 보기 +' + Math.min(CP_PAGE, list.length - shown) + ' (' + shown + '/' + list.length + ')';
+      } else { more.hidden = true; }
+    }
+    var less = $('cpLess');
+    if (less) less.hidden = shown <= CP_PAGE;
   }
 
   /* ── 🎪 이벤트홀 · 홍보 현수막 · 할인코드 ───────────── */
@@ -1925,6 +2193,29 @@
     document.addEventListener('click', function (e) {
       var wb = e.target.closest('.wish-btn');
       if (wb) { e.preventDefault(); toggleWish(wb.getAttribute('data-wish')); return; }
+      /* 2026-12-19 통합 전용관: 카테고리 칩·더 보기·전용관 바로가기 */
+      var cc = e.target.closest('[data-cpcat]');
+      if (cc) { e.preventDefault(); state.cpCat = cc.getAttribute('data-cpcat'); state.cpShown = CP_PAGE; rerenderExtra('CP'); return; }
+      var mc = e.target.closest('[data-mscat]');
+      if (mc) { e.preventDefault(); state.msCat = mc.getAttribute('data-mscat'); rerenderExtra('MS'); return; }
+      var mw = e.target.closest('[data-mswomen]');
+      if (mw) { e.preventDefault(); state.msWomen = !state.msWomen; rerenderExtra('MS'); return; }
+      var cpm = e.target.closest('#cpMore');
+      if (cpm) { e.preventDefault(); state.cpShown = (state.cpShown || CP_PAGE) + CP_PAGE; paintCpGrid(); return; }
+      var cpl = e.target.closest('#cpLess');
+      if (cpl) { e.preventDefault(); state.cpShown = CP_PAGE; paintCpGrid(); return; }
+      var jp = e.target.closest('[data-jump]');
+      if (jp) {
+        e.preventDefault();
+        var jh = jp.getAttribute('data-jump');
+        var jc = jp.getAttribute('data-jump-cpcat');
+        if (state.mall && (jh === 'CP' || jh === 'MS')) { state.mall = ''; renderChips(); renderHalls(); }
+        if (jc) { state.cpCat = jc; state.cpShown = CP_PAGE; renderExtraHalls(); }
+        rideTo(jh);
+        return;
+      }
+      var rmb = e.target.closest('#result-more');
+      if (rmb) { e.preventDefault(); state.resultShown += RESULT_PAGE; renderSearch(false); return; }
       var cpBtn = e.target.closest('[data-copy]');
       if (cpBtn) { e.preventDefault(); copyCode(cpBtn); return; }
       var cpGo = e.target.closest('[data-copy-go]');
@@ -2116,11 +2407,13 @@
     })
     .then(function (d) {
       DATA = d;
-      document.title = '더모아 백화점 — ' + d.items.length + '개 층별 특가';
+      document.title = '더모아 백화점 — 층별 ' + d.items.length + '선 · 쿠팡 특가 · 무신사';
       var lb = $('lbItems');
       if (lb) lb.textContent = d.items.length;
       var lf = $('lbFloors');
       if (lf) lf.textContent = d.floors.length;
+      var lh = $('lbHalls');
+      if (lh) lh.textContent = (cpItems().length ? 1 : 0) + (msItems().length ? 1 : 0);
       var lm = $('lbMalls');
       if (lm) lm.textContent = d.malls.length;
       renderCut();

@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>더모아 백화점 (THE MOA) — 층별로 모은 오늘특가</title>
-<meta name="description" content="햇살 드는 크림빛 로비에서 엘리베이터를 타고 1F 뷰티 → B1 식품 → 2F 패션 → 3F 유아 → 4F 리빙 → 5F 문화, 그리고 🎪 이벤트홀까지. 무신사·쿠팡·올리브영·맥·에스티 로더·LFmall·여기어때·컬리·하이마트·G마켓·교보문고·예스24·네이버 브랜드커넥트 등 제휴 특가 219선과 이번 주 세일전·기획전 16종, 제휴 할인코드 5종을 백화점 층별 매장으로 모았습니다.">
+<title>더모아 백화점 (THE MOA) — 층별 오늘특가 · 쿠팡 특가 · 무신사</title>
+<meta name="description" content="햇살 드는 크림빛 로비에서 엘리베이터를 타고 1F 뷰티 → B1 식품 → 2F 패션 → 3F 유아 → 4F 리빙 → 5F 문화, 그리고 🎪 이벤트홀·🚀 쿠팡 특가관·🖤 무신사관까지. 쿠팡 특가 350선, 무신사 추천샵 13선, 무신사·쿠팡·올리브영·맥·에스티 로더·LFmall·여기어때·컬리·하이마트·G마켓·교보문고·예스24·네이버 브랜드커넥트 등 제휴 특가 219선과 이번 주 세일전·기획전 16종, 제휴 할인코드 5종을 백화점 매장으로 모았습니다.">
 <meta name="theme-color" content="#FAF7F2">
 <meta property="og:type" content="website">
-<meta property="og:title" content="더모아 백화점 (THE MOA) — 층별로 모은 오늘특가">
-<meta property="og:description" content="1F 뷰티·B1 식품·2F 패션·3F 유아·4F 리빙·5F 문화까지, 제휴 특가 219선과 기획전 16종·할인코드 5종을 층별로 모은 더모아 백화점. 엘리베이터로 층별 매장을 구경하세요.">
+<meta property="og:title" content="더모아 백화점 (THE MOA) — 층별 오늘특가 · 쿠팡 특가 · 무신사">
+<meta property="og:description" content="1F 뷰티·B1 식품·2F 패션·3F 유아·4F 리빙·5F 문화까지 제휴 특가 219선과 기획전 16종·할인코드 5종, 그리고 🚀 쿠팡 특가관 350선·🖤 무신사관 13선을 한곳에 모은 더모아 백화점. 엘리베이터로 층별·전용관 매장을 구경하세요.">
 <meta property="og:image" content="https://eunhee-log.github.io/eunhee-pay-calc/dept/hero.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23FAF7F2'/%3E%3Crect x='6' y='6' width='88' height='88' rx='19' fill='none' stroke='%23C9A66B' stroke-width='2'/%3E%3Ctext x='50' y='69' font-size='52' text-anchor='middle' fill='%23C9A66B' font-family='Georgia,serif'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preload" as="image" href="hero.webp" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=21">
+<link rel="stylesheet" href="styles.css?v=22">
 </head>
 <body>
 <a class="skip" href="#floors">층별 매장으로 바로 가기</a>
@@ -66,10 +66,11 @@
     <p class="lobby-bar" id="lobbyBar">
       <span><b id="lbItems">219</b>선 진열</span><i></i>
       <span><b id="lbFloors">6</b>개 층</span><i></i>
+      <span><b id="lbHalls">2</b>개 전용관</span><i></i>
       <span><b id="lbMalls">49</b>개 제휴몰</span>
     </p>
     <div class="lobby-note" id="lobbyNote">
-      <p class="ln-upd"><b>12.19</b> 업데이트 · 큐레이터가 직접 고른 <b>219선</b>을 층별로 진열했어요. 매일 아침 새로고침됩니다.</p>
+      <p class="ln-upd"><b>12.19</b> 업데이트 · 큐레이터가 직접 고른 <b>219선</b>을 층별로 진열하고, <b>쿠팡 특가 350선</b>·<b>무신사 13선</b>은 전용관에 모았어요. 매일 아침 새로고침됩니다.</p>
       <p class="ln-feel">가격이 표시되지 않은 상품은 쿠폰·적립을 뺀 <b>체감 가격</b>을 판매처에서 결제 전에 확인하세요.</p>
     </div>
     <div class="lobby-md" id="lobbyMd3">
@@ -107,6 +108,8 @@
     <div class="lift-dir" id="ledDir" aria-hidden="true">▶</div>
     <div class="lift-btns" role="group" aria-label="엘리베이터 층 선택">
       <button type="button" class="lbtn lbtn-ev" data-floor="EV" aria-label="🎪 행사 — 이벤트홀, 이번 주 세일전·기획전"><b>🎪</b><span>행사</span></button>
+      <button type="button" class="lbtn lbtn-cp" data-floor="CP" aria-label="🚀 쿠팡 특가관 — 쿠팡 파트너스 골드박스·로켓배송 특가"><b>🚀</b><span>쿠팡</span></button>
+      <button type="button" class="lbtn lbtn-ms" data-floor="MS" aria-label="🖤 무신사관 — 무신사 스탠다드 시즌오프 추천샵"><b>🖤</b><span>무신사</span></button>
       <button type="button" class="lbtn" data-floor="1F" aria-label="1F 뷰티 — 1층 뷰티·잡화·선물관"><b>1F</b><span>뷰티</span></button>
       <button type="button" class="lbtn lbtn-b" data-floor="B1F" aria-label="B1 식품 — 지하 1층 행사장·식품·핫딜관"><b>B1</b><span>식품</span></button>
       <button type="button" class="lbtn" data-floor="2F" aria-label="2F 패션 — 2층 패션·의류관"><b>2F</b><span>패션</span></button>
@@ -135,6 +138,13 @@
       <div class="sit-bar">
         <span class="sit-lab">상황별</span>
         <div class="sit-row" id="sitRow" role="group" aria-label="상황별 바로가기"></div>
+      </div>
+      <div class="sit-bar hall-bar">
+        <span class="sit-lab hall-lab">전용관</span>
+        <div class="sit-row" id="hallRow" role="group" aria-label="통합 전용관 바로가기">
+          <button type="button" class="sit-chip hall-chip hall-chip-cp" data-jump="CP"><span class="sit-emoji" aria-hidden="true">🚀</span>쿠팡 특가관 <b class="qcnt" id="cpCountChip">350</b></button>
+          <button type="button" class="sit-chip hall-chip hall-chip-ms" data-jump="MS"><span class="sit-emoji" aria-hidden="true">🖤</span>무신사관 <b class="qcnt" id="msCountChip">13</b></button>
+        </div>
       </div>
       <div class="sit-bar q-bar">
         <span class="sit-lab q-lab">빠른 조건</span>
@@ -203,6 +213,9 @@
     </div>
   </section>
 
+  <!-- ───────────── 🚀 쿠팡 특가관 · 🖤 무신사관 (통합 전용관) ───────────── -->
+  <div id="extraHalls"></div>
+
   <!-- ───────────── 검색 결과 ───────────── -->
   <section class="result" id="result" hidden>
     <div class="sec-head">
@@ -211,7 +224,7 @@
     </div>
     <div class="grid" id="result-grid"></div>
     <p class="empty" id="result-empty" hidden>조건에 맞는 상품이 없어요. 다른 단어로 찾아보세요.</p>
-    <div class="more-row"><button type="button" class="more light" id="result-reset">전체 매장으로 돌아가기</button></div>
+    <div class="more-row"><button type="button" class="more" id="result-more" hidden>더 보기</button><button type="button" class="more light" id="result-reset">전체 매장으로 돌아가기</button></div>
   </section>
 
   <!-- ───────────── 층별 매장 ───────────── -->
@@ -228,8 +241,8 @@
     </div>
     <p class="foot-links">
       <a href="../">정산 계산기</a><span>·</span>
-      <a href="../coupang/">쿠팡 특가 전체</a><span>·</span>
-      <a href="../musinsa/">무신사 전체관</a><span>·</span>
+      <a href="../coupang/">쿠팡 특가 전체 페이지</a><span>·</span>
+      <a href="../musinsa/">무신사 추천샵 전체 페이지</a><span>·</span>
       <a href="https://litt.ly/eunhee_log" target="_blank" rel="noopener">무료 워크지</a>
     </p>
     <p class="foot-copy">THE MOA DEPARTMENT STORE · 2026.12</p>
@@ -273,6 +286,6 @@
   </div>
 </div>
 
-<script src="app.js?v=21"></script>
+<script src="app.js?v=22"></script>
 </body>
 </html>
