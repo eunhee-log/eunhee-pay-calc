@@ -200,19 +200,23 @@ a{color:inherit}
 .tip.self .tip-label{color:#1D5C3A}
 
 /* ── 장보기 목록 ──────────────────────── */
-.shop-list{display:flex; flex-direction:column; gap:8px; margin-top:14px}
-.shop-item{display:flex; align-items:center; gap:10px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:10px 10px 10px 13px; min-height:58px}
-.shop-dot{width:8px; height:8px; border-radius:50%; background:var(--green-600); flex:0 0 auto}
-.shop-info{flex:1; min-width:0}
-.shop-name{font-size:15px; font-weight:800; letter-spacing:-.01em; line-height:1.3}
-.shop-sub{margin-top:2px; font-size:11.5px; color:var(--faint); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
-.shop-link{
-  flex:0 0 auto; display:inline-flex; align-items:center; gap:3px; min-height:42px; padding:0 12px; border-radius:11px;
-  background:var(--green-tint); color:var(--green-700); font-size:12.5px; font-weight:800; text-decoration:none; white-space:nowrap;
+.shop-list{display:flex; flex-direction:column; gap:12px; margin-top:16px}
+.shop-item{
+  display:flex; align-items:center; gap:12px; background:#fff; border:1px solid var(--line); border-radius:18px;
+  padding:17px 14px 17px 18px; min-height:76px; box-shadow:0 2px 6px -4px rgba(20,50,32,.10);
 }
-.shop-link:active{background:#DDEAD4}
-.shop-link .arrow{font-size:13px; line-height:1}
-.shop-empty{margin:0; padding:16px; background:#fff; border:1px dashed var(--line); border-radius:14px; font-size:13.5px; color:var(--muted); text-align:center}
+.shop-dot{width:7px; height:7px; border-radius:50%; background:var(--green-600); flex:0 0 auto; opacity:.85}
+.shop-info{flex:1; min-width:0}
+.shop-name{font-size:15.5px; font-weight:800; letter-spacing:-.01em; line-height:1.32}
+.shop-sub{margin-top:4px; font-size:11.5px; line-height:1.35; color:var(--faint); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.shop-link{
+  flex:0 0 auto; display:inline-flex; align-items:center; gap:4px; min-height:38px; padding:0 11px 0 13px; border-radius:999px;
+  background:#fff; border:1px solid #C9D8C4; color:var(--green-700); font-size:12px; font-weight:700; letter-spacing:-.02em;
+  text-decoration:none; white-space:nowrap; transition:background .15s ease, border-color .15s ease;
+}
+.shop-link:active{background:var(--green-soft); border-color:#B4C9AE}
+.shop-link .arrow{font-size:16px; line-height:1; margin-top:-1.5px; color:#7C9A84}
+.shop-empty{margin:0; padding:22px 16px; background:#fff; border:1px dashed var(--line); border-radius:18px; font-size:13.5px; color:var(--muted); text-align:center}
 .shop-opt{margin:10px 2px 0; font-size:12.5px; line-height:1.55; color:var(--muted)}
 .shop-opt strong{color:var(--ink); font-weight:800; margin-right:4px}
 .disclosure{margin:14px 2px 0; font-size:11.5px; line-height:1.6; color:var(--faint)}
@@ -540,7 +544,7 @@ a{color:inherit}
       var sub = l.kind === 'product' ? '추천 상품 · ' + esc(l.label) : '쿠팡에서 \'' + esc(l.label) + '\' 검색';
       return '<div class="shop-item"><span class="shop-dot" aria-hidden="true"></span>' +
         '<div class="shop-info"><div class="shop-name">' + esc(x) + '</div><div class="shop-sub">' + sub + '</div></div>' +
-        '<a class="shop-link" href="' + esc(l.url) + '" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기<span class="arrow" aria-hidden="true">↗</span></a></div>';
+        '<a class="shop-link" href="' + esc(l.url) + '" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기<span class="arrow" aria-hidden="true">›</span></a></div>';
     }).join('') : '<p class="shop-empty">더 필요한 재료가 없어요. 냉장고에 있는 것만으로 만들 수 있어요!</p>';
     if (s.opts.length) {
       $('shopOpt').hidden = false;
