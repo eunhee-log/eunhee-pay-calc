@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "updated": "2026-12-19T07:27:45+09:00",
- "generated_at": "2026-12-19T08:32:48+09:00",
+ "updated": "2026-12-20T07:30:49+09:00",
+ "generated_at": "2026-12-20T07:31:00+09:00",
  "tracks": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "note": "은희 님이 원래 하던 일 — 대체되지 않고 매일 돌아가는 기준선. 이 칸은 사라지지 않는다.",
   "groups": [
    {
@@ -15,13 +15,13 @@
      {
       "label": "은희백화점 (/dept/) · 무탠 20% 샵",
       "status": "오픈 완료",
-      "note": "6층 138종 배포 끝 · 유입 스레드 4종 준비 완료",
+      "note": "6층 220선(쿠팡 347·무신사 13 통합) 배포 끝 · 스레드 2편 게시 완료",
       "since": "12-18"
      },
      {
       "label": "미블 · 오뚜기식당·리우차이 (연장분)",
-      "status": "D-3 마감 (12-21)",
-      "note": "연장 마감 임박 · 주말 내 발행 필요",
+      "status": "D-1 마감 (12-21)",
+      "note": "연장 마감 임박 · 오늘~내일 발행 필요",
       "since": "12-07"
      },
      {
@@ -39,7 +39,7 @@
      {
       "label": "모으미 독감 · 모아꿀 3편 · 제주 9편",
       "status": "발행 대기",
-      "note": "비서실 검수본 반영 완료 · 은희 님 직접 발행",
+      "note": "기프티콘 5선(2건 오늘 12-20 마감)·산불 의료비 등 비서실 반영 완료",
       "since": "12-16"
      }
     ]
@@ -53,7 +53,7 @@
      {
       "label": "여기다툰 코믹체 1~3순위 (4:5 캐러셀)",
       "status": "제작 완료",
-      "note": "5인 시트+3편 8컷 검수 끝 · 뮤즈 전달 대기",
+      "note": "5편+독자사연 8컷 완료 · ①vs② 딜레마 5편 대본팩 완성",
       "since": "12-18"
      },
      {
@@ -65,7 +65,7 @@
      {
       "label": "올리브영·마고마카·세탁 실사 릴스",
       "status": "제작 완료",
-      "note": "수정본 전달 완료 · 게시 대기",
+      "note": "더모아 백화점(45초)·살림 앱(39초) 릴스 최종본 전달 · 폰 업로드 대기",
       "since": "12-17"
      }
     ]
@@ -79,7 +79,7 @@
      {
       "label": "오늘 글 1편 배달 (6호)",
       "status": "09:30 예정",
-      "note": "어제 5호(하원 후 30분) 이어 오늘 09:30 자동 배달",
+      "note": "어제 6호·실사 카드 이어 오늘 09:30 자동 배달",
       "since": "12-18"
      },
      {
@@ -94,102 +94,6 @@
  },
  "baseline": "2026-12-15",
  "items": [
-  {
-   "id": "clipview-11747806",
-   "kind": "체험단",
-   "title": "[서울 마포] 3만원 상당 바베큐 메뉴 드시고 가세요!",
-   "source_site": "클립뷰",
-   "category": "맛집",
-   "region": "마포구",
-   "pay_text": "3만원",
-   "pay_krw": 30000,
-   "pay_kind": "물품/이용권",
-   "channels": [
-    "블로그유튜브"
-   ],
-   "condition": "블로그유튜브 리뷰 · 방문형 · 경쟁 0/10명",
-   "est_minutes": 165,
-   "deadline": "2026-12-19",
-   "link": "https://enjoeat.com/campaign/c/11747806",
-   "evidence": "https://enjoeat.com/campaign/site/clipview",
-   "applicants": 0,
-   "openings": 10,
-   "status": "open",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "clipview-11668440",
-   "kind": "체험단",
-   "title": "[경기 고양] 20~30만원 상당 눈썹 반영구 시술 받으러 오세요!",
-   "source_site": "클립뷰",
-   "category": "뷰티·건강",
-   "region": "고양시",
-   "pay_text": "",
-   "pay_krw": null,
-   "pay_kind": "물품/이용권",
-   "channels": [
-    "블로그"
-   ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/10명",
-   "est_minutes": 165,
-   "deadline": "2026-12-19",
-   "link": "https://enjoeat.com/campaign/c/11668440",
-   "evidence": "https://enjoeat.com/campaign/site/clipview",
-   "applicants": 0,
-   "openings": 10,
-   "status": "open",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "id": "clipview-11713004",
-   "kind": "체험단",
-   "title": "[인천 연수] 맛있는 참치 드시고 가세요!",
-   "source_site": "클립뷰",
-   "category": "맛집",
-   "region": "연수구",
-   "pay_text": "5.8만원",
-   "pay_krw": 58000,
-   "pay_kind": "물품/이용권",
-   "channels": [
-    "블로그유튜브"
-   ],
-   "condition": "블로그유튜브 리뷰 · 방문형 · 경쟁 0/10명",
-   "est_minutes": 165,
-   "deadline": "2026-12-19",
-   "link": "https://enjoeat.com/campaign/c/11713004",
-   "evidence": "https://enjoeat.com/campaign/site/clipview",
-   "applicants": 0,
-   "openings": 10,
-   "status": "open",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-18"
-  },
-  {
-   "id": "clipview-11689387",
-   "kind": "체험단",
-   "title": "[서울 성동] 4만원 상당의 맛있는 돈가스 드시러 오세요!",
-   "source_site": "클립뷰",
-   "category": "맛집",
-   "region": "성동구",
-   "pay_text": "4만원",
-   "pay_krw": 40000,
-   "pay_kind": "물품/이용권",
-   "channels": [
-    "블로그유튜브"
-   ],
-   "condition": "블로그유튜브 리뷰 · 방문형",
-   "est_minutes": 165,
-   "deadline": "2026-12-19",
-   "link": "https://enjoeat.com/campaign/c/11689387",
-   "evidence": "https://enjoeat.com/campaign/site/clipview",
-   "applicants": null,
-   "openings": null,
-   "status": "open",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-17"
-  },
   {
    "id": "mrblog-15603510",
    "kind": "체험단",
@@ -1283,7 +1187,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -1308,7 +1212,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -1333,7 +1237,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -1358,7 +1262,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -1383,7 +1287,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -1408,7 +1312,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -1433,7 +1337,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -1458,7 +1362,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -1483,7 +1387,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -2799,7 +2703,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -2824,7 +2728,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -2849,7 +2753,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -4289,7 +4193,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -4464,7 +4368,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -4489,7 +4393,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -4514,7 +4418,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -5876,7 +5780,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -5901,7 +5805,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -5926,7 +5830,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -5951,7 +5855,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -5977,7 +5881,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6003,7 +5907,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6028,7 +5932,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6053,7 +5957,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6078,7 +5982,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6103,7 +6007,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6128,7 +6032,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6153,7 +6057,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6178,7 +6082,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6203,7 +6107,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6228,7 +6132,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6253,7 +6157,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6278,7 +6182,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6303,7 +6207,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6328,7 +6232,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6353,7 +6257,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6378,7 +6282,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6403,7 +6307,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6428,7 +6332,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6453,7 +6357,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6469,7 +6373,7 @@
    "channels": [
     "인스타 릴스"
    ],
-   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "condition": "인스타 릴스 리뷰 · 방문형",
    "est_minutes": 150,
    "deadline": "2026-12-24",
    "link": "https://enjoeat.com/campaign/c/16860106",
@@ -6478,7 +6382,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6494,7 +6398,7 @@
    "channels": [
     "인스타 릴스"
    ],
-   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "condition": "인스타 릴스 리뷰 · 방문형",
    "est_minutes": 150,
    "deadline": "2026-12-24",
    "link": "https://enjoeat.com/campaign/c/16860105",
@@ -6503,7 +6407,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6528,7 +6432,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6553,7 +6457,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6578,7 +6482,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6603,7 +6507,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6628,7 +6532,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6653,7 +6557,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6678,7 +6582,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6694,7 +6598,7 @@
    "channels": [
     "인스타 릴스"
    ],
-   "condition": "인스타 릴스 리뷰 · 방문형 · 경쟁 0/5명",
+   "condition": "인스타 릴스 리뷰 · 방문형",
    "est_minutes": 150,
    "deadline": "2026-12-24",
    "link": "https://enjoeat.com/campaign/c/16859959",
@@ -6703,7 +6607,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6728,7 +6632,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6753,7 +6657,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6778,7 +6682,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6803,7 +6707,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6828,7 +6732,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6853,7 +6757,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6878,7 +6782,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6903,7 +6807,7 @@
    "openings": 7,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6919,7 +6823,7 @@
    "channels": [
     "블로그"
    ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "condition": "블로그 리뷰 · 방문형",
    "est_minutes": 165,
    "deadline": "2026-12-24",
    "link": "https://enjoeat.com/campaign/c/16980773",
@@ -6928,7 +6832,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6944,7 +6848,7 @@
    "channels": [
     "블로그"
    ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/7명",
+   "condition": "블로그 리뷰 · 방문형",
    "est_minutes": 165,
    "deadline": "2026-12-24",
    "link": "https://enjoeat.com/campaign/c/16980772",
@@ -6953,7 +6857,7 @@
    "openings": 7,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -6978,7 +6882,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -7003,7 +6907,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -7028,7 +6932,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -7053,7 +6957,7 @@
    "openings": 1,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -7582,7 +7486,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "clipview-14009809",
@@ -7606,7 +7510,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "clipview-14009804",
@@ -7630,7 +7534,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "clipview-14009684",
@@ -7654,7 +7558,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "clipview-13991669",
@@ -7678,7 +7582,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "clipview-13991667",
@@ -7702,7 +7606,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "clipview-13991509",
@@ -7726,7 +7630,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "clipview-13982896",
@@ -9641,7 +9545,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -9666,7 +9570,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -9691,7 +9595,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10155,7 +10059,7 @@
    "channels": [
     "블로그"
    ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "condition": "블로그 리뷰 · 방문형",
    "est_minutes": 165,
    "deadline": "2026-12-27",
    "link": "https://enjoeat.com/campaign/c/17062486",
@@ -10164,7 +10068,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10189,7 +10093,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10214,7 +10118,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10239,7 +10143,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10255,7 +10159,7 @@
    "channels": [
     "블로그"
    ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/3명",
+   "condition": "블로그 리뷰 · 방문형",
    "est_minutes": 165,
    "deadline": "2026-12-28",
    "link": "https://enjoeat.com/campaign/c/16757979",
@@ -10264,7 +10168,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10289,7 +10193,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10810,7 +10714,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10835,7 +10739,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10860,7 +10764,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10885,7 +10789,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10910,7 +10814,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10935,7 +10839,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10960,7 +10864,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -10985,7 +10889,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11010,7 +10914,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11035,7 +10939,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11060,7 +10964,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11076,7 +10980,7 @@
    "channels": [
     "블로그"
    ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/2명",
+   "condition": "블로그 리뷰 · 방문형",
    "est_minutes": 165,
    "deadline": "2026-12-28",
    "link": "https://enjoeat.com/campaign/c/16985560",
@@ -11085,7 +10989,7 @@
    "openings": 2,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11106,7 +11010,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "wevity-gbnviewgp1ix109966",
@@ -11126,7 +11030,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "contest-kvic-ai-shortform-2026",
@@ -11167,7 +11071,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11192,7 +11096,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11217,7 +11121,7 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11233,7 +11137,7 @@
    "channels": [
     "블로그"
    ],
-   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "condition": "블로그 리뷰 · 방문형",
    "est_minutes": 165,
    "deadline": "2026-12-29",
    "link": "https://enjoeat.com/campaign/c/16985569",
@@ -11242,7 +11146,7 @@
    "openings": 5,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11267,7 +11171,608 @@
    "openings": 3,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17596284",
+   "kind": "체험단",
+   "title": "[제주 서귀포시] 자유의지 혼술바 제주서귀포점",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "서귀포시",
+   "pay_text": "5만원 + 5,000P",
+   "pay_krw": 50000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/10명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17596284",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 10,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17596283",
+   "kind": "체험단",
+   "title": "[경기 김포시] 등촌샤브칼국수 장기점",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "김포시",
+   "pay_text": "5,000P",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그 클립"
+   ],
+   "condition": "블로그 클립 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 180,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17596283",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17569235",
+   "kind": "체험단",
+   "title": "[전북 전주시] 제이에스번지 피트니스",
+   "source_site": "리뷰노트",
+   "category": "스포츠",
+   "region": "전주시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17569235",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17569234",
+   "kind": "체험단",
+   "title": "[제주 제주시] 솔잎",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "제주시",
+   "pay_text": "5.5만원",
+   "pay_krw": 55000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/10명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17569234",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 10,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17569233",
+   "kind": "체험단",
+   "title": "[전북 전주시] 샤브잇데이",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "전주시",
+   "pay_text": "61,600원",
+   "pay_krw": 61600,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17569233",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17569232",
+   "kind": "체험단",
+   "title": "[경기 부천시] 미모클래스뷰티",
+   "source_site": "리뷰노트",
+   "category": "문화·체험",
+   "region": "부천시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/8명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17569232",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 8,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17540149",
+   "kind": "체험단",
+   "title": "[서울 중구] 온담 충정로점",
+   "source_site": "리뷰노트",
+   "category": "기타",
+   "region": "중구",
+   "pay_text": "5만원",
+   "pay_krw": 50000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/7명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17540149",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 7,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17540148",
+   "kind": "체험단",
+   "title": "[경북 포항시] 스위스벨라호텔 포항죽도점",
+   "source_site": "리뷰노트",
+   "category": "숙박",
+   "region": "포항시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그",
+    "주말 불가"
+   ],
+   "condition": "블로그 · 주말 불가 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17540148",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17540127",
+   "kind": "체험단",
+   "title": "[서울 송파구] 고향 엄마손 생바지락 칼국수 잠실점",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "송파구",
+   "pay_text": "2.5만원",
+   "pay_krw": 25000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17540127",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17540126",
+   "kind": "체험단",
+   "title": "[제주 제주시] 오멘",
+   "source_site": "리뷰노트",
+   "category": "카페",
+   "region": "제주시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17540126",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17539114",
+   "kind": "체험단",
+   "title": "[경기 성남시] 래쉬더샤샤&스킨",
+   "source_site": "리뷰노트",
+   "category": "뷰티·건강",
+   "region": "성남시",
+   "pay_text": "5만원 + 5,000P",
+   "pay_krw": 50000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그 클립"
+   ],
+   "condition": "블로그 클립 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 180,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17539114",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17539113",
+   "kind": "체험단",
+   "title": "[경기 포천시] 토일농원",
+   "source_site": "리뷰노트",
+   "category": "카페",
+   "region": "포천시",
+   "pay_text": "5,000P",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그 클립"
+   ],
+   "condition": "블로그 클립 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 180,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17539113",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526716",
+   "kind": "체험단",
+   "title": "[부산 해운대구] 부산완당 백년가게 88완당집",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "해운대구",
+   "pay_text": "2.5만원",
+   "pay_krw": 25000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526716",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526715",
+   "kind": "체험단",
+   "title": "[경기 평택시] 에이시왁싱",
+   "source_site": "리뷰노트",
+   "category": "뷰티·건강",
+   "region": "평택시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526715",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526714",
+   "kind": "체험단",
+   "title": "[경기 성남시] 카산도 정자본점",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "성남시",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526714",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526713",
+   "kind": "체험단",
+   "title": "[서울 강동구] 비욘드싱잉 강동",
+   "source_site": "리뷰노트",
+   "category": "문화·체험",
+   "region": "강동구",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526713",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526712",
+   "kind": "체험단",
+   "title": "[서울 광진구] 토프래쉬",
+   "source_site": "리뷰노트",
+   "category": "뷰티·건강",
+   "region": "광진구",
+   "pay_text": "7.5만원",
+   "pay_krw": 75000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/5명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526712",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 5,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526711",
+   "kind": "체험단",
+   "title": "[인천 남동구] 포튼가먼트 인천구월점",
+   "source_site": "리뷰노트",
+   "category": "기타",
+   "region": "남동구",
+   "pay_text": "18만원",
+   "pay_krw": 180000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/10명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526711",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 10,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526710",
+   "kind": "체험단",
+   "title": "[인천 부평구] 애프터퇴근 혼술바 부평점",
+   "source_site": "리뷰노트",
+   "category": "맛집",
+   "region": "부평구",
+   "pay_text": "6만원",
+   "pay_krw": 60000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526710",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526709",
+   "kind": "체험단",
+   "title": "[강원 강릉시] 강릉감자빵",
+   "source_site": "리뷰노트",
+   "category": "카페",
+   "region": "강릉시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "인스타그램"
+   ],
+   "condition": "인스타그램 리뷰 · 방문형",
+   "est_minutes": 135,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526709",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17526708",
+   "kind": "체험단",
+   "title": "[제주 제주시] 화월",
+   "source_site": "리뷰노트",
+   "category": "뷰티·건강",
+   "region": "제주시",
+   "pay_text": "10만원",
+   "pay_krw": 100000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17526708",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17525717",
+   "kind": "체험단",
+   "title": "[경기 성남시] 아이엘필라테스",
+   "source_site": "리뷰노트",
+   "category": "스포츠",
+   "region": "성남시",
+   "pay_text": "23만원 + 10,000P",
+   "pay_krw": 230000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그 클립"
+   ],
+   "condition": "블로그 클립 리뷰 · 방문형 · 경쟁 0/3명",
+   "est_minutes": 180,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17525717",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 3,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17512932",
+   "kind": "체험단",
+   "title": "[서울 중랑구] 동적깡통구이사가정",
+   "source_site": "리뷰노트",
+   "category": "생활·편의",
+   "region": "중랑구",
+   "pay_text": "6만원",
+   "pay_krw": 60000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17512932",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "reviewnote-17512931",
+   "kind": "체험단",
+   "title": "[경기 화성시] 우아오헤어",
+   "source_site": "리뷰노트",
+   "category": "뷰티·건강",
+   "region": "화성시",
+   "pay_text": "10만원",
+   "pay_krw": 100000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/20명",
+   "est_minutes": 165,
+   "deadline": "2026-12-29",
+   "link": "https://enjoeat.com/campaign/c/17512931",
+   "evidence": "https://enjoeat.com/campaign/site/reviewnote",
+   "applicants": 0,
+   "openings": 20,
+   "status": "open",
+   "first_seen": "2026-12-20",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11288,7 +11793,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "revu-16687341",
@@ -11412,7 +11917,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11433,7 +11938,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "wevity-gbnviewgp1ix112867",
@@ -11495,7 +12000,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11520,7 +12025,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11545,7 +12050,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11570,7 +12075,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11595,7 +12100,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11620,7 +12125,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11645,7 +12150,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11670,7 +12175,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11695,7 +12200,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11737,7 +12242,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "clipview-16733009",
@@ -11761,7 +12266,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11786,7 +12291,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11811,7 +12316,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11836,7 +12341,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11857,7 +12362,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11882,7 +12387,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11907,7 +12412,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11932,7 +12437,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -11977,7 +12482,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -12020,6 +12525,31 @@
    "is_new": true
   },
   {
+   "id": "job-120803350",
+   "kind": "채용",
+   "title": "[분당 오리역] ㈜올랜즈 CS+상품관리 파트타임 (10~17시 · 실6시간)",
+   "source_site": "알바몬 · 남편 피클 조사",
+   "category": "이커머스·MD",
+   "region": "성남시 분당구",
+   "pay_text": "시급 13,500원 (주휴 포함 · 월 약 162만 원)",
+   "pay_krw": 1620000,
+   "pay_kind": "급여",
+   "channels": [
+    "출근"
+   ],
+   "condition": "월~금 10:00~17:00(실근무 6시간, 4대보험) · 학력무관 · 오리역 도보 4분 · 실업인정 ○",
+   "est_minutes": 360,
+   "deadline": "2027-01-04",
+   "link": "https://www.albamon.com/jobs/detail/120803350",
+   "evidence": "https://www.albamon.com/jobs/detail/120803350",
+   "applicants": null,
+   "openings": 1,
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "is_new": true
+  },
+  {
    "id": "wevity-gbnviewgp1ix112768",
    "kind": "공모전",
    "title": "가지고 있던 원고, 복붙했더니 내 책이 나왔다!",
@@ -12037,7 +12567,32 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
+  },
+  {
+   "id": "job-55859666",
+   "kind": "채용",
+   "title": "[재택] ㈜코어그린 온라인 재택근무자 (쿠팡·스마트스토어 운영·CS·광고)",
+   "source_site": "사람인 · 남편 피클 조사",
+   "category": "이커머스·MD",
+   "region": "재택근무",
+   "pay_text": "월 2,200,000원 + 실적 인센티브",
+   "pay_krw": 2200000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "정규직(수습 3개월) 주 40시간 · 학력·경력무관 · 충주 주소 표기 있어 100% 재택 여부 확인 필요 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "2027-01-05",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55859666",
+   "evidence": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55859666",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "is_new": true
   },
   {
    "id": "wevity-gbnviewgp1ix112589",
@@ -12057,7 +12612,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "wevity-gbnviewgp1ix112908",
@@ -12160,7 +12715,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "wevity-gbnviewgp1ix112932",
@@ -12207,7 +12762,7 @@
   {
    "id": "wevity-gbnviewgp1ix112994",
    "kind": "공모전",
-   "title": "2027 제11회 ACO 아시아창의력올림피아드 참가자 모집 (말레이시아 쿠알라룸푸르) 신규",
+   "title": "2027 제11회 ACO 아시아창의력올림피아드 참가자 모집 (말레이시아 쿠알라룸푸르)",
    "source_site": "위비티",
    "region": "",
    "pay_text": "상금·시상 확인 필요",
@@ -12222,7 +12777,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -12247,6 +12802,32 @@
    "is_new": true
   },
   {
+   "id": "job-50542026",
+   "kind": "채용",
+   "title": "[하남 미사] ㈜위드이엘 샵플링 초기 제품 등록·운영 셋팅 (09~17시 · 금 재택 협의)",
+   "source_site": "잡코리아 · 남편 피클 조사",
+   "category": "이커머스·MD",
+   "region": "경기 남부",
+   "pay_text": "연봉 면접 후 결정",
+   "pay_krw": null,
+   "pay_kind": "급여",
+   "channels": [
+    "출근",
+    "재택"
+   ],
+   "condition": "아르바이트 월~금 09:00~17:00(주 35시간 단축, 금요일 재택 협의) · 학력무관 · 경력 2년↑ · 실업인정 ○",
+   "est_minutes": 420,
+   "deadline": "2027-01-15",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542026",
+   "evidence": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542026",
+   "applicants": null,
+   "openings": 1,
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "is_new": true
+  },
+  {
    "id": "wevity-gbnviewgp1ix110179",
    "kind": "공모전",
    "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전) SPECIAL",
@@ -12264,7 +12845,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "ddok-16595431",
@@ -12288,7 +12869,7 @@
    "openings": null,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -12309,7 +12890,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "wevity-gbnviewgp1ix112034",
@@ -12329,7 +12910,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "wevity-gbnviewgp1ix109996",
@@ -12349,7 +12930,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-19"
+   "last_seen": "2026-12-20"
   },
   {
    "id": "wevity-gbnviewgp1ix112929",
@@ -12431,7 +13012,7 @@
   {
    "id": "wevity-gbnviewgp1ix112995",
    "kind": "공모전",
-   "title": "제3회 화성시 영아티스트 콩쿠르 참가자 모집 신규",
+   "title": "제3회 화성시 영아티스트 콩쿠르 참가자 모집",
    "source_site": "위비티",
    "region": "",
    "pay_text": "상금·시상 확인 필요",
@@ -12446,7 +13027,7 @@
    "evidence": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
    "status": "open",
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -13175,7 +13756,7 @@
    "openings": 10,
    "status": "open",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "is_new": true
   },
   {
@@ -13249,6 +13830,56 @@
    "status": "open",
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18"
+  },
+  {
+   "id": "job-120852624",
+   "kind": "채용",
+   "title": "[재택] 퍼펙트나라 스마트스토어 재택 운영 및 CS관리",
+   "source_site": "알바몬 · 남편 피클 조사",
+   "category": "이커머스·MD",
+   "region": "재택근무",
+   "pay_text": "일급 180,000원 (스토어 1개 6만×최대 3개 · 월 약 360만)",
+   "pay_krw": 3600000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "100% 재택(비대면 면접) · 알바·위촉직/프리랜서 주 5일 시간 협의 · 학력무관 · 실업인정 ○",
+   "est_minutes": 420,
+   "deadline": "상시모집",
+   "link": "https://www.albamon.com/jobs/detail/120852624",
+   "evidence": "https://www.albamon.com/jobs/detail/120852624",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "is_new": true
+  },
+  {
+   "id": "job-55710199",
+   "kind": "채용",
+   "title": "[풀재택] 에이스휴먼파워㈜ 쿠팡 AI 및 데이터 라벨링 담당자",
+   "source_site": "사람인 · 남편 피클 조사",
+   "category": "재택·데이터",
+   "region": "재택근무",
+   "pay_text": "월 2,750,000원",
+   "pay_krw": 2750000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "계약직 6개월 · 주 5일 40시간 · 고졸↑·경력무관 · 상세요강 비어 있어 교육 출근 여부 확인 필요 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "채용 시 마감",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55710199",
+   "evidence": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55710199",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19",
+   "is_new": true
   },
   {
    "id": "job-hiblur",
@@ -13429,6 +14060,102 @@
    "evidence": "https://enjoeat.com/campaign/site/clipview",
    "applicants": 0,
    "openings": 10,
+   "status": "closed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "clipview-11747806",
+   "kind": "체험단",
+   "title": "[서울 마포] 3만원 상당 바베큐 메뉴 드시고 가세요!",
+   "source_site": "클립뷰",
+   "category": "맛집",
+   "region": "마포구",
+   "pay_text": "3만원",
+   "pay_krw": 30000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그유튜브"
+   ],
+   "condition": "블로그유튜브 리뷰 · 방문형 · 경쟁 0/10명",
+   "est_minutes": 165,
+   "deadline": "2026-12-19",
+   "link": "https://enjoeat.com/campaign/c/11747806",
+   "evidence": "https://enjoeat.com/campaign/site/clipview",
+   "applicants": 0,
+   "openings": 10,
+   "status": "closed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "clipview-11668440",
+   "kind": "체험단",
+   "title": "[경기 고양] 20~30만원 상당 눈썹 반영구 시술 받으러 오세요!",
+   "source_site": "클립뷰",
+   "category": "뷰티·건강",
+   "region": "고양시",
+   "pay_text": "",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그 리뷰 · 방문형 · 경쟁 0/10명",
+   "est_minutes": 165,
+   "deadline": "2026-12-19",
+   "link": "https://enjoeat.com/campaign/c/11668440",
+   "evidence": "https://enjoeat.com/campaign/site/clipview",
+   "applicants": 0,
+   "openings": 10,
+   "status": "closed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-17"
+  },
+  {
+   "id": "clipview-11713004",
+   "kind": "체험단",
+   "title": "[인천 연수] 맛있는 참치 드시고 가세요!",
+   "source_site": "클립뷰",
+   "category": "맛집",
+   "region": "연수구",
+   "pay_text": "5.8만원",
+   "pay_krw": 58000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그유튜브"
+   ],
+   "condition": "블로그유튜브 리뷰 · 방문형 · 경쟁 0/10명",
+   "est_minutes": 165,
+   "deadline": "2026-12-19",
+   "link": "https://enjoeat.com/campaign/c/11713004",
+   "evidence": "https://enjoeat.com/campaign/site/clipview",
+   "applicants": 0,
+   "openings": 10,
+   "status": "closed",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "id": "clipview-11689387",
+   "kind": "체험단",
+   "title": "[서울 성동] 4만원 상당의 맛있는 돈가스 드시러 오세요!",
+   "source_site": "클립뷰",
+   "category": "맛집",
+   "region": "성동구",
+   "pay_text": "4만원",
+   "pay_krw": 40000,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그유튜브"
+   ],
+   "condition": "블로그유튜브 리뷰 · 방문형",
+   "est_minutes": 165,
+   "deadline": "2026-12-19",
+   "link": "https://enjoeat.com/campaign/c/11689387",
+   "evidence": "https://enjoeat.com/campaign/site/clipview",
+   "applicants": null,
+   "openings": null,
    "status": "closed",
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-17"
@@ -13752,132 +14479,6 @@
    "note": "하루 10분. 기프티콘·현금성 이벤트는 아침 보고가 찾아 오면 쌓인다.",
    "evidence": "검증 전",
    "pay_text": ""
-  },
-  {
-   "id": "job-120803350",
-   "kind": "채용",
-   "title": "[분당 오리역] ㈜올랜즈 CS+상품관리 파트타임 (10~17시 · 실6시간)",
-   "source_site": "알바몬 · 남편 피클 조사",
-   "category": "이커머스·MD",
-   "region": "성남시 분당구",
-   "pay_text": "시급 13,500원 (주휴 포함 · 월 약 162만 원)",
-   "pay_krw": 1620000,
-   "pay_kind": "급여",
-   "channels": [
-    "출근"
-   ],
-   "condition": "월~금 10:00~17:00(실근무 6시간, 4대보험) · 학력무관 · 오리역 도보 4분 · 실업인정 ○",
-   "est_minutes": 360,
-   "deadline": "2027-01-04",
-   "link": "https://www.albamon.com/jobs/detail/120803350",
-   "evidence": "https://www.albamon.com/jobs/detail/120803350",
-   "applicants": null,
-   "openings": 1,
-   "status": "open",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "is_new": true
-  },
-  {
-   "id": "job-55859666",
-   "kind": "채용",
-   "title": "[재택] ㈜코어그린 온라인 재택근무자 (쿠팡·스마트스토어 운영·CS·광고)",
-   "source_site": "사람인 · 남편 피클 조사",
-   "category": "이커머스·MD",
-   "region": "재택근무",
-   "pay_text": "월 2,200,000원 + 실적 인센티브",
-   "pay_krw": 2200000,
-   "pay_kind": "급여",
-   "channels": [
-    "재택"
-   ],
-   "condition": "정규직(수습 3개월) 주 40시간 · 학력·경력무관 · 충주 주소 표기 있어 100% 재택 여부 확인 필요 · 실업인정 ○",
-   "est_minutes": 480,
-   "deadline": "2027-01-05",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55859666",
-   "evidence": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55859666",
-   "applicants": null,
-   "openings": null,
-   "status": "open",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "is_new": true
-  },
-  {
-   "id": "job-50542026",
-   "kind": "채용",
-   "title": "[하남 미사] ㈜위드이엘 샵플링 초기 제품 등록·운영 셋팅 (09~17시 · 금 재택 협의)",
-   "source_site": "잡코리아 · 남편 피클 조사",
-   "category": "이커머스·MD",
-   "region": "경기 남부",
-   "pay_text": "연봉 면접 후 결정",
-   "pay_krw": null,
-   "pay_kind": "급여",
-   "channels": [
-    "출근",
-    "재택"
-   ],
-   "condition": "아르바이트 월~금 09:00~17:00(주 35시간 단축, 금요일 재택 협의) · 학력무관 · 경력 2년↑ · 실업인정 ○",
-   "est_minutes": 420,
-   "deadline": "2027-01-15",
-   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542026",
-   "evidence": "https://www.jobkorea.co.kr/Recruit/GI_Read/50542026",
-   "applicants": null,
-   "openings": 1,
-   "status": "open",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "is_new": true
-  },
-  {
-   "id": "job-120852624",
-   "kind": "채용",
-   "title": "[재택] 퍼펙트나라 스마트스토어 재택 운영 및 CS관리",
-   "source_site": "알바몬 · 남편 피클 조사",
-   "category": "이커머스·MD",
-   "region": "재택근무",
-   "pay_text": "일급 180,000원 (스토어 1개 6만×최대 3개 · 월 약 360만)",
-   "pay_krw": 3600000,
-   "pay_kind": "급여",
-   "channels": [
-    "재택"
-   ],
-   "condition": "100% 재택(비대면 면접) · 알바·위촉직/프리랜서 주 5일 시간 협의 · 학력무관 · 실업인정 ○",
-   "est_minutes": 420,
-   "deadline": "상시모집",
-   "link": "https://www.albamon.com/jobs/detail/120852624",
-   "evidence": "https://www.albamon.com/jobs/detail/120852624",
-   "applicants": null,
-   "openings": null,
-   "status": "open",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "is_new": true
-  },
-  {
-   "id": "job-55710199",
-   "kind": "채용",
-   "title": "[풀재택] 에이스휴먼파워㈜ 쿠팡 AI 및 데이터 라벨링 담당자",
-   "source_site": "사람인 · 남편 피클 조사",
-   "category": "재택·데이터",
-   "region": "재택근무",
-   "pay_text": "월 2,750,000원",
-   "pay_krw": 2750000,
-   "pay_kind": "급여",
-   "channels": [
-    "재택"
-   ],
-   "condition": "계약직 6개월 · 주 5일 40시간 · 고졸↑·경력무관 · 상세요강 비어 있어 교육 출근 여부 확인 필요 · 실업인정 ○",
-   "est_minutes": 480,
-   "deadline": "채용 시 마감",
-   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55710199",
-   "evidence": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55710199",
-   "applicants": null,
-   "openings": null,
-   "status": "open",
-   "first_seen": "2026-12-19",
-   "last_seen": "2026-12-19",
-   "is_new": true
   }
  ]
 }
