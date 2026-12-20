@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>은희 쌀먹 대시보드</title>
-<meta name="description" content="블로그·클립·크몽 3축 고정 트랙과 새로 들어온 부수입·공고·이벤트를 한 장에 쌓는 대시보드">
+<meta name="description" content="블로그·클립·크몽 3축 고정 트랙과 새로 들어온 부수입·공고·이벤트, 당첨·수령함을 한 장에 쌓는 대시보드">
 <meta property="og:title" content="은희 쌀먹 대시보드">
 <meta property="og:description" content="고정 트랙은 그대로, 새 부수입은 계속 쌓이게">
 <meta property="og:image" content="og.png">
@@ -58,6 +58,13 @@ h1 em{font-style:normal; color:var(--coral)}
 .sum-today{padding:11px 14px; font-size:12.5px; color:var(--ink2); background:#FDF9F3}
 .sum-today b{color:var(--ink); font-weight:700}
 .sum-today .dot{color:var(--line); margin:0 6px}
+.sum-win{display:flex; align-items:center; gap:9px; padding:11px 14px; border-top:1px solid var(--line);
+  background:linear-gradient(90deg,#FBF1D9,#FFFDF9); text-decoration:none}
+.sum-win .sw-ic{font-size:18px; line-height:1}
+.sum-win .sw-txt{flex:1; min-width:0; display:flex; flex-direction:column; line-height:1.3; text-align:left}
+.sum-win .sw-txt b{font-size:13px; font-weight:800; letter-spacing:-.02em; color:var(--ink)}
+.sum-win .sw-txt small{font-size:10.5px; color:var(--ink3)}
+.sum-win .sw-num{flex:none; font-size:12.5px; font-weight:800; color:var(--gold); letter-spacing:-.02em; white-space:nowrap}
 
 /* ---------- section ---------- */
 section{margin-top:26px}
@@ -103,6 +110,7 @@ section{margin-top:26px}
 .tag.k{color:var(--plum); background:var(--plum-soft); font-weight:700}
 .tag.s{color:var(--sage); background:var(--sage-soft); font-weight:700}
 .tag.c{color:var(--coral); background:var(--coral-soft); font-weight:700}
+.tag.g{color:var(--gold); background:var(--gold-soft); font-weight:700}
 .ch-note{margin:9px 0 0; font-size:11.5px; color:var(--ink3); line-height:1.5; padding-top:8px; border-top:1px dashed var(--line)}
 .ch-link{display:inline-block; margin-top:9px; font-size:11.5px; color:var(--coral); text-decoration:none;
   font-weight:700; border-bottom:1px solid currentColor; padding-bottom:1px}
@@ -149,6 +157,28 @@ details.hist[open] summary:before{content:"▾ "}
 .hrow .h-t{flex:1; min-width:0; color:var(--ink2); text-decoration:none; line-height:1.4}
 .hrow .h-st{flex:none; font-size:10px; padding:2px 6px; border-radius:4px; background:#F1EDE7; color:var(--ink3); font-weight:700}
 
+/* ---------- wins (당첨·수령함) ---------- */
+#wins-sec{scroll-margin-top:10px}
+.wins-stat{display:flex; align-items:stretch; background:var(--paper2); border:1px solid #E7D6A8;
+  border-radius:var(--r); box-shadow:var(--shadow); overflow:hidden; margin-bottom:10px}
+.wins-stat .ws-cell{flex:1; padding:12px 6px; text-align:center; min-width:0}
+.wins-stat .ws-cell + .ws-cell{border-left:1px solid var(--line)}
+.wins-stat .ws-num{font-size:20px; font-weight:800; letter-spacing:-.03em; line-height:1.15; white-space:nowrap}
+.wins-stat .ws-num.coral{color:var(--coral)} .wins-stat .ws-num.sage{color:var(--sage)} .wins-stat .ws-num.gold{color:var(--gold)}
+.wins-stat .ws-lbl{font-size:10.5px; color:var(--ink3); margin-top:2px; white-space:nowrap}
+.win{background:var(--paper2); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-bottom:9px;
+  box-shadow:var(--shadow)}
+.win-top{display:flex; gap:9px; align-items:flex-start}
+.win-t{font-size:14px; font-weight:700; line-height:1.4; letter-spacing:-.025em; flex:1; min-width:0}
+.win-val{flex:none; font-size:14px; font-weight:800; color:var(--sage); white-space:nowrap; letter-spacing:-.02em}
+.win-val.unknown{color:var(--ink3); font-size:12px; font-weight:600}
+.win-meta{display:flex; flex-wrap:wrap; gap:5px; align-items:center; margin-top:8px}
+.win-meta .pill{margin-top:0}
+.win-note{margin:9px 0 0; font-size:11.5px; color:var(--ink3); line-height:1.5; padding-top:8px; border-top:1px dashed var(--line)}
+.win-exp{font-size:10.5px; font-weight:700; color:var(--gold); background:var(--gold-soft); padding:3px 7px; border-radius:6px; white-space:nowrap}
+.win-exp.near{color:var(--coral); background:var(--coral-soft)}
+.win-exp.over{color:var(--ink3); background:#F1EDE7}
+
 /* ---------- footer ---------- */
 footer{margin-top:30px; padding-top:14px; border-top:1px solid var(--line); font-size:11px; color:var(--ink3); line-height:1.65}
 footer b{color:var(--ink2)}
@@ -173,7 +203,25 @@ footer b{color:var(--ink2)}
     <div class="sum-cell"><div class="sum-num sage" id="s-todo">0</div><div class="sum-lbl">고정 트랙 할 일</div></div>
   </div>
   <div class="sum-today" id="sum-today">—</div>
+  <a class="sum-win" href="#wins-sec" aria-label="당첨·수령함으로 이동">
+    <span class="sw-ic">🏆</span>
+    <span class="sw-txt"><b>당첨·수령함</b><small id="sw-sub">불러오는 중…</small></span>
+    <span class="sw-num"><span id="sw-count">0</span>건 · <span id="sw-total">0원</span></span>
+  </a>
 </div>
+
+<section id="wins-sec">
+  <div class="sec-head"><h2>🏆 당첨·수령함</h2><span class="count" id="wins-count">불러오는 중…</span></div>
+  <p class="sec-desc">이벤트 당첨 · 대리 신청으로 <b>받은</b> 기프티콘 · 배송형 경품 · 포인트 · 체험단을 모아 두는 곳입니다. 지우지 않고 계속 쌓입니다.</p>
+  <div class="wins-stat">
+    <div class="ws-cell"><div class="ws-num coral" id="win-cnt">0</div><div class="ws-lbl">총 당첨 건</div></div>
+    <div class="ws-cell"><div class="ws-num sage" id="win-krw">0원</div><div class="ws-lbl">총 누적 혜택</div></div>
+    <div class="ws-cell"><div class="ws-num gold" id="win-wait">0</div><div class="ws-lbl">수령 대기</div></div>
+  </div>
+  <div class="filters" id="win-st-filters"></div>
+  <div class="filters" id="win-cat-filters" style="padding-top:0"></div>
+  <div id="wins"><div class="empty">불러오는 중…</div></div>
+</section>
 
 <section id="tracks-sec">
   <div class="sec-head"><h2>고정 트랙</h2><span class="count">매일 도는 기준선</span></div>
@@ -239,7 +287,13 @@ footer b{color:var(--ink2)}
   const isBaseline = () => DATA && DATA.baseline === TODAY;
   const esc = s => (s==null?'':String(s)).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-  let DATA = null, FILTER = '전체', RFILTER = 'near';
+  let DATA = null, WINS = [], FILTER = '전체', RFILTER = 'near', WSTAT = '전체', WCAT = '전체';
+  const WIN_STS = ['수령대기','수령완료','사용완료'];
+  const WIN_CATS = ['기프티콘','배송형','포인트·현금','체험단'];
+  const wonExact = n => (n==null || isNaN(n)) ? '—' : Math.round(+n).toLocaleString('ko-KR') + '원';
+  const winStatusClass = s => s==='수령완료' ? 'done' : (s==='사용완료' ? 'soso' : 'wait');
+  const winCatClass = c => ({'기프티콘':'c','배송형':'k','포인트·현금':'s','체험단':'g'})[c] || '';
+  const winValue = w => (w.value_krw==null || w.value_krw==='' || isNaN(+w.value_krw)) ? null : +w.value_krw;
 
   const inGwangjuSeongnam = i => /경기\s*광주|광주시|성남|분당|판교|위례|하남|용인/.test((i.region||'') + ' ' + (i.title||''));
   const inSeoul = i => /서울|강남|송파|서초|강동|마포|영등포|종로|용산|성동|광진|동대문|중랑|성북|강북|도봉|노원|은평|서대문|양천|강서|구로|금천|동작|관악/.test((i.region||'') + ' ' + (i.title||''));
@@ -367,6 +421,84 @@ footer b{color:var(--ink2)}
       </details>` : '';
   }
 
+  function renderWins(){
+    const all = Array.isArray(WINS) ? WINS.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')) : [];
+    const total = all.length;
+    const sum = all.reduce((a,w)=>a+(winValue(w)||0), 0);
+    const wait = all.filter(w=>w.status==='수령대기').length;
+
+    // 상단 요약 카드
+    $('#sw-count').textContent = total;
+    $('#sw-total').textContent = wonExact(sum);
+    $('#sw-sub').textContent = total
+      ? ('수령대기 ' + wait + '건 · 최신 ' + (all[0].date||'').slice(5).replace('-','.'))
+      : '아직 담긴 내역 없음';
+
+    // 섹션 머리·통계
+    $('#win-cnt').textContent = total;
+    $('#win-krw').textContent = wonExact(sum);
+    $('#win-wait').textContent = wait;
+    $('#wins-count').textContent = total ? (total + '건 · 누적 ' + wonExact(sum)) : '0건';
+
+    // 필터 (내역이 있을 때만)
+    const stRow = $('#win-st-filters'), catRow = $('#win-cat-filters');
+    if(!total){
+      stRow.style.display = 'none'; catRow.style.display = 'none';
+    } else {
+      stRow.style.display = ''; catRow.style.display = '';
+      if(!WIN_STS.includes(WSTAT)) WSTAT = '전체';
+      stRow.innerHTML = ['전체', ...WIN_STS].map(k=>{
+        const n = k==='전체' ? total : all.filter(w=>w.status===k).length;
+        return `<button class="fbtn ${WSTAT===k?'on':''}" data-ws="${k}">${k==='전체'?'전체 상태':k} ${n}</button>`;
+      }).join('');
+      stRow.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{WSTAT=b.dataset.ws;renderWins();});
+
+      const cats = WIN_CATS.filter(c=>all.some(w=>w.category===c));
+      if(!cats.includes(WCAT)) WCAT = '전체';
+      catRow.innerHTML = ['전체', ...cats].map(k=>{
+        const n = k==='전체' ? total : all.filter(w=>w.category===k).length;
+        return `<button class="fbtn ${WCAT===k?'on':''}" data-wc="${k}">${k==='전체'?'전체 종류':k} ${n}</button>`;
+      }).join('');
+      catRow.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{WCAT=b.dataset.wc;renderWins();});
+    }
+
+    let list = all;
+    if(WSTAT!=='전체') list = list.filter(w=>w.status===WSTAT);
+    if(WCAT!=='전체') list = list.filter(w=>w.category===WCAT);
+
+    if(!total){
+      $('#wins').innerHTML = `<div class="empty">아직 담긴 당첨·수령 내역이 없어요.<br>이벤트에 당첨되거나 기프티콘·포인트를 받으면 여기에 하나씩 쌓입니다.</div>`;
+      return;
+    }
+    if(!list.length){
+      $('#wins').innerHTML = `<div class="empty">조건에 맞는 내역이 없습니다. 필터를 바꿔 보세요.</div>`;
+      return;
+    }
+    $('#wins').innerHTML = list.map(w=>{
+      const v = winValue(w);
+      let exp = '';
+      if(w.expires && w.status==='수령대기'){
+        const d = ddayOf(w.expires);
+        const md = esc(String(w.expires).slice(5).replace('-','.'));
+        if(d!==null && d<0) exp = `<span class="win-exp over">${md} 만료</span>`;
+        else if(d!==null && d<=3) exp = `<span class="win-exp near">${d===0?'오늘 마감':'D-'+d+' 만료'}</span>`;
+        else if(d!==null) exp = `<span class="win-exp">${md}까지 · D-${d}</span>`;
+      }
+      return `<div class="win">
+        <div class="win-top"><div class="win-t">${esc(w.title||'')}</div>
+          <div class="win-val ${v==null?'unknown':''}">${v==null?'가치 미확인':wonExact(v)}</div></div>
+        <div class="win-meta">
+          <span class="pill ${winStatusClass(w.status)}">${esc(w.status||'수령대기')}</span>
+          ${w.category?`<span class="tag ${winCatClass(w.category)}">${esc(w.category)}</span>`:''}
+          ${w.source?`<span class="mini">${esc(w.source)}</span>`:''}
+          ${w.date?`<span class="mini">${esc(w.date)}</span>`:''}
+          ${exp}
+        </div>
+        ${w.note?`<div class="win-note">${esc(w.note)}</div>`:''}
+      </div>`;
+    }).join('');
+  }
+
   function renderSummary(){
     const all = DATA.items.filter(isOpp);
     const open = all.filter(i=>i.status!=='closed' && !(ddayOf(i.deadline)<0));
@@ -381,7 +513,7 @@ footer b{color:var(--ink2)}
     $('#sum-today').innerHTML = `오늘 <b>${TODAY.replace(/-/g,'.')}</b>` +
       (soonTop?`<span class="dot">·</span>급한 것 <b>${soonTop}</b>`:`<span class="dot">·</span>D-2 이내 마감 없음`);
     $('#stamp').textContent = `마지막 갱신 ${DATA.updated ? DATA.updated.replace('T',' ').slice(0,16) : '—'} · 모집중 ${open.length}건`;
-    $('#footnote').innerHTML = `데이터 ${all.length}건 · 부수입 채널 ${DATA.items.filter(i=>i.kind==='부수입').length}칸 · 마지막 갱신 ${(DATA.updated||'').slice(0,10)}`;
+    $('#footnote').innerHTML = `데이터 ${all.length}건 · 부수입 채널 ${DATA.items.filter(i=>i.kind==='부수입').length}칸 · 당첨·수령함 ${WINS.length}건 · 마지막 갱신 ${(DATA.updated||'').slice(0,10)}`;
   }
 
   const FILTERS = [['전체','전체 항목'],['채용','취업·재택'],['체험단','체험단 전체'],['배송','배송형·구매평'],['기자단','기자단'],['맛집','맛집·카페'],['뷰티생활','뷰티·생활·문화'],['공모전','공모전·현금성']];
@@ -393,12 +525,18 @@ footer b{color:var(--ink2)}
     $('#rfilters').querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{RFILTER=b.dataset.rf;renderFilters();renderFeed();});
   }
 
-  fetch('items.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+  Promise.all([
+    fetch('items.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('items.json '+r.status); return r.json(); }),
+    fetch('wins.json',{cache:'no-store'}).then(r=> r.ok ? r.json() : {wins:[]}).catch(()=>({wins:[]}))
+  ]).then(([d, w])=>{
     DATA = d;
-    renderTracks(); renderChannels(); renderFilters(); renderFeed(); renderSummary();
+    WINS = Array.isArray(w && w.wins) ? w.wins : [];
+    renderTracks(); renderChannels(); renderFilters(); renderFeed(); renderSummary(); renderWins();
   }).catch(e=>{
     $('#stamp').textContent = '데이터를 불러오지 못했습니다 ('+e.message+')';
     $('#sum-today').textContent = 'items.json 을 같은 폴더에 두면 채워집니다.';
+    $('#wins').innerHTML = '<div class="empty">당첨·수령함을 불러오지 못했습니다.</div>';
+    $('#wins-count').textContent = '불러오기 실패';
   });
 })();
 </script>
