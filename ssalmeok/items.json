@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-21T07:30:42+09:00",
- "generated_at": "2026-12-21T07:30:47+09:00",
+ "updated": "2026-12-21T08:32:51+09:00",
+ "generated_at": "2026-12-21T08:32:57+09:00",
  "tracks": {
   "date": "2026-12-21",
   "note": "은희 님이 원래 하던 일 — 대체되지 않고 매일 돌아가는 기준선. 이 칸은 사라지지 않는다.",
@@ -5208,6 +5208,32 @@
    "status": "open",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "job-55378485",
+   "kind": "채용",
+   "title": "[재택·월 2회 판교] 쿠팡(주) 쿠팡이츠서비스 CS 상담 품질 관리 담당자 (휴직 대체)",
+   "source_site": "사람인 · 남편 피클 조사",
+   "category": "CS·품질관리",
+   "region": "경기 남부",
+   "pay_text": "연봉 3,800만 원 (세전 · 월 약 316.7만 원)",
+   "pay_krw": 3167000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택",
+    "출근(월 2회)"
+   ],
+   "condition": "계약직 8개월(육아휴직 대체·수습 12주) · 월~금 09:30~18:30 · 재택 근무 + 월 2회 판교 오피스 출근 · 고졸↑(본문 요건: 콜센터 상담품질관리 유관 3년↑) · 운전면허 조건 없음 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "2026-12-22",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55378485",
+   "evidence": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55378485",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "is_new": true
   },
   {
@@ -20804,6 +20830,31 @@
    "status": "open",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "job-55858592",
+   "kind": "채용",
+   "title": "[100% 재택] 금호농산영농조합법인 농산물·식품 온라인 영업 MD (경력직)",
+   "source_site": "사람인 · 남편 피클 조사",
+   "category": "이커머스·MD",
+   "region": "재택근무",
+   "pay_text": "연봉 4,000만 원 · 월 300~400만 원 (세전)",
+   "pay_krw": 3333000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "계약직 6개월(정규직 전환 가능) · 월~금 주 40시간 · 100% 재택(정기 출근 없음 · 농장 방문 사전 협의) · 학력무관·경력 3년↑ · 운전면허 조건 없음 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "2027-01-15",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55858592",
+   "evidence": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55858592",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "is_new": true
   },
   {
