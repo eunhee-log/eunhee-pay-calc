@@ -216,6 +216,37 @@ main{max-width:1080px;margin:0 auto;padding:14px 14px 30px}
   max-width:calc(100vw - 32px);text-align:center;
 }
 .toast.on{opacity:.96;transform:translate(-50%,0)}
+
+/* ── 🏬🔥🧸 3탭 상호 연결 미니 탭 (2026-12-21) ── */
+.moa-tri{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;
+  width:100%;max-width:560px;margin:0 auto 14px;
+}
+.moa-tri-item{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+  min-width:0;min-height:52px;padding:7px 4px;border-radius:14px;
+  background:rgba(255,255,255,.82);border:1px solid var(--line2);
+  color:#7A4B32;text-decoration:none;text-align:center;line-height:1.2;
+  box-shadow:0 8px 16px -14px rgba(160,84,44,.55);
+  -webkit-tap-highlight-color:transparent;
+}
+.moa-tri-t{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  font-size:12.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;
+}
+.moa-tri-t i{font-style:normal;font-size:14px;line-height:1}
+.moa-tri-s{display:block;font-size:10px;font-weight:700;color:#9A7B66;letter-spacing:-.02em;white-space:nowrap}
+.moa-tri-item.is-active{
+  background:linear-gradient(135deg,#FF7A55 0%,#FF4B33 100%);border-color:#FF5A45;color:#FFFDF8;
+  box-shadow:0 10px 18px -12px rgba(230,62,42,.85);
+}
+.moa-tri-item.is-active .moa-tri-s{color:rgba(255,253,248,.92)}
+.moa-tri-item:not(.is-active):active{transform:scale(.97)}
+@media (max-width:360px){
+  .moa-tri-t{font-size:11.5px;gap:3px}
+  .moa-tri-s{font-size:9.5px}
+}
 </style>
 </head>
 <body>
@@ -225,10 +256,11 @@ main{max-width:1080px;margin:0 auto;padding:14px 14px 30px}
   <span class="blob b1" aria-hidden="true"></span><span class="blob b2" aria-hidden="true"></span>
   <span class="blob b3" aria-hidden="true"></span><span class="blob b4" aria-hidden="true"></span>
   <div class="hero-in">
-    <div class="hero-top">
-      <a class="back-chip" href="https://eunhee-log.github.io/eunhee-pay-calc/dept/">🏬 더모아 백화점 바로가기</a>
-      <span class="hero-tag">HOT DEAL STORE</span>
-    </div>
+    <nav class="moa-tri" aria-label="더모아 3탭 바로가기">
+      <a class="moa-tri-item" href="https://eunhee-log.github.io/eunhee-pay-calc/dept/"><span class="moa-tri-t"><i aria-hidden="true">🏬</i>백화점</span><span class="moa-tri-s">층별 추천템</span></a>
+      <span class="moa-tri-item is-active" aria-current="page"><span class="moa-tri-t"><i aria-hidden="true">🔥</i>핫딜</span><span class="moa-tri-s">오늘 고할인</span></span>
+      <a class="moa-tri-item" href="https://moagool-momlab-kr.deed.page/" target="_blank" rel="noopener"><span class="moa-tri-t"><i aria-hidden="true">🧸</i>맘스랩</span><span class="moa-tri-s">육아·지원금</span></a>
+    </nav>
     <h1><span class="fire" aria-hidden="true">🔥</span> 더모아 핫딜백화점</h1>
     <p class="hero-sub">골드박스 · 타임딜 · 슈퍼딜 · 시즌오프 — 오늘 할인율 높은 특가만 골라 담았어요.</p>
     <div class="hero-stats" aria-label="오늘 핫딜 요약">
@@ -268,7 +300,6 @@ main{max-width:1080px;margin:0 auto;padding:14px 14px 30px}
     </div>
     <p class="foot-links">
       <a href="https://eunhee-log.github.io/eunhee-pay-calc/dept/">🏬 더모아 백화점</a><span>·</span>
-      <a href="../coupang/">쿠팡 특가 전체</a><span>·</span>
       <a href="../musinsa/">무신사 추천샵</a>
     </p>
     <p class="foot-copy">THE MOA HOT DEAL STORE · 2026.12</p>
@@ -512,6 +543,11 @@ main{max-width:1080px;margin:0 auto;padding:14px 14px 30px}
     $('sources').innerHTML = src.map(function(s){
       return '<li>' + esc(s.name) + (s.date ? ' · ' + esc(s.date) : '') + '</li>';
     }).join('');
+    /* 맘스랩 번호검색에서 ?q=키워드로 넘어오면 검색어를 미리 채워 필터한다 */
+    try {
+      var q0 = (new URLSearchParams(window.location.search || '').get('q') || '').trim();
+      if (q0) { qInput.value = q0; state.q = q0; qClear.hidden = false; }
+    } catch (e) {}
     buildTabs(); buildSort(); render();
   }
 

@@ -1890,7 +1890,7 @@
         '<div class="hall-body">' +
           (gates ? '<div class="cp-gates"><span class="cp-gates-lab">쿠팡 바로가기</span><div class="cp-gates-row">' + gates + '</div></div>' : '') +
           '<div class="grid" id="cpGrid">' + grid + '</div>' + empty +
-          '<div class="more-row">' + moreBtn + lessBtn + '<a class="more light" href="../coupang/">쿠팡 특가 전체 페이지 →</a></div>' +
+          '<div class="more-row">' + moreBtn + lessBtn + '</div>' +
         '</div>' +
       '</div>' +
     '</section>';

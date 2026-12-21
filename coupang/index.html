@@ -1,117 +1,60 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>오늘의 살림 특가 · 릴스 추천템</title>
-<meta name="description" content="오늘의 특가와 릴스에서 소개한 살림·육아 아이템을 한곳에 모았습니다. 쿠팡 파트너스 활동의 일환으로 수수료를 제공받습니다.">
-<meta name="robots" content="index,follow">
-<meta property="og:title" content="오늘의 살림 특가 · 릴스 추천템">
-<meta property="og:description" content="오늘의 특가와 릴스에서 소개한 살림·육아 아이템 모음">
-<meta name="theme-color" content="#FBF6F0">
-<link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>더모아 핫딜백화점으로 이동합니다 — 쿠팡 특가관 통합</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://eunhee-log.github.io/eunhee-pay-calc/hotdeal/">
+<meta http-equiv="refresh" content="0; url=https://eunhee-log.github.io/eunhee-pay-calc/hotdeal/">
+<meta property="og:title" content="🔥 더모아 핫딜백화점으로 이동합니다">
+<meta property="og:description" content="쿠팡 특가관이 더모아 핫딜백화점으로 통합됐어요.">
+<meta property="og:url" content="https://eunhee-log.github.io/eunhee-pay-calc/hotdeal/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23FFF8F1'/%3E%3Ctext x='50' y='72' font-size='56' text-anchor='middle'%3E🔥%3C/text%3E%3C/svg%3E">
+<style>
+  *{box-sizing:border-box}
+  body{
+    margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+    padding:24px 18px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","맑은 고딕",sans-serif;
+    color:#2A211C;background:
+      radial-gradient(120% 60% at 50% 0%,#FFFDF9 0%,#FFF6EC 42%,#FFF1E4 100%) no-repeat,#FFF8F1;
+    line-height:1.5;text-align:center;
+  }
+  .card{
+    width:100%;max-width:420px;background:#FFFDFA;border:1px solid #F0DCCB;border-radius:22px;
+    padding:30px 22px 26px;box-shadow:0 20px 40px -28px rgba(160,84,44,.55);
+  }
+  .emoji{font-size:44px;line-height:1;margin-bottom:10px}
+  h1{margin:0 0 10px;font-size:20px;font-weight:900;letter-spacing:-.02em;color:#2A1A12}
+  p{margin:0 0 18px;font-size:13.5px;color:#7A6658;font-weight:600;word-break:keep-all}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:6px;
+    min-height:48px;border-radius:14px;text-decoration:none;font-size:14.5px;font-weight:800;
+    background:linear-gradient(135deg,#FF7A55,#FF4B33);color:#fff;
+    box-shadow:0 12px 20px -14px rgba(230,62,42,.9);
+  }
+  .btn:active{transform:scale(.98)}
+  .sub{
+    display:inline-block;margin-top:14px;font-size:12px;font-weight:700;color:#8A7358;
+    text-decoration:underline;text-underline-offset:2px;
+  }
+  .small{margin:16px 0 0;font-size:11px;color:#A8947F}
+</style>
+<script>
+  (function () {
+    var target = 'https://eunhee-log.github.io/eunhee-pay-calc/hotdeal/';
+    try { window.location.replace(target); } catch (e) { window.location.href = target; }
+  })();
+</script>
 </head>
 <body>
-<div class="app">
-  <!-- 2026-12-19 쇼핑·제휴 통합몰 안내 -->
-  <a class="dept-banner" href="https://eunhee-log.github.io/eunhee-pay-calc/dept/"><span class="dept-banner-ico" aria-hidden="true">🏬</span> <span class="dept-banner-t">더모아 백화점 통합몰에서 쿠팡·무신사·49개 몰 특가를 한 번에 보세요</span> <span class="dept-banner-go" aria-hidden="true">→</span></a>
-  <header class="topbar" id="topbar">
-    <div class="topbar-inner">
-      <div class="brandline">
-        <span class="brand-mark" aria-hidden="true"></span>
-        <h1 class="brand">오늘의 살림 특가</h1>
-        <span class="updated" id="updatedBadge" hidden></span>
-      </div>
-      <p class="disclosure">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-      <nav class="tabs" role="tablist" aria-label="화면 선택">
-        <button class="tab is-active" id="tabBtn-deal" role="tab" aria-selected="true" aria-controls="panel-deal" data-tab="deal">오늘의 특가</button>
-        <button class="tab" id="tabBtn-reels" role="tab" aria-selected="false" aria-controls="panel-reels" data-tab="reels">릴스 추천템</button>
-      </nav>
-
-      <form class="searchbar" id="searchForm" role="search" aria-label="상품 검색">
-        <span class="search-ico" aria-hidden="true">
-          <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="8.6" cy="8.6" r="5.4"></circle><path d="M12.7 12.7 17 17"></path></svg>
-        </span>
-        <input class="search-input" id="searchInput" type="text" inputmode="search" enterkeyhint="search"
-               name="pageKey" placeholder="예: 만두, 물티슈, 세제..." aria-label="상품 이름이나 카테고리로 검색"
-               autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false">
-        <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>
-          <svg viewBox="0 0 20 20" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 5l10 10M15 5 5 15"></path></svg>
-        </button>
-        <button class="search-go" id="searchGo" type="submit" aria-label="쿠팡에서 검색하기">쿠팡 검색</button>
-      </form>
-      <p class="search-hint">입력하면 이 페이지에서 찾고, <span class="search-hint-key">엔터</span>를 누르면 쿠팡 검색 화면으로 넘어가요</p>
-    </div>
-  </header>
-
-  <main>
-    <section class="panel" id="panel-deal" role="tabpanel" aria-labelledby="tabBtn-deal">
-      <div class="intro" id="introDeal">
-        <p class="intro-title">골드박스부터 육아·생활·다이어트 인기템까지</p>
-        <p class="intro-sub">카테고리를 눌러 골라 보세요. 가격·재고는 쿠팡에서 실시간으로 바뀝니다.</p>
-      </div>
-
-      <div class="chips" id="chips" role="group" aria-label="카테고리 필터"></div>
-
-      <p class="gateway-label" id="gatewayLabel">쿠팡 바로가기</p>
-      <div class="gateway" id="gateway" aria-label="쿠팡 바로가기"></div>
-
-      <div class="list-head">
-        <h2 class="section-title" id="listTitle">오늘의 특가</h2>
-        <span class="list-count" id="listCount" role="status" aria-live="polite"></span>
-      </div>
-      <a class="jump-all" id="jumpDeal" target="_blank" rel="sponsored nofollow noopener" hidden></a>
-
-      <div class="noresult" id="noResultDeal" hidden>
-        <p class="noresult-title" id="noResultDealTitle"></p>
-        <p class="noresult-sub">목록에 없는 상품은 아래 쿠팡 파트너스 공식 바로가기로 들어가서 검색해 주세요.</p>
-        <a class="noresult-cta" id="noResultDealCta" target="_blank" rel="sponsored nofollow noopener" hidden></a>
-        <div class="noresult-gate" id="noResultDealGate" aria-label="쿠팡 파트너스 공식 바로가기"></div>
-        <p class="noresult-note">바로가기 버튼은 모두 쿠팡 파트너스 공식 링크입니다.</p>
-      </div>
-
-      <div class="grid" id="grid"></div>
-      <button class="more" id="moreBtn" type="button" hidden>더 보기</button>
-      <p class="empty" id="emptyDeal" hidden>지금 보여 드릴 상품이 없어요. 잠시 뒤 새로고침해 주세요.</p>
-    </section>
-
-    <section class="panel" id="panel-reels" role="tabpanel" aria-labelledby="tabBtn-reels" hidden>
-      <div class="intro">
-        <p class="intro-title">릴스·클립에서 소개한 아이템</p>
-        <p class="intro-sub">영상에 나온 순서대로 모아 뒀어요. 버튼을 누르면 쿠팡 상품 화면으로 이동합니다.</p>
-      </div>
-
-      <div class="list-head" id="reelsHead" hidden>
-        <h2 class="section-title">검색 결과</h2>
-        <span class="list-count" id="reelsCount" role="status" aria-live="polite"></span>
-      </div>
-      <a class="jump-all" id="jumpReels" target="_blank" rel="sponsored nofollow noopener" hidden></a>
-
-      <div class="noresult" id="noResultReels" hidden>
-        <p class="noresult-title" id="noResultReelsTitle"></p>
-        <p class="noresult-sub">목록에 없는 상품은 아래 쿠팡 파트너스 공식 바로가기로 들어가서 검색해 주세요.</p>
-        <a class="noresult-cta" id="noResultReelsCta" target="_blank" rel="sponsored nofollow noopener" hidden></a>
-        <div class="noresult-gate" id="noResultReelsGate" aria-label="쿠팡 파트너스 공식 바로가기"></div>
-        <p class="noresult-note">바로가기 버튼은 모두 쿠팡 파트너스 공식 링크입니다.</p>
-      </div>
-
-      <ol class="reels" id="reels"></ol>
-      <p class="empty" id="emptyReels" hidden>아직 정리된 아이템이 없어요.</p>
-    </section>
+  <main class="card">
+    <div class="emoji" aria-hidden="true">🔥</div>
+    <h1>더모아 핫딜백화점으로 이동합니다</h1>
+    <p>쿠팡 특가관은 <b>더모아 핫딜백화점</b>으로 통합됐어요.<br>골드박스·타임딜·슈퍼딜을 한곳에서 확인하세요.</p>
+    <a class="btn" href="https://eunhee-log.github.io/eunhee-pay-calc/hotdeal/">🔥 핫딜백화점 바로가기</a>
+    <a class="sub" href="https://eunhee-log.github.io/eunhee-pay-calc/dept/">🏬 더모아 백화점 보기</a>
+    <p class="small">자동으로 이동하지 않으면 위 버튼을 눌러 주세요.</p>
   </main>
-
-  <footer class="foot">
-    <a class="more-lab" href="https://moagool-momlab-kr.deed.page/" target="_blank" rel="noopener noreferrer">
-      <span class="more-lab-txt">
-        <span class="more-lab-title">더 다양하게 보기 · 맘스랩 가기</span>
-        <span class="more-lab-sub">매일 아침 갱신되는 살림·육아 꿀템 모음</span>
-      </span>
-      <span class="more-lab-arrow" aria-hidden="true">↗</span>
-    </a>
-    <p class="foot-line">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-    <p class="foot-small">표시된 가격은 작성 시점 기준이며, 실제 결제 금액은 쿠팡 장바구니·결제 화면의 가격이 기준입니다. 품절·가격 변동 시 연결 화면이 달라질 수 있습니다.</p>
-  </footer>
-</div>
-<script src="app.js"></script>
 </body>
 </html>

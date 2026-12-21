@@ -3253,7 +3253,7 @@
   {
    "name": "쿠팡",
    "desc": "로켓배송·골드박스 특가 357선 · 통합 특가관",
-   "url": "https://eunhee-log.github.io/eunhee-pay-calc/coupang/",
+   "url": "https://eunhee-log.github.io/eunhee-pay-calc/hotdeal/",
    "color": "#e6332a",
    "tag": "특가관",
    "search": "https://link.coupang.com/AFFSRP"
@@ -4004,7 +4004,7 @@
    ],
    "period": "매일 갱신",
    "until": "",
-   "url": "https://eunhee-log.github.io/eunhee-pay-calc/coupang/",
+   "url": "https://eunhee-log.github.io/eunhee-pay-calc/hotdeal/",
    "source": "쿠팡 파트너스"
   },
   {
@@ -4137,7 +4137,7 @@
    "sub": "쿠팡 골드박스 — 매일 바뀌는 로켓배송 한정 특가",
    "badge": "매일 갱신",
    "cta": "B1F 행사장 보기",
-   "url": "https://eunhee-log.github.io/eunhee-pay-calc/coupang/",
+   "url": "https://eunhee-log.github.io/eunhee-pay-calc/hotdeal/",
    "target": "floor:B1F"
   },
   {
