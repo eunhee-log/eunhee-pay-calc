@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-22T07:31:43+09:00",
- "generated_at": "2026-12-22T07:32:08+09:00",
+ "updated": "2026-12-22T08:33:30+09:00",
+ "generated_at": "2026-12-22T08:33:33+09:00",
  "tracks": {
   "date": "2026-12-22",
   "note": "은희 님이 원래 하던 일 — 대체되지 않고 매일 돌아가는 기준선. 이 칸은 사라지지 않는다.",
@@ -5421,6 +5421,31 @@
    "is_new": true
   },
   {
+   "id": "job-148830630",
+   "kind": "채용",
+   "title": "[하남 미사·주 4일] 주식회사 굿잡 알림톡 고객관리 (안내발송·고객문의 상담)",
+   "source_site": "알바천국 · 남편 피클 조사",
+   "category": "CS·사무보조",
+   "region": "경기 남부",
+   "pay_text": "월 3,500,000원 + 식비 지원",
+   "pay_krw": 3500000,
+   "pay_kind": "급여",
+   "channels": [
+    "출근(단축)"
+   ],
+   "condition": "주 4일 10:00~15:00 추정(공고 '10:00~03:00' 표기 오류) · 정규직·계약직·위촉(프리랜서) 6개월~1년 · 고졸↑·경력무관 · 운전면허 우대만 · ★지원 전 전화 확인: 인바운드 문의응대 중심인지(아웃바운드 TM 아님인지)·350만 원 산정 방식(기본급 여부)·근무시간·4대보험 · 실업인정 ○",
+   "est_minutes": 300,
+   "deadline": "2026-12-23",
+   "link": "https://www.alba.co.kr/job/Detail?adid=148830630",
+   "evidence": "https://www.alba.co.kr/job/Detail?adid=148830630",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "is_new": true
+  },
+  {
    "id": "mrblog-16860115",
    "kind": "체험단",
    "title": "[창원 진해] 마당있는집 한우",
@@ -6818,6 +6843,31 @@
    "status": "open",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
+   "is_new": true
+  },
+  {
+   "id": "job-148840103",
+   "kind": "채용",
+   "title": "[확인필요] [재택가능] 배달의민족 잠실 주문 문의 상담 (학력무관 · 12/24 마감)",
+   "source_site": "알바천국 · 남편 피클 조사",
+   "category": "재택·CS",
+   "region": "서울",
+   "pay_text": "월 3,150,000원",
+   "pay_krw": 3150000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "주 5일 시간협의 · 정규직·계약직 3~6개월(협의) · 학력무관·초보가능 · 운전면허 조건 없음 · ★확인: 완전 재택 여부·초기 교육 출근 · 12-18 라온에이치알 배민 건과 같은 잠실 고객센터 중복 가능 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "2026-12-24",
+   "link": "https://www.alba.co.kr/job/Detail?adid=148840103",
+   "evidence": "https://www.alba.co.kr/job/Detail?adid=148840103",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
    "is_new": true
   },
   {
@@ -14678,6 +14728,31 @@
    "is_new": true
   },
   {
+   "id": "job-148825277",
+   "kind": "채용",
+   "title": "[확인필요] CJ오쇼핑(원JY) 홈쇼핑 고객 상담 — 10:00~14:00 [재택근무 표기]",
+   "source_site": "알바천국 · 남편 피클 조사",
+   "category": "재택·CS",
+   "region": "재택근무",
+   "pay_text": "월 3,500,000원 이상 + 식비 지원",
+   "pay_krw": 3500000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "월~금 10:00~14:00(휴게 60분) · 정규직·계약직 6개월~1년 · 학력무관·경력무관 · 모집 20명 · ★확인: 출근 없는 100% 재택인지(근무지 부산 고객센터 표기)·아웃바운드 TM 아님인지·급여 구성(면접·계약 시 안내) · 실업인정 ○",
+   "est_minutes": 240,
+   "deadline": "2026-12-28",
+   "link": "https://www.alba.co.kr/job/Detail?adid=148825277",
+   "evidence": "https://www.alba.co.kr/job/Detail?adid=148825277",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "is_new": true
+  },
+  {
    "id": "wevity-gbnviewgp1ix112688",
    "kind": "공모전",
    "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집",
@@ -19090,6 +19165,31 @@
    "is_new": true
   },
   {
+   "id": "job-50569639",
+   "kind": "채용",
+   "title": "[확인필요] ㈜베드타운 블로그·인스타그램 운영 및 고객상담 (재택 · 급여 미표기)",
+   "source_site": "잡코리아 · 남편 피클 조사",
+   "category": "SNS·콘텐츠",
+   "region": "경기 고양시 일산서구",
+   "pay_text": "급여 미표기 (상담 후 결정)",
+   "pay_krw": null,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "프리랜서·아르바이트(협의) · 재택 월~금 09:00~18:00(긱톡 요약) · 경력 1년↑ · ★확인: 급여(월 300만 원 이상 여부)·100% 재택 여부·근무시간 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "2026-12-31",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50569639",
+   "evidence": "https://www.jobkorea.co.kr/Recruit/GI_Read/50569639",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "is_new": true
+  },
+  {
    "id": "wevity-gbnviewgp1ix111812",
    "kind": "공모전",
    "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
@@ -21493,6 +21593,56 @@
    "status": "open",
    "first_seen": "2026-12-19",
    "last_seen": "2026-12-19",
+   "is_new": true
+  },
+  {
+   "id": "job-148838549",
+   "kind": "채용",
+   "title": "[확인필요] [재택가능] 트랜스코스모스코리아(배민 CS) 몽촌토성역 상담 (4H/8H 택1)",
+   "source_site": "알바천국 · 남편 피클 조사",
+   "category": "재택·CS",
+   "region": "서울",
+   "pay_text": "월 3,000,000원",
+   "pay_krw": 3000000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "주 5일 시간협의(4H/8H 택1) · 아르바이트·정규직 1년 이상(협의) · 고졸↑·경력무관 · 운전면허 조건 없음 · 상시모집 · ★확인: 출근 없는 100% 재택인지(초기 교육만 출근인지)·4H 선택 시 급여 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "상시모집",
+   "link": "https://www.alba.co.kr/job/Detail?adid=148838549",
+   "evidence": "https://www.alba.co.kr/job/Detail?adid=148838549",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "is_new": true
+  },
+  {
+   "id": "job-148718546",
+   "kind": "채용",
+   "title": "[확인필요] [재택가능] ㈜유비엠컴퍼니 SNS 마케팅·콘텐츠 운영 (시급 15,000 · 시간제)",
+   "source_site": "알바천국 · 남편 피클 조사",
+   "category": "SNS·콘텐츠",
+   "region": "서울",
+   "pay_text": "시급 15,000원 (협의 · 프리랜서 계약에 따라 변동)",
+   "pay_krw": null,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "요일·시간 협의(시간제·겸직 가능) · 아르바이트·위촉직(프리랜서) 1년 이상 · 학력무관·동종업계 경력 우대 · 운전면허 조건 없음 · 상시모집 · ★확인: 완전 재택 여부(송파 사무실 주소 있음)·주 근무시간·월 소득 300만 원 근접 여부 · 실업인정 ○",
+   "est_minutes": 240,
+   "deadline": "상시모집",
+   "link": "https://www.alba.co.kr/job/Detail?adid=148718546",
+   "evidence": "https://www.alba.co.kr/job/Detail?adid=148718546",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
    "is_new": true
   },
   {
