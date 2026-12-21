@@ -2380,6 +2380,36 @@
    "src": "sheetdb"
   },
   {
+   "floor": "4F",
+   "mall": "쿠팡",
+   "name": "엡손 컬러 무한잉크 복합기 스터디 메이트 L3356 무선 Wi-Fi, 정품 잉크 포함 L3256 후속",
+   "price": 199000,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/f032/58cd7c41befb440cc664e5d2f0a4f8961e5da786f11fcb557b14bc3dc017.png",
+   "url": "https://link.coupang.com/a/jEkPTvoFXM",
+   "tag": "쿠팡 · 가전",
+   "hot": false,
+   "note": "199,000원 · 무선 Wi-Fi · 정품 잉크 포함",
+   "category": "가전",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "4F",
+   "mall": "쿠팡",
+   "name": "(Canon) PIXMA G3910N 정품무한잉크 복합기 (잉크포함) 네이비",
+   "price": 189000,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/6c5a/28c70f8a14f5044f93594b8596086bd946ca59bbb405a1d944a01e448a42.jpg",
+   "url": "https://link.coupang.com/a/jEkPTGTg8O",
+   "tag": "쿠팡 · 가전",
+   "hot": false,
+   "note": "189,000원 · 무선 Wi-Fi · 정품 잉크 포함",
+   "category": "가전",
+   "src": "sheetdb"
+  },
+  {
    "floor": "B1F",
    "mall": "대상웰라이프",
    "name": "대상웰라이프 링크프라이스 전용 첫 만남 혜택 — 뉴케어·락피도·마이밀 최대 70% 할인",
@@ -3692,7 +3722,7 @@
   },
   {
    "name": "시트 상품·프로모션 DB 자동반영",
-   "date": "2026-12-20"
+   "date": "2026-12-21"
   },
   {
    "name": "링크프라이스 기획전·할인코드",
