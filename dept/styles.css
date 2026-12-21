@@ -1432,3 +1432,16 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
 .cp-gates-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
 .cp-gates-row::-webkit-scrollbar{display:none}
 .cp-gate-chip{flex:0 0 auto}
+
+/* ── 🔥 핫딜백화점 이동 칩 (2026-12-21) ── */
+.topbar .hotdeal-chip{
+  display:inline-flex;align-items:center;gap:4px;min-height:30px;padding:4px 10px;
+  border-radius:999px;background:linear-gradient(135deg,#FF7A55,#FF4B33);color:#fff;
+  font-size:11px;font-weight:800;letter-spacing:0;white-space:nowrap;
+  box-shadow:0 8px 14px -10px rgba(230,62,42,.85);text-decoration:none;
+}
+.topbar .hotdeal-chip:active{transform:scale(.96)}
+@media(max-width:480px){
+  .topbar{flex-wrap:wrap;row-gap:4px}
+  .topbar > i:nth-of-type(2), .topbar > span:nth-of-type(2){display:none}
+}
