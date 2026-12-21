@@ -66,6 +66,56 @@ h1 em{font-style:normal; color:var(--coral)}
 .sum-win .sw-txt small{font-size:10.5px; color:var(--ink3)}
 .sum-win .sw-num{flex:none; font-size:12.5px; font-weight:800; color:var(--gold); letter-spacing:-.02em; white-space:nowrap}
 
+/* ---------- goal (월 130만 목표 · 오늘의 루틴) ---------- */
+details.goal{margin-top:12px; background:var(--paper2); border:1px solid #E7D6A8; border-radius:var(--r); box-shadow:var(--shadow); overflow:hidden}
+details.goal > summary{list-style:none; display:flex; align-items:center; gap:8px; padding:11px 14px; cursor:pointer; background:linear-gradient(90deg,#F7EFD9,#FFFDF9)}
+details.goal[open] > summary{border-bottom:1px solid var(--line)}
+details.goal > summary::-webkit-details-marker{display:none}
+details.goal > summary .g-ic{font-size:16px; line-height:1}
+details.goal > summary .g-ttl{font-size:13px; font-weight:800; letter-spacing:-.02em; white-space:nowrap}
+details.goal > summary .g-meta{margin-left:auto; font-size:11px; font-weight:700; color:var(--ink2); white-space:nowrap}
+details.goal > summary .g-chev{font-size:10px; color:var(--ink3); flex:none}
+details.goal > summary .g-chev:before{content:"▾"}
+details.goal[open] > summary .g-chev:before{content:"▴"}
+.goal-body{padding:12px 14px 13px}
+.g-top{display:flex; align-items:baseline; gap:6px}
+.g-top .g-lbl{font-size:11.5px; color:var(--ink2); font-weight:700}
+.g-top .g-goal{font-size:10.5px; color:var(--ink3)}
+.g-top .g-pct{margin-left:auto; font-size:15px; font-weight:800; color:var(--coral); letter-spacing:-.02em}
+.g-bar{position:relative; height:9px; border-radius:999px; background:#EFE9DF; overflow:hidden; margin:7px 0 8px}
+.g-bar > i{display:block; height:100%; width:0; border-radius:999px; background:linear-gradient(90deg,var(--coral),var(--gold)); transition:width .35s ease}
+.g-break{display:flex; flex-wrap:wrap; gap:4px 10px; font-size:11px; color:var(--ink3)}
+.g-break b{color:var(--ink); font-weight:700}
+.g-break .g-left{margin-left:auto; white-space:nowrap}
+.g-form{display:flex; gap:6px; margin-top:10px}
+.g-form input{min-width:0; border:1px solid var(--line); background:#FFFDF9; border-radius:8px; padding:7px 9px; font-size:12px; color:var(--ink); font-family:inherit}
+.g-form input:focus{outline:2px solid #E9BFA6; outline-offset:-1px}
+.g-form #goal-amt{width:92px; flex:none}
+.g-form #goal-memo{flex:1}
+.g-form button{flex:none; border:0; border-radius:8px; background:var(--ink); color:var(--paper); font-size:11.5px; font-weight:700; padding:0 11px; cursor:pointer; font-family:inherit}
+.g-list{margin-top:8px}
+.g-item{display:flex; align-items:center; gap:7px; font-size:11.5px; padding:6px 0; border-top:1px dashed var(--line)}
+.g-item .g-dt{color:var(--ink3); flex:none; font-variant-numeric:tabular-nums}
+.g-item .g-mm{flex:1; min-width:0; color:var(--ink2); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.g-item .g-am{font-weight:800; color:var(--sage); white-space:nowrap}
+.g-item .g-del{flex:none; border:0; background:transparent; color:var(--ink3); font-size:12px; cursor:pointer; padding:2px 4px; line-height:1}
+.g-empty{font-size:11px; color:var(--ink3); margin-top:8px}
+.g-sub{display:flex; align-items:center; gap:6px; margin:13px 0 6px; padding-top:11px; border-top:1px solid var(--line); font-size:12px; font-weight:800; letter-spacing:-.02em}
+.g-sub .g-rc{margin-left:auto; font-size:11px; font-weight:800; color:var(--sage)}
+.g-sub .g-rc.done{color:var(--coral)}
+.rt{display:flex; align-items:flex-start; gap:9px; padding:8px 2px; cursor:pointer; border-top:1px dashed var(--line)}
+.rt:first-child{border-top:0; padding-top:2px}
+.rt input{position:absolute; opacity:0; width:1px; height:1px}
+.rt .rt-box{flex:none; width:18px; height:18px; border-radius:6px; border:1.5px solid #CFC6B8; background:#FFFDF9; margin-top:1px; display:flex; align-items:center; justify-content:center; font-size:11px; color:#fff}
+.rt input:checked + .rt-box{background:var(--sage); border-color:var(--sage)}
+.rt input:checked + .rt-box:after{content:"✓"}
+.rt input:focus-visible + .rt-box{outline:2px solid #E9BFA6; outline-offset:1px}
+.rt .rt-t{flex:1; min-width:0; display:flex; flex-direction:column; line-height:1.35}
+.rt .rt-t b{font-size:12.5px; font-weight:700; letter-spacing:-.02em; color:var(--ink)}
+.rt .rt-t small{font-size:10.5px; color:var(--ink3); margin-top:2px}
+.rt input:checked ~ .rt-t b{color:var(--ink3); text-decoration:line-through}
+.g-hint{margin:8px 0 0; font-size:10px; color:var(--ink3); line-height:1.5}
+
 /* ---------- section ---------- */
 section{margin-top:26px}
 .sec-head{display:flex; align-items:baseline; gap:8px; border-bottom:1.5px solid var(--ink); padding-bottom:7px; margin-bottom:4px}
@@ -210,6 +260,37 @@ footer b{color:var(--ink2)}
   </a>
 </div>
 
+<details class="goal" id="goal-sec" open>
+  <summary>
+    <span class="g-ic">🎯</span>
+    <span class="g-ttl">월 130만 원 목표 · 오늘의 루틴</span>
+    <span class="g-meta"><span id="goal-sum-pct">0.00%</span> · 루틴 <span id="goal-sum-rt">0/5</span></span>
+    <span class="g-chev" aria-hidden="true"></span>
+  </summary>
+  <div class="goal-body">
+    <div class="g-top">
+      <span class="g-lbl">월 130만 원 진행</span>
+      <span class="g-goal">목표 1,300,000원</span>
+      <span class="g-pct" id="goal-pct">0.00%</span>
+    </div>
+    <div class="g-bar" id="goal-bar" role="progressbar" aria-label="월 130만 원 목표 진행" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="goal-fill"></i></div>
+    <div class="g-break">
+      <span>당첨·수령함 <b id="goal-wins">불러오는 중…</b></span>
+      <span>직접 기록 <b id="goal-manual">0원</b></span>
+      <span class="g-left">남은 금액 <b id="goal-left">1,300,000원</b></span>
+    </div>
+    <div class="g-form">
+      <input id="goal-amt" type="number" inputmode="numeric" min="1" step="100" placeholder="금액(원)" aria-label="직접 기록할 수익 금액(원)">
+      <input id="goal-memo" type="text" maxlength="24" placeholder="메모 (선택)" aria-label="수익 메모">
+      <button id="goal-add" type="button">+ 기록</button>
+    </div>
+    <div class="g-list" id="goal-list"></div>
+    <div class="g-sub">오늘의 3축 수익 루틴 <span class="g-rc" id="rout-count">0/5</span></div>
+    <div id="routine"></div>
+    <p class="g-hint">금액·체크는 이 브라우저에만 저장되고 서버로 보내지 않습니다. 체크는 날짜가 바뀌면 자동으로 새로 시작됩니다.</p>
+  </div>
+</details>
+
 <section id="wins-sec">
   <div class="sec-head"><h2>🏆 당첨·수령함</h2><span class="count" id="wins-count">불러오는 중…</span></div>
   <p class="sec-desc">이벤트 당첨 · 대리 신청으로 <b>받은</b> 기프티콘 · 배송형 경품 · 포인트 · 체험단을 모아 두는 곳입니다. 지우지 않고 계속 쌓입니다.</p>
@@ -257,8 +338,8 @@ footer b{color:var(--ink2)}
 (function(){
   const $ = s => document.querySelector(s);
   const KST_MS = 9*3600*1000;
-  const now = new Date(Date.now() + (new Date().getTimezoneOffset()*60000) + KST_MS);
-  const today = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  const kstNow = new Date(Date.now() + KST_MS);
+  const today = new Date(Date.UTC(kstNow.getUTCFullYear(), kstNow.getUTCMonth(), kstNow.getUTCDate()));
   const iso = d => d.toISOString().slice(0,10);
   const TODAY = iso(today);
 
@@ -294,6 +375,96 @@ footer b{color:var(--ink2)}
   const winStatusClass = s => s==='수령완료' ? 'done' : (s==='사용완료' ? 'soso' : 'wait');
   const winCatClass = c => ({'기프티콘':'c','배송형':'k','포인트·현금':'s','체험단':'g'})[c] || '';
   const winValue = w => (w.value_krw==null || w.value_krw==='' || isNaN(+w.value_krw)) ? null : +w.value_krw;
+
+  /* ---------- 월 130만 원 목표 · 오늘의 루틴 (localStorage only) ---------- */
+  const GOAL = 1300000;
+  const LS_MANUAL = 'ssalmeok_goal_manual_v1';
+  const LS_ROUTINE = 'ssalmeok_goal_routine_v1';
+  const ROUTINES = [
+    {id:'blog', no:'①', t:'블로그 1편 발행', s:'모아꿀 · 모으미랩 · 은희로그'},
+    {id:'clip', no:'②', t:'클립·릴스 1편 업로드', s:'마지막 컷 공유·저장 멘트'},
+    {id:'kmong', no:'③', t:'크몽 문의·심사 확인', s:'판매중 4 · 심사대기 3'},
+    {id:'musinsa', no:'④', t:'무신사 무퀴즈 참여', s:'앱 직접 · 12/25 가입 마감 주의'},
+    {id:'hotdeal', no:'⑤', t:'쌀먹·더모아 핫딜 체크', s:'오늘 새 공고·특가 보기'},
+  ];
+  let WINS_SUM = 0, WINS_LOADED = false;
+  let manual = [], routine = {date: TODAY, done: []};
+  const lsGet = (k, d) => { try{ const v = JSON.parse(localStorage.getItem(k) || 'null'); return v==null ? d : v; }catch(e){ return d; } };
+  const lsSet = (k, v) => { try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} };
+
+  function loadManual(){ const v = lsGet(LS_MANUAL, []); return Array.isArray(v) ? v.filter(x=>x && +x.amount>0) : []; }
+  function loadRoutine(){
+    const saved = lsGet(LS_ROUTINE, null);
+    if(!saved || saved.date !== TODAY || !Array.isArray(saved.done)) return {date: TODAY, done: []};
+    return {date: TODAY, done: saved.done.slice()};
+  }
+  const manualThisMonth = () => manual.filter(m=>String(m.date||'').slice(0,7) === TODAY.slice(0,7));
+
+  function renderGoal(){
+    const list = manualThisMonth();
+    const manSum = list.reduce((a,m)=>a + (+m.amount||0), 0);
+    const total = WINS_SUM + manSum;
+    const pct = Math.min(100, (total / GOAL) * 100);
+    const pctTxt = pct >= 100 ? '100%' : pct.toFixed(2) + '%';
+    $('#goal-pct').textContent = pctTxt;
+    $('#goal-sum-pct').textContent = pctTxt;
+    $('#goal-fill').style.width = pct + '%';
+    $('#goal-bar').setAttribute('aria-valuenow', String(Math.min(100, Math.round(pct))));
+    $('#goal-wins').textContent = WINS_LOADED ? wonExact(WINS_SUM) : '불러오는 중…';
+    $('#goal-manual').textContent = wonExact(manSum);
+    $('#goal-left').textContent = wonExact(Math.max(0, GOAL - total));
+    const el = $('#goal-list');
+    if(!list.length){
+      el.innerHTML = '<div class="g-empty">직접 기록한 수익이 아직 없습니다. 입금·정산·판매가 생기면 금액을 적어 두세요.</div>';
+      return;
+    }
+    el.innerHTML = list.slice().sort((a,b)=>String(b.date+b.id).localeCompare(String(a.date+a.id))).map(m=>
+      `<div class="g-item"><span class="g-dt">${esc(String(m.date||'').slice(5).replace('-','.'))}</span>`+
+      `<span class="g-mm">${esc(m.memo||'직접 기록')}</span><span class="g-am">${wonExact(m.amount)}</span>`+
+      `<button class="g-del" type="button" data-del="${esc(m.id)}" aria-label="기록 삭제">✕</button></div>`).join('');
+    el.querySelectorAll('.g-del').forEach(b=>b.onclick=()=>{
+      manual = manual.filter(x=>x.id !== b.dataset.del);
+      lsSet(LS_MANUAL, manual);
+      renderGoal();
+    });
+  }
+
+  function renderRoutine(){
+    const done = new Set(routine.done);
+    $('#routine').innerHTML = ROUTINES.map(r=>
+      `<label class="rt"><input type="checkbox" data-rid="${r.id}" ${done.has(r.id)?'checked':''}>`+
+      `<span class="rt-box" aria-hidden="true"></span>`+
+      `<span class="rt-t"><b>${r.no} ${esc(r.t)}</b><small>${esc(r.s)}</small></span></label>`).join('');
+    $('#routine').querySelectorAll('input').forEach(cb=>cb.onchange=()=>{
+      const set = new Set(routine.done);
+      if(cb.checked) set.add(cb.dataset.rid); else set.delete(cb.dataset.rid);
+      routine = {date: TODAY, done: [...set]};
+      lsSet(LS_ROUTINE, routine);
+      renderRoutine();
+    });
+    const n = ROUTINES.filter(r=>done.has(r.id)).length;
+    $('#rout-count').textContent = n + '/' + ROUTINES.length + ' 완료';
+    $('#rout-count').classList.toggle('done', n === ROUTINES.length);
+    $('#goal-sum-rt').textContent = n + '/' + ROUTINES.length;
+  }
+
+  function initGoal(){
+    manual = loadManual();
+    routine = loadRoutine();
+    $('#goal-add').onclick = () => {
+      const amtEl = $('#goal-amt'), memoEl = $('#goal-memo');
+      const amt = Math.round(Number(String(amtEl.value||'').replace(/[^0-9.]/g,'')));
+      if(!amt || !isFinite(amt) || amt <= 0){ amtEl.focus(); return; }
+      manual.push({id: 'm' + Date.now().toString(36) + Math.random().toString(36).slice(2,6), date: TODAY, amount: amt, memo: String(memoEl.value||'').trim().slice(0,24)});
+      lsSet(LS_MANUAL, manual);
+      amtEl.value = ''; memoEl.value = '';
+      renderGoal();
+    };
+    $('#goal-amt').addEventListener('keydown', e=>{ if(e.key==='Enter') $('#goal-add').click(); });
+    $('#goal-memo').addEventListener('keydown', e=>{ if(e.key==='Enter') $('#goal-add').click(); });
+    renderRoutine();
+    renderGoal();
+  }
 
   const inGwangjuSeongnam = i => /경기\s*광주|광주시|성남|분당|판교|위례|하남|용인/.test((i.region||'') + ' ' + (i.title||''));
   const inSeoul = i => /서울|강남|송파|서초|강동|마포|영등포|종로|용산|성동|광진|동대문|중랑|성북|강북|도봉|노원|은평|서대문|양천|강서|구로|금천|동작|관악/.test((i.region||'') + ' ' + (i.title||''));
@@ -426,6 +597,8 @@ footer b{color:var(--ink2)}
     const total = all.length;
     const sum = all.reduce((a,w)=>a+(winValue(w)||0), 0);
     const wait = all.filter(w=>w.status==='수령대기').length;
+    WINS_SUM = sum;
+    renderGoal();
 
     // 상단 요약 카드
     $('#sw-count').textContent = total;
@@ -525,14 +698,18 @@ footer b{color:var(--ink2)}
     $('#rfilters').querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{RFILTER=b.dataset.rf;renderFilters();renderFeed();});
   }
 
+  initGoal();
+
   Promise.all([
     fetch('items.json',{cache:'no-store'}).then(r=>{ if(!r.ok) throw new Error('items.json '+r.status); return r.json(); }),
     fetch('wins.json',{cache:'no-store'}).then(r=> r.ok ? r.json() : {wins:[]}).catch(()=>({wins:[]}))
   ]).then(([d, w])=>{
     DATA = d;
     WINS = Array.isArray(w && w.wins) ? w.wins : [];
+    WINS_LOADED = true;
     renderTracks(); renderChannels(); renderFilters(); renderFeed(); renderSummary(); renderWins();
   }).catch(e=>{
+    WINS_LOADED = true; renderGoal();
     $('#stamp').textContent = '데이터를 불러오지 못했습니다 ('+e.message+')';
     $('#sum-today').textContent = 'items.json 을 같은 폴더에 두면 채워집니다.';
     $('#wins').innerHTML = '<div class="empty">당첨·수령함을 불러오지 못했습니다.</div>';
