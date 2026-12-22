@@ -4,6 +4,56 @@
 (function () {
   'use strict';
 
+  /* ── 무료 유입 측정 훅 (2026-12-22) ─────────────────────────────
+     · 아직 외부 측정 ID(GA4·GoatCounter)는 넣지 않았다 — 계정을 발급하면 index.html 의 TODO: GOATCOUNTER_CODE 자리에 1줄만 넣으면 된다.
+     · 지금 하는 일: ?from= 파라미터를 읽어 localStorage(themoa_from_v1)에 저장하고,
+       공유·층 링크 복사 때 from 값을 그대로 보존한다. */
+  var FROM_KEY = 'themoa_from_v1';
+  var FROM_RE = /^[A-Za-z0-9._-]{1,40}$/;
+  function urlParams() {
+    try { return new URLSearchParams(location.search); } catch (e) { return null; }
+  }
+  function readFrom() {
+    var p = urlParams();
+    var v = p ? String(p.get('from') || '').trim() : '';
+    return FROM_RE.test(v) ? v : '';
+  }
+  function saveFrom() {
+    var v = readFrom();
+    var prev = null;
+    try { prev = JSON.parse(localStorage.getItem(FROM_KEY) || 'null'); } catch (e) {}
+    if (v) {
+      var rec = { from: v, first: (prev && prev.first) || v, ts: new Date().toISOString(), land: location.pathname + (location.hash || '') };
+      try { localStorage.setItem(FROM_KEY, JSON.stringify(rec)); } catch (e) {}
+      return v;
+    }
+    return (prev && prev.from) || '';
+  }
+  var FROM = saveFrom();
+  function track(name, data) {
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+        window.goatcounter.count({
+          path: '/' + name + (data && data.floor ? '/' + data.floor : ''),
+          title: name + (data && data.floor ? ' · ' + data.floor : ''),
+          event: true
+        });
+      } else if (typeof window.gtag === 'function') {
+        window.gtag('event', name, data || {});
+      }
+    } catch (e) {}
+  }
+  /* 공유용 URL — 지금 주소의 쿼리(?from= 등)를 보존하고, 없으면 from=share 를 붙여 공유 유입을 구분한다 */
+  function shareUrl(fid) {
+    var qs = '';
+    try {
+      var params = urlParams() || new URLSearchParams();
+      if (!params.get('from')) params.set('from', 'share');
+      qs = params.toString();
+    } catch (e) { qs = ''; }
+    return location.origin + location.pathname + (qs ? '?' + qs : '') + (fid ? '#f-' + fid : '');
+  }
+
   /* 애드픽은 제휴 네트워크라 몰로 쓰지 않는다 — 실제 판매몰 이름으로 나눠 표시 */
   var MALL_STYLE = {
     '쿠팡':       { color: '#E6332A', emoji: '🛒', short: '쿠팡', mark: '쿠' },
@@ -151,7 +201,7 @@
 
   var FLOOR_MORE = {
     'B1F': [
-      { href: '#f-CP', label: '🚀 쿠팡 특가관 350선 보기', cls: 'solid', jump: 'CP' },
+      { href: '#f-CP', label: '🚀 쿠팡 특가관 {cp}선 보기', cls: 'solid', jump: 'CP' },
       { href: 'https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2F', label: 'CJ더마켓 특가 전체', cls: '' }
     ],
     '1F': [
@@ -159,7 +209,7 @@
       { href: 'https://gift.kakao.com/curator?input_channel_id=19950', label: '카카오 선물하기 큐레이터', cls: '' }
     ],
     '2F': [
-      { href: '#f-MS', label: '🖤 무신사관 시즌오프 13선 보기', cls: 'solid', jump: 'MS' },
+      { href: '#f-MS', label: '🖤 무신사관 시즌오프 {ms}선 보기', cls: 'solid', jump: 'MS' },
       { href: 'https://www.musinsa.com/campaign/mssp_26seasonoff/0', label: '시즌오프 최대 80% + 쿠폰', cls: '' }
     ],
     '3F': [
@@ -188,8 +238,8 @@
       quick: [
         ['budget_10k', '🧾 1만 원 이하 알짜'],
         ['today_end', '⏰ 오늘 끝나는 딜만'],
-        ['cp_hall', '🚀 쿠팡 특가 350선'],
-        ['ms_hall', '🖤 무신사 시즌오프 13선'],
+        ['cp_hall', '🚀 쿠팡 특가 {cp}선'],
+        ['ms_hall', '🖤 무신사 시즌오프 {ms}선'],
         ['free_kit', '📄 돈 안 드는 무료 혜택'],
         ['calc_tip', '🧮 체감가·단가 계산하기']
       ]
@@ -340,9 +390,28 @@
     '4F': '4층 리빙·가전·여행관이에요. <b>세탁기·밥솥</b>부터 겨울 호캉스까지 있어요.',
     '5F': '5층 문화센터예요. <b>무료 워크지</b>·실무 템플릿과 <b>도서 베스트</b>를 모았어요.',
     'EV': '🎪 이벤트홀이에요. 이번 주 <b>세일전·기획전</b>과 <b>할인코드</b>를 한곳에 모았어요.',
-    'CP': '🚀 쿠팡 특가관이에요. <b>골드박스·로켓배송</b> 특가 350선을 매일 아침 새로 받아 진열해요.',
-    'MS': '🖤 무신사관이에요. 무신사 스탠다드 <b>겨울 시즌오프</b> 13선을 골라 봤어요.'
+    'CP': '🚀 쿠팡 특가관이에요. <b>골드박스·로켓배송</b> 특가 {cp}선을 매일 아침 새로 받아 진열해요.',
+    'MS': '🖤 무신사관이에요. 무신사 스탠다드 <b>겨울 시즌오프</b> {ms}선을 골라 봤어요.'
   };
+
+  /* {cp}·{ms}·{count} 자리표시자를 실제 데이터 개수로 채운다 (숫자 표기 통일 · 2026-12-22) */
+  function applyDynamicCounts() {
+    if (!DATA) return;
+    var cp = cpItems().length, ms = msItems().length, n = DATA.items.length;
+    function fx(s) {
+      return String(s == null ? '' : s)
+        .replace(/\{cp\}/g, cp).replace(/\{ms\}/g, ms).replace(/\{count\}/g, n);
+    }
+    Object.keys(LOBBY_LINES).forEach(function (k) { LOBBY_LINES[k] = fx(LOBBY_LINES[k]); });
+    Object.keys(FLOOR_MORE).forEach(function (k) {
+      (FLOOR_MORE[k] || []).forEach(function (m) { if (m.label) m.label = fx(m.label); });
+    });
+    Object.keys(STAFF).forEach(function (k) {
+      var st = STAFF[k];
+      if (st.hello) st.hello = st.hello.map(fx);
+      if (st.quick) st.quick = st.quick.map(function (q) { return [q[0], fx(q[1])]; });
+    });
+  }
 
   var won = new Intl.NumberFormat('ko-KR');
   var state = { q: '', mall: '', sit: '', qmode: '', current: 'lobby', sheetFloor: 'lobby', greet: 0, riding: false, cat: {},
@@ -2098,19 +2167,54 @@
     } else { fallbackCopy(code); }
   }
 
-  /* 내 찜 목록 복사 — 상품명·가격·링크를 한 번에 */
-  function copyWishList() {
-    var all = searchPool().filter(function (it) { return WISH.has(itemId(it)); });
-    if (!all.length) { toast('아직 찜한 상품이 없어요 — 카드 왼쪽 위 ♡를 눌러 담아 보세요'); return; }
-    var lines = ['[더모아 백화점] 내 찜 목록 ' + all.length + '개'];
-    all.forEach(function (it, i) {
-      lines.push((i + 1) + '. ' + it.name + (it.price ? ' — ' + money(it.price) + '원' : '') + ' — ' + it.url);
-    });
-    var text = lines.join('\n');
-    function done() { toast('찜 목록 ' + all.length + '개를 복사했어요'); }
+  function copyText(text, done) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
     } else { fallbackCopy(text); done(); }
+  }
+
+  /* 내 장바구니 친구한테 보내기 — 상품명·가격·링크를 깔끔하게 (2026-12-22) */
+  function wishListText() {
+    var all = searchPool().filter(function (it) { return WISH.has(itemId(it)); });
+    if (!all.length) return null;
+    var lines = ['[더모아 백화점] 내 장바구니 ' + all.length + '개'];
+    all.forEach(function (it, i) {
+      lines.push((i + 1) + '. ' + it.name + (it.price ? ' — ' + money(it.price) + '원' : ''));
+      lines.push('   ' + it.url);
+    });
+    return { count: all.length, text: lines.join('\n') };
+  }
+  function sendWishList() {
+    var wl = wishListText();
+    if (!wl) { toast('아직 장바구니가 비었어요 — 상품 카드의 ♡를 눌러 담아 보세요'); return; }
+    function done() { toast('장바구니 ' + wl.count + '개를 복사했어요 — 카톡에 붙여넣어 친구한테 보내세요'); }
+    track('share_wish', { count: wl.count, from: FROM || 'direct' });
+    if (navigator.share) {
+      navigator.share({ title: '더모아 백화점 내 장바구니 ' + wl.count + '개', text: wl.text })
+        .then(function () { toast('장바구니 ' + wl.count + '개를 공유했어요'); }, function (err) {
+          if (err && err.name === 'AbortError') return;
+          copyText(wl.text, done);
+        });
+    } else { copyText(wl.text, done); }
+  }
+
+  /* 간편 공유하기 — 모바일 navigator.share, 미지원 시 현재 층 링크 복사 (2026-12-22) */
+  function shareNow() {
+    var fid = (state.current && state.current !== 'lobby') ? state.current : '';
+    var url = shareUrl(fid);
+    var label = fid ? (LIFT_LABEL[fid] || fid) : '';
+    var n = DATA ? DATA.items.length : 0;
+    var title = fid ? ('더모아 백화점 · ' + label + ' 오늘의 특가') : ('더모아 백화점 — 층별 ' + n + '선 · 오늘의 특가');
+    var text = fid ? (label + ' — 더모아 백화점에서 오늘 골라 둔 특가를 보세요') : ('더모아 백화점 — 층별 오늘특가 ' + n + '선을 구경해 보세요');
+    track('share', { floor: fid || 'lobby', from: FROM || 'direct' });
+    function copied() { toast('링크 복사됨!'); }
+    if (navigator.share) {
+      navigator.share({ title: title, text: text, url: url })
+        .then(function () { toast('공유 창을 열었어요'); }, function (err) {
+          if (err && err.name === 'AbortError') return;
+          copyText(url, copied);
+        });
+    } else { copyText(url, copied); }
   }
 
   function copyCode(btn) {
@@ -2229,11 +2333,12 @@
       if (cl) {
         e.preventDefault();
         var cf = cl.getAttribute('data-copylink');
-        var curl = location.origin + location.pathname + '#f-' + cf;
+        var curl = shareUrl(cf);
         copyRaw(curl);
+        track('copy_link', { floor: cf, from: FROM || 'direct' });
         cl.classList.add('is-copied');
         setTimeout(function () { cl.classList.remove('is-copied'); }, 1400);
-        toast((LIFT_LABEL[cf] || cf) + ' 층 링크가 복사됐어요');
+        toast((LIFT_LABEL[cf] || cf) + ' 링크가 복사됐어요');
         return;
       }
       var st = e.target.closest('[data-staff]');
@@ -2270,7 +2375,9 @@
       if (go) go.textContent = open ? '접기 ▴' : '펼치기 ▾';
     });
     var wcp = $('wishCopy');
-    if (wcp) wcp.addEventListener('click', function () { copyWishList(); });
+    if (wcp) wcp.addEventListener('click', function () { sendWishList(); });
+    var shb = $('shareBtn');
+    if (shb) shb.addEventListener('click', function () { shareNow(); });
     window.addEventListener('hashchange', function () {
       var hm = (location.hash || '').match(/^#f-([A-Za-z0-9]+)$/);
       if (hm && document.getElementById('f-' + hm[1])) rideTo(hm[1]);
@@ -2407,7 +2514,8 @@
     })
     .then(function (d) {
       DATA = d;
-      document.title = '더모아 백화점 — 층별 ' + d.items.length + '선 · 쿠팡 특가 · 무신사';
+      applyDynamicCounts();
+      document.title = '더모아 백화점 (THE MOA) — 층별 ' + d.items.length + '선 · 쿠팡 특가 ' + cpItems().length + '선 · 무신사 ' + msItems().length + '선';
       var lb = $('lbItems');
       if (lb) lb.textContent = d.items.length;
       var lf = $('lbFloors');

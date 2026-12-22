@@ -1335,8 +1335,14 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
 .benefit.is-feel{background:linear-gradient(135deg,#C98B3F,#9A6420);box-shadow:0 5px 11px -6px rgba(160,110,30,.7)}
 .benefit.is-feel i{background:rgba(255,255,255,.3)}
 
-/* ── 내 찜 목록 복사 칩 ─────────────────────── */
+/* ── 내 장바구니 친구한테 보내기 · 공유하기 칩 (2026-12-22) ── */
 .wish-copy{flex:0 0 auto;min-height:40px;border-style:dashed;border-color:#D9A98A;background:rgba(255,251,244,.85);color:#7A4A2A}
+.share-btn{flex:0 0 auto;min-height:40px;border-style:solid;border-color:#E0C48E;background:linear-gradient(180deg,#FFF8E8,#F7E6C2);color:#6E4D17}
+.share-btn:active{transform:translateY(1px)}
+@media (max-width:400px){
+  .q-bar .sit-chip{font-size:11.5px;padding:6px 8px;gap:2px}
+  .q-bar .wish-copy .sit-emoji{display:none}
+}
 
 /* ── 터치 영역 40px+ : 찜 · 닫기 · 점 ─────────── */
 .wish-btn{width:40px;height:40px;top:9px;left:9px;font-size:18px}
@@ -1357,11 +1363,12 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
 .benefit.is-feel{white-space:nowrap}
 .counter-wrap>.counter{padding-right:54px}
 .counter-price .benefit{white-space:nowrap;font-size:12px;padding:5px 8px}
-/* v21 보정: 빠른 조건 줄 — 라벨·찜 목록 복사 버튼이 윗줄, 칩은 아랫줄 전체 폭 */
+/* v21 보정: 빠른 조건 줄 — 라벨·공유·장바구니 버튼이 윗줄, 칩은 아랫줄 전체 폭 */
 .q-bar{flex-wrap:wrap;align-items:center}
 .q-bar .sit-lab{order:1}
 .q-bar .sit-row{order:3;flex:1 1 100%}
-.q-bar .wish-copy{order:2;margin-left:auto}
+.q-bar .share-btn{order:2;margin-left:auto}
+.q-bar .wish-copy{order:2;margin-left:0}
 /* v21 보정: 이벤트 카드 아래줄 배지가 잘리지 않게 줄바꿈 허용 */
 .ev-track .ev-foot{flex-wrap:wrap;row-gap:4px}
 .ev-track .ev-badge{max-width:100%;white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all;line-height:1.35}
