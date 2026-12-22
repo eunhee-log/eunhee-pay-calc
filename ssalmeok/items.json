@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-23T07:26:04+09:00",
- "generated_at": "2026-12-23T07:26:54+09:00",
+ "updated": "2026-12-23T08:34:14+09:00",
+ "generated_at": "2026-12-23T08:34:21+09:00",
  "tracks": {
   "date": "2026-12-23",
   "note": "은희 님이 원래 하던 일 — 대체되지 않고 매일 돌아가는 기준선. 이 칸은 사라지지 않는다.",
@@ -11956,6 +11956,31 @@
    "is_new": true
   },
   {
+   "id": "job-148831890",
+   "kind": "채용",
+   "title": "[확인필요] 신한카드(원JY) 고객 상담 — 오후 2시 퇴근 10:00~14:00 [재택근무 표기]",
+   "source_site": "알바천국 · 남편 피클 조사",
+   "category": "재택·CS",
+   "region": "재택근무",
+   "pay_text": "월 3,500,000원 이상 (면접·계약 시 안내, 조건 상이 가능)",
+   "pay_krw": 3500000,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "월~금 10:00~14:00(휴게 90분) · 정규직·계약직 6개월~1년(협의) · 학력무관·경력무관 · 모집 20명 · ★확인: 출근 없는 100% 재택인지(근무지 충북 청주 고객센터 표기)·아웃바운드 TM 아님인지·기본급 300만 원 고정급 여부(면접·계약 시 안내) · 실업인정 ○",
+   "est_minutes": 240,
+   "deadline": "2026-12-28",
+   "link": "https://www.alba.co.kr/job/Detail?adid=148831890",
+   "evidence": "https://www.alba.co.kr/job/Detail?adid=148831890",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
    "id": "wevity-gbnviewgp1ix112688",
    "kind": "공모전",
    "title": "그루터기 학습멘토링 같이에듀 7기 대학생 멘토 모집",
@@ -13741,6 +13766,31 @@
    "deadline": "2026-12-29",
    "link": "https://enjoeat.com/campaign/c/18438850",
    "evidence": "https://enjoeat.com/campaign/site/ddok",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "id": "job-naver-30005852",
+   "kind": "채용",
+   "title": "[확인필요] NAVER 스마트스토어 판매자센터 운영 (계약 · 성남 분당 · 급여 미표기)",
+   "source_site": "NAVER Careers · 남편 피클 조사",
+   "category": "CS·사무보조",
+   "region": "경기 남부",
+   "pay_text": "급여 미표기 (회사 내규)",
+   "pay_krw": null,
+   "pay_kind": "급여",
+   "channels": [
+    "출근"
+   ],
+   "condition": "계약직 1년(정규 전환 고려 안 함) · 선택적 근로시간제(주당 근무시간·근무 장소 내부 규정) · 경력무관 · 학력 조건 없음 · 남자는 군필·면제자 · ★확인: 급여(미표기)·주 5일 풀타임 출근 여부·출근·재택 형태 · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "2026-12-29",
+   "link": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005852",
+   "evidence": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005852",
    "applicants": null,
    "openings": null,
    "status": "open",
@@ -19289,6 +19339,56 @@
    "is_new": true
   },
   {
+   "id": "job-55907927",
+   "kind": "채용",
+   "title": "[확인필요] 수안특허법인 지식재산권 관리 담당자 (해외부 · 재택 가능 · 급여 면접 후 결정)",
+   "source_site": "사람인 · 남편 피클 조사",
+   "category": "사무·행정",
+   "region": "서울",
+   "pay_text": "급여 면접 후 결정",
+   "pay_krw": null,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "주 5일(월~금) 09:00~18:00 · 정규직·계약직·파트 · 신입·경력(년수무관) · 학력무관(예정자 가능) · 운전면허 조건 없음 · ★확인: '재택근무 가능'의 범위(완전 재택 여부·출근 일수)·급여(면접 후 결정) · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "2027-01-21",
+   "link": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55907927",
+   "evidence": "https://www.saramin.co.kr/zf_user/jobs/view?rec_idx=55907927",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
+   "id": "job-50578370",
+   "kind": "채용",
+   "title": "[확인필요] 일편농수산 [재택근무] 온라인 MD (식품·농수산물 유통 · 경력 2년↑)",
+   "source_site": "잡코리아 · 남편 피클 조사",
+   "category": "이커머스·MD",
+   "region": "재택근무",
+   "pay_text": "연봉 면접 후 결정",
+   "pay_krw": null,
+   "pay_kind": "급여",
+   "channels": [
+    "재택"
+   ],
+   "condition": "월~금 09:00~18:00 · 정규직(협의) · 경력 2년↑ · 학력무관 · 운전면허 조건 없음 · 모집 1명 · ★확인: '재택근무'가 100% 재택인지(회사 주소 전남광주 광산구)·연봉 수준(면접 후 결정) · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "2027-01-21",
+   "link": "https://www.jobkorea.co.kr/Recruit/GI_Read/50578370",
+   "evidence": "https://www.jobkorea.co.kr/Recruit/GI_Read/50578370",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "is_new": true
+  },
+  {
    "id": "wevity-gbnviewgp1ix112262",
    "kind": "공모전",
    "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
@@ -20527,6 +20627,32 @@
    "status": "open",
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
+   "is_new": true
+  },
+  {
+   "id": "job-kakao-P14622",
+   "kind": "채용",
+   "title": "[확인필요] 카카오메이커스 MD_어시스턴트 (판교 · 완전선택근무제 · 급여 미표기)",
+   "source_site": "카카오 Careers · 남편 피클 조사",
+   "category": "이커머스·MD",
+   "region": "경기 남부",
+   "pay_text": "급여 미표기 (회사 내규)",
+   "pay_krw": null,
+   "pay_kind": "급여",
+   "channels": [
+    "출근",
+    "재택"
+   ],
+   "condition": "어시스턴트 3개월 이상~최대 9개월 · 완전선택근무제(월 총 근무시간 내 시작·종료 자율) · 주 1일 원격근무(리커버리데이 없는 주) · 경력무관 · 학력 조건 없음 · ★확인: 급여(미표기)·주당 실근무 시간·출근 일수(주 1일 원격 외 판교 출근) · 실업인정 ○",
+   "est_minutes": 480,
+   "deadline": "상시모집",
+   "link": "https://careers.kakao.com/jobs/P-14622",
+   "evidence": "https://careers.kakao.com/jobs/P-14622",
+   "applicants": null,
+   "openings": null,
+   "status": "open",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
    "is_new": true
   },
   {
