@@ -535,7 +535,7 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
 .sl-care b{display:inline-block; font-family:'SajuSerif','SajuHanja',serif; font-size:9.5px; font-weight:700; color:#FFF1DC; background:var(--seal); border-radius:3px; padding:0 4px; margin-right:5px; vertical-align:1px}
 
 /* =========================================================
-   v4 — 「정통 명리 사주첩」 리브랜딩 · 2027 월별 흐름(잠금) · 유료 사다리 · 안내 모달
+   v4 — 「정통 명리 사주첩」 리브랜딩 · 2027 월별 흐름(잠금) · 정밀 리포트 접힘 안내
    ========================================================= */
 .in-pos{
   display:inline-block; margin:8px auto 0; max-width:330px;
@@ -680,32 +680,35 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
 .input .prev-t{margin-bottom:4px}
 .input .trust{margin-bottom:5px}
 .input .fine{margin-top:5px}
+/* ---------- 만든 곳 바닥글 · 정밀 리포트 접힘 안내 ---------- */
+.foot-credit{
+  display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:2px 10px;
+  margin-top:16px; padding-top:10px; border-top:1px solid rgba(169,131,74,.28);
+  font-size:10.5px; font-weight:600; line-height:1.6; color:var(--muted); letter-spacing:-.01em; text-align:center;
+}
+.foot-credit a{color:var(--gold-2); text-decoration:none; border-bottom:1px solid rgba(169,131,74,.4)}
+.m27-more{margin-top:10px; border-top:1px dashed rgba(169,131,74,.32); padding-top:9px}
+.m27-more > summary{
+  cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:6px;
+  font-size:11.5px; font-weight:700; color:var(--muted); letter-spacing:-.01em;
+}
+.m27-more > summary::-webkit-details-marker{display:none}
+.m27-more > summary::after{content:"▾"; font-size:10px; color:var(--gold-2); transition:transform .15s}
+.m27-more[open] > summary::after{transform:rotate(180deg)}
+.m27-more-note{font-size:10.5px; line-height:1.5; color:var(--muted); font-weight:600; margin:8px 0 0}
 </style>
 </head>
 <body>
 <div class="app">
   <main id="screen" class="screen"></main>
+  <footer class="foot-credit" aria-label="만든 곳">
+    <span>만든 곳: 은희로그</span>
+    <a href="https://www.instagram.com/eunhee_log/" target="_blank" rel="noopener">Instagram @eunhee_log</a>
+    <a href="https://litt.ly/eunhee_log" target="_blank" rel="noopener">모아보기 litt.ly/eunhee_log</a>
+  </footer>
 </div>
 <div id="ad-slot" aria-hidden="true"></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
-<div id="pay-modal" class="pay-modal" hidden>
-  <div class="pm-back" data-close="1"></div>
-  <div class="pm-sheet" role="dialog" aria-modal="true" aria-labelledby="pm-title" aria-describedby="pm-desc">
-    <button type="button" class="pm-x" data-close="1" aria-label="닫기">×</button>
-    <p class="pm-kick">정통 명리 사주첩 · 유료 정밀 리포트</p>
-    <h2 class="pm-title" id="pm-title">오픈 준비 중</h2>
-    <p class="pm-tier" id="pm-tier"></p>
-    <p class="pm-desc" id="pm-desc">결제는 아직 열려 있지 않아요. 판매 채널(크몽) 연결 예정 — 곧 열리면 아래 <b>사주 결과 코드</b>를 남겨 주시면 생년월일시를 다시 적지 않아도 돼요.</p>
-    <div class="pm-code">
-      <p class="pm-code-k">내 사주 결과 코드</p>
-      <code class="pm-code-v" id="saju-code">—</code>
-      <p class="pm-code-line" id="saju-code-line"></p>
-    </div>
-    <p class="pm-code-s">코드에는 생년월일시가 담겨 있으니 타인과 공유하지 마세요. 이 화면은 어떤 결제 정보도 받지 않아요.</p>
-    <button type="button" class="pm-copy" id="code-copy">내 사주 결과 코드 복사하기</button>
-    <button type="button" class="pm-close" data-close="1">닫기</button>
-  </div>
-</div>
 <script>
 (function () {
   "use strict";
@@ -1584,7 +1587,6 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
   var screen = document.getElementById("screen");
   var toastEl = document.getElementById("toast");
   var toastTimer = null;
-  var payModal = document.getElementById("pay-modal");
 
   function toast(msg) {
     toastEl.textContent = msg;
@@ -2007,14 +2009,8 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
   }
 
   /* =========================================================
-     4.5 유료 리포트 — 2027 월별 잠금 카드 · 3단 가격 사다리 · 결과 코드
-     (가짜 결제 없음: 버튼 → 오픈 준비 모달 → 내 사주 결과 코드 복사)
+     4.5 정밀 PDF 리포트 안내(접힘) · 2027 월별 미리보기 · 결과 코드
      ========================================================= */
-  var PAY_TIERS = {
-    starter: { name: "2027 우리 집 돈 붙는 달 · 큰 지출 주의 달", price: "2,900원" },
-    full:    { name: "워킹맘·가정 실전 신년 사주", price: "9,900원" },
-    family:  { name: "우리 집 1년 가족 명리 세트", price: "24,900원" }
-  };
 
   function hash4(str) {
     var h = 2166136261;
@@ -2063,8 +2059,12 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
           '<span class="m27-meter-track"><span class="m27-meter-fill" style="width:' + pct + '%"></span></span>' +
           '<b>' + pct + ' / 100</b></div>' +
       '</div>' +
-      '<p class="m27-lock-h">나머지 11개 달<em>🔒 잠긴 달 · 정밀 리포트에서 전체 공개</em></p>' +
-      '<div class="m27-lock-list">';
+      '<p class="m27-foot-note">1월은 辛丑月로 丙午년의 마지막 달이에요. 절기는 양력으로 매달 4~8일경 바뀌어요.</p>' +
+      '<details class="m27-more">' +
+        '<summary>정밀 PDF 리포트는 추후 안내 예정</summary>' +
+        '<p class="m27-more-note">나머지 11개 달의 십성·실행 조언·주의점은 정밀 PDF 리포트에서 다룰 예정이에요.</p>' +
+        '<p class="m27-lock-h">나머지 11개 달 미리보기</p>' +
+        '<div class="m27-lock-list">';
     for (var i = 0; i < M27.months.length; i++) {
       if (i === M27.bestIdx) continue;
       var x = M27.months[i];
@@ -2077,48 +2077,9 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
       '</div>';
     }
     h += '</div>' +
-      '<p class="m27-foot-note">1월은 辛丑月로 丙午년의 마지막 달이에요. 절기는 양력으로 매달 4~8일경 바뀌어요.</p>' +
-      '<div class="m27-unlock">' +
-        '<p class="m27-unlock-t">정밀 리포트 · 2027년 열두 달 전체 열기</p>' +
-        '<p class="m27-unlock-s">잠긴 11개 달의 십성·실행 조언·주의점과 월별 가정·재물 체크리스트를 모두 담았어요.</p>' +
-        '<button type="button" class="m27-unlock-btn" data-pay="full">열두 달 전체 보기 · 9,900원</button>' +
-      '</div>' +
+      '</details>' +
     '</div>';
     return h;
-  }
-
-  function payCard() {
-    return '<div class="card pay" id="pay-card">' +
-      '<div class="sec-h"><span class="seal">유료</span><h3 class="sec-title">정밀 리포트 · 가격 안내</h3><span class="tag-lite">1회 결제</span></div>' +
-      '<p class="pay-lead">기본 풀이는 무료예요. 2027년 열두 달과 가정·재물 실행 조언은 아래 세 단계로 이어져요.</p>' +
-      '<div class="pay-terms">1회 결제 · 정기결제 아님 · 맛보기 결제 시 본편 차액 공제</div>' +
-
-      '<div class="pay-tier">' +
-        '<div class="pt-head"><span class="pt-badge">맛보기</span><p class="pt-price"><b>2,900</b>원</p></div>' +
-        '<p class="pt-name">2027 우리 집 돈 붙는 달 · 큰 지출 주의 달</p>' +
-        '<p class="pt-desc">가장 좋은 달·조심할 달 2장 + 왜 그런지 한 줄 근거</p>' +
-        '<button type="button" class="pt-btn" data-pay="starter">맛보기 신청하기</button>' +
-      '</div>' +
-
-      '<div class="pay-tier pop">' +
-        '<div class="pt-head"><span class="pt-badge pop">인기</span><p class="pt-price"><b>9,900</b>원</p></div>' +
-        '<p class="pt-name">워킹맘·가정 실전 신년 사주</p>' +
-        '<p class="pt-desc">복직·이직·부업·육아·가정지출 + 2027년 열두 달 전체</p>' +
-        '<button type="button" class="pt-btn pop" data-pay="full">본편 신청하기</button>' +
-      '</div>' +
-
-      '<div class="pay-tier best">' +
-        '<div class="pt-head"><span class="pt-badge best">패키지</span><p class="pt-price"><s>정가 35,700원</s><b>24,900</b>원</p></div>' +
-        '<p class="pt-name">우리 집 1년 가족 명리 세트</p>' +
-        '<p class="pt-desc">본인 정밀 사주 + 부부 재물·역할 합 교차표 + 우리 아이 기질 1장 카드(인쇄용 PDF)</p>' +
-        '<button type="button" class="pt-btn" data-pay="family">패키지 신청하기</button>' +
-      '</div>' +
-
-      '<p class="pay-note">· 맛보기(2,900원)를 결제하시면 본편(9,900원)은 차액 <b>7,000원</b>만 내면 돼요.</p>' +
-      '<p class="pay-note">· 세 가격 모두 <b>1회 결제</b>이며 정기결제·자동결제가 아니에요.</p>' +
-      '<p class="pay-note">· 지금은 결제가 열려 있지 않아요. 신청 버튼을 누르면 <b>오픈 준비 중</b> 안내와 함께 내 사주 결과 코드를 복사할 수 있어요.</p>' +
-      '<p class="pay-note">· 어떤 결제 정보(카드·계좌)도 이 화면에서 받지 않아요.</p>' +
-    '</div>';
   }
 
   function renderResult(inp) {
@@ -2248,7 +2209,6 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
 
         '<div class="anchor" id="sec-2027"></div>' +
         m27Card(s, A, M27) +
-        payCard() +
 
         '<div class="anchor" id="sec-fall"></div>' +
         sinsalCard(A) +
@@ -2324,11 +2284,6 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
     document.getElementById("again").addEventListener("click", function () {
       if (jumpScroll) { window.removeEventListener("scroll", jumpScroll); jumpScroll = null; }
       renderInput();
-    });
-
-    /* 유료 리포트 버튼 — 가짜 결제 없이 오픈 준비 모달 + 결과 코드 복사 */
-    Array.prototype.forEach.call(document.querySelectorAll("[data-pay]"), function (b) {
-      b.addEventListener("click", function () { openPayModal(b.getAttribute("data-pay")); });
     });
 
     /* 빠른 점프 탭 + 현재 위치 표시 */
@@ -2446,7 +2401,7 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
     out.push("  주의 · " + M27_READ[c.M27.best.hookGrp].care);
     c.M27.months.forEach(function (m) {
       if (m.m === c.M27.best.m) return;
-      out.push("· " + m.m + "월 " + m.gz + " — 잠금(정밀 리포트) · " + m.hook);
+      out.push("· " + m.m + "월 " + m.gz + " — 미리보기 · " + m.hook);
     });
     out.push("");
 
@@ -2510,32 +2465,6 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
       try { document.execCommand("copy"); done(); } catch (e) { toast("복사가 안 됐어요. 길게 눌러 복사해 주세요"); }
       document.body.removeChild(ta);
     }
-  }
-
-  /* ---------- 유료 리포트 안내 모달 ---------- */
-  function openPayModal(key) {
-    if (!payModal) return;
-    var t = PAY_TIERS[key] || PAY_TIERS.full;
-    document.getElementById("pm-tier").textContent = t.name + " · " + t.price;
-    document.getElementById("saju-code").textContent = last ? makeResultCode(last) : "—";
-    document.getElementById("saju-code-line").textContent = last ? resultCodeLine(last) : "";
-    payModal.hidden = false;
-    var cp = document.getElementById("code-copy");
-    if (cp) cp.focus();
-  }
-  function closePayModal() { if (payModal) payModal.hidden = true; }
-  if (payModal) {
-    payModal.addEventListener("click", function (ev) {
-      if (ev.target.closest("[data-close]")) closePayModal();
-    });
-    var codeCopyBtn = document.getElementById("code-copy");
-    if (codeCopyBtn) codeCopyBtn.addEventListener("click", function () {
-      var code = document.getElementById("saju-code").textContent;
-      if (code && code !== "—") copyText(code, "사주 결과 코드를 복사했어요");
-    });
-    document.addEventListener("keydown", function (ev) {
-      if (ev.key === "Escape" && !payModal.hidden) closePayModal();
-    });
   }
 
   /* 첫 화면 */
