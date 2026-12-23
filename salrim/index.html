@@ -854,7 +854,7 @@ details.more[open] summary::after{content:"▴"}
     }).join('');
     var cnt = selectedScanList().length;
     var html = cnt ? (cnt + '개 고름 · 아래에서 오늘의 집밥을 골라요') : '0개 고름 · 재료를 1개 이상 골라 주세요';
-    if (cnt) html += '<button type="button" class="scan-reset" id="scanReset">고른 재료 비우기</button>';
+    if (cnt) html += ' <button type="button" class="scan-reset" id="scanReset">고른 재료 비우기</button>';
     $('scanCount').innerHTML = html;
   }
 
