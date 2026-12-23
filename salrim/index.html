@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>살림 앱 — 재료 하나, 다섯 끼.</title>
 <link rel="canonical" href="https://eunhee-log.github.io/eunhee-pay-calc/salrim/">
-<meta name="description" content="요리 자신 없어도 괜찮아요. 냉장고에 남은 재료 하나만 고르면, 쉬운 다섯 끼랑 끼니마다 씻을 그릇 개수, 초간단 만드는 과정까지 한 번에 짜드려요.">
+<meta name="description" content="요리 자신 없어도 괜찮아요. 냉장고에 남은 재료 하나로 쉬운 다섯 끼를 짜고, 냉털 한 그릇·냉장고 스캔 집밥 추천·만능 그릇과 듀얼팬·야매소스와 대체재료까지 한 번에 챙겨요.">
 <meta name="theme-color" content="#143D28">
 <meta property="og:type" content="website">
 <meta property="og:title" content="재료 하나, 다섯 끼. — 설거지 싫은 사람을 위한 살림 앱">
@@ -256,6 +256,185 @@ a{color:inherit}
 }
 .toast.show{opacity:1; transform:translate(-50%, 0)}
 
+
+/* ── 확장: 빠른 이동 · 냉털 · 냉장고 스캔 · 만능그릇 · 야매소스 ── */
+.quick-nav{display:flex; gap:8px; overflow-x:auto; padding:14px 0 0; scrollbar-width:none; -ms-overflow-style:none}
+.quick-nav::-webkit-scrollbar{display:none}
+.quick-nav a{
+  flex:0 0 auto; display:inline-flex; align-items:center; min-height:40px; padding:0 14px; border-radius:999px;
+  background:#fff; border:1px solid var(--line); color:var(--green-700); font-size:13px; font-weight:800;
+  text-decoration:none; white-space:nowrap; letter-spacing:-.02em;
+}
+.quick-nav a:active{background:var(--green-soft)}
+
+.sub-title{margin:22px 0 0; font-size:17px; font-weight:900; letter-spacing:-.025em; line-height:1.35}
+.visually-hidden{position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0}
+
+/* 냉털 모드 */
+.nt-chips{display:flex; gap:8px; overflow-x:auto; padding:14px 0 2px; scrollbar-width:none; -ms-overflow-style:none}
+.nt-chips::-webkit-scrollbar{display:none}
+.nt-chip{
+  flex:0 0 auto; appearance:none; border:1px solid var(--line); background:#fff; color:#57615A;
+  border-radius:999px; min-height:40px; padding:0 14px; font-size:13px; font-weight:700; cursor:pointer; white-space:nowrap;
+}
+.nt-chip.active{background:var(--green-800); border-color:var(--green-800); color:#fff}
+#sauceChips .nt-chip{padding:0 11px; font-size:12.5px}
+.nt-list{display:flex; flex-direction:column; gap:12px; margin-top:12px}
+.nt-card{background:#fff; border:1px solid var(--line); border-radius:20px; padding:16px; box-shadow:0 1px 2px rgba(20,50,32,.03)}
+.nt-top{display:flex; align-items:center; gap:8px; flex-wrap:wrap}
+.nt-kind{
+  display:inline-flex; align-items:center; border-radius:999px; background:var(--green-tint); color:var(--green-700);
+  padding:4px 9px; font-size:11.5px; font-weight:800; letter-spacing:-.01em; white-space:nowrap;
+}
+.nt-name{margin:0; font-size:18.5px; font-weight:900; letter-spacing:-.025em; line-height:1.3}
+.nt-combo{margin:10px 0 0; font-size:13.5px; line-height:1.55; color:#4B564D}
+.nt-combo strong{color:var(--ink); font-weight:800; margin-right:6px}
+.nt-combo .plus{color:var(--faint)}
+details.more{margin-top:11px}
+details.more summary{
+  cursor:pointer; min-height:42px; display:flex; align-items:center; justify-content:space-between;
+  list-style:none; border-radius:12px; background:#F4F2E9; color:#1D3E2C; padding:10px 13px;
+  font-size:13.5px; font-weight:800; letter-spacing:-.01em;
+}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::after{content:"▾"; font-size:13px; color:#5C7A66; margin-left:8px}
+details.more[open] summary::after{content:"▴"}
+.recipe-steps{margin:10px 0 0; padding:0; list-style:none; display:flex; flex-direction:column; gap:8px}
+.recipe-steps li{display:flex; gap:8px; align-items:flex-start; font-size:14px; line-height:1.55; color:#2A362E}
+.recipe-steps li::before{
+  content:""; flex:0 0 auto; width:6px; height:6px; border-radius:50%;
+  background:var(--green-600); margin-top:8px;
+}
+.two-tone{margin-top:11px; border-radius:12px; background:#FFF7EC; padding:10px 12px; font-size:12.5px; line-height:1.55; color:#6A4F12}
+.two-tone .tt-title{display:block; font-weight:900; color:#8A5A14; font-size:12px; margin-bottom:4px; letter-spacing:-.01em}
+.two-tone .tt-line{margin:3px 0 0}
+.two-tone .tt-line b{font-weight:900; margin-right:3px}
+.nt-actions{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px}
+.yt-btn{
+  display:inline-flex; align-items:center; gap:5px; min-height:40px; padding:0 13px; border-radius:999px;
+  border:1px solid #F0C4BB; background:#FFF6F4; color:#B23A26; font-size:12.5px; font-weight:800;
+  text-decoration:none; white-space:nowrap; letter-spacing:-.02em;
+}
+.yt-btn:active{background:#FDEBE7}
+
+/* 냉장고 스캔 */
+.photo-box{margin-top:14px; background:#fff; border:1px solid var(--line); border-radius:20px; padding:14px}
+.photo-actions{display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+.photo-btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:48px; padding:0 16px;
+  border-radius:14px; background:var(--green-800); color:#fff; font-size:14px; font-weight:800; cursor:pointer;
+  letter-spacing:-.01em; text-align:center;
+}
+.photo-btn:active{background:var(--green-900)}
+.photo-clear{
+  appearance:none; min-height:48px; padding:0 14px; border-radius:14px; border:1px solid var(--line);
+  background:#fff; color:var(--muted); font-size:13px; font-weight:800; cursor:pointer;
+}
+.photo-note{margin:9px 2px 0; font-size:12px; color:var(--faint); line-height:1.5}
+.photo-preview{margin-top:12px; border-radius:14px; overflow:hidden; border:1px solid var(--line); background:#F7F5EC}
+.photo-preview img{display:block; width:100%; max-height:340px; object-fit:cover}
+.scan-chips{display:flex; flex-wrap:wrap; gap:7px; margin-top:10px}
+.scan-chip{
+  appearance:none; border:1px solid var(--line); background:#fff; color:#57615A; border-radius:999px;
+  min-height:38px; padding:0 12px; font-size:13px; font-weight:700; cursor:pointer; white-space:nowrap;
+}
+.scan-chip.on{background:var(--green-700); border-color:var(--green-700); color:#fff}
+.scan-count{margin:10px 2px 0; font-size:12.5px; font-weight:700; color:var(--muted)}
+.scan-reset{
+  appearance:none; border:0; background:transparent; color:var(--coral); font-size:12.5px; font-weight:800;
+  text-decoration:underline; cursor:pointer; padding:6px 2px; margin-left:4px;
+}
+.home-group{margin-top:16px}
+.home-group-title{margin:0; font-size:16px; font-weight:900; letter-spacing:-.02em}
+.home-list{display:flex; flex-direction:column; gap:10px; margin-top:8px}
+.home-card{background:#fff; border:1px solid var(--line); border-radius:18px; padding:14px}
+.home-top{display:flex; align-items:baseline; gap:8px; flex-wrap:wrap}
+.home-name{margin:0; font-size:17px; font-weight:900; letter-spacing:-.025em; line-height:1.3}
+.home-hit{margin-left:auto; font-size:11.5px; font-weight:800; color:var(--green-700); white-space:nowrap}
+.home-need{margin:9px 0 0; font-size:13px; line-height:1.5; color:#4B564D}
+.home-need strong{font-weight:800; color:var(--ink); margin-right:5px}
+.home-need .miss{color:#B23A26; font-weight:800}
+.home-empty{margin:12px 0 0; padding:20px 14px; border:1px dashed var(--line); border-radius:16px; background:#fff; font-size:13.5px; line-height:1.6; color:var(--muted); text-align:center}
+.buy-box{margin-top:16px; background:#fff; border:1px solid var(--line); border-radius:18px; padding:14px}
+.buy-title{margin:0; font-size:15.5px; font-weight:900; letter-spacing:-.02em}
+.buy-sub{margin:5px 2px 0; font-size:12px; color:var(--faint); line-height:1.5}
+.buy-list{display:flex; flex-direction:column; gap:2px; margin-top:8px}
+.buy-item{display:flex; align-items:center; gap:8px; min-height:42px; border-bottom:1px solid var(--line-soft); font-size:14px; font-weight:700; color:var(--ink)}
+.buy-item:last-child{border-bottom:0}
+.buy-item input{width:20px; height:20px; accent-color:var(--green-700); flex:0 0 auto}
+.buy-item span{flex:1; min-width:0}
+.buy-item input:checked + .buy-lbl{color:var(--faint); text-decoration:line-through}
+.buy-lbl{flex:1; min-width:0; padding:10px 0; cursor:pointer}
+.buy-go{
+  flex:0 0 auto; font-size:11.5px; font-weight:800; color:var(--green-700); text-decoration:none;
+  border:1px solid #C9D8C4; border-radius:999px; padding:5px 9px; white-space:nowrap;
+}
+.ai-box{margin-top:16px; background:#F1F7EE; border:1px solid #CFE0C8; border-radius:18px; padding:14px}
+.ai-title{margin:0; font-size:15.5px; font-weight:900; letter-spacing:-.02em}
+.ai-desc{margin:6px 0 0; font-size:12.5px; line-height:1.6; color:#3F5145}
+.ai-btn{
+  appearance:none; margin-top:10px; width:100%; min-height:48px; padding:8px 12px; border:0; border-radius:14px;
+  background:var(--green-700); color:#fff; font-size:13.5px; font-weight:800; line-height:1.35; cursor:pointer; letter-spacing:-.015em;
+}
+.ai-btn:active{background:var(--green-800)}
+
+/* 만능 그릇 · 듀얼팬 */
+.bowl-list{display:flex; flex-direction:column; gap:12px; margin-top:14px}
+.bowl-card{
+  display:flex; gap:12px; background:#fff; border:1px solid var(--line); border-radius:20px; padding:12px;
+  box-shadow:0 1px 2px rgba(20,50,32,.03);
+}
+.bowl-img{flex:0 0 92px; width:92px; height:92px; border-radius:14px; overflow:hidden; background:#F4F2E9; border:1px solid var(--line-soft)}
+.bowl-img img{width:100%; height:100%; object-fit:cover; display:block}
+.bowl-info{flex:1; min-width:0}
+.bowl-badge{display:inline-flex; align-items:center; border-radius:999px; background:var(--green-tint); color:var(--green-700); padding:3px 8px; font-size:11px; font-weight:800; white-space:nowrap}
+.bowl-name{margin:5px 0 0; font-size:14.5px; font-weight:800; line-height:1.38; letter-spacing:-.02em}
+.bowl-price{margin:3px 0 0; font-size:13.5px; font-weight:900; color:var(--coral)}
+.bowl-use{margin:6px 0 0; font-size:12.5px; line-height:1.5; color:#4B564D}
+.bowl-use strong{font-weight:800; color:var(--ink); margin-right:4px}
+.bowl-safe{display:flex; flex-wrap:wrap; gap:5px; margin-top:6px}
+.safe-chip{display:inline-flex; align-items:center; font-size:11px; font-weight:800; border-radius:7px; padding:3px 7px; background:var(--green-soft); color:#245339}
+.safe-chip.no{background:#FBF1E4; color:#8A5A14}
+.bowl-reason{margin:6px 0 0; font-size:12.5px; line-height:1.5; color:var(--muted)}
+.bowl-reason b{color:var(--ink); font-weight:800; margin-right:3px}
+.bowl-link{
+  display:inline-flex; align-items:center; gap:4px; margin-top:9px; min-height:38px; padding:0 13px;
+  border-radius:999px; border:1px solid #C9D8C4; background:#fff; color:var(--green-700);
+  font-size:12.5px; font-weight:800; text-decoration:none; white-space:nowrap;
+}
+.bowl-link:active{background:var(--green-soft)}
+
+/* 야매소스 · 대체재료 */
+.sauce-tools{display:flex; gap:8px; margin-top:14px}
+.sauce-search{
+  flex:1; min-width:0; height:46px; border:1.5px solid var(--line); border-radius:12px; padding:0 12px;
+  font-size:14.5px; color:var(--ink); background:#FBFAF6; outline:none; font-family:inherit;
+}
+.sauce-search:focus{border-color:var(--green-700); box-shadow:0 0 0 3px rgba(29,92,58,.14); background:#fff}
+.sauce-grid{display:flex; flex-direction:column; gap:10px; margin-top:10px}
+.swap-card{background:#fff; border:1px solid var(--line); border-radius:16px; padding:13px 14px}
+.swap-top{display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-size:14px; font-weight:900; line-height:1.4}
+.swap-need{color:var(--ink)}
+.swap-arrow{color:var(--faint); font-weight:800}
+.swap-have{color:var(--green-700)}
+.swap-tip{margin:6px 0 0; font-size:12.5px; line-height:1.5; color:var(--muted)}
+.sauce-card{background:#fff; border:1px solid var(--line); border-radius:16px; padding:14px}
+.sauce-name{margin:0; font-size:16.5px; font-weight:900; letter-spacing:-.025em; line-height:1.3}
+.sauce-ratio{margin:9px 0 0; border-radius:10px; background:#F7F5EC; border:1px dashed #DAD5C2; padding:9px 11px; font-size:13.5px; font-weight:800; line-height:1.5; color:#1E2A22}
+.sauce-use{margin:7px 0 0; font-size:13px; line-height:1.5; color:#4B564D}
+.sauce-use strong{font-weight:800; color:var(--ink); margin-right:4px}
+.sauce-tip{margin:5px 0 0; font-size:12.5px; line-height:1.5; color:var(--muted)}
+.sauce-baby{margin:7px 0 0; border-radius:10px; background:#EAF3EE; padding:8px 10px; font-size:12.5px; line-height:1.5; color:#23513A}
+.sauce-baby b{font-weight:900}
+.tt-card{background:#fff; border:1px solid var(--line); border-radius:16px; padding:14px}
+.tt-name{margin:0; font-size:16.5px; font-weight:900; letter-spacing:-.025em; line-height:1.3}
+.tt-flow{margin:6px 2px 0; font-size:12px; font-weight:700; color:var(--muted); line-height:1.5}
+.tt-base{margin:9px 0 0; border-radius:10px; background:#F7F5EC; padding:9px 11px; font-size:13px; line-height:1.5; color:#2A362E}
+.tt-base b,.tt-kid b,.tt-mom b{font-weight:900; margin-right:4px}
+.tt-row{display:grid; grid-template-columns:1fr; gap:7px; margin-top:7px}
+.tt-kid{border-radius:10px; background:#EAF3EE; padding:8px 10px; font-size:13px; line-height:1.5; color:#23513A}
+.tt-mom{border-radius:10px; background:#FFF0EA; padding:8px 10px; font-size:13px; line-height:1.5; color:#8C321C}
+
 :focus-visible{outline:2.5px solid #2A6E49; outline-offset:2px}
 @media (max-width:370px){
   .bar-stats{gap:8px}
@@ -286,6 +465,14 @@ a{color:inherit}
 </header>
 
 <main class="main">
+
+  <nav class="quick-nav" aria-label="빠른 이동">
+    <a href="#naengteolSec">🧊 냉털 모드</a>
+    <a href="#scanSec">📸 냉장고 스캔</a>
+    <a href="#bowlSec">🍽️ 만능 그릇·듀얼팬</a>
+    <a href="#sauceSec">🥄 야매소스·대체재료</a>
+  </nav>
+
 
   <section class="mode-card" aria-label="모드 선택">
     <div class="mode-switch" role="tablist" aria-label="요리 모드">
@@ -336,6 +523,77 @@ a{color:inherit}
     <div class="shop-list" id="shopList"></div>
     <p class="shop-opt" id="shopOpt" hidden></p>
     <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </section>
+
+
+  <section class="sec" id="naengteolSec" aria-labelledby="ntTitle">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">4</span>
+      <h2 class="sec-title" id="ntTitle">🧊 냉털 모드</h2>
+    </div>
+    <p class="sec-lead">애매하게 남은 자투리 1~2가지로 한 그릇·한 팬(냄비 포함)에 끝내는 메뉴만 모았어요. 조리시간과 설거지 그릇 수를 보고 바로 골라요.</p>
+    <div class="nt-chips" id="ntChips" role="group" aria-label="냉털 메뉴 종류"></div>
+    <div class="nt-list" id="ntList"></div>
+  </section>
+
+  <section class="sec" id="scanSec" aria-labelledby="scanTitle">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">5</span>
+      <h2 class="sec-title" id="scanTitle">🏠 집밥 추천 · 📸 냉장고 스캔</h2>
+    </div>
+    <p class="sec-lead">냉장고 사진을 찍어 두고, 사진을 보면서 남은 재료를 톡톡 눌러요. 고른 재료로 오늘의 집밥 메뉴와 부족한 재료만 바로 뽑아드려요.</p>
+
+    <div class="photo-box">
+      <div class="photo-actions">
+        <input type="file" id="fridgePhoto" class="visually-hidden" accept="image/*" capture="environment">
+        <label for="fridgePhoto" class="photo-btn">📸 냉장고 사진 찍기 / 올리기</label>
+        <button type="button" class="photo-clear" id="photoClear" hidden>사진 지우기</button>
+      </div>
+      <p class="photo-note">사진은 이 기기 안에서 미리보기만 해요. 서버로 올리지 않아요.</p>
+      <div class="photo-preview" id="photoPreview" hidden><img id="photoImg" alt="냉장고 사진 미리보기"></div>
+    </div>
+
+    <h3 class="sub-title">남은 재료 톡톡 고르기</h3>
+    <div class="scan-chips" id="scanChips" role="group" aria-label="남은 재료 선택"></div>
+    <p class="scan-count" id="scanCount">0개 고름 · 재료를 1개 이상 골라 주세요</p>
+
+    <div id="homeResults"></div>
+
+    <div class="ai-box">
+      <p class="ai-title">🤖 사진 속 재료까지 자동으로?</p>
+      <p class="ai-desc">이 페이지는 사진을 분석하지 않아요. 찍은 사진과 아래 프롬프트를 ChatGPT·제미나이·피클에 함께 붙여넣으면 재료 추출부터 15분 집밥 레시피 3종까지 받을 수 있어요.</p>
+      <button type="button" class="ai-btn" id="aiPromptBtn">🤖 사진 들고 AI에게 물어보기 (프롬프트 복사)</button>
+    </div>
+  </section>
+
+  <section class="sec" id="bowlSec" aria-labelledby="bowlTitle">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">6</span>
+      <h2 class="sec-title" id="bowlTitle">🍽️ 만능 그릇 · 듀얼팬 추천</h2>
+    </div>
+    <p class="sec-lead">하나로 여러 음식을 담아 설거지와 수납을 줄이는 그릇이에요. 국·밥·파스타·샐러드가 한 볼에, 밥·국·반찬이 한 판에 끝나요.</p>
+    <p class="sec-note">전자레인지·오븐·식세기 사용 가능 여부는 상품명에 표기된 것만 적었어요. 자세한 건 상품 페이지에서 확인해 주세요. 가격은 2026-12-23 기준이며 바뀔 수 있어요.</p>
+    <div class="bowl-list" id="bowlList"></div>
+
+    <h3 class="sub-title" id="panTitle">🍳 한 팬 두 맛엔 듀얼팬 · 나눔팬</h3>
+    <p class="sec-lead">칸마다 따로 볶아서 한쪽은 아이 순한맛, 한쪽은 엄마 매콤한맛. 조리는 한 번, 씻을 팬은 하나예요.</p>
+    <div class="bowl-list" id="panList"></div>
+
+    <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+  </section>
+
+  <section class="sec" id="sauceSec" aria-labelledby="sauceTitle">
+    <div class="sec-head">
+      <span class="sec-num" aria-hidden="true">7</span>
+      <h2 class="sec-title" id="sauceTitle">🥄 야매소스 · 대체재료</h2>
+    </div>
+    <p class="sec-lead">재료가 없을 때는 1:1로 바꿔 쓰고, 30초 만능 소스는 숟가락 비율만 기억해요. 한 팬으로 조리한 뒤 아이 몫을 먼저 덜어 두 가지 맛으로 내는 법도 함께!</p>
+    <div class="sauce-tools">
+      <input type="search" id="sauceSearch" class="sauce-search" placeholder="예: 굴소스, 버터, 비빔장, 떡볶이" aria-label="야매소스·대체재료 검색" autocomplete="off">
+    </div>
+    <div class="nt-chips" id="sauceChips" role="group" aria-label="소스 분류"></div>
+    <p class="scan-count" id="sauceCount"></p>
+    <div class="sauce-grid" id="sauceList"></div>
   </section>
 
   <footer class="foot">
@@ -412,7 +670,553 @@ a{color:inherit}
   var ICON_CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>';
   var CIRCLED = ['①', '②', '③', '④', '⑤', '⑥'];
 
-  var state = { mode: 'mom', cat: '전체', selectedId: 'baechu', custom: null, open: { 0: true } };
+  var state = { mode: 'mom', cat: '전체', selectedId: 'baechu', custom: null, open: { 0: true }, ntKind: '전체', scanSel: {}, photoUrl: null, sauceTab: '전체', sauceQuery: '' };
+
+  /* ===== 확장 기능: 냉털 · 집밥추천/냉장고스캔 · 만능그릇·듀얼팬 · 야매소스 ===== */
+  var YT_SEARCH = 'https://www.youtube.com/results?search_query=';
+  function ytSearch(q) { return YT_SEARCH + encodeURIComponent(q + ' 황금레시피'); }
+  function wonWon(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',') + '원'; }
+
+  /* ── 🧊 냉털 모드 (자투리 한 그릇·한 팬) ── */
+  var NT_KINDS = ['전체', '덮밥·비빔밥', '볶음밥', '국수·면', '전', '한 팬'];
+  var NAENGTEOL = [
+    { name: '간장 계란밥', kind: '덮밥·비빔밥', min: 7, dishes: 1, combo: ['계란', '밥'],
+      steps: ['달군 팬에 기름을 두르고 계란을 바로 깨 넣어 반숙 프라이를 만들어요.', '밥 한 공기를 그릇에 담고 계란을 올려요.', '간장 한 숟가락·참기름 반 숟가락을 계란 위에 둘러 넣어요.', '젓가락으로 슥슥 섞어 먹어요.'],
+      tip: '간장 반 숟가락만. 노른자를 풀어 비벼주면 아이도 숟가락으로 잘 먹어요.',
+      two: { baby: '간장 반 숟가락 + 참기름 조금, 노른자 풀어 비비기', mom: '간장 1 숟가락 + 청양고추·후추 솔솔' } },
+    { name: '참치 마요 덮밥', kind: '덮밥·비빔밥', min: 8, dishes: 1, combo: ['참치캔', '밥'],
+      steps: ['참치캔은 물을 빼고 그릇에 담아요.', '마요네즈 한 숟가락·간장 반 숟가락을 넣고 섞어요.', '밥 위에 올려요.', '김을 가위로 잘라 얹으면 완성!'],
+      tip: '마요네즈는 반 숟가락만. 간장은 생략해도 괜찮아요.',
+      two: { baby: '마요네즈 반 + 간장 반 숟가락', mom: '마요네즈 1 + 다진 김치·고춧가루 조금' } },
+    { name: '양파 덮밥', kind: '덮밥·비빔밥', min: 12, dishes: 1, combo: ['양파', '계란', '밥'],
+      steps: ['양파는 그릇 위에서 가위로 굵게 채 썰어요.', '달군 팬에 기름을 두르고 양파를 3분 볶다가 간장 1·설탕 반 숟가락과 물 반 컵을 넣어요.', '양파가 말랑해지면 계란 2개를 풀어 둘러 넣고 1분 익혀요.', '밥 위에 그대로 올리면 달큰한 양파 덮밥 완성!'],
+      tip: '간장은 한 숟가락까지. 달큰해서 아이가 잘 먹어요.',
+      two: { baby: '달큰한 간장 양념 그대로', mom: '청양고추·고춧가루 한 꼬집 추가' } },
+    { name: '버섯 계란 덮밥', kind: '덮밥·비빔밥', min: 12, dishes: 1, combo: ['버섯', '계란', '밥'],
+      steps: ['버섯은 가위로 한입 크기로 잘라요.', '팬에 버섯을 2분 볶다가 간장 반 숟가락·물 반 컵을 넣어요.', '계란 2개를 풀어 넣고 반쯤 익으면 불을 꺼요.', '밥 위에 올려 덮밥으로!'],
+      tip: '간장 반 숟가락만. 부드러워 아이가 잘 먹어요.',
+      two: { baby: '간장 반 숟가락 그대로', mom: '고춧가루·후추·청양고추 추가' } },
+    { name: '김치볶음밥', kind: '볶음밥', min: 12, dishes: 1, combo: ['김치', '밥', '계란'],
+      steps: ['김치는 그릇 위에서 가위로 잘게 잘라요.', '달군 팬에 기름을 두르고 김치를 2분 볶아요.', '밥 한 공기를 넣고 국자로 눌러가며 3분 더 볶아요.', '불을 끄고 참기름을 둘러 섞은 뒤, 팬 한쪽에 계란을 깨 넣어 프라이를 만들어 위에 올려요.'],
+      tip: '김치는 헹궈 넣으면 안 매워요. 치즈를 올리면 아이가 더 잘 먹어요.',
+      two: { baby: '김치 헹궈 순하게 + 치즈 한 장', mom: '고춧가루·김치 듬뿍 + 계란 프라이' } },
+    { name: '스팸 김치볶음밥', kind: '볶음밥', min: 12, dishes: 1, combo: ['스팸', '김치', '밥'],
+      steps: ['스팸과 김치는 가위로 잘게 잘라요.', '달군 팬에 스팸·김치를 넣고 2분 볶아요.', '밥 한 공기를 넣고 3분 더 볶아요.', '참기름을 두르면 완성!'],
+      tip: '김치는 헹궈 넣으면 순해요.',
+      two: { baby: '김치 헹궈 넣고 케첩 반 숟가락', mom: '김치 듬뿍 + 고춧가루' } },
+    { name: '만두 볶음밥', kind: '볶음밥', min: 12, dishes: 1, combo: ['냉동만두', '밥', '계란'],
+      steps: ['팬에 냉동만두 몇 개를 넣고 국자로 으깨며 3분 볶아요.', '밥과 계란을 넣고 3분 더 볶아요.', '간장 반 숟가락을 넣어요.', '참기름을 두르면 완성!'],
+      tip: '간장 반 숟가락만. 짜지 않게.',
+      two: { baby: '간장 반 + 참기름 조금', mom: '간장 반 + 고춧가루·후추' } },
+    { name: '대파 버터밥', kind: '볶음밥', min: 8, dishes: 1, combo: ['대파', '밥', '버터'],
+      steps: ['대파는 가위로 잘게 잘라 달군 팬에 넣고 기름에 1분 볶아요.', '밥 한 공기를 넣고 국자로 눌러가며 볶아요.', '버터 반 숟가락·간장 반 숟가락을 둘러 넣어요.', '불을 끄고 섞어요.'],
+      tip: '간장 반 숟가락만. 파향이 은은해요.' },
+    { name: '김치 국수', kind: '국수·면', min: 12, dishes: 1, combo: ['김치', '소면'],
+      steps: ['냄비에 물 2컵을 붓고, 끓어오르면 가위로 잘라 넣은 김치와 간장 반 숟가락을 넣어요.', '소면을 넣고 젓가락으로 풀어가며 3분 끓여요.', '계란이 있으면 바로 깨 넣고, 대파는 가위로 잘라 넣어요.', '국자로 떠서 그릇에 담으면 완성!'],
+      tip: '간장은 반 숟가락만. 국물은 조금만 주고 면 위주로.',
+      two: { baby: '김치 헹궈 넣고 간장 반 숟가락', mom: '김치 국물 + 고춧가루·청양고추' } },
+    { name: '어묵 우동', kind: '국수·면', min: 12, dishes: 1, combo: ['어묵', '우동면'],
+      steps: ['냄비에 물 2컵을 붓고 우동면을 넣어 끓여요.', '어묵은 가위로 한입 크기로 잘라 넣어요.', '간장 반 숟가락으로 간을 맞춰요.', '대파를 가위로 넣고 한소끔!'],
+      tip: '국물은 반만 먹여도 돼요.',
+      two: { baby: '순한 국물에 계란 푼 것', mom: '고춧가루·청양고추·후추로 칼칼하게' } },
+    { name: '원팬 토마토 파스타', kind: '한 팬', min: 15, dishes: 1, combo: ['토마토', '스파게티면'],
+      steps: ['팬에 물 1컵 반과 스파게티면을 넣고 중불에서 7분 끓여요.', '토마토와 양파는 가위로 잘라 넣고 3분 더 끓여요.', '토마토가 무를 때까지 3분 더 끓여요.', '소금 한 꼬집, 후추, 참기름 반 숟가락(또는 올리브유)으로 마무리!'],
+      tip: '면을 2등분해 넣으면 잘 섞이고 아이가 먹기 좋아요.',
+      two: { baby: '토마토 + 치즈 한 장, 고추 없이', mom: '고춧가루·청양고추·페퍼론치노' } },
+    { name: '두부 김치볶음', kind: '한 팬', min: 15, dishes: 1, combo: ['두부', '김치'],
+      steps: ['두부는 숟가락으로 도톰하게 떠 둬요.', '달군 팬에 두부를 앞뒤로 3분씩 구워 접시에 잠시 꺼내요.', '같은 팬에 김치를 가위로 잘라 넣고 4분 볶아요.', '두부를 다시 넣고 설탕 반 꼬집, 참기름 두르고 섞어요.'],
+      tip: '김치를 한 번 헹궈 넣으면 순해서 아이도 먹어요.',
+      two: { baby: '김치 헹궈 넣고 설탕 반 꼬집', mom: '고춧가루 1 + 청양고추' } },
+    { name: '라면 계란', kind: '한 팬', min: 10, dishes: 1, combo: ['라면', '계란'],
+      steps: ['냄비에 물 500ml를 끓여요.', '물이 끓으면 라면과 스프를 넣어요.', '3분 뒤 계란을 바로 깨 넣어요.', '대파를 가위로 넣고 1분 더!'],
+      tip: '스프는 반만 넣으면 순해요. 국물은 적게 주세요.',
+      two: { baby: '스프 반 + 계란 1개', mom: '스프 1 + 고춧가루·청양고추' } },
+    { name: '김치전', kind: '전', min: 12, dishes: 2, combo: ['김치', '부침가루'],
+      steps: ['그릇에 부침가루 1컵·물 1컵·소금 한 꼬집을 숟가락으로 섞어요.', '김치는 가위로 잘게 잘라 반죽에 넣고 숟가락으로 버무려요.', '달군 팬에 반죽을 한 국자씩 떠 넣고 앞뒤로 3분씩 부쳐요.', '한 김 식혀 가위로 한입 크기로 썰어 담아요.'],
+      tip: '소금은 한 꼬집만. 김치를 잘게 잘라 넣으면 아이가 잘 먹어요.' }
+  ];
+
+  /* ── 🏠 집밥 추천 DB: 냉털 + 아이랑 같이 + 든든한 한 끼 ── */
+  var PANTRY = { '간장': 1, '소금': 1, '설탕': 1, '참기름': 1, '식용유': 1, '후추': 1, '깨': 1, '물': 1, '다진 마늘': 1, '된장': 1, '고추장': 1, '케첩': 1, '마요네즈': 1, '육수 코인': 1, '부침가루': 1 };
+  function coreNeeds(list) { return list.filter(function (x) { return !PANTRY[x]; }); }
+  var HOME_CATS = [['냉털', '🧊 한 그릇 냉털'], ['아이', '👶 아이랑 같이'], ['든든', '🍲 든든한 한 끼']];
+  var HOME_EXTRA = [
+    { cat: '아이', name: '두부 계란탕', min: 12, dishes: 1, needs: ['두부', '계란'],
+      steps: ['냄비에 물 2컵과 간장 반 숟가락을 넣고 끓여요.', '두부는 숟가락으로 한입 크기로 떠 넣어요.', '국자로 두부를 옮겨 넣고 계란을 풀어 둥글게 넣어요.', '대파가 있으면 가위로 잘라 넣고 마무리!'],
+      tip: '간장은 반 숟가락만. 두부는 부드러워 아이가 잘 먹어요.' },
+    { cat: '아이', name: '양배추 계란 볶음', min: 10, dishes: 1, needs: ['양배추', '계란'],
+      steps: ['양배추는 가위로 한입 크기로 잘라 그릇에 담아요.', '달군 팬에 기름을 두르고 계란 2개를 넣어 국자로 슥슥.', '양배추를 넣고 3분 볶다가 간장 반 숟가락을 넣어요.', '참기름을 둘러 마무리!'],
+      tip: '간장 반 숟가락만. 양배추는 달아서 아이가 잘 먹어요.' },
+    { cat: '아이', name: '애호박 스크램블', min: 10, dishes: 1, needs: ['애호박', '계란'],
+      steps: ['애호박은 가위로 잘게 잘라요.', '달군 팬에 애호박을 넣고 2분 볶아요.', '계란 2개를 풀어 넣고 국자로 슥슥.', '소금 한 꼬집으로 마무리!'],
+      tip: '소금 한 꼬집만. 아침 반찬으로 좋아요.' },
+    { cat: '아이', name: '감자 계란전', min: 12, dishes: 2, needs: ['감자', '계란'],
+      steps: ['감자는 껍질째 씻어 전자레인지 그릇에 담아 3분 돌려요.', '꺼내서 숟가락으로 으깨고 계란 1개·부침가루 2숟가락·소금 한 꼬집을 섞어요.', '달군 팬에 한 숟가락씩 떠 넣고 앞뒤로 2분씩 부쳐요.', '접시에 담아요.'],
+      tip: '소금 한 꼬집. 고소해서 아이 간식으로 좋아요.' },
+    { cat: '아이', name: '대파 계란말이', min: 12, dishes: 1, needs: ['대파', '계란'],
+      steps: ['대파는 가위로 잘게 잘라요.', '그릇에 계란 3개·대파·소금 한 꼬집을 풀어요.', '달군 팬에 부어 국자로 밀어가며 말아요.', '한 김 식혀 가위로 썰어요.'],
+      tip: '소금 한 꼬집만. 파 들어간 도시락 반찬!' },
+    { cat: '아이', name: '콩나물 계란국', min: 10, dishes: 1, needs: ['콩나물', '계란'],
+      steps: ['냄비에 물 2컵과 콩나물 한 줌을 넣고 5분 끓여요.', '간장 반 숟가락을 넣어요.', '계란을 풀어 국자로 둥글게 넣어요.', '계란이 익으면 불을 꺼요.'],
+      tip: '계란을 풀어 넣으면 부드럽고 순해요.' },
+    { cat: '아이', name: '스팸 계란말이', min: 10, dishes: 1, needs: ['스팸', '계란'],
+      steps: ['스팸은 가위로 잘게 잘라요.', '계란 3개를 그릇에 풀어요.', '달군 팬에 부어 국자로 밀어가며 말아요.', '한 김 식혀 가위로 썰어요.'],
+      tip: '소금은 생략. 스팸 짠맛으로 충분해요.' },
+    { cat: '아이', name: '전자레인지 에그토스트', min: 8, dishes: 1, needs: ['식빵', '계란'],
+      steps: ['전자레인지용 그릇에 식빵을 깔고 가운데를 숟가락으로 눌러요.', '오목한 곳에 계란을 깨 넣고 치즈를 올려요.', '그릇을 살짝 덮고 전자레인지에 2분 돌려요.', '덜 익으면 30초씩 더 돌리고, 후추를 살짝 뿌려요.'],
+      tip: '노른자는 터뜨려 완전히 익혀 주세요. 아이가 좋아하는 아침이에요.' },
+    { cat: '아이', name: '햄치즈롤', min: 10, dishes: 2, needs: ['식빵', '햄', '치즈'],
+      steps: ['그릇에 계란 1개를 풀어요.', '식빵 위에 가위로 자른 햄과 치즈를 올리고 돌돌 말아요.', '말아 둔 식빵에 계란물을 묻혀 달군 팬에 앞뒤로 2분씩 굴려가며 구워요.', '한 김 식혀 가위로 한입 크기로 썰어 담아요.'],
+      tip: '케첩은 조금만. 손으로 쥐고 먹기 좋아 아이 간식으로 딱!' },
+    { cat: '아이', name: '치킨마요 주먹밥', min: 10, dishes: 1, needs: ['닭가슴살', '밥'],
+      steps: ['닭가슴살은 가위로 잘게 잘라 팬에 넣어 3분 볶아요.', '간장 반 숟가락을 넣고 1분 더 볶아요.', '밥 한 공기와 마요네즈, 가위로 잘게 자른 김을 넣고 불을 끈 뒤 숟가락으로 섞어요.', '숟가락으로 한입 크기로 뭉쳐요. 손은 안 대요!'],
+      tip: '마요네즈는 반 숟가락만. 간장은 반 숟가락만 넣어요.' },
+    { cat: '아이', name: '김 주먹밥', min: 8, dishes: 1, needs: ['김밥 김', '밥'],
+      steps: ['그릇에 따뜻한 밥 한 공기와 참기름 반 큰술·소금 한 꼬집을 넣어요.', '김을 가위로 잘게 잘라 넣고 밥숟가락으로만 잘 섞어요. 손은 안 대요!', '숟가락으로 한입 크기로 떠서 김 조각 위에 올려요.', '남은 건 밀폐용기에 담아 냉장고로!'],
+      tip: '짜지 않게 소금은 생략하고 간장을 살짝. 안 먹으면 김만 따로 주세요.' },
+    { cat: '든든', name: '스팸 두부찌개', min: 15, dishes: 1, needs: ['스팸', '두부'],
+      steps: ['냄비에 물 2컵과 된장 한 숟가락을 풀어 끓여요.', '스팸은 가위로 한입 크기로 잘라 넣어요.', '두부는 숟가락으로 떠 넣고 7분 끓여요.', '다진 마늘을 넣고 한소끔!'],
+      tip: '고춧가루는 생략. 안 맵게 순하게.' },
+    { cat: '든든', name: '부대찌개식 1팬 전골', min: 15, dishes: 1, needs: ['소시지', '김치', '두부'],
+      steps: ['팬에 물 2컵과 고추장 반 숟가락을 풀어요.', '소시지와 김치는 가위로 잘라 넣고, 두부는 숟가락으로 떠 넣어요.', '라면을 넣고 4분 끓여요.', '스팸·치즈가 있으면 올리고 대파를 가위로 넣으면 완성!'],
+      tip: '고추장은 반 숟가락만. 국물은 적게, 건더기 위주로.' },
+    { cat: '든든', name: '대패 덮밥', min: 12, dishes: 1, needs: ['대패삼겹', '양파', '계란'],
+      steps: ['양파는 가위로 굵게 채 썰어요.', '달군 팬에 대패삼겹과 양파를 넣고 3분 볶아요.', '간장 1·설탕 반 숟가락·물 2큰술을 넣고 1분 졸여요.', '계란을 풀어 둘러 넣고 1분 익힌 뒤 밥 위에 올려요.'],
+      tip: '간장은 한 숟가락까지. 부드러워 아이가 잘 먹어요.',
+      two: { baby: '간장 ½ + 참기름 + 통깨', mom: '고추장 1 + 다진 마늘 + 청양고추·후추' } },
+    { cat: '든든', name: '닭가슴살 마요덮밥', min: 10, dishes: 1, needs: ['닭가슴살', '밥'],
+      steps: ['닭가슴살은 가위로 한입 크기로 잘라요.', '달군 팬에 기름을 두르고 닭가슴살을 앞뒤로 3분 볶아요.', '간장 반 숟가락을 넣어 1분 더 볶아요.', '밥 위에 올리고 마요네즈 한 숟가락과 가위로 자른 김을 얹어요.'],
+      tip: '마요네즈는 반 숟가락만. 간장은 아주 조금이면 돼요.' },
+    { cat: '든든', name: '참치 김치찌개', min: 15, dishes: 1, needs: ['참치캔', '김치', '두부'],
+      steps: ['냄비에 참치캔을 기름째 넣고, 가위로 잘라 넣은 김치와 다진 마늘 반 숟가락을 2분 볶아요.', '물 2컵을 붓고 끓어오르면 두부를 숟가락으로 떠 넣어요.', '중불로 줄여 7분 끓이고, 대파가 있으면 가위로 잘라 넣어요.', '국자로 떠서 간을 보고, 싱거우면 김치를 조금 더 넣어요.'],
+      tip: '김치는 헹궈 넣으면 순해요. 아이 국그릇에는 건더기 위주로 덜어주세요.' },
+    { cat: '든든', name: '소고기 무국', min: 15, dishes: 1, needs: ['소고기', '무'],
+      steps: ['냄비에 기름을 두르고 소고기를 넣어 2분 볶아요.', '무는 가위로 한입 크기로 잘라 넣고 2분 더 볶아요.', '물 3컵·간장 반 숟가락·다진 마늘을 넣고 8분 끓여요.', '대파를 가위로 잘라 넣고 한소끔!'],
+      tip: '간장은 반 숟가락만. 소고기는 조금만 넣어도 국물이 좋아요.' },
+    { cat: '든든', name: '버섯 된장찌개', min: 12, dishes: 1, needs: ['버섯', '두부'],
+      steps: ['냄비에 물 2컵을 붓고 된장 한 숟가락을 국자에 풀어요.', '버섯은 가위로, 두부는 숟가락으로 떠 넣어요.', '애호박이 있으면 가위로 넣어요.', '다진 마늘을 넣고 6분 끓여요.'],
+      tip: '된장 반 숟가락 먼저.' },
+    { cat: '든든', name: '소시지 야채볶음', min: 10, dishes: 1, needs: ['소시지', '양파', '양배추'],
+      steps: ['소시지는 가위로 한입 크기로 잘라요.', '양파와 양배추도 가위로 한입 크기로 잘라요.', '달군 팬에 소시지를 2분 볶다가 양파·양배추를 넣고 3분 더 볶아요.', '케첩 한 숟가락을 넣어 버무리면 완성!'],
+      tip: '케첩은 한 숟가락만. 채소까지 같이 먹는 반찬이 돼요.' },
+    { cat: '든든', name: '떡볶이', min: 12, dishes: 1, needs: ['떡국떡', '어묵'],
+      steps: ['냄비에 물 1컵·고추장 한 숟가락·설탕 반 숟가락을 풀어요.', '떡국떡을 넣고 끓여요.', '어묵·양배추가 있으면 가위로 잘라 넣어요.', '6분 끓여 걸쭉해지면 완성!'],
+      tip: '고추장은 반 숟가락만. 안 맵게 순하게.',
+      two: { baby: '케첩 1 + 간장 ½ + 설탕 반 숟가락', mom: '고추장 1 + 고춧가루 ½ + 설탕 반 숟가락' } },
+    { cat: '든든', name: '만두 전골', min: 12, dishes: 1, needs: ['냉동만두', '배추'],
+      steps: ['팬에 물 2컵과 육수 코인 1개를 넣어요.', '냉동만두와 배추(가위로)를 넣어요.', '간장 반 숟가락을 넣고 뚜껑을 덮어 7분 끓여요.', '국자로 떠서 그릇에 담아요.'],
+      tip: '고춧가루는 생략. 순하게.' },
+    { cat: '든든', name: '만두국', min: 10, dishes: 1, needs: ['냉동만두'],
+      steps: ['냄비에 물 2컵과 육수 코인 1개를 넣고 끓여요.', '냉동만두를 넣고 4분 끓여요.', '간장 반 숟가락과 대파(가위로)를 넣어요.', '계란이 있으면 풀어 넣고 한소끔!'],
+      tip: '간장 반 숟가락만. 국물은 조금만 주세요.' },
+    { cat: '든든', name: '닭안심 간장조림', min: 12, dishes: 1, needs: ['닭가슴살'],
+      steps: ['닭안심은 가위로 한입 크기로 잘라요.', '팬에 물 반 컵·간장 1·설탕 반 숟가락·다진 마늘 반 숟가락을 풀어요.', '닭안심을 넣고 중불에서 6분 조려요.', '국물이 졸면 깨·대파를 뿌려 마무리!'],
+      tip: '간장·설탕은 반씩만. 부드러운 안심이라 아이가 잘 먹어요.' },
+    { cat: '든든', name: '어묵 소시지 간장조림', min: 12, dishes: 1, needs: ['소시지', '어묵'],
+      steps: ['소시지와 어묵은 가위로 한입 크기로 잘라요.', '팬에 물 반 컵·간장 1·설탕 반 숟가락을 넣어 끓여요.', '소시지와 어묵을 넣고 중불에서 5분 조려요.', '국물이 졸면 대파·깨를 뿌려 완성!'],
+      tip: '간장·설탕은 반씩만. 안 짜게 순하게.' }
+  ];
+  var HOME_MENUS = NAENGTEOL.map(function (m) {
+    return { cat: '냉털', name: m.name, min: m.min, dishes: m.dishes, needs: coreNeeds(m.combo), steps: m.steps, tip: m.tip, two: m.two };
+  }).concat(HOME_EXTRA);
+
+  var SCAN_EXTRA = ['밥', '소면', '우동면', '스파게티면', '토마토', '버터', '치즈', '우유', '햄', '소고기'];
+  function scanChipNames() {
+    var out = ING.map(function (i) { return i.name; });
+    SCAN_EXTRA.forEach(function (n) { if (out.indexOf(n) === -1) out.push(n); });
+    return out;
+  }
+  function selectedScanList() {
+    var out = [];
+    scanChipNames().forEach(function (n) { if (state.scanSel[n]) out.push(n); });
+    return out;
+  }
+  function homeMatch(selList) {
+    var sel = {};
+    selList.forEach(function (n) { sel[n] = 1; });
+    var rows = [];
+    HOME_MENUS.forEach(function (m) {
+      var hit = 0, miss = [];
+      m.needs.forEach(function (n) { if (sel[n]) hit++; else miss.push(n); });
+      if (hit > 0) rows.push({ m: m, hit: hit, miss: miss });
+    });
+    rows.sort(function (a, b) {
+      return (a.miss.length - b.miss.length) || (b.hit - a.hit) || (a.m.min - b.m.min);
+    });
+    return rows;
+  }
+
+  function renderScanChips() {
+    var names = scanChipNames();
+    $('scanChips').innerHTML = names.map(function (n) {
+      var on = !!state.scanSel[n];
+      return '<button type="button" class="scan-chip' + (on ? ' on' : '') + '" data-scan="' + esc(n) + '" aria-pressed="' + on + '">' + esc(n) + '</button>';
+    }).join('');
+    var cnt = selectedScanList().length;
+    var html = cnt ? (cnt + '개 고름 · 아래에서 오늘의 집밥을 골라요') : '0개 고름 · 재료를 1개 이상 골라 주세요';
+    if (cnt) html += '<button type="button" class="scan-reset" id="scanReset">고른 재료 비우기</button>';
+    $('scanCount').innerHTML = html;
+  }
+
+  function homeCardHTML(row) {
+    var m = row.m;
+    var total = m.needs.length;
+    var haveTxt = m.needs.filter(function (n) { return row.miss.indexOf(n) === -1; }).map(esc).join(' · ');
+    var missTxt = row.miss.length ? '<span class="miss">' + row.miss.map(esc).join(' · ') + '</span>' : '없음 (있는 재료로 바로 가능!)';
+    var steps = m.steps.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
+    var two = m.two ? '<div class="two-tone"><span class="tt-title">👩‍👧 한 팬 두 맛 — 중간에 아이 몫 먼저 덜어내요</span>' +
+      '<p class="tt-line"><b>👶 아이 소스</b> ' + esc(m.two.baby) + '</p>' +
+      '<p class="tt-line"><b>🌶 엄마 소스</b> ' + esc(m.two.mom) + '</p></div>' : '';
+    return '<article class="home-card">' +
+      '<div class="home-top"><h5 class="home-name">' + esc(m.name) + '</h5>' +
+      '<span class="home-hit">' + total + '개 중 ' + row.hit + '개 있어요</span></div>' +
+      '<div class="meal-meta"><span class="meta-chip">' + ICON_CLOCK + m.min + '분</span>' +
+      '<span class="meta-chip dishes">' + ICON_DISH + '설거지 ' + m.dishes + '개</span></div>' +
+      '<p class="home-need"><strong>있는 재료</strong>' + haveTxt + '</p>' +
+      '<p class="home-need"><strong>부족한 재료</strong>' + missTxt + '</p>' +
+      two +
+      '<details class="more"><summary>만드는 순서 ' + m.steps.length + '단계</summary><ol class="recipe-steps">' + steps + '</ol><p class="tool-note">팁: ' + esc(m.tip) + '</p></details>' +
+      '<div class="nt-actions"><a class="yt-btn" href="' + esc(ytSearch(m.name)) + '" target="_blank" rel="noopener noreferrer">▶ 유튜브 조리 영상 바로 찾기</a></div>' +
+      '</article>';
+  }
+
+  function renderHomeResults() {
+    var sel = selectedScanList();
+    var box = $('homeResults');
+    if (!sel.length) {
+      box.innerHTML = '<p class="home-empty">남은 재료를 1개 이상 톡톡 고르면 오늘의 집밥 추천 메뉴와 부족한 재료만 장보기 목록이 여기에 바로 나와요.</p>';
+      return;
+    }
+    var rows = homeMatch(sel);
+    if (!rows.length) {
+      box.innerHTML = '<p class="home-empty">고른 재료로 맞는 메뉴를 못 찾았어요. 재료를 하나 더 골라보거나, 아래 AI 프롬프트로 물어봐 주세요.</p>';
+      return;
+    }
+    var html = '';
+    var shown = [];
+    HOME_CATS.forEach(function (catDef) {
+      var list = rows.filter(function (r) { return r.m.cat === catDef[0]; }).slice(0, 3);
+      if (!list.length) return;
+      html += '<div class="home-group"><h4 class="home-group-title">' + catDef[1] + '</h4><div class="home-list">' +
+        list.map(homeCardHTML).join('') + '</div></div>';
+      shown = shown.concat(list);
+    });
+    var missSeen = {}, missList = [];
+    shown.forEach(function (r) {
+      if (r.hit < 1 || r.miss.length > 1) return;
+      r.miss.forEach(function (n) { if (!missSeen[n]) { missSeen[n] = 1; missList.push(n); } });
+    });
+    if (missList.length) {
+      html += '<div class="buy-box"><h4 class="buy-title">🛒 부족한 재료만 장보기 체크</h4>' +
+        '<p class="buy-sub">한 가지 재료만 더 있으면 바로 되는 추천 메뉴의 부족한 재료만 모았어요. 간장·소금·설탕 같은 기본 양념은 뺐어요.</p>' +
+        '<div class="buy-list">' + missList.map(function (n) {
+          var l = linkFor(n);
+          return '<div class="buy-item"><input type="checkbox" id="buy-' + esc(n) + '" data-buy="' + esc(n) + '"><label class="buy-lbl" for="buy-' + esc(n) + '">' + esc(n) + '</label>' +
+            '<a class="buy-go" href="' + esc(l.url) + '" target="_blank" rel="sponsored nofollow noopener">쿠팡 ' + (l.kind === 'product' ? '보기' : '검색') + ' ›</a></div>';
+        }).join('') + '</div>' +
+        '<p class="disclosure">' + DISCLOSURE + '</p></div>';
+    }
+    box.innerHTML = html;
+  }
+
+  function aiPromptText() {
+    var sel = selectedScanList();
+    var lines = [
+      '내 냉장고 사진을 보고, 있는 재료만으로 15분 안에 만들 수 있는 집밥 레시피 3가지를 알려줘.',
+      '조건: 설거지는 한 그릇이나 한 팬으로 끝나게 해줘. 아이랑 같이 먹을 수 있게 조리 후 중간에 아이 몫을 먼저 덜어내고, 어른 것만 매콤한 소스를 추가하는 방식이면 좋아.',
+      '없는 재료가 있으면 집에 흔한 재료로 1:1 대체하는 방법도 알려줘.',
+      '각 요리마다 ① 요리 이름 ② 걸리는 시간 ③ 필요한 재료와 빠진 재료 ④ 만드는 순서 4단계 이내 ⑤ 아이 소스·엄마 소스 팁을 짧게 정리해줘.'
+    ];
+    if (sel.length) lines.push('내가 사진에서 확인한 재료: ' + sel.join(', '));
+    lines.push('(여기에 냉장고 사진을 첨부했어요)');
+    return lines.join('\n');
+  }
+
+  /* ── 사진 미리보기 (기기 안에서만, 서버 전송 없음) ── */
+  function clearPhoto() {
+    if (state.photoUrl && window.URL && URL.revokeObjectURL) { try { URL.revokeObjectURL(state.photoUrl); } catch (e) {} }
+    state.photoUrl = null;
+    $('photoImg').removeAttribute('src');
+    $('photoPreview').hidden = true;
+    $('photoClear').hidden = true;
+    $('fridgePhoto').value = '';
+  }
+
+  function renderNt() {
+    $('ntChips').innerHTML = NT_KINDS.map(function (k) {
+      return '<button type="button" class="nt-chip' + (state.ntKind === k ? ' active' : '') + '" data-ntkind="' + esc(k) + '" aria-pressed="' + (state.ntKind === k) + '">' + esc(k) + '</button>';
+    }).join('');
+    var list = NAENGTEOL.filter(function (m) { return state.ntKind === '전체' || m.kind === state.ntKind; });
+    $('ntList').innerHTML = list.map(function (m) {
+      var chips = '<span class="meta-chip">' + ICON_CLOCK + m.min + '분</span>' +
+        '<span class="meta-chip dishes">' + ICON_DISH + '설거지 ' + m.dishes + '개</span>';
+      var combo = m.combo.map(esc).join(' <span class="plus">+</span> ');
+      var steps = m.steps.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('');
+      var two = m.two ? '<div class="two-tone"><span class="tt-title">👩‍👧 한 팬 두 맛 — 조리는 한 번, 중간에 아이 몫 먼저 덜어내요</span>' +
+        '<p class="tt-line"><b>👶 아이 소스</b> ' + esc(m.two.baby) + '</p>' +
+        '<p class="tt-line"><b>🌶 엄마 소스</b> ' + esc(m.two.mom) + '</p></div>' : '';
+      return '<article class="nt-card">' +
+        '<div class="nt-top"><span class="nt-kind">' + esc(m.kind) + '</span><h3 class="nt-name">' + esc(m.name) + '</h3></div>' +
+        '<div class="nt-meta meal-meta">' + chips + '</div>' +
+        '<p class="nt-combo"><strong>남은 재료 조합</strong>' + combo + '</p>' +
+        two +
+        '<details class="more"><summary>만드는 순서 ' + m.steps.length + '단계</summary><ol class="recipe-steps">' + steps + '</ol><p class="tool-note">팁: ' + esc(m.tip) + '</p></details>' +
+        '<div class="nt-actions"><a class="yt-btn" href="' + esc(ytSearch(m.name)) + '" target="_blank" rel="noopener noreferrer">▶ 유튜브 조리 영상 바로 찾기</a></div>' +
+        '</article>';
+    }).join('');
+  }
+
+  /* ── 🍽️ 만능 그릇 · 듀얼팬 추천 (쿠팡 파트너스 API 2026-12-23 확인분) ── */
+  var BOWLS = [
+    { badge: '① 대용량 원볼', name: '인글로우 라면 우동 그릇 면기 19cm, 화이트, 4개', price: 12400,
+      img: 'https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/313973641621364-32925312-1c5c-4738-a0f6-0a1cff22b635.png',
+      url: 'https://link.coupang.com/a/jHKFM63rhI',
+      use: '국 · 덮밥 · 국수 · 파스타 · 샐러드',
+      safe: [], reason: '깊고 넓은 19cm 한 볼에 국물 요리부터 비빔밥·샐러드까지 담겨요.' },
+    { badge: '② 나눔 원플레이트', name: '쓰임 에센셜 세라믹 도자식판 + 볼 세트', price: 24210,
+      img: 'https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/rs_quotation_api/qynpazrc/6b09d146e3a74bb781bc8bc9ee721fd1.jpg',
+      url: 'https://link.coupang.com/a/jHKFNuwiM8',
+      use: '밥 · 국 · 반찬 한 판 (아이 식판·어른 반찬 겸용)',
+      safe: [], reason: '한 판에 나눠 담으면 작은 접시 여러 개를 꺼내고 씻을 일이 줄어요.' },
+    { badge: '③ 깊은 파스타볼', name: '코멧 홈 소소 데일리 파스타볼 4p 세트', price: 11890,
+      img: 'https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/25583172539527-769651fd-faa9-4bf8-83f2-0e3cdff381aa.jpg',
+      url: 'https://link.coupang.com/a/jHKFNyR712',
+      use: '파스타 · 찜 · 볶음 · 국물요리',
+      safe: [], reason: '깊은 볼 하나로 볶음밥·찜·국수까지 한 그릇에 담겨요.' },
+    { badge: '④ 내열유리 밀폐용기', name: '락앤락 유리밀폐용기 순수 오븐글라스 1+1 세트 (오븐글라스 정사각 500ml 1+1)', price: 13960,
+      img: 'https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/20657ec1-6f1a-4be7-af72-f6b3bb49a27c_fixing_v2.png',
+      url: 'https://link.coupang.com/a/jHKFNMGC7g',
+      use: '반찬 보관 → 전자레인지 → 식탁 직행',
+      safe: ['전자레인지 ✓', '오븐 ✓'], reason: '담아서 보관하고 그대로 데워 그대로 내면 옮겨 담는 그릇이 없어요.' },
+    { badge: '⑤ 전자레인지 라면용기', name: '퓨어르 국산 전자레인지 라면용기 BPA FREE, 칠리레드', price: 15800,
+      img: 'https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/4581/8c456dd181dbc87cef7214488ea8b29a917a6deff3189d311737a8296000.png',
+      url: 'https://link.coupang.com/a/jHKFNWeomH',
+      use: '라면 · 국 · 찌개 (전자레인지 조리 후 그릇째)',
+      safe: ['전자레인지 ✓', 'BPA FREE ✓'], reason: '냄비에 끓여 그릇에 옮기는 두 번 설거지가 한 번으로 줄어요.' },
+    { badge: '⑥ 스텐 밀폐용기', name: '락앤락 스텐 스테커블 밀폐용기', price: 17850,
+      img: 'https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/426437749785291-be1eb279-b9a2-4f8e-a279-031a065ed3b3.jpg',
+      url: 'https://link.coupang.com/a/jHKFN8Vbye',
+      use: '반찬·밑반찬 보관 → 냉장고 정리 → 식탁',
+      safe: [], unsafe: ['전자레인지 ✗ (스텐 재질)', '식세기 표기 확인 안 됨'],
+      reason: '같은 크기로 쌓아 두고 꺼내서 바로 식탁에 올려요.' }
+  ];
+  var PANS = [
+    { badge: '🍳 3구 나눔팬', name: '락앤락 3구 나눔팬 CCB008IH', price: 23860,
+      img: 'https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2020/09/07/14/3/5c8ea849-1275-4bd4-a7d7-ee711b005e5c.jpg',
+      url: 'https://link.coupang.com/a/jHKPBf0CLk',
+      use: '한 팬에 아이 순한맛 · 엄마 매콤맛 · 반찬까지 3가지 동시에',
+      safe: ['3구 (상품명 표기)'], reason: '칸마다 따로 볶아 소스가 섞이지 않고, 씻을 팬은 하나예요.' },
+    { badge: '🍳 2 in 1 듀얼팬', name: '코코렉스 인덕션 2 in 1 IH 코코 콤비 멀티 투투팬', price: 21380,
+      img: 'https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2020/03/19/16/1/94594e56-8d3a-44bd-a16c-46ce28899462.jpg',
+      url: 'https://link.coupang.com/a/jHKPBmdKO4',
+      use: '한쪽은 아이 간장·버터맛 / 한쪽은 엄마 고추장·매콤맛',
+      safe: ['2 in 1 (상품명 표기)'], reason: '두 가지 맛을 한 번에 볶고 팬 하나만 씻으면 돼요.' }
+  ];
+  function bowlCardHTML(b) {
+    var chips = '';
+    (b.safe || []).forEach(function (t) { chips += '<span class="safe-chip">' + esc(t) + '</span>'; });
+    (b.unsafe || []).forEach(function (t) { chips += '<span class="safe-chip no">' + esc(t) + '</span>'; });
+    if (!chips) chips = '<span class="safe-chip no">전자레인지·식세기 표기 확인 안 됨</span>';
+    return '<article class="bowl-card">' +
+      '<div class="bowl-img"><img src="' + esc(b.img) + '" alt="' + esc(b.name) + '" loading="lazy" width="92" height="92"></div>' +
+      '<div class="bowl-info">' +
+      '<span class="bowl-badge">' + esc(b.badge) + '</span>' +
+      '<h3 class="bowl-name">' + esc(b.name) + '</h3>' +
+      '<p class="bowl-price">' + wonWon(b.price) + '</p>' +
+      '<p class="bowl-use"><strong>추천 용도</strong>' + esc(b.use) + '</p>' +
+      '<div class="bowl-safe">' + chips + '</div>' +
+      '<p class="bowl-reason"><b>설거지 줄이는 이유</b>' + esc(b.reason) + '</p>' +
+      '<a class="bowl-link" href="' + esc(b.url) + '" target="_blank" rel="sponsored nofollow noopener">쿠팡에서 보기 ›</a>' +
+      '</div></article>';
+  }
+  function renderBowls() {
+    $('bowlList').innerHTML = BOWLS.map(bowlCardHTML).join('');
+    $('panList').innerHTML = PANS.map(bowlCardHTML).join('');
+  }
+
+  /* ── 🥄 야매소스 · 대체재료 · 👩‍👧 한 팬 두 맛 ── */
+  var SAUCE_TABS = [['전체', '전체'], ['대체재료', '🔄 대체재료'], ['만능소스', '🍯 만능소스'], ['한 팬 두 맛', '👩‍👧 한 팬 두 맛']];
+  var SWAPS = [
+    { need: '굴소스 1큰술', have: '간장 1큰술 + 설탕 ½작은술', tip: '짭짤·감칠맛은 충분해요. 간장만 넣으면 단맛이 없어 밍밍해요.' },
+    { need: '맛술·미림 1큰술', have: '청주·소주 1큰술 + 설탕 한 꼬집 (없으면 물 1큰술 + 식초 ½작은술)', tip: '술 냄새가 걱정되면 넣고 10초만 끓여 날려요.' },
+    { need: '버터 1큰술', have: '식용유 1큰술 + 소금 한 꼬집', tip: '버터 향은 없지만 구이나 볶음엔 충분해요.' },
+    { need: '올리고당·물엿 1큰술', have: '설탕 1큰술 + 물 1작은술 (꿀이 있으면 꿀 1큰술)', tip: '단맛은 비슷하고 윤기는 조금 덜해요.' },
+    { need: '전분·녹말 1큰술', have: '밀가루 1큰술 (국물 농도용은 ½큰술)', tip: '밀가루는 잘 풀고 한 번 끓여야 날가루 냄새가 안 나요.' },
+    { need: '우유 1컵', have: '두유 1컵, 없으면 물 1컵 + 버터 ½큰술', tip: '크림·스프에 써요. 설탕 들어간 두유면 디저트에!' },
+    { need: '멸치육수 1컵', have: '물 1컵 + 육수 코인 1개 (없으면 물 1컵 + 국간장 ½큰술)', tip: '국물 요리엔 코인 1개면 간이 거의 맞아요.' },
+    { need: '레몬즙 1큰술', have: '식초 1큰술 + 꿀 ½작은술', tip: '샐러드·드레싱엔 식초로 충분해요.' },
+    { need: '생크림 1컵', have: '우유 ½컵 + 버터 1큰술', tip: '약불에서 저으며 데워요. 끓이면 분리돼요.' },
+    { need: '설탕 1큰술', have: '꿀·올리고당 1큰술', tip: '단맛은 조금 덜해요. 구이엔 윤기가 더 나요.' },
+    { need: '참기름 1큰술', have: '들기름 1큰술 (없으면 식용유 1큰술)', tip: '향은 약하지만 비빔밥엔 참기름만큼 고소해요.' },
+    { need: '마요네즈 1큰술', have: '플레인 요거트 1큰술 + 머스터드 ½작은술', tip: '샐러드·참치무침에 써요. 조금 더 가벼워요.' }
+  ];
+  var SAUCES = [
+    { name: '만능 간장 덮밥 소스', ratio: '간장 2 : 물 1 : 설탕 1 : 참기름 1 (숟가락) + 다진 마늘 ½',
+      use: '양파 덮밥 · 계란밥 · 두부조림 · 버섯밥', tip: '한 번 끓여 식히면 냉장고에 일주일 둬요.',
+      baby: '간장 1 : 물 2 : 설탕 ½ : 참기름 조금', yt: '만능 간장 소스' },
+    { name: '양념치킨·떡볶이 소스', ratio: '고추장 2 : 케첩 2 : 설탕 1 : 간장 1 : 참기름 1',
+      use: '떡볶이 · 양념치킨 · 어묵볶음 · 제육', tip: '한 번 끓이면 걸쭉해지고 맛이 진해져요.',
+      baby: '케첩 2 : 간장 1 : 설탕 1 : 참기름 조금 (고추장은 생략)', yt: '양념떡볶이 소스' },
+    { name: '비빔장', ratio: '고추장 1 : 된장 ½ : 간장 1 : 설탕 1 : 참기름 1 : 식초 ½ (물 1~2로 농도 조절)',
+      use: '비빔밥 · 비빔국수 · 쌈밥', tip: '된장 반 숟가락이 감칠맛을 잡아줘요.',
+      baby: '케첩 ½ + 간장 1 + 참기름 1', yt: '비빔장' },
+    { name: '크림·로제 야매 소스', ratio: '우유 1컵 : 슬라이스 치즈 1장 : 버터 1큰술 : 밀가루 ½큰술 (로제는 + 고추장 ½큰술·케첩 1큰술)',
+      use: '파스타 · 리조또 · 크림 떡볶이', tip: '밀가루는 30초만 볶아야 냄새가 안 나요.',
+      baby: '치즈·버터·우유만, 고추장은 생략', yt: '로제 소스' },
+    { name: '샐러드·참깨 드레싱', ratio: '참기름(또는 들기름) 1 : 간장 1 : 식초 1 : 설탕 ½ : 통깨 솔솔',
+      use: '샐러드 · 냉파스타 · 두부 샐러드', tip: '병에 넣고 흔들면 유화돼서 잘 섞여요.',
+      baby: '간장 반 : 식초 반 : 설탕 ½ : 참기름 조금', yt: '참깨 드레싱' },
+    { name: '매콤 볶음 소스', ratio: '고추장 1 : 고춧가루 1 : 간장 1 : 설탕 1 : 다진 마늘 ½',
+      use: '제육볶음 · 닭볶음 · 어묵볶음 · 두부조림', tip: '청양고추·후추를 더하면 칼칼해져요.',
+      baby: '간장 1 : 설탕 ½ : 참기름 ½ (고추 없이)', yt: '매콤 볶음 소스' }
+  ];
+  var TWOTONE = [
+    { name: '떡볶이 · 어묵볶음', base: '떡국떡·어묵을 물 반 컵·간장 반 숟가락으로 먼저 촉촉하게 볶아요.',
+      baby: '케첩 1 + 간장 ½ + 설탕 반 숟가락', mom: '고추장 1 + 고춧가루 ½ + 설탕 반 숟가락', yt: '떡볶이' },
+    { name: '제육 · 돼지고기 볶음', base: '대패삼겹·양파를 간장 반·설탕 반 숟가락으로 볶다가 반을 먼저 덜어내요.',
+      baby: '간장 ½ + 참기름 + 통깨', mom: '고추장 1 + 다진 마늘 ½ + 청양고추·후추', yt: '제육볶음' },
+    { name: '볶음밥 · 덮밥', base: '계란·밥·채소를 간장 반 숟가락으로 볶아요. 밥이 고슬고슬해지면 불을 꺼요.',
+      baby: '케첩 반 + 간장 조금 (또는 참기름)', mom: '고춧가루 1 + 김치 다진 것 + 후추', yt: '김치볶음밥' },
+    { name: '파스타 · 면', base: '우유·치즈 크림(또는 토마토)으로 면을 익혀요. 불을 끄고 반을 먼저 덜어요.',
+      baby: '치즈 + 버터 + 우유 그대로', mom: '고추장 반 + 청양고추 + 페퍼론치노', yt: '로제 파스타' },
+    { name: '두부조림 · 닭볶음', base: '두부(또는 닭안심)를 간장 1·물 2·설탕 반 숟가락에 조려요.',
+      baby: '달큰한 간장 양념 그대로', mom: '고춧가루 1 + 청양고추 + 대파', yt: '두부조림' },
+    { name: '라면 · 국물', base: '라면을 스프 1/3로 끓여요. 아이 그릇에 면을 먼저 건져 담아요.',
+      baby: '그대로 순한 국물 + 계란', mom: '남은 스프 + 고춧가루 + 청양고추', yt: '라면 끓이는 법' }
+  ];
+
+  function sauceHit(obj, q) {
+    if (!q) return true;
+    var s = '';
+    for (var k in obj) { if (typeof obj[k] === 'string') s += obj[k] + ' '; }
+    return s.toLowerCase().indexOf(q) !== -1;
+  }
+  function renderSauceTabs() {
+    $('sauceChips').innerHTML = SAUCE_TABS.map(function (t) {
+      return '<button type="button" class="nt-chip' + (state.sauceTab === t[0] ? ' active' : '') + '" data-stab="' + esc(t[0]) + '" aria-pressed="' + (state.sauceTab === t[0]) + '">' + esc(t[1]) + '</button>';
+    }).join('');
+  }
+  function renderSauceList() {
+    var tab = state.sauceTab;
+    var q = String(state.sauceQuery || '').trim().toLowerCase();
+    var html = '';
+    var n = 0;
+    if (tab === '전체' || tab === '대체재료') {
+      var sw = SWAPS.filter(function (s) { return sauceHit(s, q); });
+      if (sw.length) {
+        n += sw.length;
+        html += '<h3 class="sub-title" style="margin-top:4px">🔄 재료 없을 때 대체 공식</h3>' + sw.map(function (s) {
+          return '<article class="swap-card"><div class="swap-top"><span class="swap-need">' + esc(s.need) + '</span><span class="swap-arrow">→</span><span class="swap-have">' + esc(s.have) + '</span></div><p class="swap-tip">' + esc(s.tip) + '</p></article>';
+        }).join('');
+      }
+    }
+    if (tab === '전체' || tab === '만능소스') {
+      var sc = SAUCES.filter(function (s) { return sauceHit(s, q); });
+      if (sc.length) {
+        n += sc.length;
+        html += '<h3 class="sub-title" style="margin-top:18px">🍯 실패 없는 야매 만능 소스 (숟가락 비율)</h3>' + sc.map(function (s) {
+          return '<article class="sauce-card"><h4 class="sauce-name">' + esc(s.name) + '</h4>' +
+            '<p class="sauce-ratio">' + esc(s.ratio) + '</p>' +
+            '<p class="sauce-use"><strong>쓰는 곳</strong>' + esc(s.use) + '</p>' +
+            '<p class="sauce-tip">' + esc(s.tip) + '</p>' +
+            '<p class="sauce-baby"><b>👶 아이용</b> ' + esc(s.baby) + '</p>' +
+            '<div class="nt-actions"><a class="yt-btn" href="' + esc(ytSearch(s.yt)) + '" target="_blank" rel="noopener noreferrer">▶ 유튜브 조리 영상 바로 찾기</a></div></article>';
+        }).join('');
+      }
+    }
+    if (tab === '전체' || tab === '한 팬 두 맛') {
+      var tt = TWOTONE.filter(function (s) { return sauceHit(s, q); });
+      if (tt.length) {
+        n += tt.length;
+        html += '<h3 class="sub-title" style="margin-top:18px">👩‍👧 한 팬 두 맛 — 엄마·아이 분리 소스</h3>' +
+          '<p class="sec-lead" style="margin-top:6px">조리는 한 번만! 중간에 아이 몫을 먼저 덜어내고, 어른 것에만 매콤소스를 더해요. 두 번 요리하지 않아요.</p>' +
+          tt.map(function (s) {
+            return '<article class="tt-card"><h4 class="tt-name">' + esc(s.name) + '</h4>' +
+              '<p class="tt-flow">① 공통 베이스로 조리 → ② 아이 몫 먼저 덜기 → ③ 어른 것만 매콤 소스 추가</p>' +
+              '<p class="tt-base"><b>🍳 공통 베이스</b> ' + esc(s.base) + '</p>' +
+              '<div class="tt-row"><p class="tt-kid"><b>👶 아이 소스</b> ' + esc(s.baby) + '</p>' +
+              '<p class="tt-mom"><b>🌶 엄마 소스</b> ' + esc(s.mom) + '</p></div>' +
+              '<div class="nt-actions"><a class="yt-btn" href="' + esc(ytSearch(s.yt)) + '" target="_blank" rel="noopener noreferrer">▶ 유튜브 조리 영상 바로 찾기</a></div></article>';
+          }).join('');
+      }
+    }
+    $('sauceList').innerHTML = html || '<p class="home-empty">조건에 맞는 소스·대체재료가 없어요. 다른 검색어로 찾아보세요.</p>';
+    var cntTxt = '총 ' + n + '개';
+    if (q) cntTxt += ' · "' + state.sauceQuery.trim() + '" 검색 결과';
+    $('sauceCount').textContent = cntTxt;
+  }
+
+  /* ── 이벤트 ── */
+  $('ntChips').addEventListener('click', function (e) {
+    var c = e.target.closest('[data-ntkind]');
+    if (!c) return;
+    state.ntKind = c.getAttribute('data-ntkind');
+    renderNt();
+  });
+
+  $('scanChips').addEventListener('click', function (e) {
+    var c = e.target.closest('[data-scan]');
+    if (!c) return;
+    var n = c.getAttribute('data-scan');
+    if (state.scanSel[n]) delete state.scanSel[n]; else state.scanSel[n] = 1;
+    renderScanChips();
+    renderHomeResults();
+  });
+  $('scanCount').addEventListener('click', function (e) {
+    if (!e.target.closest('#scanReset')) return;
+    state.scanSel = {};
+    renderScanChips();
+    renderHomeResults();
+  });
+
+  $('fridgePhoto').addEventListener('change', function () {
+    var f = this.files && this.files[0];
+    if (!f) return;
+    if (f.type && f.type.indexOf('image/') !== 0) { showToast('사진 파일만 올려 주세요'); return; }
+    if (!(window.URL && URL.createObjectURL)) { showToast('이 브라우저에서는 미리보기가 안 돼요'); return; }
+    if (state.photoUrl) { try { URL.revokeObjectURL(state.photoUrl); } catch (err) {} }
+    state.photoUrl = URL.createObjectURL(f);
+    $('photoImg').src = state.photoUrl;
+    $('photoPreview').hidden = false;
+    $('photoClear').hidden = false;
+    showToast('사진 미리보기를 열었어요. 서버로는 올라가지 않아요');
+  });
+  $('photoClear').addEventListener('click', function () {
+    clearPhoto();
+    showToast('사진을 지웠어요');
+  });
+  window.addEventListener('pagehide', function () {
+    if (state.photoUrl && window.URL && URL.revokeObjectURL) { try { URL.revokeObjectURL(state.photoUrl); } catch (err) {} }
+  });
+
+  $('aiPromptBtn').addEventListener('click', function () {
+    copyToClipboard(aiPromptText()).then(function (ok) {
+      if (ok) showToast('AI 프롬프트를 복사했어요. 사진과 함께 ChatGPT·제미나이·피클에 붙여넣으세요!');
+      else showToast('복사에 실패했어요. 다시 한 번 눌러 주세요');
+    });
+  });
+
+  $('sauceChips').addEventListener('click', function (e) {
+    var c = e.target.closest('[data-stab]');
+    if (!c) return;
+    state.sauceTab = c.getAttribute('data-stab');
+    renderSauceTabs();
+    renderSauceList();
+  });
+  $('sauceSearch').addEventListener('input', function () {
+    state.sauceQuery = this.value;
+    renderSauceList();
+  });
+
+  function renderSalrimExtras() {
+    renderNt();
+    renderScanChips();
+    renderHomeResults();
+    renderBowls();
+    renderSauceTabs();
+    renderSauceList();
+  }
+
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
@@ -539,6 +1343,7 @@ a{color:inherit}
         '<div class="steps-panel" id="steps-' + i + '"><ol class="steps">' + steps + '</ol>' +
         '<p class="tool-note">쓰는 도구: ' + esc(m.tool) + ' · 설거지 ' + m.dishes + '개</p></div>' +
         '<div class="tip ' + tipCls + '"><span class="tip-label">' + tipLabel + '</span>' + esc(tipText) + '</div>' +
+        '<div class="nt-actions"><a class="yt-btn" href="' + esc(ytSearch(m.name)) + '" target="_blank" rel="noopener noreferrer">▶ 유튜브 조리 영상 바로 찾기</a></div>' +
         '</article>';
     }).join('');
   }
@@ -798,6 +1603,7 @@ a{color:inherit}
 
   state.open = { 0: true };
   renderAll();
+  renderSalrimExtras();
 })();
 </script>
 </body>
