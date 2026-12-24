@@ -535,8 +535,9 @@ footer b{color:var(--ink2)}
             ${rank}
           </div>
           <div class="op-line" style="margin-top:8px;color:var(--ink3);font-size:11.5px">${esc(i.condition)}</div>
+          ${i.link_note?`<div class="op-line" style="margin-top:4px;color:var(--ink3);font-size:11px">${esc(i.link_note)}</div>`:''}
           <div class="op-foot">
-            <a class="go" href="${esc(i.link)}" target="_blank" rel="noopener">공고 열기</a>
+            <a class="go" href="${esc(i.link)}" target="_blank" rel="noopener">${i.link_kind==='platform'?'플랫폼에서 찾기':'공고 열기'}</a>
             ${i.evidence&&i.evidence!==i.link?`<a class="ev" href="${esc(i.evidence)}" target="_blank" rel="noopener">근거</a>`:''}
           </div>
         </div></div>`;
