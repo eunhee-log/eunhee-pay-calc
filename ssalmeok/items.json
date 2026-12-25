@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated": "2026-12-26T07:27:27+09:00",
- "generated_at": "2026-12-26T07:27:35+09:00",
+ "updated": "2026-12-26T08:51:09+09:00",
+ "generated_at": "2026-12-26T08:51:20+09:00",
  "tracks": {
   "date": "2026-12-26",
   "note": "은희 님이 원래 하던 일 — 대체되지 않고 매일 돌아가는 기준선. 이 칸은 사라지지 않는다.",
@@ -33227,6 +33227,34 @@
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-21",
    "status_override": "closed"
+  },
+  {
+   "id": "reviewnote-1599051",
+   "kind": "체험단",
+   "title": "[경기 광주시] 위어스헤어 역동점",
+   "source_site": "리뷰노트",
+   "category": "뷰티",
+   "region": "광주시",
+   "pay_text": "커트/펌/염색/클리닉 중 1종 (당일 상담 후 진행)",
+   "pay_krw": null,
+   "pay_kind": "물품/이용권",
+   "channels": [
+    "블로그"
+   ],
+   "condition": "블로그(은희로그) 리뷰 · 방문형 · 미션: 키워드 3종(경기광주미용실·위어스헤어·위어스헤어 역동점) · 사진 15장+ · 1,000자+ · 지도 첨부 · 동영상/GIF · 공정위 배너 · 디자이너 프로필",
+   "est_minutes": 165,
+   "deadline": "2027-01-08",
+   "link": "https://www.reviewnote.co.kr/campaigns/1599051",
+   "link_kind": "direct",
+   "link_note": "",
+   "evidence": "https://www.reviewnote.co.kr/campaigns/1599051",
+   "applicants": 10,
+   "openings": 6,
+   "status": "selected",
+   "status_override": "selected",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "is_new": true
   },
   {
    "id": "wevity-gbnviewgp1ix113058",
