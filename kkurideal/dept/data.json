@@ -204,7 +204,7 @@
    "price": 61500,
    "orig": 144000,
    "rate": 57,
-   "img": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/2/7/3/3/0/cZcqo/7449827330_B.jpg",
+   "img": "https://www.desimone.co.kr/filesV2/goods/thumbnail/202611/20261118095943463_f77.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7449827330%3FtrTypeCd%3D42",
    "tag": "11번가",
    "hot": true,
@@ -1247,7 +1247,7 @@
    "price": 13580,
    "orig": 15000,
    "rate": 9,
-   "img": "https://cdn.011st.com/11dims/resize/300/11src/product/6578403171/B.jpg?354000000",
+   "img": "https://img.29cm.co.kr/item/202604/11f137c62b00a29685ee6d02a7f7a0a2.jpg?width=1200",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6578403171%3FtrTypeCd%3DPW102%26trCtgrNo%3D585021%26checkCtlgPrd%3Dtrue%26couponPriceYn%3DY",
    "tag": "11번가",
    "hot": false,
@@ -1262,7 +1262,7 @@
    "price": 17050,
    "orig": 18000,
    "rate": 5,
-   "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/6/6/9/1/3/oOoSx/6054266913_241401089_05.webp",
+   "img": "https://img.29cm.co.kr/item/202603/11f1271269bbdd7d945479643f2a3091.jpg?width=1200",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6054266913%3FtrTypeCd%3D42",
    "tag": "11번가",
    "hot": false,
@@ -2440,6 +2440,51 @@
    "src": "sheetdb"
   },
   {
+   "floor": "4F",
+   "mall": "네이버  쇼핑커넥트",
+   "name": "스마트카라  스톤 화강암 음식물처리기 2L 건조분쇄형 SC-S0201",
+   "price": 399000,
+   "orig": 649000,
+   "rate": 38,
+   "img": "",
+   "url": "https://naver.me/GmpioVxF",
+   "tag": "네이버  쇼핑커넥트 · 주방가전",
+   "hot": false,
+   "note": "649,000원 → 399,000원 (38% 할인); 판매수수료 5%; 판매 1건당 단순 예상 19,950원",
+   "category": "주방가전",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "4F",
+   "mall": "네이버  쇼핑커넥트",
+   "name": "아이닉  무선청소기 아이타워 i50 자동 먼지비움 스테이션",
+   "price": 269000,
+   "orig": 499000,
+   "rate": 46,
+   "img": "",
+   "url": "https://naver.me/F4WZqtIF",
+   "tag": "네이버  쇼핑커넥트 · 청소기",
+   "hot": false,
+   "note": "499,000원 → 269,000원 (46% 할인); 판매수수료 5%; 판매 1건당 단순 예상 13,450원",
+   "category": "청소기",
+   "src": "sheetdb"
+  },
+  {
+   "floor": "1F",
+   "mall": "네이버 쇼핑커넥트",
+   "name": "미라클뮤즈 아하바하 메디크림  1개",
+   "price": 28900,
+   "orig": 149800,
+   "rate": 80,
+   "img": "",
+   "url": "https://naver.me/xXwObcBZ",
+   "tag": "네이버 쇼핑커넥트 · 스킨케어",
+   "hot": false,
+   "note": "149,800원 → 28,900원 (80% 할인); 판매수수료 43%; 판매 1건당 단순 예상 12,427원",
+   "category": "스킨케어",
+   "src": "sheetdb"
+  },
+  {
    "floor": "B1F",
    "mall": "대상웰라이프",
    "name": "대상웰라이프 링크프라이스 전용 첫 만남 혜택 — 뉴케어·락피도·마이밀 최대 70% 할인",
@@ -3277,51 +3322,6 @@
    "category": "식품·간식",
    "price_label": "베스트",
    "src": "3hoursahead"
-  },
-  {
-   "floor": "4F",
-   "mall": "네이버  쇼핑커넥트",
-   "name": "스마트카라  스톤 화강암 음식물처리기 2L 건조분쇄형 SC-S0201",
-   "price": 399000,
-   "orig": 649000,
-   "rate": 38,
-   "img": "",
-   "url": "https://naver.me/GmpioVxF",
-   "tag": "네이버  쇼핑커넥트 · 주방가전",
-   "hot": false,
-   "note": "649,000원 → 399,000원 (38% 할인); 판매수수료 5%; 판매 1건당 단순 예상 19,950원",
-   "category": "주방가전",
-   "src": "sheetdb"
-  },
-  {
-   "floor": "4F",
-   "mall": "네이버  쇼핑커넥트",
-   "name": "아이닉  무선청소기 아이타워 i50 자동 먼지비움 스테이션",
-   "price": 269000,
-   "orig": 499000,
-   "rate": 46,
-   "img": "",
-   "url": "https://naver.me/F4WZqtIF",
-   "tag": "네이버  쇼핑커넥트 · 청소기",
-   "hot": false,
-   "note": "499,000원 → 269,000원 (46% 할인); 판매수수료 5%; 판매 1건당 단순 예상 13,450원",
-   "category": "청소기",
-   "src": "sheetdb"
-  },
-  {
-   "floor": "1F",
-   "mall": "네이버 쇼핑커넥트",
-   "name": "미라클뮤즈 아하바하 메디크림  1개",
-   "price": 28900,
-   "orig": 149800,
-   "rate": 80,
-   "img": "",
-   "url": "https://naver.me/xXwObcBZ",
-   "tag": "네이버 쇼핑커넥트 · 스킨케어",
-   "hot": false,
-   "note": "149,800원 → 28,900원 (80% 할인); 판매수수료 43%; 판매 1건당 단순 예상 12,427원",
-   "category": "스킨케어",
-   "src": "sheetdb"
   }
  ],
  "malls": [
@@ -3796,16 +3796,16 @@
    "date": "2026-12-18"
   },
   {
+   "name": "시트 상품·프로모션 DB 자동반영",
+   "date": "2026-12-26"
+  },
+  {
    "name": "링크프라이스 기획전·할인코드",
    "date": "2026-12-18"
   },
   {
    "name": "세시간전 제휴링크 20곳(토스쇼핑 제외)",
    "date": "2026-12-18"
-  },
-  {
-   "name": "시트 상품·프로모션 DB 자동반영",
-   "date": "2026-12-26"
   }
  ],
  "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 카카오 선물하기, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가), 링크프라이스(이마트몰·하이마트·G마켓·롯데온·토스쇼핑·윙잇·케이케이데이·아고다·더블유컨셉·뉴퍼마켓·샥즈·네이처리퍼블릭·대상웰라이프 등) 세시간전(3hoursahead: 맥·에스티 로더·바비 브라운·조 말론 런던·라 메르·LFmall·여기어때·캡컷·컬리·교보문고·예스24·하이마트·아고다·마이리얼트립·클룩·트립닷컴·야놀자·더블유컨셉·클리오·G마켓·컬리) 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",

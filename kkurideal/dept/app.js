@@ -585,7 +585,7 @@
       else if (it.hot && hasPrice) badge = '<span class="today">' + esc(it.deal_badge || '오늘특가') + '</span>';
     }
     var img = it.img
-      ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">'
+      ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.remove()" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">'
       : '';
     var mallLine = withFloor
       ? (EXTRA_HALLS[it.floor] ? EXTRA_HALLS[it.floor].label : it.floor + ' · ' + it.mall)
@@ -915,7 +915,7 @@
       deal = '<span class="pk-benefit">' + esc(benefitText(it)) + '</span>';
     }
     return '<a class="pick' + (sale ? ' pick-sale' : '') + '" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored" style="--mc:' + st.color + '">' +
-      '<span class="pick-thumb">' + (it.img ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">' : '') + '</span>' +
+      '<span class="pick-thumb">' + (it.img ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.remove()" src="' + esc(it.img) + '" alt="' + esc(shortName(it.name)) + '">' : '') + '</span>' +
       '<span class="pick-body">' +
         '<span class="pick-badge">' + (sale ? '🔥 오늘 할인 제일 큰 상품' : '✨ MD 추천 대표 상품') + '</span>' +
         '<span class="pick-name">' + (withFloor ? '<em>' + esc(it.floor) + '</em> ' : '') + esc(it.name) + '</span>' +
@@ -973,7 +973,7 @@
         '<a class="lmd-item" href="' + esc(it.url) + '" target="_blank" rel="noopener sponsored">' +
           '<span class="lmd-rank">' + (i + 1) + '</span>' +
           '<span class="lmd-thumb" style="--mc:' + st.color + '">' +
-            (it.img ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="">' : '<span aria-hidden="true">' + st.emoji + '</span>') +
+            (it.img ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.remove()" src="' + esc(it.img) + '" alt="">' : '<span aria-hidden="true">' + st.emoji + '</span>') +
           '</span>' +
           '<span class="lmd-body"><b class="lmd-name">' + esc(shortName(it.name)) + '</b>' +
             '<span class="lmd-deal">' + deal + ' · ' + esc(it.floor) + '</span></span>' +
@@ -1830,7 +1830,7 @@
     box.innerHTML = items.map(function (it) {
       var st = MALL_STYLE[it.mall] || { color: '#B99442', emoji: '🏬' };
       var thumb = it.img
-        ? '<img loading="lazy" decoding="async" src="' + esc(it.img) + '" alt="">'
+        ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.onerror=null;this.remove()" src="' + esc(it.img) + '" alt="">'
         : '<span aria-hidden="true">' + st.emoji + '</span>';
       var extra = '';
       if (it.orig && it.price && it.orig > it.price) extra += ' <s>' + money(it.orig) + '원</s>';
