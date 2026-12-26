@@ -1,7 +1,7 @@
 {
  "title": "더모아 핫딜백화점",
- "updated": "2026-12-26",
- "updated_at": "2026-12-26 07:07 KST",
+ "updated": "2026-12-27",
+ "updated_at": "2026-12-27 07:00 KST",
  "disclosure": "이 페이지에는 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가·보리보리·SSG), 링크프라이스(이마트몰·하이마트·G마켓·롯데온·더블유컨셉·뉴퍼마켓·샥즈·H패션·네이처리퍼블릭·대상웰라이프·클리오·케이케이데이·아고다·야놀자·보리보리·교보문고·예스24·유데미·하프클럽·찰스앤키스·아이허브·윙잇) 등 제휴 링크가 포함되어 있으며, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.",
  "categories": [
   "전체",
@@ -15,39 +15,39 @@
  "sources": [
   {
    "name": "쿠팡 파트너스 골드박스",
-   "date": "2026-12-26 07:07 KST"
+   "date": "2026-12-27 07:00 KST"
   },
   {
    "name": "애드픽 핫딜 피드(11번가·CJ더마켓·이유몰·보리보리·SSG)",
-   "date": "2026-12-26 07:07 KST"
+   "date": "2026-12-27 07:00 KST"
   },
   {
    "name": "G마켓 슈퍼딜 · 11번가 쇼킹 타임딜 (직접 확인)",
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   },
   {
    "name": "더모아 백화점 데이터(무신사·올리브영·네이버 브랜드커넥트·마이리얼트립·링크프라이스)",
-   "date": "2026-12-26"
+   "date": "2026-12-27"
   }
  ],
  "counts": {
-  "total": 115,
-  "골드박스/타임특가": 101,
-  "살림/주방": 63,
+  "total": 118,
+  "골드박스/타임특가": 102,
+  "살림/주방": 64,
   "육아/키즈": 4,
-  "뷰티/패션": 48
+  "뷰티/패션": 50
  },
  "mall_counts": {
-  "쿠팡": 28,
+  "쿠팡": 21,
   "무신사": 19,
-  "CJ더마켓": 12,
-  "이유몰": 10,
+  "이유몰": 17,
+  "CJ더마켓": 10,
   "올리브영": 8,
+  "11번가": 7,
   "마이리얼트립": 5,
   "네이버 쇼핑커넥트": 4,
-  "11번가": 3,
+  "보리보리": 3,
   "하이마트": 3,
-  "보리보리": 2,
   "네이버": 2,
   "네이처리퍼블릭": 2,
   "케이케이데이": 2,
@@ -69,216 +69,254 @@
  },
  "items": [
   {
-   "id": "ap-2",
-   "name": "미정당 밀 국물떡볶이 401.2g",
-   "mall": "CJ더마켓",
+   "id": "ap-0",
+   "name": "독일 닥터베크만 카펫클리너 650ml",
+   "mall": "이유몰",
    "cat": "살림/주방",
-   "price": 3452,
-   "orig": 5480,
-   "rate": 37,
-   "img": "https://img.cjthemarket.com/images/file/product/839/20261110114335644.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40187662%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D4",
+   "price": 7999,
+   "orig": 35000,
+   "rate": 77,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261223/b/8.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664527",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 0
   },
   {
-   "id": "ap-7",
-   "name": "[박스특가]비비고 저염 사골곰탕 500g, 18개",
-   "mall": "CJ더마켓",
+   "id": "ap-1",
+   "name": "국내산 한우 100프로! 반골 2kg",
+   "mall": "이유몰",
    "cat": "살림/주방",
-   "price": 21513,
-   "orig": 44820,
-   "rate": 52,
-   "img": "https://img.cjthemarket.com/images/file/product/905/20261112104935997.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40192135%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D41%26code%3DLP1",
+   "price": 3999,
+   "orig": 14000,
+   "rate": 71,
+   "img": "https://eyoumall.godohosting.com/pages/asu/251224/b/110.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D616112%26mode%3Devent",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 1
   },
   {
-   "id": "ap-10",
-   "name": "[UPCYCLE]햇반 윤기가득쌀밥 210g, 36개",
-   "mall": "CJ더마켓",
+   "id": "ap-3",
+   "name": "산리오 너랑나랑 캔디 46g(랜덤발송)",
+   "mall": "이유몰",
    "cat": "살림/주방",
-   "price": 40824,
-   "orig": 75600,
-   "rate": 46,
-   "img": "https://img.cjthemarket.com/images/file/product/987/20260318155658787.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40213293%26spclCtgrId%3D%26ctgrId%3D%26plnId%3D400132%26areaNum%3D1",
+   "price": 999,
+   "orig": 3000,
+   "rate": 67,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261211/b/26.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663437",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 2
   },
   {
-   "id": "ap-12",
-   "name": "오리온 예감 치즈 64g, 10개",
+   "id": "ap-4",
+   "name": "100%국산! 강원도 고추장 더덕무침 100g 국산고추가루사용 가정식 냉동반찬",
    "mall": "11번가",
    "cat": "살림/주방",
-   "price": 10100,
-   "orig": 15900,
-   "rate": 36,
-   "img": "https://cdn.011st.com/11dims/resize/300/11src/product/9167340841/B.webp?495650262",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9167340841",
+   "price": 3980,
+   "orig": 7480,
+   "rate": 47,
+   "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/2/6/0/1/0/0/gjfky/3996260100_244279900_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3996260100%3FtrTypeCd%3D42",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 3
   },
   {
-   "id": "ap-14",
-   "name": "립아이스 스트로베리 촉촉한 보습립밤 3.5g",
+   "id": "ap-5",
+   "name": "에이지 루틴 박스 넥스트젠 4종 선물세트 (클렌저,토너,스팟,크림)",
    "mall": "이유몰",
    "cat": "뷰티/패션",
-   "price": 1999,
-   "orig": 5900,
-   "rate": 66,
-   "img": "https://eyoumall.godohosting.com/pages/asu/261211/b/6.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663027",
+   "price": 8999,
+   "orig": 80000,
+   "rate": 89,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261223/b/15-1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664781",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 4
   },
   {
-   "id": "ap-17",
-   "name": "[박스특가]비비고 한달 김박스 더 고소한 참기름김 4.5g, 12봉x4개(총48봉)",
+   "id": "ap-6",
+   "name": "[박스특가]맛군밤 60g, 40개",
    "mall": "CJ더마켓",
    "cat": "살림/주방",
-   "price": 22386,
-   "orig": 31980,
-   "rate": 30,
-   "img": "https://img.cjthemarket.com/images/file/product/556/20261103095813972.png",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40137821%26amp%253BctgrId%3D%26amp%253BplnId%3D300001%26amp%253BgiftSetEvntId%3D%26amp%253BareaNum%3D44",
+   "price": 67920,
+   "orig": 113200,
+   "rate": 40,
+   "img": "https://img.cjthemarket.com/images/file/product/20260212/642_213642_1.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40187845",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 5
   },
   {
-   "id": "ap-18",
-   "name": "[리퍼상품] 비스카 저전력 스탠드 에어서큘레이터 VK-SF1000PB",
+   "id": "ap-7",
+   "name": "프리미엄 비비고 초사리 곱창돌김 5g*2개입",
    "mall": "이유몰",
    "cat": "살림/주방",
-   "price": 17900,
-   "orig": 57200,
-   "rate": 69,
-   "img": "",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D626742",
+   "price": 899,
+   "orig": 3000,
+   "rate": 70,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261218/b/5.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664243",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 6
   },
   {
-   "id": "ap-20",
-   "name": "[박스특가]햇반 흑미밥 210g, 36개",
-   "mall": "CJ더마켓",
-   "cat": "살림/주방",
-   "price": 45540,
-   "orig": 99000,
-   "rate": 54,
-   "img": "https://img.cjthemarket.com/images/file/product/810/20260318154946394.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189151",
+   "id": "ap-8",
+   "name": "그레이트헤어 스팀클리닉 헤어에센스 트리트먼트 100ml",
+   "mall": "이유몰",
+   "cat": "뷰티/패션",
+   "price": 6999,
+   "orig": 60000,
+   "rate": 88,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261016/b/7.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D655106",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 7
   },
   {
-   "id": "ap-21",
-   "name": "[본사직영] 덴트릭스 가글액 플러스 250ml 3개",
+   "id": "ap-9",
+   "name": "vu.ca 고불소 구취케어 아쿠아민트향 112g 4개+치약 110g 1개 구강/치실 모음전",
    "mall": "11번가",
    "cat": "살림/주방",
    "price": 9900,
-   "orig": 23300,
-   "rate": 58,
-   "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/7/0/4/9/7/PukeJ/7799170497_245523860_05.webp",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7799170497",
+   "orig": 13900,
+   "rate": 29,
+   "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/6/5/9/4/8/fiDnN/6657165948_245015508_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6657165948",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 8
   },
   {
-   "id": "ap-23",
-   "name": "[박스특가]햇반 잡곡밥 210g, 36개",
+   "id": "ap-11",
+   "name": "[무료배송]비비고 찐만두+닭가슴살 만두+김치만두 168g 각 3개씩(총 9개)(찐만두 소비기한 27년 3월 21일)",
    "mall": "CJ더마켓",
    "cat": "살림/주방",
-   "price": 45540,
-   "orig": 99000,
-   "rate": 54,
-   "img": "https://img.cjthemarket.com/images/file/product/877/20260318163116369.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189153",
+   "price": 27846,
+   "orig": 61880,
+   "rate": 55,
+   "img": "https://img.cjthemarket.com/images/file/product/866/20261015101808299.png",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40238447%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D47",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 9
   },
   {
-   "id": "ap-24",
-   "name": "[홈쇼핑상품] H2 옴므 올인원 남성화장품 200mlx2개+(파우치10장증정)",
+   "id": "ap-14",
+   "name": "엑스미 xmii 실키 앰플 / 크림 3ml X 10개",
    "mall": "이유몰",
    "cat": "뷰티/패션",
-   "price": 19999,
-   "orig": 59600,
-   "rate": 66,
-   "img": "https://eyoumall.godohosting.com/pages/asu/251017/b/105.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D606824",
+   "price": 599,
+   "orig": 42800,
+   "rate": 99,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261211/b/13.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663096",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 10
   },
   {
-   "id": "ap-25",
+   "id": "ap-15",
+   "name": "베트남 쌀국수 75g 2종",
+   "mall": "이유몰",
+   "cat": "살림/주방",
+   "price": 399,
+   "orig": 3000,
+   "rate": 87,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261223/b/21.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664787",
+   "badge": "오늘 특가",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "adpick",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 11
+  },
+  {
+   "id": "ap-17",
+   "name": "아이숲 겨울 세일 / 실내복&외출복&긴팔&칠부&수면조끼 + 이월특가",
+   "mall": "보리보리",
+   "cat": "살림/주방",
+   "price": 4890,
+   "orig": 45000,
+   "rate": 89,
+   "img": "https://cdn2.halfclub.com/cdn/product/SA001700/P370126453/2_P370126453_basic_1796958944551.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F369084521%3F_n_m2%3Db_linkprice%26gSeq%3D3500518381%26partnerid%3Db_linkprice%26mt%3D20261118173127",
+   "badge": "오늘 특가",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "adpick",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 12
+  },
+  {
+   "id": "ap-18",
    "name": "[박스특가]비비고 한우사골곰탕 500g, 18개",
    "mall": "CJ더마켓",
    "cat": "살림/주방",
@@ -293,46 +331,141 @@
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 11
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 13
+  },
+  {
+   "id": "ap-19",
+   "name": "[NEW] 삼립 비스포크 3종 골라담기 8봉 ( 허니볼, 패스츄리, 피자빵 )",
+   "mall": "11번가",
+   "cat": "살림/주방",
+   "price": 11900,
+   "orig": 14870,
+   "rate": 20,
+   "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/8/4/0/0/1/2/YBJZU/9532840012_244884498_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9532840012%3FtrTypeCd%3D42",
+   "badge": "오늘 특가",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "adpick",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 14
+  },
+  {
+   "id": "ap-20",
+   "name": "[무신사판매상품] 하다하 플뢰르 리퀴드 블러셔 6컬러 3.7g",
+   "mall": "이유몰",
+   "cat": "살림/주방",
+   "price": 899,
+   "orig": 16000,
+   "rate": 94,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261223/b/9.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664775%26mode%3Devent",
+   "badge": "오늘 특가",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "adpick",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 15
+  },
+  {
+   "id": "ap-22",
+   "name": "데일리큐어 다이어트 엔 유산균 450mg x 120캡슐(1개월분)",
+   "mall": "이유몰",
+   "cat": "살림/주방",
+   "price": 2999,
+   "orig": 33000,
+   "rate": 91,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261211/b/11.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663032",
+   "badge": "오늘 특가",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "adpick",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 16
+  },
+  {
+   "id": "ap-23",
+   "name": "[20%즉시할인][해피버스] 26FW신상 아동실내복/파자마/원마일웨어",
+   "mall": "보리보리",
+   "cat": "육아/키즈",
+   "price": 8290,
+   "orig": 37900,
+   "rate": 78,
+   "img": "https://cdn2.halfclub.com/cdn/product/A4032/P439984356/2_P439984356_basic_1795125227070.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fproduct%2F439984356%3Fshare%3Dtrue",
+   "badge": "오늘 특가",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "adpick",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 17
+  },
+  {
+   "id": "ap-25",
+   "name": "매운김치 2kg",
+   "mall": "11번가",
+   "cat": "살림/주방",
+   "price": 9000,
+   "orig": 14000,
+   "rate": 36,
+   "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/7/1/9/9/7/eTnoJ/8990471997_245578521_05.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8990471997",
+   "badge": "오늘 특가",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "adpick",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 18
   },
   {
    "id": "ap-27",
-   "name": "[몰리멜리프렌즈] 26 여름신상 BEST 모음 반팔/7부/실내복/파자마/디즈니 외",
-   "mall": "보리보리",
+   "name": "[공식] 베로카 발포비타민 45Tx2통 /비타민B 멀티비타민 종합비타민 비타민C",
+   "mall": "11번가",
    "cat": "살림/주방",
-   "price": 12530,
-   "orig": 64900,
-   "rate": 81,
-   "img": "",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=0c2d4&url=https%3A%2F%2Fm.boribori.co.kr%2Fdeal%2F344717872%3F_n_m2%3Db_linkprice%26gSeq%3D3276224389%26partnerid%3Db_linkprice%26mt%3D20260711111134",
+   "price": 45360,
+   "orig": 56700,
+   "rate": 20,
+   "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/1/9/8/8/8/5/RCVmh/2531198885_235099892.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2531198885%3FtrTypeCd%3D42",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 12
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 19
   },
   {
    "id": "ap-29",
-   "name": "편강율 딥 블루 오일 미스트 100ml",
-   "mall": "이유몰",
-   "cat": "뷰티/패션",
-   "price": 2499,
-   "orig": 22000,
-   "rate": 89,
-   "img": "https://eyoumall.godohosting.com/pages/asu/261214/b/17.jpg",
-   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663729",
+   "name": "듀라텍스 라움 극세사 무릎 담요 소프트 블랭킷 모던블루",
+   "mall": "11번가",
+   "cat": "살림/주방",
+   "price": 21900,
+   "orig": 27900,
+   "rate": 22,
+   "img": "https://cdn.011st.com/11dims/resize/300/11src/product/9644206845/B.webp?54259100",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9644206845%3FtrTypeCd%3D42",
    "badge": "오늘 특가",
    "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 13
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 20
   },
   {
    "id": "dp-egory3D035-2a947",
@@ -350,8 +483,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 14
+   "checked": "2026-12-27",
+   "seq": 21
   },
   {
    "id": "dp-no3D663155",
@@ -369,8 +502,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 15
+   "checked": "2026-12-27",
+   "seq": 22
   },
   {
    "id": "dp-egory3D035-8a4bf",
@@ -388,8 +521,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 16
+   "checked": "2026-12-27",
+   "seq": 23
   },
   {
    "id": "dp-no3D655747",
@@ -407,8 +540,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 17
+   "checked": "2026-12-27",
+   "seq": 24
   },
   {
    "id": "dp-no3D663019",
@@ -426,8 +559,27 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 18
+   "checked": "2026-12-27",
+   "seq": 25
+  },
+  {
+   "id": "dp-no3D663027",
+   "name": "립아이스 스트로베리 촉촉한 보습립밤 3.5g",
+   "mall": "이유몰",
+   "cat": "뷰티/패션",
+   "price": 1999,
+   "orig": 5900,
+   "rate": 66,
+   "img": "https://eyoumall.godohosting.com/pages/asu/261211/b/6.jpg",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663027",
+   "badge": "특가",
+   "note": "이유몰",
+   "period": "",
+   "price_label": "",
+   "deal": false,
+   "src": "dept",
+   "checked": "2026-12-27",
+   "seq": 26
   },
   {
    "id": "dp-no3D361205",
@@ -445,8 +597,27 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 19
+   "checked": "2026-12-27",
+   "seq": 27
+  },
+  {
+   "id": "dp-6code3DLP1",
+   "name": "[박스특가]비비고 저염 사골곰탕 500g, 18개",
+   "mall": "CJ더마켓",
+   "cat": "살림/주방",
+   "price": 21513,
+   "orig": 44820,
+   "rate": 52,
+   "img": "../dept/assets/thumbs/t00.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40192135%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D41%26code%3DLP1",
+   "badge": "특가",
+   "note": "CJ더마켓",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "dept",
+   "checked": "2026-12-27",
+   "seq": 28
   },
   {
    "id": "dp-TypeCd3D42",
@@ -456,7 +627,7 @@
    "price": 61500,
    "orig": 144000,
    "rate": 57,
-   "img": "https://cdn.011st.com/11dims/resize/300/11src/pd/v2/8/2/7/3/3/0/cZcqo/7449827330_B.jpg",
+   "img": "https://www.desimone.co.kr/filesV2/goods/thumbnail/202611/20261118095943463_f77.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7449827330%3FtrTypeCd%3D42",
    "badge": "특가",
    "note": "11번가",
@@ -464,8 +635,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 20
+   "checked": "2026-12-27",
+   "seq": 29
   },
   {
    "id": "nv-meGi0hcUhV",
@@ -483,8 +654,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 21
+   "checked": "2026-12-27",
+   "seq": 30
   },
   {
    "id": "dp-ds08H6l74I",
@@ -502,8 +673,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 22
+   "checked": "2026-12-27",
+   "seq": 31
   },
   {
    "id": "dp-ds0cbgQ15o",
@@ -521,8 +692,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 23
+   "checked": "2026-12-27",
+   "seq": 32
   },
   {
    "id": "dp-dsmlmZh6gh",
@@ -540,8 +711,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 24
+   "checked": "2026-12-27",
+   "seq": 33
   },
   {
    "id": "dp-dsFi5A8UCY",
@@ -559,8 +730,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 25
+   "checked": "2026-12-27",
+   "seq": 34
   },
   {
    "id": "dp-dsZXeirIOx",
@@ -578,8 +749,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 26
+   "checked": "2026-12-27",
+   "seq": 35
   },
   {
    "id": "dp-dsyfTUpRrX",
@@ -597,8 +768,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 27
+   "checked": "2026-12-27",
+   "seq": 36
   },
   {
    "id": "dp-dsYLcIqdiC",
@@ -616,8 +787,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 28
+   "checked": "2026-12-27",
+   "seq": 37
   },
   {
    "id": "dp-dsa3EIVUEK",
@@ -635,8 +806,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 29
+   "checked": "2026-12-27",
+   "seq": 38
   },
   {
    "id": "dp-dsn5kOLrSz",
@@ -654,8 +825,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 30
+   "checked": "2026-12-27",
+   "seq": 39
   },
   {
    "id": "dp-ds1jHZPTHX",
@@ -673,8 +844,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 31
+   "checked": "2026-12-27",
+   "seq": 40
   },
   {
    "id": "dp-dsrsljHJ1N",
@@ -692,8 +863,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 32
+   "checked": "2026-12-27",
+   "seq": 41
   },
   {
    "id": "dp-tDjgsW1jAY",
@@ -711,8 +882,8 @@
    "price_label": "50% 10,000원부터",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 33
+   "checked": "2026-12-27",
+   "seq": 42
   },
   {
    "id": "dp-OQKN9eL08p",
@@ -730,8 +901,8 @@
    "price_label": "22% 25,500원",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 34
+   "checked": "2026-12-27",
+   "seq": 43
   },
   {
    "id": "dp-SUjzGvIqOT",
@@ -749,8 +920,8 @@
    "price_label": "29% 35,200원",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 35
+   "checked": "2026-12-27",
+   "seq": 44
   },
   {
    "id": "dp-uLsaZGWCfE",
@@ -768,8 +939,8 @@
    "price_label": "20% 38,400원부터",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 36
+   "checked": "2026-12-27",
+   "seq": 45
   },
   {
    "id": "dp-IqfcYb73K0",
@@ -787,8 +958,8 @@
    "price_label": "36% 25,000원",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 37
+   "checked": "2026-12-27",
+   "seq": 46
   },
   {
    "id": "dp-7BmkZ4kVP8",
@@ -806,8 +977,8 @@
    "price_label": "24% 27,900원",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 38
+   "checked": "2026-12-27",
+   "seq": 47
   },
   {
    "id": "dp-YLYS4ib6EP",
@@ -825,8 +996,8 @@
    "price_label": "29% 29,800원부터",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 39
+   "checked": "2026-12-27",
+   "seq": 48
   },
   {
    "id": "dp-SEuXqQzzds",
@@ -844,8 +1015,8 @@
    "price_label": "32% 25,600원",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 40
+   "checked": "2026-12-27",
+   "seq": 49
   },
   {
    "id": "dp-reanum3D17",
@@ -863,8 +1034,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 41
+   "checked": "2026-12-27",
+   "seq": 50
   },
   {
    "id": "dp-3D40223107",
@@ -882,8 +1053,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 42
+   "checked": "2026-12-27",
+   "seq": 51
   },
   {
    "id": "dp-3D40184977",
@@ -901,8 +1072,27 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 43
+   "checked": "2026-12-27",
+   "seq": 52
+  },
+  {
+   "id": "dp-3D40213293",
+   "name": "[UPCYCLE]햇반 윤기가득쌀밥 210g, 36개",
+   "mall": "CJ더마켓",
+   "cat": "살림/주방",
+   "price": 40824,
+   "orig": 75600,
+   "rate": 46,
+   "img": "../dept/assets/thumbs/t17.webp",
+   "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40213293",
+   "badge": "특가",
+   "note": "CJ더마켓",
+   "period": "",
+   "price_label": "",
+   "deal": false,
+   "src": "dept",
+   "checked": "2026-12-27",
+   "seq": 53
   },
   {
    "id": "dp-3D40223108",
@@ -920,8 +1110,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 44
+   "checked": "2026-12-27",
+   "seq": 54
   },
   {
    "id": "dp-3D40224101",
@@ -939,8 +1129,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 45
+   "checked": "2026-12-27",
+   "seq": 55
   },
   {
    "id": "mr-rip1GaYkfa",
@@ -958,8 +1148,8 @@
    "price_label": "호캉스 특가",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 46
+   "checked": "2026-12-27",
+   "seq": 56
   },
   {
    "id": "mr-rip1Gagm8d",
@@ -977,8 +1167,8 @@
    "price_label": "키즈 객실 특가",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 47
+   "checked": "2026-12-27",
+   "seq": 57
   },
   {
    "id": "mr-rip1Gagtb1",
@@ -996,8 +1186,8 @@
    "price_label": "야외수영장 특가",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 48
+   "checked": "2026-12-27",
+   "seq": 58
   },
   {
    "id": "mr-rip1GawMab",
@@ -1015,8 +1205,8 @@
    "price_label": "1+1 입장권",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 49
+   "checked": "2026-12-27",
+   "seq": 59
   },
   {
    "id": "mr-rip1Gagu0e",
@@ -1034,8 +1224,8 @@
    "price_label": "최대 8만원 쿠폰",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 50
+   "checked": "2026-12-27",
+   "seq": 60
   },
   {
    "id": "dp-dscjI5uX6q",
@@ -1053,8 +1243,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 51
+   "checked": "2026-12-27",
+   "seq": 61
   },
   {
    "id": "dp-dsU0pNhNel",
@@ -1072,8 +1262,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 52
+   "checked": "2026-12-27",
+   "seq": 62
   },
   {
    "id": "dp-dsUHzO9Y2I",
@@ -1091,8 +1281,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 53
+   "checked": "2026-12-27",
+   "seq": 63
   },
   {
    "id": "dp-dsL4keaiNJ",
@@ -1110,8 +1300,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 54
+   "checked": "2026-12-27",
+   "seq": 64
   },
   {
    "id": "dp-dsNK86NkVX",
@@ -1129,8 +1319,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 55
+   "checked": "2026-12-27",
+   "seq": 65
   },
   {
    "id": "dp-ds8pqG1lTo",
@@ -1148,8 +1338,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 56
+   "checked": "2026-12-27",
+   "seq": 66
   },
   {
    "id": "dp-dsBcdHuTUQ",
@@ -1167,8 +1357,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 57
+   "checked": "2026-12-27",
+   "seq": 67
   },
   {
    "id": "dp-jBwY6Iou0O",
@@ -1186,8 +1376,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 58
+   "checked": "2026-12-27",
+   "seq": 68
   },
   {
    "id": "dp-jBw2sWRZ7c",
@@ -1205,8 +1395,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 59
+   "checked": "2026-12-27",
+   "seq": 69
   },
   {
    "id": "dp-jBw98OOm04",
@@ -1224,8 +1414,8 @@
    "price_label": "",
    "deal": false,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 60
+   "checked": "2026-12-27",
+   "seq": 70
   },
   {
    "id": "nv-meIIDXRxsc",
@@ -1243,8 +1433,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 61
+   "checked": "2026-12-27",
+   "seq": 71
   },
   {
    "id": "nv-meGbyGb9u9",
@@ -1262,8 +1452,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 62
+   "checked": "2026-12-27",
+   "seq": 72
   },
   {
    "id": "nv-me58qBMETe",
@@ -1281,8 +1471,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 63
+   "checked": "2026-12-27",
+   "seq": 73
   },
   {
    "id": "nv-meGmpioVxF",
@@ -1300,8 +1490,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 64
+   "checked": "2026-12-27",
+   "seq": 74
   },
   {
    "id": "nv-meF4WZqtIF",
@@ -1319,8 +1509,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 65
+   "checked": "2026-12-27",
+   "seq": 75
   },
   {
    "id": "nv-mexXwObcBZ",
@@ -1338,8 +1528,8 @@
    "price_label": "",
    "deal": true,
    "src": "dept",
-   "checked": "2026-12-26",
-   "seq": 66
+   "checked": "2026-12-27",
+   "seq": 76
   },
   {
    "id": "lp-icejoinevent",
@@ -1357,8 +1547,8 @@
    "price_label": "최대 70%",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 67
+   "checked": "2026-12-27",
+   "seq": 77
   },
   {
    "id": "lp-0712368l0000-c39e6",
@@ -1376,8 +1566,8 @@
    "price_label": "직구 특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 68
+   "checked": "2026-12-27",
+   "seq": 78
   },
   {
    "id": "lp-0712368l0000-bce0a",
@@ -1395,8 +1585,8 @@
    "price_label": "장보기 특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 69
+   "checked": "2026-12-27",
+   "seq": 79
   },
   {
    "id": "lp-0712368l0000-f84a1",
@@ -1414,8 +1604,8 @@
    "price_label": "새벽배송",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 70
+   "checked": "2026-12-27",
+   "seq": 80
   },
   {
    "id": "lp-Fview2F30916",
@@ -1433,8 +1623,8 @@
    "price_label": "최대 5,300원",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 71
+   "checked": "2026-12-27",
+   "seq": 81
   },
   {
    "id": "lp-Dwelcomedeal",
@@ -1452,8 +1642,8 @@
    "price_label": "900원 특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 72
+   "checked": "2026-12-27",
+   "seq": 82
   },
   {
    "id": "lp-0712368l0000-ff71e",
@@ -1471,8 +1661,8 @@
    "price_label": "최대 58%",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 73
+   "checked": "2026-12-27",
+   "seq": 83
   },
   {
    "id": "lp-0712368l0000-49300",
@@ -1490,8 +1680,8 @@
    "price_label": "오늘의 특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 74
+   "checked": "2026-12-27",
+   "seq": 84
   },
   {
    "id": "lp-0712368l0000-279c7",
@@ -1509,8 +1699,8 @@
    "price_label": "단독 특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 75
+   "checked": "2026-12-27",
+   "seq": 85
   },
   {
    "id": "lp-krshd9898f1f",
@@ -1528,8 +1718,8 @@
    "price_label": "한파 세일",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 76
+   "checked": "2026-12-27",
+   "seq": 86
   },
   {
    "id": "lp-irstBuyEvent",
@@ -1547,8 +1737,8 @@
    "price_label": "최대 90%",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 77
+   "checked": "2026-12-27",
+   "seq": 87
   },
   {
    "id": "lp-0068192Fview",
@@ -1566,8 +1756,8 @@
    "price_label": "웰컴 20%",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 78
+   "checked": "2026-12-27",
+   "seq": 88
   },
   {
    "id": "lp-0712368l0000-9fa02",
@@ -1585,8 +1775,8 @@
    "price_label": "10% 할인코드",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 79
+   "checked": "2026-12-27",
+   "seq": 89
   },
   {
    "id": "lp-0712368l0000-b362d",
@@ -1604,8 +1794,8 @@
    "price_label": "아울렛 특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 80
+   "checked": "2026-12-27",
+   "seq": 90
   },
   {
    "id": "lp-0712368l0000-95143",
@@ -1623,8 +1813,8 @@
    "price_label": "키즈 특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 81
+   "checked": "2026-12-27",
+   "seq": 91
   },
   {
    "id": "lp-pdpNo3D13873",
@@ -1642,8 +1832,8 @@
    "price_label": "최대 600만 할인",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 82
+   "checked": "2026-12-27",
+   "seq": 92
   },
   {
    "id": "lp-ab3D10018408",
@@ -1661,8 +1851,8 @@
    "price_label": "오늘핫딜·전시특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 83
+   "checked": "2026-12-27",
+   "seq": 93
   },
   {
    "id": "lp-pdpNo3D13908",
@@ -1680,8 +1870,8 @@
    "price_label": "최대 40%",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 84
+   "checked": "2026-12-27",
+   "seq": 94
   },
   {
    "id": "lp-rendnnewyear",
@@ -1699,8 +1889,8 @@
    "price_label": "해외여행 8% 쿠폰",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 85
+   "checked": "2026-12-27",
+   "seq": 95
   },
   {
    "id": "lp-okayokabuskr",
@@ -1718,8 +1908,8 @@
    "price_label": "50% 할인 쿠폰",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 86
+   "checked": "2026-12-27",
+   "seq": 96
   },
   {
    "id": "lp-12368l0000tu",
@@ -1737,8 +1927,8 @@
    "price_label": "해외 12% · 간편결제 11%",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 87
+   "checked": "2026-12-27",
+   "seq": 97
   },
   {
    "id": "lp-0712368l0000-443ef",
@@ -1756,8 +1946,8 @@
    "price_label": "숙소 특가",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 88
+   "checked": "2026-12-27",
+   "seq": 98
   },
   {
    "id": "lp-yearfestival",
@@ -1775,274 +1965,27 @@
    "price_label": "선착순 사은품",
    "deal": true,
    "src": "linkprice",
-   "checked": "2026-12-26",
-   "seq": 89
-  },
-  {
-   "id": "cp-9225706227",
-   "name": "[로켓프레시] 귤탐 당도선별 11Brix 감귤",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 12990,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/794109263576664-2ba8b398-7d86-4899-8769-06cf38ce61ba.jpg",
-   "url": "https://link.coupang.com/a/jMvcR7kJI4",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 로켓프레시",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 90
-  },
-  {
-   "id": "cp-8826288636",
-   "name": "너구리 얼큰한맛 120g",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 13260,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/822813285108-2a286a8a-1da8-458a-8419-bad1d3c2d235.png",
-   "url": "https://link.coupang.com/a/jMvcSap0i4",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 식품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 91
-  },
-  {
-   "id": "cp-8542806480",
-   "name": "피지 모락셀라 빨래쉰내 냄새제거 실내건조 세탁세제 코튼향 리필",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 15900,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/04/06/17/7/b75be1ba-0722-4d0c-8e54-107726b2b39a.png",
-   "url": "https://link.coupang.com/a/jMvcSd0bO8",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 생활용품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 92
-  },
-  {
-   "id": "cp-252301180",
-   "name": "코멧 시그니처 아기물티슈 엠보싱 캡형 저자극 더마테스트 시험완료",
-   "mall": "쿠팡",
-   "cat": "육아/키즈",
-   "price": 11690,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/9084091501221-f02120d0-8bf3-41b1-81ab-44740731e905.jpg",
-   "url": "https://link.coupang.com/a/jwdEPC1BkW",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 출산/유아",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 93
-  },
-  {
-   "id": "cp-7104553961",
-   "name": "듀라셀 오리지널 AAA 건전지",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 14900,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/194457336747712-31a5edc7-98fc-44b0-88d9-e044dc91d5a9.jpg",
-   "url": "https://link.coupang.com/a/jMvcSgbPci",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 생활용품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 94
-  },
-  {
-   "id": "cp-6813176799",
-   "name": "롯데제과 칙촉 오리지널",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 10520,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/437800686866325-0ad104e6-64e2-4ff9-8d4b-338ff8f01df1.jpg",
-   "url": "https://link.coupang.com/a/jMvcSiEm4W",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 식품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 95
-  },
-  {
-   "id": "cp-6492007298",
-   "name": "피지오겔 데일리 모이스쳐 테라피 페이셜 크림",
-   "mall": "쿠팡",
-   "cat": "뷰티/패션",
-   "price": 13900,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/299045051060997-32aaa76d-060a-432f-98c0-2e18724f15d9.png",
-   "url": "https://link.coupang.com/a/jMvcSnmW7g",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 뷰티",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 96
-  },
-  {
-   "id": "cp-9716531366",
-   "name": "온종일화롯불 화롯불 포켓형 핫팩 100g",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 5200,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/09/01/14/2/248c5938-8fc8-4037-a297-0561cee29a5c.jpg",
-   "url": "https://link.coupang.com/a/jJaI4L0kk8",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 생활용품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 97
-  },
-  {
-   "id": "cp-1478827525",
-   "name": "마니커 닭터의자연 무항생제 인증 1등급 닭다리 북채 (냉장)",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 6500,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/530028969307812-7dcae6fd-14ae-4246-9d08-6099bde8d105.jpg",
-   "url": "https://link.coupang.com/a/jMvcSpgZmm",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 로켓프레시",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 98
-  },
-  {
-   "id": "cp-7604723347",
-   "name": "해태htb 갈배사이다 제로",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 12120,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/49f9/74d9c746d407351a18e1f4627dbd303a8dfd4d7547b91663c3b93f562bd2.jpg",
-   "url": "https://link.coupang.com/a/jMvcSsk3lQ",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 식품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27",
    "seq": 99
   },
   {
-   "id": "cp-6125877934",
-   "name": "[로켓프레시] 한반도 비파괴 당도선별 샤인머스켓",
+   "id": "cp-9412165022",
+   "name": "BRAUN NEW 시리즈 5 전기면도기",
    "mall": "쿠팡",
    "cat": "살림/주방",
-   "price": 10990,
+   "price": 99000,
    "orig": null,
    "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/rs_quotation_api/syluq1kd/fea578ddbad2461b83ca250005529e5c.jpg",
-   "url": "https://link.coupang.com/a/jMvcSvqjVQ",
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/410593030196830-5b5fa9a4-3a27-4ee8-9d8c-88ae995fbf0e.jpg",
+   "url": "https://link.coupang.com/a/jN9AtATm5Q",
    "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 로켓프레시",
+   "note": "골드박스 · 로켓배송 · 가전디지털",
    "period": "오늘의 골드박스",
    "price_label": "",
    "deal": true,
    "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 100
-  },
-  {
-   "id": "cp-7525629083",
-   "name": "이롬 황성주 박사의 국산콩 두유 무가당",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 13900,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/437984752380247-0517c8c6-f1a1-42a6-8269-7e2765746d22.jpg",
-   "url": "https://link.coupang.com/a/jMvcSyrjbN",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 식품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 101
-  },
-  {
-   "id": "cp-7759264942",
-   "name": "깨끗한나라 톡톡 뽑아쓰는 무표백 천연펄프 키친타올",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 9200,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2449081076052563-ce8cce5e-dfa5-46f6-a22c-1148fcc97e59.jpg",
-   "url": "https://link.coupang.com/a/jMvcSAUxG0",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 생활용품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 102
-  },
-  {
-   "id": "cp-9724861591",
-   "name": "[로켓프레시] 풀무원 식감 혁신 본격 쌀떡볶이 마포식 꾸덕양념 2인분",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 5970,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/rs_quotation_api/3ihlxarq/8d9187c388ab48f289375510ac78c98c.jpg",
-   "url": "https://link.coupang.com/a/jMvcSDG0yq",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 로켓프레시",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 103
   },
   {
    "id": "cp-7870430619",
@@ -2060,179 +2003,141 @@
    "price_label": "",
    "deal": true,
    "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 104
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 101
   },
   {
-   "id": "cp-7281459708",
-   "name": "2026년 통관 미국산 구운땅콩 대용량 부드러운 식감 최상급 견과류",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 10700,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/9dd5/cd8ff4706ea5f0c7f4c7158f9229c087e98c78c5ad0c434d5667a000073f.png",
-   "url": "https://link.coupang.com/a/jMvcSJNgom",
-   "badge": "골드박스",
-   "note": "골드박스 · 식품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 105
-  },
-  {
-   "id": "cp-7066907732",
-   "name": "나우푸드 더블 스트랭스 L-아르기닌 1000mg 타블렛",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 34810,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/217e/4a193fea78cd9937ea2d99a952baf576a763143e7f5ba8728904e02dff59.jpg",
-   "url": "https://link.coupang.com/a/jHvTTodN7Y",
-   "badge": "골드박스",
-   "note": "골드박스 · 식품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 106
-  },
-  {
-   "id": "cp-6776797915",
-   "name": "별하수 보리차 진액",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 14900,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/01/27/15/2/7cd32bb3-f2b9-449b-8201-1cb517c2b9e1.jpg",
-   "url": "https://link.coupang.com/a/jMvcSLHiDs",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 식품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 107
-  },
-  {
-   "id": "cp-5548273115",
-   "name": "우리차 콘푸레이크 천마차",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 15680,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/86795193934867-6f4bfc2c-de28-4fb8-9e98-f45434c6bab7.jpg",
-   "url": "https://link.coupang.com/a/jMvcSOtLuS",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 식품",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 108
-  },
-  {
-   "id": "cp-5054141272",
-   "name": "토니모리 이지터치 오토 아이브로우 0.4g",
+   "id": "cp-9811735867",
+   "name": "뉴발란스키즈 에센셜 롱 다운점퍼",
    "mall": "쿠팡",
    "cat": "뷰티/패션",
-   "price": 6860,
+   "price": 210250,
    "orig": null,
    "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/74930670732488-d2527638-5676-4e84-aecd-20b31698ee1d.png",
-   "url": "https://link.coupang.com/a/jMvcSRhqWO",
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/11/09/15/9/779a8a65-33b4-4ad1-9411-563a57debdd6.jpg",
+   "url": "https://link.coupang.com/a/jN9AtDUmlM",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 패션의류",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 102
+  },
+  {
+   "id": "cp-9412984484",
+   "name": "하라즈 아르간 오일 헤어 세럼",
+   "mall": "쿠팡",
+   "cat": "뷰티/패션",
+   "price": 11800,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/104247263111556-1850920c-336b-47c2-b6e2-4398a325a381.png",
+   "url": "https://link.coupang.com/a/jN9AtF5ZIW",
    "badge": "골드박스",
    "note": "골드박스 · 로켓배송 · 뷰티",
    "period": "오늘의 골드박스",
    "price_label": "",
    "deal": true,
    "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 109
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 103
   },
   {
-   "id": "cp-7325775782",
-   "name": "동국제약 마데카 크림 시즌5",
+   "id": "cp-9716531366",
+   "name": "온종일화롯불 화롯불 포켓형 핫팩 100g",
    "mall": "쿠팡",
-   "cat": "뷰티/패션",
-   "price": 22690,
+   "cat": "살림/주방",
+   "price": 8990,
    "orig": null,
    "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/image_audit/prod/1b48046d-67fe-41c9-84e5-7cd5dd63aa19_fixing_v2.png",
-   "url": "https://link.coupang.com/a/jMvcSUz1kO",
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/1828d8e0-1868-48d4-af1b-b334f25276f814864261511470968766.png",
+   "url": "https://link.coupang.com/a/jJaI4L0kk8",
    "badge": "골드박스",
-   "note": "골드박스 · 뷰티",
+   "note": "골드박스 · 로켓배송 · 생활용품",
    "period": "오늘의 골드박스",
    "price_label": "",
    "deal": true,
    "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 110
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 104
   },
   {
-   "id": "cp-9875242426",
-   "name": "벨기에 스위트 커피캔디 200개",
+   "id": "cp-9409116061",
+   "name": "하이뮨 프로틴 밸런스 음료 초코",
    "mall": "쿠팡",
    "cat": "살림/주방",
-   "price": 17860,
+   "price": 28900,
    "orig": null,
    "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/4211/99145fb79a6c34061b996c5b81e4df5cdcbafcd4f94ea0fd380bf7a40d22.jpg",
-   "url": "https://link.coupang.com/a/jMvcSWLEHY",
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/03/06/17/0/4cf870d1-eeb6-4045-b5a7-95a3a3ce3a09.jpg",
+   "url": "https://link.coupang.com/a/jN9AtI93Iq",
    "badge": "골드박스",
-   "note": "골드박스 · 식품",
+   "note": "골드박스 · 로켓배송 · 식품",
    "period": "오늘의 골드박스",
    "price_label": "",
    "deal": true,
    "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 111
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 105
   },
   {
-   "id": "cp-9046838928",
-   "name": "[로켓프레시] 널담 고단백 저당 슬랩 (냉동)",
+   "id": "cp-9542747306",
+   "name": "디어커스 길이조절 피니셔 스퀴지",
    "mall": "쿠팡",
    "cat": "살림/주방",
-   "price": 9000,
+   "price": 18900,
    "orig": null,
    "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/rs_quotation_api/q6grgri1/cd64b4d54887419abf97598314539bdb.jpg",
-   "url": "https://link.coupang.com/a/jMvcSZPIHs",
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/05/12/16/1/a7aecc38-dd21-426d-8c45-a83db8a2db43.jpg",
+   "url": "https://link.coupang.com/a/jN9AtMfkiq",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 생활용품",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 106
+  },
+  {
+   "id": "cp-8082354412",
+   "name": "EZn이지엔 프리미엄 더블지퍼백",
+   "mall": "쿠팡",
+   "cat": "살림/주방",
+   "price": 12490,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/398075880292278-1c713f40-06cc-4a51-b9c7-18cdd34f9af5.jpg",
+   "url": "https://link.coupang.com/a/jN9AtPxUGq",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 주방용품",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 107
+  },
+  {
+   "id": "cp-7441915396",
+   "name": "[로켓프레시] 미니멜츠 쵸코바닐라 구슬아이스크림 (냉동)",
+   "mall": "쿠팡",
+   "cat": "살림/주방",
+   "price": 11880,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/1025_amir_coupang_oct_80k/83f2/42e2bf88730b4659e1f0de2fd8f94ac2f4c95ceda69131720b19ff8e9b2e.jpg",
+   "url": "https://link.coupang.com/a/jN9AtR09bE",
    "badge": "골드박스",
    "note": "골드박스 · 로켓배송 · 로켓프레시",
    "period": "오늘의 골드박스",
    "price_label": "",
    "deal": true,
    "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 112
-  },
-  {
-   "id": "cp-8519706201",
-   "name": "[로켓프레시] 곰곰 냉동 실속 다진마늘",
-   "mall": "쿠팡",
-   "cat": "살림/주방",
-   "price": 9670,
-   "orig": null,
-   "rate": null,
-   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/101188238351233-82ae857e-bbb1-421e-9e7b-a42760b4eae8.jpg",
-   "url": "https://link.coupang.com/a/jMvcUmhgrc",
-   "badge": "골드박스",
-   "note": "골드박스 · 로켓배송 · 로켓프레시",
-   "period": "오늘의 골드박스",
-   "price_label": "",
-   "deal": true,
-   "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
-   "seq": 113
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 108
   },
   {
    "id": "cp-7826102401",
@@ -2250,8 +2155,160 @@
    "price_label": "",
    "deal": true,
    "src": "coupang",
-   "checked": "2026-12-26 07:07 KST",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 109
+  },
+  {
+   "id": "cp-7525629083",
+   "name": "이롬 황성주 박사의 국산콩 두유 무가당",
+   "mall": "쿠팡",
+   "cat": "살림/주방",
+   "price": 13900,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/437984752380247-0517c8c6-f1a1-42a6-8269-7e2765746d22.jpg",
+   "url": "https://link.coupang.com/a/jMvcSyrjbN",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 식품",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 110
+  },
+  {
+   "id": "cp-9132127024",
+   "name": "지티스 양면 기내용 여행용 목베개",
+   "mall": "쿠팡",
+   "cat": "뷰티/패션",
+   "price": 35170,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/74314892792505-3a015560-c0d6-4d65-a9c8-9b04600e7c60.jpg",
+   "url": "https://link.coupang.com/a/jN9AtVEprg",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 패션잡화",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 111
+  },
+  {
+   "id": "cp-8301596161",
+   "name": "한평한뼘 어깨뿔방지 논슬립 옷걸이 고급형",
+   "mall": "쿠팡",
+   "cat": "살림/주방",
+   "price": 16900,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/vendor_inventory/404b/c6b655ba12e4ca7a5af56a79536cf0b75442ecfe9891b59f54b34fb07cf3.png",
+   "url": "https://link.coupang.com/a/jN9AtYJF1g",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 생활용품",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 112
+  },
+  {
+   "id": "cp-9181695461",
+   "name": "스카치 컴팩트 원터치 디스펜서",
+   "mall": "쿠팡",
+   "cat": "살림/주방",
+   "price": 19350,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2025/11/11/17/3/234e9d63-59dd-4a07-a524-760f38ef2c6e.jpg",
+   "url": "https://link.coupang.com/a/jN9At12gpg",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 문구/사무용품",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 113
+  },
+  {
+   "id": "cp-9731609023",
+   "name": "레노버 2026 아이디어패드 슬림 3 15AHP10 라이젠7 라이젠 100 시리즈",
+   "mall": "쿠팡",
+   "cat": "살림/주방",
+   "price": 999000,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/2026/09/11/11/6/439938ea-85d5-44b6-968b-971f9c8786ed.jpg",
+   "url": "https://link.coupang.com/a/jN9At4vuUu",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 가전디지털",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
    "seq": 114
+  },
+  {
+   "id": "cp-9702468373",
+   "name": "잭슨스 아보카도 오일 고구마칩 씨솔트 웨이비 컷 142g",
+   "mall": "쿠팡",
+   "cat": "살림/주방",
+   "price": 6000,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/342266766832027-2cd47d44-c292-4484-bc5d-9a09a953dd6c.jpg",
+   "url": "https://link.coupang.com/a/jN9At7hXLU",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 식품",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 115
+  },
+  {
+   "id": "cp-7525717109",
+   "name": "휠라 방한 귀마개",
+   "mall": "쿠팡",
+   "cat": "살림/주방",
+   "price": 9400,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/259571429277707-d3f09e89-1c78-40fe-8193-32d2c278f229.jpg",
+   "url": "https://link.coupang.com/a/jN9AuanelU",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 스포츠/레저용품",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 116
+  },
+  {
+   "id": "cp-7632525267",
+   "name": "부케가르니 모이스처 바디워시 화이트머스크향",
+   "mall": "쿠팡",
+   "cat": "뷰티/패션",
+   "price": 14900,
+   "orig": null,
+   "rate": null,
+   "img": "https://thumbnail.coupangcdn.com/thumbnails/remote/492x492ex/image/retail/images/89994431630190-7ca411c8-1a00-4f05-bdc6-2e55243ac853.jpg",
+   "url": "https://link.coupang.com/a/jN9AudFOJU",
+   "badge": "골드박스",
+   "note": "골드박스 · 로켓배송 · 뷰티",
+   "period": "오늘의 골드박스",
+   "price_label": "",
+   "deal": true,
+   "src": "coupang",
+   "checked": "2026-12-27 07:00 KST",
+   "seq": 117
   }
  ]
 }
