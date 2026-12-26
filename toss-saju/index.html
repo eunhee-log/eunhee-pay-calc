@@ -696,6 +696,31 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
 .m27-more > summary::after{content:"▾"; font-size:10px; color:var(--gold-2); transition:transform .15s}
 .m27-more[open] > summary::after{transform:rotate(180deg)}
 .m27-more-note{font-size:10.5px; line-height:1.5; color:var(--muted); font-weight:600; margin:8px 0 0}
+
+/* ---------- 이 달의 풀이(월간 재방문) · 배너 슬롯 ---------- */
+.mnow{margin-bottom:9px}
+.mnow .m27-open{padding:12px 12px 11px}
+.mnow .m27-best{display:inline-block; margin:0 0 5px}
+.mnow-when{display:block; font-size:11px; font-weight:700; color:#CDBB93; letter-spacing:.01em; margin:0 0 5px}
+.mnow-dday{display:flex; align-items:baseline; gap:7px; margin:2px 0 5px}
+.mnow-dday b{font-family:'SajuSerif','SajuHanja',serif; font-size:27px; font-weight:700; line-height:1.05; color:#F8EFD8}
+.mnow-dday span{font-size:11.5px; font-weight:700; color:#CDBB93}
+.mnow-next{margin:8px 0 0; font-size:10.5px; line-height:1.55; color:var(--muted); font-weight:600}
+.mnow-next b{color:var(--gold-2)}
+.mnow-fine{margin:6px 0 0; font-size:10px; line-height:1.5; color:var(--muted); font-weight:600}
+.mnow-more{display:block; width:100%; margin:8px 0 0; padding:8px 0; cursor:pointer; text-align:center; text-decoration:none;
+  border:1px dashed var(--gold-line); border-radius:9px; background:rgba(169,131,74,.08);
+  font-size:11.5px; font-weight:700; color:var(--gold-2); letter-spacing:-.01em}
+.banner-slot{position:relative; margin:0 0 9px; padding:9px 12px 10px; border-radius:12px;
+  border:1px solid var(--gold-line); background:linear-gradient(180deg,#FBF4E4,#F3E7CE);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.7), 0 3px 9px rgba(74,54,24,.06)}
+.bs-k{margin:0 0 5px; font-size:10px; font-weight:700; letter-spacing:.06em; color:var(--gold-2)}
+.bs-link{display:grid; grid-template-columns:1fr auto; column-gap:9px; align-items:center; text-decoration:none; color:var(--ink); border-radius:8px}
+.bs-badge{grid-column:1 / -1; justify-self:start; margin-bottom:3px; font-size:9.5px; font-weight:700; color:var(--seal-d); background:rgba(174,57,44,.08); border:1px solid rgba(174,57,44,.25); border-radius:4px; padding:1px 6px; line-height:1.4}
+.bs-name{grid-column:1; font-family:'SajuSerif','SajuHanja',serif; font-size:14.5px; font-weight:700; color:var(--ink); letter-spacing:.01em; line-height:1.3}
+.bs-desc{grid-column:1; margin-top:1px; font-size:11px; line-height:1.5; color:var(--sub); font-weight:600}
+.bs-cta{grid-column:2; grid-row:2 / span 2; align-self:center; font-size:11px; font-weight:700; color:#F7EBD0; background:linear-gradient(180deg,#2F3B50,#1E2738); border-radius:8px; padding:7px 9px; white-space:nowrap}
+.bs-disc{margin:7px 0 0; font-size:10px; line-height:1.5; color:var(--muted); font-weight:600}
 </style>
 </head>
 <body>
@@ -1468,7 +1493,7 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
   var M27_READ = [
     { why: "비겁(나와 같은 기운)이 들어와요. 내 페이스를 되찾고 동료·지인의 정보가 들어오기 쉬운 달이에요.",
       good: "해 온 일을 한 줄로 정리해 보여 주기, 오랜 지인에게 안부 연락하기",
-      care: "동업·공동 지출은 몫을 먼저 적어 두세요. 경쟁 심리로 지르는 결제를 조심하세요." },
+      care: "동업·공동 지출은 몫을 글로 먼저 적어 두세요. 경쟁 심리로 지르는 결제는 하루 재우고 결정하세요." },
     { why: "식상(내가 내보내는 기운)이 들어와요. 말·글·콘텐츠가 풀리고 아이와 대화가 잘 통하는 달이에요.",
       good: "아이와 10분 산책·그림책 읽기, 부업 콘텐츠 한 편 꺼내 놓기",
       care: "말이 앞서면 가족과 부딪히기 쉬워요. 아이를 다그치는 말은 하루 한 번으로 줄여 보세요." },
@@ -1480,7 +1505,7 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
       care: "책임이 몰려 예민해지기 쉬워요. 야근·마감이 겹치면 수면 시간을 먼저 지키세요." },
     { why: "인성(나를 채우는 기운)이 들어와요. 배움·자격·휴식의 기운이 차오르는 달이에요.",
       good: "자격증·강의 시작, 건강검진 잡기, 하루 30분 나만의 시간 확보",
-      care: "생각이 길어져 실행이 늦어지기 쉬워요. 하루 한 가지 결론만 남기세요." }
+      care: "생각이 길어져 실행이 늦어져요. 오늘 안에 결론 낼 일 하나만 정해 끝내세요." }
   ];
 
   function m27Boundary(m) {   /* 2027년 양력 m월의 절입일 — 1월은 표 마지막의 소한 */
@@ -1557,10 +1582,14 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
     return { year: M27_YEAR, months: months, bestIdx: bestIdx, best: months[bestIdx] };
   }
 
+  function josaRo(w) {   /* 받침 있으면 '으로', 없으면 '로' */
+    var c = w.charCodeAt(w.length - 1);
+    return ((c - 44032) % 28 === 0) ? "로" : "으로";
+  }
   function m27Why(s, A, mo) {
     var ys = A.ys;
     var txt = "2027년 " + mo.m + "월은 " + mo.gz + "(" + mo.gzK + ")월 — 천간 " + GAN[mo.gs] + "(" + EL[mo.ganEl].k + ")가 " +
-      SS_NAME[mo.ssGan] + ", 지지 " + ZHI[mo.gb] + " 본기 " + GAN[mainStemOf(mo.gb)] + "이 " + SS_NAME[mo.ssZhi] + "로 들어와요. ";
+      SS_NAME[mo.ssGan] + ", 지지 " + ZHI[mo.gb] + " 본기 " + GAN[mainStemOf(mo.gb)] + "이 " + SS_NAME[mo.ssZhi] + josaRo(SS_NAME[mo.ssZhi]) + " 들어와요. ";
     var bits = [];
     if (mo.ganEl === ys.yongEl || mo.zhiEl === ys.yongEl) bits.push("용신 " + EL[ys.yongEl].h + "(" + EL[ys.yongEl].k + ") 기운");
     if (mo.ganEl === ys.huiEl || mo.zhiEl === ys.huiEl) bits.push("희신 " + EL[ys.huiEl].h + "(" + EL[ys.huiEl].k + ") 기운");
@@ -1571,6 +1600,196 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
     txt += "열두 달 중 흐름 지수가 가장 높아요.";
     return txt;
   }
+
+  /* =========================================================
+     2.7 이 달의 풀이 · 배너 슬롯 (월간 재방문)
+     - 기준 시각: 기기 시간대와 상관없이 한국 시간(UTC+9)
+     - 2027년은 양력 1월이 1.5(소한) 23:10부터라 절입 '시각'까지 비교한다
+     - 달이 바뀌면 카드만 다시 그린다(입력한 생년월일은 기기 안에만 있음)
+     ========================================================= */
+  var M27_MONTH_CARD_MODE = "action";   /* "action" = 이번 달 '밀 것·조심' 두 줄 무료 / "hook" = 한 줄 훅만 */
+  var M27_TERM_NAMES = ["소한", "입춘", "경칩", "청명", "입하", "망종", "소서", "입추", "백로", "한로", "입동", "대설"];
+  var M27_BOUNDS = (function () {
+    var parts = TERMS_RAW[M27_YEAR].split(" ");
+    var out = [];
+    for (var m = 1; m <= 12; m++) {
+      var p = (m === 1) ? parts[11] : parts[m - 2];
+      out.push(Date.UTC(M27_YEAR, parseInt(p.slice(0, 2), 10) - 1, parseInt(p.slice(2, 4), 10),
+        parseInt(p.slice(4, 6), 10), parseInt(p.slice(6, 8), 10)) - 9 * 3600 * 1000);
+    }
+    return out;
+  })();
+  var M27_END_TS = Date.UTC(M27_YEAR + 1, 0, 1, 0, 0) - 9 * 3600 * 1000;   /* 2027-12-31 24:00 KST */
+
+  function m27MonthState(nowTs) {
+    var t = (nowTs === undefined || nowTs === null) ? Date.now() : nowTs;
+    if (t < M27_BOUNDS[0]) return { phase: "pre", idx: 0, nextTs: M27_BOUNDS[0], nextTerm: 0 };
+    if (t >= M27_END_TS) return { phase: "ended", idx: 11, nextTs: 0, nextTerm: -1 };
+    var idx = 0;
+    for (var i = 1; i < 12; i++) if (M27_BOUNDS[i] <= t) idx = i;
+    return { phase: "live", idx: idx, nextTs: idx < 11 ? M27_BOUNDS[idx + 1] : M27_END_TS, nextTerm: idx < 11 ? idx + 1 : -1 };
+  }
+  function m27MonthKey(nowTs) {
+    var st = m27MonthState(nowTs);
+    if (st.phase === "live") return "live:" + M27_YEAR + "-" + pad2(st.idx + 1);
+    return st.phase;
+  }
+  function m27CurIdx(nowTs) {
+    var st = m27MonthState(nowTs);
+    return st.phase === "live" ? st.idx : -1;
+  }
+  function kstDateParts(ts) {
+    var d = new Date(ts + 9 * 3600 * 1000);
+    var WD = ["일", "월", "화", "수", "목", "금", "토"];
+    return { y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(), wd: WD[d.getUTCDay()],
+      hm: pad2(d.getUTCHours()) + ":" + pad2(d.getUTCMinutes()) };
+  }
+  function kstDayNumber(ts) {
+    var p = kstDateParts(ts);
+    return Math.floor(Date.UTC(p.y, p.m - 1, p.d) / 86400000);
+  }
+  function m27NextLine(st) {
+    if (st.phase === "ended") return "";
+    if (st.phase === "live" && st.idx === 11) return "이 카드는 <b>12월 31일</b>까지 열려요. 2028년 월별 풀이는 새 절입 자료가 준비되면 열려요.";
+    var p = kstDateParts(st.nextTs);
+    if (st.phase === "pre") return "1월 풀이는 <b>" + p.m + "월 " + p.d + "일(" + p.wd + ") " + p.hm + " " + M27_TERM_NAMES[st.nextTerm] + "</b>에 이 카드에서 자동으로 열려요.";
+    return "다음 달 풀이는 <b>" + p.m + "월 " + p.d + "일(" + p.wd + ") " + p.hm + " " + M27_TERM_NAMES[st.nextTerm] + "</b>에 이 카드에서 자동으로 바뀌어요.";
+  }
+  function m27MonthCard(s, A, M27, nowTs) {
+    var now = (nowTs === undefined || nowTs === null) ? Date.now() : nowTs;
+    var st = m27MonthState(now);
+    if (st.phase === "ended") {
+      return '<div class="card mnow" id="month-card" data-phase="ended">' +
+        '<div class="sec-h"><span class="seal">이 달의 풀이</span><h3 class="sec-title">2027년 열두 달 풀이를 마무리했어요</h3></div>' +
+        '<p class="sec-p">2027 정미년 열두 달 풀이는 여기서 끝나요. 2028년 월별 풀이는 새 절입 자료를 준비한 뒤 열려요.</p>' +
+        '<a class="mnow-more" href="#sec-2027">2027년 열두 달 다시 보기 ▾</a>' +
+        '</div>';
+    }
+    var mo = M27.months[st.idx];
+    if (st.phase === "pre") {
+      var p = kstDateParts(st.nextTs);
+      var days = kstDayNumber(st.nextTs) - kstDayNumber(now);
+      return '<div class="card mnow" id="month-card" data-phase="pre" data-month="2027-01">' +
+        '<div class="sec-h"><span class="seal">이 달의 풀이</span><h3 class="sec-title">2027년 1월 ' + mo.gz + '月 · 곧 열려요</h3><span class="tag-lite">절기 월건 기준</span></div>' +
+        '<div class="m27-open">' +
+          '<span class="m27-best">2027년 ' + p.m + '월 ' + p.d + '일(' + p.wd + ') ' + p.hm + ' ' + M27_TERM_NAMES[st.nextTerm] + '부터</span>' +
+          '<p class="mnow-dday"><b>' + (days > 0 ? "D-" + days : "오늘") + '</b><span>' + (days > 0 ? "뒤 이 자리에 1월 풀이가 열려요" : "밤 " + p.hm + "부터 이 자리에 1월 풀이가 열려요") + '</span></p>' +
+          '<p class="m27-hook">1월 미리보기 — ' + mo.hook + '</p>' +
+        '</div>' +
+        '<p class="mnow-next">' + m27NextLine(st) + '</p>' +
+        '<p class="mnow-fine">이 카드는 기기의 현재 시각을 한국 시간으로 바꿔 2027년 절입 시각과 비교해 저절로 바뀌어요.</p>' +
+        '</div>';
+    }
+    var read = M27_READ[mo.hookGrp];
+    var isBest = (st.idx === M27.bestIdx);
+    var pct = m27Pct(mo.score);
+    var h = '<div class="card mnow" id="month-card" data-phase="live" data-month="2027-' + pad2(mo.m) + '">' +
+      '<div class="sec-h"><span class="seal">이 달의 풀이</span><h3 class="sec-title">2027년 ' + mo.m + '월 · ' + mo.gz + '月</h3><span class="tag-lite">절기 월건 기준</span></div>' +
+      '<div class="m27-open">' +
+        (isBest ? '<span class="m27-best">무료 공개 · 이 사주에 가장 좋은 달</span>' : '') +
+        '<span class="mnow-when">지금은 ' + mo.gz + '(' + mo.gzK + ')월 · ' + mo.range + '</span>' +
+        '<p class="m27-hook">' + mo.hook + '</p>' +
+        (isBest ?
+          '<div class="m27-tags">' +
+            '<span class="ss ss-g' + mo.grpGan + '">천간 ' + GAN[mo.gs] + ' ' + SS_NAME[mo.ssGan] + '</span>' +
+            '<span class="ss ss-g' + mo.grpZhi + '">지지 ' + ZHI[mo.gb] + ' ' + SS_NAME[mo.ssZhi] + '</span>' +
+            (mo.hap ? '<span class="tag-lite">월지 육합</span>' : '') +
+            (mo.clash ? '<span class="tag-lite">월지 충</span>' : '') +
+          '</div>' +
+          '<p class="m27-why">' + m27Why(s, A, mo) + '</p>' : '') +
+        (isBest || M27_MONTH_CARD_MODE === "action" ?
+          '<p class="act"><b>밀 것</b>' + read.good + '</p>' +
+          '<p class="act"><b>조심</b>' + read.care + '</p>' :
+          '<p class="m27-why">이번 달 흐름은 한 줄 훅으로 보여 드려요. 십성 풀이와 실천 조언은 정밀 리포트에서 다뤄요.</p>') +
+        (isBest ? '<div class="m27-meter"><span class="m27-meter-k">흐름 지수</span><span class="m27-meter-track"><span class="m27-meter-fill" style="width:' + pct + '%"></span></span><b>' + pct + ' / 100</b></div>' : '') +
+      '</div>' +
+      '<p class="mnow-next">' + m27NextLine(st) + '</p>' +
+      (isBest ? '' : '<p class="mnow-fine">이번 달에만 무료로 보여 드리는 두 줄이에요. 이 달이 지나면 다음 달 풀이로 바뀌어요. 십성 풀이와 나머지 달은 정밀 리포트에서 다룰 예정이에요.</p>') +
+      '<a class="mnow-more" href="#sec-2027">2027년 열두 달 미리보기 보기 ▾</a>' +
+      '</div>';
+    return h;
+  }
+
+  /* 배너 슬롯 — 하루 1개씩 같은 순서로 돌아가고, 링크는 은희로그 페이지 안에서만 움직인다 */
+  var BANNER_ITEMS = [
+    { id: "dept", badge: "제휴 특가", name: "더모아 백화점", desc: "층별 제휴 특가와 이번 주 기획전을 백화점처럼 골라 봐요.", cta: "백화점 구경하기", href: "../dept/", affiliate: true },
+    { id: "hotdeal", badge: "오늘의 핫딜", name: "더모아 핫딜", desc: "오늘 할인율 높은 핫딜만 모은 핫딜백화점.", cta: "오늘 핫딜 보기", href: "../hotdeal/", affiliate: true },
+    { id: "salrim", badge: "냉장고 정리", name: "살림 앱", desc: "남은 재료 하나로 쉬운 다섯 끼를 짜 드려요.", cta: "살림 열기", href: "../salrim/", affiliate: true },
+    { id: "littly", badge: "은희로그", name: "은희로그 모아보기", desc: "무료 워크지와 생활 도구를 한 링크에 모았어요.", cta: "모아보기", href: "https://litt.ly/eunhee_log", affiliate: false },
+    { id: "paycalc", badge: "자가 점검", name: "육아휴직 정산 계산기", desc: "육아휴직·단축근무·퇴사 수당을 직접 확인해 보세요.", cta: "계산기 열기", href: "../", affiliate: false }
+  ];
+  var BANNER_AFFILIATE_NOTE = "이 카드는 제휴 링크가 있는 은희로그 페이지로 연결돼요. 그곳에서 구매하시면 운영자가 수수료를 받을 수 있고, 가격·할인은 결제 전 판매처에서 확인해야 해요.";
+  var BANNER_PLAIN_NOTE = "은희로그가 운영하는 무료 페이지로 연결돼요. 입력한 정보는 어느 페이지에도 넘어가지 않아요.";
+  var BANNER_LITTLY_NOTE = "은희로그가 운영하는 링크 모음 페이지로 연결돼요. 페이지 안에 제휴 링크가 있을 수 있어요.";
+
+  function bannerOfDay(nowTs) {
+    var dayNo = kstDayNumber((nowTs === undefined || nowTs === null) ? Date.now() : nowTs);
+    return ((dayNo % BANNER_ITEMS.length) + BANNER_ITEMS.length) % BANNER_ITEMS.length;
+  }
+  function bannerSlotHTML(slot, nowTs) {
+    var b = BANNER_ITEMS[bannerOfDay(nowTs)];
+    var note = b.affiliate ? BANNER_AFFILIATE_NOTE : (b.id === "littly" ? BANNER_LITTLY_NOTE : BANNER_PLAIN_NOTE);
+    return '<aside class="banner-slot" id="banner-slot" data-slot="' + slot + '" data-banner="' + b.id + '" aria-label="은희로그에서 함께 보기">' +
+      '<p class="bs-k">은희로그에서 함께 보기 · 오늘의 카드</p>' +
+      '<a class="bs-link" href="' + b.href + '" target="_blank" rel="noopener" data-banner-id="' + b.id + '" data-banner-slot="' + slot + '">' +
+        '<span class="bs-badge">' + b.badge + '</span>' +
+        '<span class="bs-name">' + b.name + '</span>' +
+        '<span class="bs-desc">' + b.desc + '</span>' +
+        '<span class="bs-cta" aria-hidden="true">' + b.cta + ' →</span>' +
+      '</a>' +
+      '<p class="bs-disc">' + note + '</p>' +
+      '</aside>';
+  }
+  function bannerTrack(id, slot) {
+    try {
+      var K = "saju_banner_clicks_v1";
+      var st = {};
+      try { st = JSON.parse(window.localStorage.getItem(K) || "{}") || {}; } catch (e2) { st = {}; }
+      st[id] = (st[id] || 0) + 1;
+      var p = kstDateParts(Date.now());
+      st.last = { id: id, slot: slot || "", day: p.y + "-" + pad2(p.m) + "-" + pad2(p.d) };
+      window.localStorage.setItem(K, JSON.stringify(st));
+    } catch (e) {}
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: "saju-banner/" + (slot || "result") + "/" + id, title: "banner " + id, event: true });
+      } else if (typeof window.gtag === "function") {
+        window.gtag("event", "saju_banner_click", { banner_id: id, banner_slot: slot || "result" });
+      }
+    } catch (e) {}
+  }
+  function bindBannerSlot() {
+    var slotEl = document.getElementById("banner-slot");
+    if (!slotEl || !slotEl.addEventListener) return;
+    slotEl.addEventListener("click", function (ev) {
+      var t = ev.target;
+      var a = (t && t.closest) ? t.closest("a[data-banner-id]") : null;
+      if (!a) return;
+      bannerTrack(a.getAttribute("data-banner-id"), a.getAttribute("data-banner-slot") || "result");
+    });
+  }
+
+  var monthKeyShown = "";
+  var monthWatchTimer = null;
+  function monthWatchStart() {
+    if (monthWatchTimer) { clearInterval(monthWatchTimer); monthWatchTimer = null; }
+    if (typeof setInterval !== "function") return;
+    monthWatchTimer = setInterval(function () {
+      if (!last) return;
+      if (document.visibilityState === "hidden") return;
+      if (m27MonthKey() === monthKeyShown) return;
+      var y = window.pageYOffset || 0;
+      renderResult(last);
+      if (window.scrollTo) window.scrollTo(0, y);
+    }, 60000);
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden" || !last) return;
+    if (m27MonthKey() === monthKeyShown) return;
+    var y = window.pageYOffset || 0;
+    renderResult(last);
+    if (window.scrollTo) window.scrollTo(0, y);
+  });
 
   /* =========================================================
      3. 상태 · 입력 화면
@@ -2037,7 +2256,7 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
     var pct = m27Pct(mo.score);
     var h = '<div class="card m27" id="m27-card">' +
       '<div class="sec-h"><span class="seal">2027</span><h3 class="sec-title">丁未년 월별 흐름</h3><span class="tag-lite">절기 월건 기준</span></div>' +
-      '<p class="m27-lead">2027 정미년(丁未) 열두 달을 절기 월건으로 나눴어요. 이 사주에서 가장 좋은 달 <b>' + mo.m + '월</b> 하나는 무료로 열고, 나머지 11개 달은 한 줄 훅만 보여 드려요.</p>' +
+      '<p class="m27-lead">2027 정미년(丁未) 열두 달을 절기 월건으로 나눴어요. 이 사주에서 가장 좋은 달 <b>' + mo.m + '월</b> 하나는 무료로 열고, 나머지 11개 달은 한 줄 훅만 보여 드려요.' + (M27_MONTH_CARD_MODE === "action" ? " 지금 달은 맨 위 ‘이 달의 풀이’에서 밀 것·조심 두 줄까지 무료로 볼 수 있어요." : "") + '</p>' +
       '<div class="m27-open">' +
         '<div class="m27-open-top">' +
           '<span class="m27-best">무료 공개 · 이 사주에 가장 좋은 달</span>' +
@@ -2073,7 +2292,7 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
         '<span class="m27-row-gz">' + x.gz + '</span>' +
         '<span class="m27-row-hook">' + x.hook + '</span>' +
         '<span class="m27-row-lock" aria-hidden="true">🔒</span>' +
-        '<span class="m27-row-blur" aria-hidden="true">천간 십성 · 지지 십성 · 월별 실행 조언 · 주의점</span>' +
+        '<span class="m27-row-blur" aria-hidden="true">' + (M27_MONTH_CARD_MODE === "action" && i === m27CurIdx() ? "천간 십성 · 지지 십성 · 한 달 전체 풀이" : "천간 십성 · 지지 십성 · 월별 실행 조언 · 주의점") + '</span>' +
       '</div>';
     }
     h += '</div>' +
@@ -2085,9 +2304,10 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
   function renderResult(inp) {
     var s = computeSaju(inp.y, inp.m, inp.d, inp.ti);
     /* 오늘 날짜는 기기 시간대와 상관없이 한국 시간 기준 */
-    var nowDate = new Date(Date.now() + 9 * 3600 * 1000);
+    var nowTs = Date.now();
+    var nowDate = new Date(nowTs + 9 * 3600 * 1000);
     var today = computeSaju(nowDate.getUTCFullYear(), nowDate.getUTCMonth() + 1, nowDate.getUTCDate(), -1);
-    var nowK = { y: new Date().getFullYear(), m: nowDate.getUTCMonth() + 1, d: nowDate.getUTCDate() };
+    var nowK = { y: nowDate.getUTCFullYear(), m: nowDate.getUTCMonth() + 1, d: nowDate.getUTCDate() };
     var A = analyzeAll(s, inp, nowK);
     var M27 = monthly2027(s, A);
 
@@ -2188,6 +2408,10 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
           '<button type="button" data-to="sec-fall">신살·풀이</button>' +
         '</nav>' +
 
+        '<div class="anchor" id="sec-month"></div>' +
+        m27MonthCard(s, A, M27, nowTs) +
+        bannerSlotHTML("result-top", nowTs) +
+
         '<div class="anchor" id="sec-myeong"></div>' +
         '<div class="card">' +
           '<div class="sec-h"><span class="seal">오행 균형</span><h3 class="sec-title">다섯 기운의 자리</h3><span class="tag-lite">' + (s.hour ? "8글자" : "6글자") + ' 기준</span></div>' +
@@ -2283,8 +2507,13 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
     });
     document.getElementById("again").addEventListener("click", function () {
       if (jumpScroll) { window.removeEventListener("scroll", jumpScroll); jumpScroll = null; }
+      last = null;
       renderInput();
     });
+
+    monthKeyShown = m27MonthKey(nowTs);
+    monthWatchStart();
+    bindBannerSlot();
 
     /* 빠른 점프 탭 + 현재 위치 표시 */
     var jump = document.getElementById("jump");
@@ -2475,7 +2704,10 @@ section{display:flex; flex-direction:column; flex:1 1 auto}
     mainStemOf: mainStemOf, HIDDEN: HIDDEN, HIDDEN_ROLE: HID_ROLE, STAGES: STAGES,
     SS_NAME: SS_NAME, SS_GROUP: SS_GROUP, SS_GRP_NAME: SS_GRP_NAME,
     GAN: GAN, ZHI: ZHI, GAN_EL: GAN_EL, ZHI_EL: ZHI_EL, EL: EL,
-    monthly2027: monthly2027, m27Pct: m27Pct, makeResultCode: makeResultCode
+    monthly2027: monthly2027, m27Pct: m27Pct, makeResultCode: makeResultCode,
+    m27MonthState: m27MonthState, m27MonthKey: m27MonthKey, m27CurIdx: m27CurIdx, m27MonthCard: m27MonthCard, m27NextLine: m27NextLine,
+    M27_BOUNDS: M27_BOUNDS, M27_END_TS: M27_END_TS, kstDateParts: kstDateParts,
+    bannerOfDay: bannerOfDay, bannerSlotHTML: bannerSlotHTML, bannerTrack: bannerTrack, BANNER_ITEMS: BANNER_ITEMS
   };
 })();
 </script>
