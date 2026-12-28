@@ -1486,3 +1486,25 @@ button.more{background:#FFFDF8;color:#4A4034;border-color:#DCCCB0}
 
 /* 꾸리딜: 로비 제휴 고지 전문 노출 */
 .lobby-disclosure{white-space:normal;overflow:visible;text-overflow:clip;word-break:keep-all}
+
+/* ── 🛍️ 토스쇼핑 바로가기 칩 바 (2026-12-28) ── */
+.toss-bar{
+  position:relative;z-index:5;
+  width:calc(100% - 24px);max-width:560px;margin:10px auto 0;
+  padding:9px 10px 8px;border-radius:16px;
+  background:rgba(255,255,255,.9);border:1px solid #CFDDFF;
+  box-shadow:0 8px 16px -14px rgba(70,90,150,.45);
+}
+.toss-head{display:flex;align-items:center;gap:6px;margin:0 2px 6px;padding:0}
+.toss-lab{display:inline-flex;align-items:center;gap:3px;font-size:10.5px;font-weight:900;letter-spacing:.01em;color:#2F55C9;background:#EAF0FF;border:1px solid #C9D8FF;border-radius:6px;padding:2px 6px;white-space:nowrap}
+.toss-title{margin:0;font-size:11.5px;font-weight:800;color:#5A4A3E;letter-spacing:-.01em}
+.toss-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.toss-chip{
+  display:flex;align-items:center;justify-content:center;min-height:40px;padding:6px 3px;
+  border-radius:11px;background:linear-gradient(180deg,#FFFFFF,#F1F5FF);border:1px solid #C9D8FF;
+  color:#2F55C9;font-size:clamp(10.5px,3.05vw,12.5px);font-weight:900;letter-spacing:-.03em;
+  text-decoration:none;text-align:center;line-height:1.2;white-space:nowrap;
+  -webkit-tap-highlight-color:transparent;
+}
+.toss-chip:active{transform:scale(.97)}
+.toss-note{margin:7px 2px 0;font-size:10px;line-height:1.45;color:#8B7D70;font-weight:600;text-align:center;word-break:keep-all}
