@@ -105,7 +105,7 @@ main{max-width:1080px;margin:0 auto;padding:14px 14px 30px}
 .search input{flex:1;min-width:0;border:0;outline:0;background:transparent;padding:12px 0;font-size:15px;color:var(--ink)}
 .search input::placeholder{color:#B09A8A}
 .qclear{flex:none;width:30px;height:30px;border-radius:50%;border:0;background:#F4E3D7;color:#8A5B40;font-size:13px;font-weight:800}
-.tab-row{display:flex;gap:7px;overflow-x:auto;padding:10px 2px 4px;margin:0 -2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.tab-row{display:flex;flex-wrap:wrap;gap:7px;padding:10px 2px 4px;margin:0 -2px}
 .tab-row::-webkit-scrollbar{display:none}
 .tab{
   flex:none;min-height:42px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--line2);
@@ -315,6 +315,8 @@ main{max-width:1080px;margin:0 auto;padding:14px 14px 30px}
 .rec-tag.aff{color:#A25B33;background:#FFF1E5;border-color:#FFD9C0}
 
 .unit-badge{display:inline-flex;align-items:center;font-size:10.5px;font-weight:900;color:#2B7A63;background:#EAF7F1;border:1px solid #9AD5C1;border-radius:6px;padding:1px 6px;white-space:nowrap}
+/* 꾸리딜 v2: 5개 칩은 390px 폭에서도 한눈에 다 보이도록 줄바꿈 + 약간 종게 */
+.tab{min-height:40px;padding:7px 11px;font-size:12.5px}
 .chip-note{margin:7px 2px 0;font-size:11px;color:#8A6B57;font-weight:700;line-height:1.45;word-break:keep-all}
 .chip-note a{color:var(--coral-dk);text-decoration:underline;text-underline-offset:2px}
 </style>
