@@ -2,7 +2,7 @@
  "brand": "꾸리딜",
  "title": "꾸리딜 핫딜",
  "updated": "2026-12-29",
- "updated_at": "2026-12-29 07:05 KST",
+ "updated_at": "2026-12-29 17:25 KST",
  "disclosure": "꾸리딜은 쿠팡 파트너스, 무신사 큐레이터, 마이리얼트립, 올리브영, 네이버 브랜드커넥트, 애드픽(이유몰·CJ더마켓·11번가·보리보리·SSG), 링크프라이스(이마트몰·하이마트·G마켓·롯데온·더블유컨셉·뉴퍼마켓·샥즈·H패션·네이처리퍼블릭·대상웰라이프·클리오·케이케이데이·아고다·야놀자·보리보리·교보문고·예스24·유데미·하프클럽·찰스앤키스·아이허브·윙잇) 등 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다.",
  "categories": [
   "전체",
@@ -23,7 +23,7 @@
   },
   {
    "name": "애드픽 핫딜 피드(11번가·CJ더마켓·이유몰·보리보리·SSG)",
-   "date": "2026-12-29 07:05 KST"
+   "date": "캐시"
   },
   {
    "name": "G마켓 슈퍼딜 · 11번가 쇼킹 타임딜 (직접 확인)",
@@ -35,13 +35,13 @@
   }
  ],
  "counts": {
-  "total": 124,
+  "total": 122,
   "육아·아이": 2,
   "뷰티·패션": 45,
   "장보기·생필품": 54,
-  "살림·가전": 14,
-  "여행·나들이": 9,
-  "오늘 마감·초특가": 109
+  "살림·가전": 13,
+  "여행·나들이": 8,
+  "오늘 마감·초특가": 107
  },
  "mall_counts": {
   "쿠팡": 26,
@@ -50,7 +50,7 @@
   "CJ더마켓": 13,
   "올리브영": 8,
   "11번가": 7,
-  "마이리얼트립": 5,
+  "마이리얼트립": 4,
   "네이버 쇼핑커넥트": 4,
   "하이마트": 3,
   "네이버": 2,
@@ -70,9 +70,42 @@
   "하프클럽": 1,
   "보리보리": 1,
   "아고다": 1,
-  "야놀자": 1,
-  "샥즈": 1
+  "야놀자": 1
  },
+ "chip_list": [
+  "전체",
+  "육아",
+  "식비·살림",
+  "엄마 취향",
+  "짠테크"
+ ],
+ "chip_counts": {
+  "전체": 122,
+  "육아": 3,
+  "식비·살림": 67,
+  "엄마 취향": 52,
+  "짠테크": 28
+ },
+ "chip_notes": {
+  "전체": "",
+  "육아": "0~3세 기저귀·물티슈·분유 포함 육아·아이 용품을 모았어요.",
+  "식비·살림": "장보기·생필품·살림·가전 특가를 모았어요.",
+  "엄마 취향": "올리브영·무신사 등 뷰티·패션·엄마 취향 특가를 모았어요.",
+  "짠테크": "쿠폰·할인코드·웰컴 혜택과 0원·가성비 특가만 모았어요. 지원금은 맘스랩 탭에 있어요."
+ },
+ "chip_momlab_url": "https://eunhee-log.github.io/eunhee-pay-calc/kkurideal/momlab/",
+ "magazine": [
+  "cp-9425934299",
+  "ap-45",
+  "ap-55",
+  "ap-17",
+  "ap-28",
+  "nv-mexXwObcBZ",
+  "dp-jBw98OOm04",
+  "dp-dsyfTUpRrX",
+  "ap-15"
+ ],
+ "magazine_title": "오늘 놓친 특가, 아직 살 수 있어요",
  "items": [
   {
    "id": "ap-0",
@@ -85,14 +118,21 @@
    "img": "assets/cj/456_20261112105737973.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40167727",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 0
+   "seq": 0,
+   "unit_price": 1155,
+   "unit_qty": 18,
+   "unit_kind": "개",
+   "unit_label": "개당 약 1,155원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-2",
@@ -105,14 +145,22 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/261211/b/5.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663026",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 1
+   "seq": 1,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-3",
@@ -125,14 +173,21 @@
    "img": "assets/cj/243_20260914185049816.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223107",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 2
+   "seq": 2,
+   "unit_price": 4851,
+   "unit_qty": 6,
+   "unit_kind": "개",
+   "unit_label": "개당 약 4,851원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-8",
@@ -145,14 +200,22 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/260619/b/12-1.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D638132",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 3
+   "seq": 3,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-9",
@@ -165,14 +228,22 @@
    "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/3/9/7/7/0/4/qEJsk/4181397704_245564307.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4181397704",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 4
+   "seq": 4,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-12",
@@ -185,14 +256,22 @@
    "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/3/1/3/1/2/yIoLe/9580431312_244384912_05.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9580431312",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 5
+   "seq": 5,
+   "unit_price": 12900,
+   "unit_qty": 2,
+   "unit_kind": "병",
+   "unit_label": "1병당 약 12,900원",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-15",
@@ -205,14 +284,22 @@
    "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/9/3/4/3/4/8/Hnzza/8842934348_235690247.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8842934348%3FtrTypeCd%3D42",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 6
+   "seq": 6,
+   "unit_price": 298,
+   "unit_qty": 40,
+   "unit_kind": "입",
+   "unit_label": "1입당 약 298원",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-17",
@@ -225,14 +312,21 @@
    "img": "assets/cj/905_20261112104935997.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40192135%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D41%26code%3DLP1",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 7
+   "seq": 7,
+   "unit_price": 1195,
+   "unit_qty": 18,
+   "unit_kind": "개",
+   "unit_label": "개당 약 1,195원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-18",
@@ -245,14 +339,21 @@
    "img": "assets/cj/445_20250520135322158.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40195341%26areaNum%3D1",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 8
+   "seq": 8,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-19",
@@ -265,14 +366,22 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/261218/b/23.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664381",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 9
+   "seq": 9,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-20",
@@ -285,14 +394,21 @@
    "img": "assets/cj/062_20260318163210828.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189156",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 10
+   "seq": 10,
+   "unit_price": 1265,
+   "unit_qty": 36,
+   "unit_kind": "개",
+   "unit_label": "개당 약 1,265원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-24",
@@ -305,14 +421,21 @@
    "img": "assets/cj/424_20261112105047409.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189359",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 11
+   "seq": 11,
+   "unit_price": 1610,
+   "unit_qty": 18,
+   "unit_kind": "개",
+   "unit_label": "개당 약 1,610원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-27",
@@ -325,14 +448,21 @@
    "img": "https://cdn.011st.com/11dims/resize/300/11src/product/9455482328/B.webp?192538544",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9455482328",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 12
+   "seq": 12,
+   "unit_price": 908,
+   "unit_qty": 12,
+   "unit_kind": "개",
+   "unit_label": "개당 약 908원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-28",
@@ -345,14 +475,21 @@
    "img": "assets/cj/798_20260325175145673.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40227217",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 13
+   "seq": 13,
+   "unit_price": 983,
+   "unit_qty": 40,
+   "unit_kind": "개",
+   "unit_label": "개당 약 983원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-29",
@@ -365,14 +502,22 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/261214/b/1.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663458",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 14
+   "seq": 14,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-31",
@@ -385,14 +530,21 @@
    "img": "assets/cj/443_20260319194300424.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40184977",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 15
+   "seq": 15,
+   "unit_price": 1006,
+   "unit_qty": 30,
+   "unit_kind": "개",
+   "unit_label": "개당 약 1,006원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-33",
@@ -405,14 +557,21 @@
    "img": "assets/cj/866_20261015101808299.webp",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40238447%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D47",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 16
+   "seq": 16,
+   "unit_price": 3094,
+   "unit_qty": 9,
+   "unit_kind": "개",
+   "unit_label": "개당 약 3,094원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-34",
@@ -425,14 +584,21 @@
    "img": "https://cdn.011st.com/11dims/resize/300/11src/product/6785934242/B.webp?615179406",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F6785934242",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 17
+   "seq": 17,
+   "unit_price": 795,
+   "unit_qty": 20,
+   "unit_kind": "개",
+   "unit_label": "개당 약 795원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-38",
@@ -445,14 +611,21 @@
    "img": "",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4018275326",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 18
+   "seq": 18,
+   "unit_price": 3833,
+   "unit_qty": 3,
+   "unit_kind": "개",
+   "unit_label": "개당 약 3,833원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-39",
@@ -465,14 +638,22 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/261216/b/21.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663918",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 19
+   "seq": 19,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-45",
@@ -485,14 +666,22 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/261225/b/7.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664865",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 20
+   "seq": 20,
+   "unit_price": 33,
+   "unit_qty": 120,
+   "unit_kind": "정",
+   "unit_label": "1정당 약 33원",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-46",
@@ -505,14 +694,22 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/261204/b/7.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D662401",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 21
+   "seq": 21,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-51",
@@ -525,14 +722,22 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/261223/b/11.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664777",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 22
+   "seq": 22,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "ap-53",
@@ -545,14 +750,21 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/240708/b/128.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D529888",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 23
+   "seq": 23,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "ap-55",
@@ -565,14 +777,21 @@
    "img": "https://eyoumall.godohosting.com/pages/asu/240830/b/102.jpg",
    "url": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D539122",
    "badge": "오늘 특가",
-   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산",
+   "note": "애드픽 핫딜 피드 · 정가 대비 할인율 계산 · 캐시 기준",
    "period": "",
    "price_label": "",
    "deal": true,
    "src": "adpick",
-   "checked": "2026-12-29 07:05 KST",
+   "checked": "2026-12-29 17:25 KST",
    "today_end": true,
-   "seq": 24
+   "seq": 24,
+   "unit_price": 1000,
+   "unit_qty": 10,
+   "unit_kind": "개",
+   "unit_label": "개당 약 1,000원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "dp-egory3D035-2a947",
@@ -592,7 +811,15 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 25
+   "seq": 25,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "dp-no3D663155",
@@ -612,7 +839,15 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 26
+   "seq": 26,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "dp-egory3D035-8a4bf",
@@ -632,7 +867,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 27
+   "seq": 27,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-no3D655747",
@@ -652,7 +894,15 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 28
+   "seq": 28,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "dp-no3D663019",
@@ -672,7 +922,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 29
+   "seq": 29,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "dp-no3D663027",
@@ -692,7 +949,16 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 30
+   "seq": 30,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "dp-no3D361205",
@@ -712,7 +978,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 31
+   "seq": 31,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "dp-TypeCd3D42",
@@ -732,7 +1005,15 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 32
+   "seq": 32,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "nv-meGi0hcUhV",
@@ -752,7 +1033,15 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 33
+   "seq": 33,
+   "unit_price": 39000,
+   "unit_qty": 3,
+   "unit_kind": "병",
+   "unit_label": "1병당 약 39,000원",
+   "chips": [
+    "식비·살림",
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-ds08H6l74I",
@@ -772,7 +1061,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 34
+   "seq": 34,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-ds0cbgQ15o",
@@ -792,7 +1088,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 35
+   "seq": 35,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsmlmZh6gh",
@@ -812,7 +1115,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 36
+   "seq": 36,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsFi5A8UCY",
@@ -832,7 +1142,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 37
+   "seq": 37,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsZXeirIOx",
@@ -852,7 +1169,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 38
+   "seq": 38,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsyfTUpRrX",
@@ -872,7 +1196,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 39
+   "seq": 39,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsYLcIqdiC",
@@ -892,7 +1223,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 40
+   "seq": 40,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsa3EIVUEK",
@@ -912,7 +1250,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 41
+   "seq": 41,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsn5kOLrSz",
@@ -932,7 +1277,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 42
+   "seq": 42,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-ds1jHZPTHX",
@@ -952,7 +1304,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 43
+   "seq": 43,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsrsljHJ1N",
@@ -972,7 +1331,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 44
+   "seq": 44,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-tDjgsW1jAY",
@@ -992,7 +1358,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 45
+   "seq": 45,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-OQKN9eL08p",
@@ -1012,7 +1385,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 46
+   "seq": 46,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-SUjzGvIqOT",
@@ -1032,7 +1412,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 47
+   "seq": 47,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-uLsaZGWCfE",
@@ -1052,7 +1439,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 48
+   "seq": 48,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-IqfcYb73K0",
@@ -1072,7 +1466,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 49
+   "seq": 49,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-7BmkZ4kVP8",
@@ -1092,7 +1493,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 50
+   "seq": 50,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-YLYS4ib6EP",
@@ -1112,7 +1520,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 51
+   "seq": 51,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-SEuXqQzzds",
@@ -1132,7 +1547,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 52
+   "seq": 52,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-reanum3D17",
@@ -1152,7 +1574,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 53
+   "seq": 53,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "dp-3D40213293",
@@ -1172,7 +1601,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 54
+   "seq": 54,
+   "unit_price": 1134,
+   "unit_qty": 36,
+   "unit_kind": "개",
+   "unit_label": "개당 약 1,134원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "dp-3D40223108",
@@ -1192,7 +1628,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 55
+   "seq": 55,
+   "unit_price": 7103,
+   "unit_qty": 4,
+   "unit_kind": "개",
+   "unit_label": "개당 약 7,103원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "dp-3D40224101",
@@ -1212,7 +1655,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 56
+   "seq": 56,
+   "unit_price": 6915,
+   "unit_qty": 5,
+   "unit_kind": "개",
+   "unit_label": "개당 약 6,915원",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "mr-rip1GaYkfa",
@@ -1232,7 +1682,12 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 57
+   "seq": 57,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": []
   },
   {
    "id": "mr-rip1Gagm8d",
@@ -1252,7 +1707,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 58
+   "seq": 58,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "육아"
+   ]
   },
   {
    "id": "mr-rip1Gagtb1",
@@ -1272,7 +1734,12 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 59
+   "seq": 59,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": []
   },
   {
    "id": "mr-rip1GawMab",
@@ -1292,27 +1759,12 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 60
-  },
-  {
-   "id": "mr-rip1Gagu0e",
-   "name": "마이리얼트립 국내숙소 새해 특가 (더블 쿠폰 최대 8만 원 · ~12/23)",
-   "mall": "마이리얼트립",
-   "cat": "여행·나들이",
-   "price": null,
-   "orig": null,
-   "rate": null,
-   "img": "dept/assets/thumbs/t28.webp",
-   "url": "https://myrealt.rip/1Gagu0e",
-   "badge": "여행 특가",
-   "note": "요금은 날짜·객실에 따라 달라요 · 결제 전 상품 페이지에서 확인",
-   "period": "",
-   "price_label": "최대 8만원 쿠폰",
-   "deal": true,
-   "src": "dept",
-   "checked": "2026-12-29",
-   "today_end": true,
-   "seq": 61
+   "seq": 60,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": []
   },
   {
    "id": "dp-dscjI5uX6q",
@@ -1332,7 +1784,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 62
+   "seq": 61,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsU0pNhNel",
@@ -1352,7 +1811,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 63
+   "seq": 62,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsUHzO9Y2I",
@@ -1372,7 +1838,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 64
+   "seq": 63,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsL4keaiNJ",
@@ -1392,7 +1865,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 65
+   "seq": 64,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsNK86NkVX",
@@ -1412,7 +1892,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 66
+   "seq": 65,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-ds8pqG1lTo",
@@ -1432,7 +1919,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 67
+   "seq": 66,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-dsBcdHuTUQ",
@@ -1452,7 +1946,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 68
+   "seq": 67,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-jBwY6Iou0O",
@@ -1472,7 +1973,15 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 69
+   "seq": 68,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "엄마 취향"
+   ]
   },
   {
    "id": "dp-jBw2sWRZ7c",
@@ -1492,7 +2001,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 70
+   "seq": 69,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "dp-jBw98OOm04",
@@ -1512,7 +2028,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": false,
-   "seq": 71
+   "seq": 70,
+   "unit_price": 2640,
+   "unit_qty": 5,
+   "unit_kind": "개",
+   "unit_label": "개당 약 2,640원",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "nv-meIIDXRxsc",
@@ -1532,7 +2055,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 72
+   "seq": 71,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "nv-meGbyGb9u9",
@@ -1552,7 +2082,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 73
+   "seq": 72,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "nv-me58qBMETe",
@@ -1572,7 +2109,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 74
+   "seq": 73,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "nv-meGmpioVxF",
@@ -1592,7 +2136,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 75
+   "seq": 74,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "nv-meF4WZqtIF",
@@ -1612,7 +2163,14 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 76
+   "seq": 75,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "nv-mexXwObcBZ",
@@ -1632,7 +2190,15 @@
    "src": "dept",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 77
+   "seq": 76,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-icejoinevent",
@@ -1652,7 +2218,15 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 78
+   "seq": 77,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-0712368l0000-c39e6",
@@ -1672,7 +2246,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 79
+   "seq": 78,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "lp-0712368l0000-bce0a",
@@ -1692,7 +2273,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 80
+   "seq": 79,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "lp-0712368l0000-f84a1",
@@ -1712,7 +2300,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 81
+   "seq": 80,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "lp-Fview2F30916",
@@ -1732,7 +2327,15 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 82
+   "seq": 81,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-Dwelcomedeal",
@@ -1752,7 +2355,16 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 83
+   "seq": 82,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-0712368l0000-ff71e",
@@ -1772,7 +2384,15 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 84
+   "seq": 83,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-0712368l0000-49300",
@@ -1792,7 +2412,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 85
+   "seq": 84,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "lp-0712368l0000-279c7",
@@ -1812,7 +2439,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 86
+   "seq": 85,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "lp-krshd9898f1f",
@@ -1832,7 +2466,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 87
+   "seq": 86,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "lp-irstBuyEvent",
@@ -1852,7 +2493,15 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 88
+   "seq": 87,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-0068192Fview",
@@ -1872,7 +2521,16 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 89
+   "seq": 88,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-0712368l0000-9fa02",
@@ -1892,7 +2550,15 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 90
+   "seq": 89,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-0712368l0000-b362d",
@@ -1912,7 +2578,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 91
+   "seq": 90,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "lp-0712368l0000-95143",
@@ -1932,7 +2605,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 92
+   "seq": 91,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "육아"
+   ]
   },
   {
    "id": "lp-pdpNo3D13873",
@@ -1952,7 +2632,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 93
+   "seq": 92,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "lp-ab3D10018408",
@@ -1972,7 +2659,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 94
+   "seq": 93,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "lp-pdpNo3D13908",
@@ -1992,7 +2686,15 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 95
+   "seq": 94,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "짠테크"
+   ]
   },
   {
    "id": "lp-rendnnewyear",
@@ -2012,7 +2714,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 96
+   "seq": 95,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "짠테크"
+   ]
   },
   {
    "id": "lp-okayokabuskr",
@@ -2032,7 +2741,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 97
+   "seq": 96,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "짠테크"
+   ]
   },
   {
    "id": "lp-12368l0000tu",
@@ -2052,7 +2768,14 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 98
+   "seq": 97,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "짠테크"
+   ]
   },
   {
    "id": "lp-0712368l0000-443ef",
@@ -2072,27 +2795,12 @@
    "src": "linkprice",
    "checked": "2026-12-29",
    "today_end": true,
-   "seq": 99
-  },
-  {
-   "id": "lp-yearfestival",
-   "name": "샥즈 연말 감사제 — 선착순 사은품 · 소원 작성 시 3,000P",
-   "mall": "샥즈",
-   "cat": "살림·가전",
-   "price": null,
-   "orig": null,
-   "rate": null,
-   "img": "https://static.shokz.co.kr/resource/2026/12/03/xmas-banner-m__1__6b10c163b30da.webp",
-   "url": "https://click.linkprice.com/click.php?m=shockzkr&a=A100712368&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fshokz.co.kr%2Fpages%2Fend-of-year-festival",
-   "badge": "기획전",
-   "note": "오픈런 구매 순서 사은품 · 회원 포인트 3,000P",
-   "period": "2026.12.14 ~ 2026.12.24",
-   "price_label": "선착순 사은품",
-   "deal": true,
-   "src": "linkprice",
-   "checked": "2026-12-29",
-   "today_end": true,
-   "seq": 100
+   "seq": 98,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": []
   },
   {
    "id": "cp-261192458",
@@ -2112,7 +2820,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 101
+   "seq": 99,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-6239512369",
@@ -2132,7 +2847,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 102
+   "seq": 100,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-8157269016",
@@ -2152,7 +2874,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 103
+   "seq": 101,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-8560881515",
@@ -2172,7 +2901,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 104
+   "seq": 102,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-1852130626",
@@ -2192,7 +2928,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 105
+   "seq": 103,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-6146620481",
@@ -2212,7 +2955,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 106
+   "seq": 104,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "엄마 취향"
+   ]
   },
   {
    "id": "cp-8675617078",
@@ -2232,7 +2982,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 107
+   "seq": 105,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-6631315054",
@@ -2252,7 +3009,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 108
+   "seq": 106,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-8359740077",
@@ -2272,7 +3036,15 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 109
+   "seq": 107,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "엄마 취향"
+   ]
   },
   {
    "id": "cp-5828827791",
@@ -2292,7 +3064,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 110
+   "seq": 108,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-6113370508",
@@ -2312,7 +3091,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 111
+   "seq": 109,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-8474008747",
@@ -2332,7 +3118,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 112
+   "seq": 110,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-9742388618",
@@ -2352,7 +3145,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 113
+   "seq": 111,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-7544446654",
@@ -2372,7 +3172,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 114
+   "seq": 112,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-7673486",
@@ -2392,7 +3199,15 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 115
+   "seq": 113,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림",
+    "엄마 취향"
+   ]
   },
   {
    "id": "cp-8734178184",
@@ -2412,7 +3227,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 116
+   "seq": 114,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-7198514245",
@@ -2432,7 +3254,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 117
+   "seq": 115,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-8411449173",
@@ -2452,7 +3281,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 118
+   "seq": 116,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-9425934299",
@@ -2472,7 +3308,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 119
+   "seq": 117,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "육아"
+   ]
   },
   {
    "id": "cp-9405085004",
@@ -2492,7 +3335,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 120
+   "seq": 118,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-344626910",
@@ -2512,7 +3362,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 121
+   "seq": 119,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-8989686698",
@@ -2532,7 +3389,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 122
+   "seq": 120,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   },
   {
    "id": "cp-1826223641",
@@ -2552,7 +3416,14 @@
    "src": "coupang",
    "checked": "2026-12-29 07:05 KST",
    "today_end": true,
-   "seq": 123
+   "seq": 121,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "식비·살림"
+   ]
   }
  ]
 }
