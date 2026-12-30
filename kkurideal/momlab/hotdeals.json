@@ -1,50 +1,50 @@
 {
   "ok": true,
-  "updated_at": "12월 30일",
-  "refresh_time": "오늘 06:34 갱신",
+  "updated_at": "12월 31일",
+  "refresh_time": "오늘 06:39 갱신",
   "cron_schedule": "daily 06:30 KST (매일 아침 1회 자동 최신화)",
   "sources": {
     "coupang": "Coupang Partners Open API (HmacSHA256 authenticated)",
     "adpick": "Adpick SDK Shopping Hotdeal API (affid=9dc2f7)"
   },
-  "last_generated_at": "2026-12-30 06:34:07 KST",
+  "last_generated_at": "2026-12-31 06:39:39 KST",
   "goldbox_top3": [
     {
-      "n": "피죤 드릴펑",
-      "p": "13,510원",
-      "img": "https://img5a.coupangcdn.com/image/retail/images/1098307895853373-37394595-faf2-4e5f-9558-9f0409f918b4.jpg",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8560881515&itemId=6714459680&vendorItemId=86150785365&traceid=V0-143-df922e69249206aa&pt=0&slot=1",
-      "tag": "🧻 골드박스 인기 · 생활·주방"
+      "n": "르무통 메이트 발 편한 메리노울 운동화",
+      "p": "118,100원",
+      "img": "https://image11.coupangcdn.com/image/vendor_inventory/59c7/bffae716e1de1c33c0f0a98f1fe0102caaa640a760c6be6efc4349d4be4e.jpg",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=6902113163&itemId=18223105928&vendorItemId=83454344514&traceid=V0-143-91d7f95e842a48ba&pt=0&slot=1",
+      "tag": "👟 골드박스 인기 · 슈즈·잡화"
     },
     {
-      "n": "클룹 애사비소다 오리지널 제로",
-      "p": "18,140원",
-      "img": "https://image2.coupangcdn.com/image/retail/images/24599234155900-6a7bf1be-daaf-432d-aa63-4f375a18225f.png",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8452558773&itemId=24456083299&vendorItemId=91469840293&traceid=V0-143-9da83bec48473730&pt=0&slot=2",
-      "tag": "🥤 골드박스 2위 · 식품·간식"
+      "n": "게스 여성용 기모 와이드 데님 YP4D0195",
+      "p": "122,600원",
+      "img": "https://image11.coupangcdn.com/image/retail/images/2026/07/03/16/1/22d99daa-4c2c-4ed0-9035-2f76cc0339ba.jpg",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9632198428&itemId=28772123906&vendorItemId=95709893835&traceid=V0-143-270ffd5e46a8ae29&pt=0&slot=2",
+      "tag": "👗 골드박스 2위 · 패션·잡화"
     },
     {
-      "n": "르몽스 먼지없는 알러지케어 차렵이불 세트",
-      "p": "47,690원",
-      "img": "https://img5a.coupangcdn.com/image/vendor_inventory/741d/13666785df3d5919bc437c304b81847b1f5186f43ac82207cea5e3d42977.png",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8771465367&itemId=25514751793&vendorItemId=92507577588&traceid=V0-143-26350f957ef6e2be&pt=0&slot=3",
-      "tag": "🔥 골드박스 실시간 3위"
+      "n": "나랑드사이다 제로",
+      "p": "12,900원",
+      "img": "https://img4c.coupangcdn.com/image/retail/images/80870368036782-dc973a90-7102-44fc-9689-b902862ddd29.jpg",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=7447842898&itemId=19382112694&vendorItemId=73436003598&traceid=V0-143-fae84f60ea5ba78b&pt=0&slot=3",
+      "tag": "🥤 골드박스 3위 · 식품·간식"
     }
   ],
   "coupang_living": [
     {
-      "n": "피죤 드릴펑",
-      "p": "13,510원",
-      "img": "https://img5a.coupangcdn.com/image/retail/images/1098307895853373-37394595-faf2-4e5f-9558-9f0409f918b4.jpg",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8560881515&itemId=6714459680&vendorItemId=86150785365&traceid=V0-143-df922e69249206aa&pt=0&slot=1",
+      "n": "나랑드사이다 제로",
+      "p": "12,900원",
+      "img": "https://img4c.coupangcdn.com/image/retail/images/80870368036782-dc973a90-7102-44fc-9689-b902862ddd29.jpg",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=7447842898&itemId=19382112694&vendorItemId=73436003598&traceid=V0-143-fae84f60ea5ba78b&pt=0&slot=3",
       "tag": "엄마들 생필품 쟁여템",
       "badge": "🚀 로켓배송"
     },
     {
-      "n": "클룹 애사비소다 오리지널 제로",
-      "p": "18,140원",
-      "img": "https://image2.coupangcdn.com/image/retail/images/24599234155900-6a7bf1be-daaf-432d-aa63-4f375a18225f.png",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8452558773&itemId=24456083299&vendorItemId=91469840293&traceid=V0-143-9da83bec48473730&pt=0&slot=2",
+      "n": "알텐바흐 인덕션 헥사 통5중 프라이팬세트 3개",
+      "p": "107,600원",
+      "img": "https://img2c.coupangcdn.com/image/retail/images/428453925263600-69c71c8a-61fb-4694-b2c8-a41fc05806dd.jpg",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9725877412&itemId=29104864319&vendorItemId=84823012811&traceid=V0-143-12dd1d31aad0e51f&pt=0&slot=4",
       "tag": "엄마들 생필품 쟁여템",
       "badge": "🚀 로켓배송"
     }
@@ -52,44 +52,144 @@
   "coupang_baby": [],
   "adpick_all": [
     {
-      "n": "[무료배송]백설 1분링 멸치디포리 200g, 2개+사골 80g",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "62%",
-      "p_sale": "17,457원",
-      "p_org": "45,940원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40215993",
-      "img": "https://img.cjthemarket.com/images/file/product/984/20260318223622037.jpg"
+      "n": "[실온보관]밥클럽 계란게살맛 볶음밥 200g",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "73%",
+      "p_sale": "799원",
+      "p_org": "3,000원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664837%26mode%3Drank",
+      "img": "https://eyoumall.godohosting.com/pages/asu/261225/b/2.jpg"
     },
     {
-      "n": "[무료배송]비비고 통새우만두 200g, 6개",
+      "n": "[박스특가]햇반 윤기가득쌀밥 210g, 24개",
       "m": "CJ 더 마켓",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "50%",
-      "p_sale": "26,340원",
-      "p_org": "52,680원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40214656",
-      "img": "https://img.cjthemarket.com/images/file/product/20260204/353_211353_1.jpg"
+      "disc": "35%",
+      "p_sale": "28,860원",
+      "p_org": "44,400원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40213292",
+      "img": "https://img.cjthemarket.com/images/file/product/684/20260318155605571.jpg"
     },
     {
-      "n": "국탕찌개 골라담기",
+      "n": "햇반 죽 골라담기",
       "m": "CJ 더 마켓",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
       "disc": "특가",
-      "p_sale": "2,180원",
+      "p_sale": "4,980원",
       "p_org": "",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3DS0002731",
-      "img": "https://img.cjthemarket.com/images/file/product/287/20260318111025585.jpg"
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0003574",
+      "img": "https://img.cjthemarket.com/images/file/product/147/20260318111716348.jpg"
     },
     {
-      "n": "[박스특가]비비고 한우사골곰탕 500g, 18개",
+      "n": "[무료배송]스팸 클래식 200gX10개",
       "m": "CJ 더 마켓",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "54%",
-      "p_sale": "28,980원",
-      "p_org": "63,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189359",
-      "img": "https://img.cjthemarket.com/images/file/product/424/20261112105047409.png"
+      "disc": "44%",
+      "p_sale": "31,248원",
+      "p_org": "55,800원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40179154",
+      "img": "https://img.cjthemarket.com/images/file/product/937/20260104153732172.jpg"
+    },
+    {
+      "n": "[코카콜라] 몬스터 에너지 울트라, 355ml, 24개",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
+      "disc": "29%",
+      "p_sale": "30,900원",
+      "p_org": "43,500원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8058172950",
+      "img": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/product/8058172950/B.webp?29995901"
+    },
+    {
+      "n": "인기 후랑크/비엔나 골라담기",
+      "m": "CJ 더 마켓",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
+      "disc": "특가",
+      "p_sale": "2,080원",
+      "p_org": "",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3DS0005634",
+      "img": "https://img.cjthemarket.com/images/file/product/418/20260706165429809.jpg"
+    },
+    {
+      "n": "[박스특가]햇반 라이스플랜 100%통곡물밥 130g, 36개",
+      "m": "CJ 더 마켓",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
+      "disc": "59%",
+      "p_sale": "36,604원",
+      "p_org": "89,280원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40211521",
+      "img": "https://img.cjthemarket.com/images/file/product/027/20260828163722050.jpg"
+    },
+    {
+      "n": "편강율 약산성 두피 트리트먼트 290ml",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "84%",
+      "p_sale": "2,999원",
+      "p_org": "19,000원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663728",
+      "img": "https://eyoumall.godohosting.com/pages/asu/261214/b/16.jpg"
+    },
+    {
+      "n": "웰빙곳간 프리미엄 레몬버베나 추출물 정 1100mg x 60정",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "86%",
+      "p_sale": "2,999원",
+      "p_org": "22,000원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663878",
+      "img": "https://eyoumall.godohosting.com/pages/asu/261216/b/18.jpg"
+    },
+    {
+      "n": "[코카콜라] 코카콜라 190ml, 30개",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
+      "disc": "36%",
+      "p_sale": "16,800원",
+      "p_org": "26,150원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8057955967",
+      "img": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8057955967/B.webp?115954258"
+    },
+    {
+      "n": "프로틴넛츠 20g",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "80%",
+      "p_sale": "699원",
+      "p_org": "3,500원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D606774%26mode%3Devent",
+      "img": "https://eyoumall.godohosting.com/pages/asu/251015/b/9.jpg"
+    },
+    {
+      "n": "리큐 제트 울트라 얼룩제거 세탁세제 2.6 L  SSG.COM",
+      "m": "SSG",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/e5636c801f1771832580.png",
+      "disc": "특가",
+      "p_sale": "19,900원",
+      "p_org": "",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000687092665%26siteNo%3D6001%26salestrNo%3D2037",
+      "img": "https://sitem.ssgcdn.com/65/26/09/item/1000687092665_i1_1200.jpg"
+    },
+    {
+      "n": "보령 마시는 마그네슘 20g x 14포",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "85%",
+      "p_sale": "2,999원",
+      "p_org": "20,000원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D665079",
+      "img": "https://eyoumall.godohosting.com/pages/asu/261225/b/9.jpg"
+    },
+    {
+      "n": "케이클럽!~긴팔버전추가! [MADE]시루아 레이어드 뷔스티에 블라우스 세트 (S-L/5만장돌파/하객룩/출근룩/나시세트/뷔스티에/오간자블라우스)",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
+      "disc": "특가",
+      "p_sale": "9,900원",
+      "p_org": "",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8478096787",
+      "img": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/pd/v2/0/9/6/7/8/7/dxBZV/8478096787_B.webp"
     },
     {
       "n": "편강율 딥 블루 오일 미스트 100ml",
@@ -102,146 +202,6 @@
       "img": "https://eyoumall.godohosting.com/pages/asu/261214/b/17.jpg"
     },
     {
-      "n": "기초건강 닥터뉴트리 11종 골라담기",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "특가",
-      "p_sale": "15,900원",
-      "p_org": "",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3DS0005793",
-      "img": "https://asset.cjthemarket.com/images/file/product/109/20261014110624545.jpg"
-    },
-    {
-      "n": "[박스특가]햇반 큰 공기 300g, 30개",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "50%",
-      "p_sale": "45,750원",
-      "p_org": "91,500원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40182541",
-      "img": "https://img.cjthemarket.com/images/file/product/299/20260318163300573.jpg"
-    },
-    {
-      "n": "[박스특가]햇반 찰잡곡밥 210g, 36개",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "54%",
-      "p_sale": "45,540원",
-      "p_org": "99,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189156",
-      "img": "https://img.cjthemarket.com/images/file/product/062/20260318163210828.jpg"
-    },
-    {
-      "n": "만두 골라담기",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "특가",
-      "p_sale": "8,780원",
-      "p_org": "",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735",
-      "img": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg"
-    },
-    {
-      "n": "[다향] 훈제슬라이스 200g",
-      "m": "이유몰",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
-      "disc": "73%",
-      "p_sale": "1,299원",
-      "p_org": "4,900원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D379885",
-      "img": "https://eyoumall.godohosting.com/pages/asu/210917/b/87-1.jpg"
-    },
-    {
-      "n": "뷰센 더블와이드 칫솔 12입+4입+양치키트",
-      "m": "11번가",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
-      "disc": "15%",
-      "p_sale": "39,000원",
-      "p_org": "45,880원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7813083117%3FtrTypeCd%3D42",
-      "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/8/3/1/1/7/giFXF/7813083117_244860233_05.webp"
-    },
-    {
-      "n": "테팔 인덕션 에센스쿡 후라이팬 2종(20cm+24cm)",
-      "m": "11번가",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
-      "disc": "30%",
-      "p_sale": "47,670원",
-      "p_org": "68,100원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3778992226%3FtrTypeCd%3D42",
-      "img": "https://cdn.011st.com/11dims/resize/300/11src/product/3778992226/B.webp?128936867"
-    },
-    {
-      "n": "국내산 한우 100프로! 반골 2kg",
-      "m": "이유몰",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
-      "disc": "71%",
-      "p_sale": "3,999원",
-      "p_org": "14,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D616112%26mode%3Devent",
-      "img": "https://eyoumall.godohosting.com/pages/asu/251224/b/110.jpg"
-    },
-    {
-      "n": "뉴킷 고마쥬 클렌징 필링밤 45g",
-      "m": "이유몰",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
-      "disc": "94%",
-      "p_sale": "2,999원",
-      "p_org": "48,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663724",
-      "img": "https://eyoumall.godohosting.com/pages/asu/261214/b/12.jpg"
-    },
-    {
-      "n": "[인테로] 캐나다 100억 생유산균 프로바이오틱스 밸런스 60캡슐 (2개월분) 신바이오틱스 장건강",
-      "m": "11번가",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
-      "disc": "20%",
-      "p_sale": "19,200원",
-      "p_org": "24,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2708174713",
-      "img": "https://cdn.011st.com/11dims/resize/300/11src/product/2708174713/B.webp?258219983"
-    },
-    {
-      "n": "[무료배송]비비고 왕교자 1.05kg, 3개+315g (총4개)",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "21%",
-      "p_sale": "32,721원",
-      "p_org": "41,420원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223080",
-      "img": "https://img.cjthemarket.com/images/file/product/591/20260428112652193.jpg"
-    },
-    {
-      "n": "[UPCYCLE]햇반 윤기가득쌀밥 210g, 36개",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "46%",
-      "p_sale": "40,824원",
-      "p_org": "75,600원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40213293",
-      "img": "https://img.cjthemarket.com/images/file/product/987/20260318155658787.jpg"
-    },
-    {
-      "n": "[전성분 EWG 그린등급]리벤스 시그니처 그린 에디션 엠보싱 고평량 아기 물티슈 70매*20팩",
-      "m": "11번가",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
-      "disc": "15%",
-      "p_sale": "19,900원",
-      "p_org": "23,410원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8012433228",
-      "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/3/3/2/2/8/avBBJ/8012433228_245182995.webp"
-    },
-    {
-      "n": "[무료배송]햇반 닭갈비 440g, 2개+차돌깍두기 410g, 2개+스팸김치볶음밥 440g, 2개 (총6개)",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "33%",
-      "p_sale": "29,104원",
-      "p_org": "43,440원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223105",
-      "img": "https://img.cjthemarket.com/images/file/product/010/20260914185018905.jpg"
-    },
-    {
       "n": "아이앤어스 유로-아메리칸 온도 감응 스크럽 수세미 3종",
       "m": "이유몰",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
@@ -252,14 +212,44 @@
       "img": "https://eyoumall.godohosting.com/pages/asu/261218/b/23.jpg"
     },
     {
-      "n": "[무료배송]고메 샤오롱바오 141g, 3개+고메 새우하가우 135g, 3개 (총6개)",
+      "n": "[30%쿠폰] 블루레이스 겨울 연말룩&인기템 최대혜택! 니트/가디건/기모팬츠외",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
+      "disc": "특가",
+      "p_sale": "15,000원",
+      "p_org": "",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F1733670947",
+      "img": "https://cdn.011st.com/11dims/resize/300/11src/product/1733670947/B.webp?443694909"
+    },
+    {
+      "n": "피죤 섬유유연제 리필 핑크로즈 2.3L, 6개",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
+      "disc": "20%",
+      "p_sale": "19,900원",
+      "p_org": "24,900원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4000463846%3FtrTypeCd%3D42",
+      "img": "https://cdn.011st.com/11dims/resize/300/11src/product/4000463846/B.jpg?514221313"
+    },
+    {
+      "n": "다담 양념 골라담기",
       "m": "CJ 더 마켓",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
+      "disc": "특가",
+      "p_sale": "2,550원",
+      "p_org": "",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002552%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
+      "img": "https://img.cjthemarket.com/images/file/product/336/20260318112213539.jpg"
+    },
+    {
+      "n": "[코카콜라] 조지아 크래프트 스위트블랙 470ml, 24개",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
       "disc": "51%",
-      "p_sale": "27,361원",
-      "p_org": "55,840원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40227864",
-      "img": "https://img.cjthemarket.com/images/file/product/665/20261008103936151.png"
+      "p_sale": "23,900원",
+      "p_org": "48,300원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9047690235%3FtrTypeCd%3D42",
+      "img": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9047690235/B.jpg?582860687"
     }
   ],
   "adpick_kids": [
@@ -271,7 +261,7 @@
       "p_sale": "10,890원",
       "p_org": "",
       "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=188227098&itemId=537550763&vendorItemId=4403776090&traceid=V0-113-91fd29a018dd6edb&pt=0&slot=1",
-      "img": "https://img3a.coupangcdn.com/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg"
+      "img": "https://img2a.coupangcdn.com/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg"
     },
     {
       "n": "블루나 본 퓨어 저자극 물티슈 캡형",
@@ -281,7 +271,27 @@
       "p_sale": "7,080원",
       "p_org": "",
       "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9320256369&itemId=27623848954&vendorItemId=94586776590&traceid=V0-113-f229860d401386f6&pt=0&slot=2",
-      "img": "https://image4.coupangcdn.com/image/retail/images/2147625288740083-e84f1ec9-b27b-44a7-80f3-505294b79453.jpg"
+      "img": "https://image13.coupangcdn.com/image/retail/images/2147625288740083-e84f1ec9-b27b-44a7-80f3-505294b79453.jpg"
+    },
+    {
+      "n": "베베숲 오리진 유아물티슈 캡형",
+      "m": "쿠팡 출산·유아동",
+      "icon": "",
+      "disc": "로켓특가",
+      "p_sale": "13,400원",
+      "p_org": "",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=7455919074&itemId=24108242235&vendorItemId=85984112985&traceid=V0-113-31420e7ffc684935&pt=0&slot=3",
+      "img": "https://image2.coupangcdn.com/image/1025_amir_coupang_oct_80k/ca12/9b88a0325a006bc9b76a6d37ced4db41f68d8e9a785b938f18ec4e261202.jpg"
+    },
+    {
+      "n": "블루나 본 프리미엄 고평량 엠보싱 물티슈 캡형",
+      "m": "쿠팡 출산·유아동",
+      "icon": "",
+      "disc": "로켓특가",
+      "p_sale": "12,900원",
+      "p_org": "",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9349360026&itemId=27734853488&vendorItemId=94696076591&traceid=V0-113-e042d557eb177401&pt=0&slot=4",
+      "img": "https://img3c.coupangcdn.com/image/retail/images/2026/02/02/10/0/3e7c0e88-9a84-4305-a302-4384671d3760.jpg"
     },
     {
       "n": "블루나 본 시그니처 도톰한 아기 물티슈 엠보싱 캡형",
@@ -290,8 +300,8 @@
       "disc": "로켓특가",
       "p_sale": "11,070원",
       "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9597427089&itemId=28650600903&vendorItemId=95593067149&traceid=V0-113-7530fccb03a2ca35&pt=0&slot=3",
-      "img": "https://image4.coupangcdn.com/image/retail/images/2026/06/11/11/4/1514ea10-ee4d-4029-9908-e72479f366bf.jpg"
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9597427089&itemId=28650600903&vendorItemId=95593067149&traceid=V0-113-7530fccb03a2ca35&pt=0&slot=5",
+      "img": "https://img4a.coupangcdn.com/image/retail/images/2026/06/11/11/4/1514ea10-ee4d-4029-9908-e72479f366bf.jpg"
     },
     {
       "n": "리벤스 퓨어워터 아기물티슈 엠보싱 캡형",
@@ -300,18 +310,8 @@
       "disc": "로켓특가",
       "p_sale": "10,080원",
       "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8466035425&itemId=24495587313&vendorItemId=91508759661&traceid=V0-113-a609ecee5f48273c&pt=0&slot=4",
-      "img": "https://image1.coupangcdn.com/image/retail/images/4868156716353-8693828b-d4f6-4b46-a2e5-107859899c05.jpg"
-    },
-    {
-      "n": "리벤스 스페셜 민트 유아물티슈 캡형",
-      "m": "쿠팡 출산·유아동",
-      "icon": "",
-      "disc": "로켓특가",
-      "p_sale": "7,120원",
-      "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8466035436&itemId=24495587357&vendorItemId=91508759715&traceid=V0-113-8a7557ea3fee4f11&pt=0&slot=5",
-      "img": "https://image1.coupangcdn.com/image/retail/images/57981005599190-5c554438-02cf-4676-adf1-2918762f1c76.png"
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8466035425&itemId=24495587313&vendorItemId=91508759661&traceid=V0-113-a609ecee5f48273c&pt=0&slot=6",
+      "img": "https://image10.coupangcdn.com/image/retail/images/4868156716353-8693828b-d4f6-4b46-a2e5-107859899c05.jpg"
     },
     {
       "n": "닥터노아 미세플라스틱 안심 대나무 유아 아기 칫솔 1단계",
@@ -320,8 +320,8 @@
       "disc": "로켓특가",
       "p_sale": "19,800원",
       "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8538107600&itemId=24717772417&vendorItemId=95175668557&traceid=V0-113-88710b657ba1a377&pt=0&slot=6",
-      "img": "https://image11.coupangcdn.com/image/vendor_inventory/image_audit/advertiser/1795568650710/f800fb92-82a9-4442-9161-bbaf811325cf.jpg"
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8538107600&itemId=24717772417&vendorItemId=95175668557&traceid=V0-113-88710b657ba1a377&pt=0&slot=7",
+      "img": "https://image13.coupangcdn.com/image/vendor_inventory/image_audit/advertiser/1795568650710/f800fb92-82a9-4442-9161-bbaf811325cf.jpg"
     },
     {
       "n": "라노아 프리미엄 골드 아기 물티슈 캡형",
@@ -330,60 +330,140 @@
       "disc": "로켓특가",
       "p_sale": "10,400원",
       "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9624432354&itemId=28741926176&vendorItemId=95681268660&traceid=V0-113-0ae1ce2dd87076ee&pt=0&slot=7",
-      "img": "https://img5a.coupangcdn.com/image/retail/images/2026/06/29/9/1/fcf02668-5184-499d-b2a9-2fd537cd8760.jpg"
-    },
-    {
-      "n": "세타필 베이비 젠틀 바디워시 앤 샴푸",
-      "m": "쿠팡 출산·유아동",
-      "icon": "",
-      "disc": "로켓특가",
-      "p_sale": "10,400원",
-      "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8057228086&itemId=22619334086&vendorItemId=89660894270&traceid=V0-113-91d88cd5680bcfa4&pt=0&slot=8",
-      "img": "https://image3.coupangcdn.com/image/retail/images/290348615014765-cec6df75-8c57-4937-9b93-55ad5d71a4dc.jpg"
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9624432354&itemId=28741926176&vendorItemId=95681268660&traceid=V0-113-0ae1ce2dd87076ee&pt=0&slot=8",
+      "img": "https://image13.coupangcdn.com/image/retail/images/2026/06/29/9/1/fcf02668-5184-499d-b2a9-2fd537cd8760.jpg"
     }
   ],
   "adpick_daily": [
     {
-      "n": "[무료배송]백설 1분링 멸치디포리 200g, 2개+사골 80g",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "62%",
-      "p_sale": "17,457원",
-      "p_org": "45,940원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40215993",
-      "img": "https://img.cjthemarket.com/images/file/product/984/20260318223622037.jpg"
+      "n": "[실온보관]밥클럽 계란게살맛 볶음밥 200g",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "73%",
+      "p_sale": "799원",
+      "p_org": "3,000원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D664837%26mode%3Drank",
+      "img": "https://eyoumall.godohosting.com/pages/asu/261225/b/2.jpg"
     },
     {
-      "n": "[무료배송]비비고 통새우만두 200g, 6개",
+      "n": "[박스특가]햇반 윤기가득쌀밥 210g, 24개",
       "m": "CJ 더 마켓",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "50%",
-      "p_sale": "26,340원",
-      "p_org": "52,680원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40214656",
-      "img": "https://img.cjthemarket.com/images/file/product/20260204/353_211353_1.jpg"
+      "disc": "35%",
+      "p_sale": "28,860원",
+      "p_org": "44,400원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40213292",
+      "img": "https://img.cjthemarket.com/images/file/product/684/20260318155605571.jpg"
     },
     {
-      "n": "국탕찌개 골라담기",
+      "n": "햇반 죽 골라담기",
       "m": "CJ 더 마켓",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
       "disc": "특가",
-      "p_sale": "2,180원",
+      "p_sale": "4,980원",
       "p_org": "",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3DS0002731",
-      "img": "https://img.cjthemarket.com/images/file/product/287/20260318111025585.jpg"
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0003574",
+      "img": "https://img.cjthemarket.com/images/file/product/147/20260318111716348.jpg"
     },
     {
-      "n": "[박스특가]비비고 한우사골곰탕 500g, 18개",
+      "n": "[무료배송]스팸 클래식 200gX10개",
       "m": "CJ 더 마켓",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "54%",
-      "p_sale": "28,980원",
-      "p_org": "63,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189359",
-      "img": "https://img.cjthemarket.com/images/file/product/424/20261112105047409.png"
+      "disc": "44%",
+      "p_sale": "31,248원",
+      "p_org": "55,800원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40179154",
+      "img": "https://img.cjthemarket.com/images/file/product/937/20260104153732172.jpg"
+    },
+    {
+      "n": "[코카콜라] 몬스터 에너지 울트라, 355ml, 24개",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
+      "disc": "29%",
+      "p_sale": "30,900원",
+      "p_org": "43,500원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8058172950",
+      "img": "https://cdn.011st.com/11dims/resize/764x764/quality/75/11src/product/8058172950/B.webp?29995901"
+    },
+    {
+      "n": "인기 후랑크/비엔나 골라담기",
+      "m": "CJ 더 마켓",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
+      "disc": "특가",
+      "p_sale": "2,080원",
+      "p_org": "",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3DS0005634",
+      "img": "https://img.cjthemarket.com/images/file/product/418/20260706165429809.jpg"
+    },
+    {
+      "n": "[박스특가]햇반 라이스플랜 100%통곡물밥 130g, 36개",
+      "m": "CJ 더 마켓",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
+      "disc": "59%",
+      "p_sale": "36,604원",
+      "p_org": "89,280원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40211521",
+      "img": "https://img.cjthemarket.com/images/file/product/027/20260828163722050.jpg"
+    },
+    {
+      "n": "편강율 약산성 두피 트리트먼트 290ml",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "84%",
+      "p_sale": "2,999원",
+      "p_org": "19,000원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663728",
+      "img": "https://eyoumall.godohosting.com/pages/asu/261214/b/16.jpg"
+    },
+    {
+      "n": "웰빙곳간 프리미엄 레몬버베나 추출물 정 1100mg x 60정",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "86%",
+      "p_sale": "2,999원",
+      "p_org": "22,000원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663878",
+      "img": "https://eyoumall.godohosting.com/pages/asu/261216/b/18.jpg"
+    },
+    {
+      "n": "[코카콜라] 코카콜라 190ml, 30개",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
+      "disc": "36%",
+      "p_sale": "16,800원",
+      "p_org": "26,150원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8057955967",
+      "img": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/8057955967/B.webp?115954258"
+    },
+    {
+      "n": "프로틴넛츠 20g",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "80%",
+      "p_sale": "699원",
+      "p_org": "3,500원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D606774%26mode%3Devent",
+      "img": "https://eyoumall.godohosting.com/pages/asu/251015/b/9.jpg"
+    },
+    {
+      "n": "리큐 제트 울트라 얼룩제거 세탁세제 2.6 L  SSG.COM",
+      "m": "SSG",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/e5636c801f1771832580.png",
+      "disc": "특가",
+      "p_sale": "19,900원",
+      "p_org": "",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=b735e&url=https%3A%2F%2Fwww.ssg.com%2Fitem%2FitemView.ssg%3FitemId%3D1000687092665%26siteNo%3D6001%26salestrNo%3D2037",
+      "img": "https://sitem.ssgcdn.com/65/26/09/item/1000687092665_i1_1200.jpg"
+    },
+    {
+      "n": "보령 마시는 마그네슘 20g x 14포",
+      "m": "이유몰",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
+      "disc": "85%",
+      "p_sale": "2,999원",
+      "p_org": "20,000원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D665079",
+      "img": "https://eyoumall.godohosting.com/pages/asu/261225/b/9.jpg"
     },
     {
       "n": "편강율 딥 블루 오일 미스트 100ml",
@@ -396,146 +476,6 @@
       "img": "https://eyoumall.godohosting.com/pages/asu/261214/b/17.jpg"
     },
     {
-      "n": "기초건강 닥터뉴트리 11종 골라담기",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "특가",
-      "p_sale": "15,900원",
-      "p_org": "",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3DS0005793",
-      "img": "https://asset.cjthemarket.com/images/file/product/109/20261014110624545.jpg"
-    },
-    {
-      "n": "[박스특가]햇반 큰 공기 300g, 30개",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "50%",
-      "p_sale": "45,750원",
-      "p_org": "91,500원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fm.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40182541",
-      "img": "https://img.cjthemarket.com/images/file/product/299/20260318163300573.jpg"
-    },
-    {
-      "n": "[박스특가]햇반 찰잡곡밥 210g, 36개",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "54%",
-      "p_sale": "45,540원",
-      "p_org": "99,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40189156",
-      "img": "https://img.cjthemarket.com/images/file/product/062/20260318163210828.jpg"
-    },
-    {
-      "n": "만두 골라담기",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "특가",
-      "p_sale": "8,780원",
-      "p_org": "",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002735",
-      "img": "https://img.cjthemarket.com/images/file/product/481/20260318111350106.jpg"
-    },
-    {
-      "n": "[다향] 훈제슬라이스 200g",
-      "m": "이유몰",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
-      "disc": "73%",
-      "p_sale": "1,299원",
-      "p_org": "4,900원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D379885",
-      "img": "https://eyoumall.godohosting.com/pages/asu/210917/b/87-1.jpg"
-    },
-    {
-      "n": "뷰센 더블와이드 칫솔 12입+4입+양치키트",
-      "m": "11번가",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
-      "disc": "15%",
-      "p_sale": "39,000원",
-      "p_org": "45,880원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F7813083117%3FtrTypeCd%3D42",
-      "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/0/8/3/1/1/7/giFXF/7813083117_244860233_05.webp"
-    },
-    {
-      "n": "테팔 인덕션 에센스쿡 후라이팬 2종(20cm+24cm)",
-      "m": "11번가",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
-      "disc": "30%",
-      "p_sale": "47,670원",
-      "p_org": "68,100원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F3778992226%3FtrTypeCd%3D42",
-      "img": "https://cdn.011st.com/11dims/resize/300/11src/product/3778992226/B.webp?128936867"
-    },
-    {
-      "n": "국내산 한우 100프로! 반골 2kg",
-      "m": "이유몰",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
-      "disc": "71%",
-      "p_sale": "3,999원",
-      "p_org": "14,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D616112%26mode%3Devent",
-      "img": "https://eyoumall.godohosting.com/pages/asu/251224/b/110.jpg"
-    },
-    {
-      "n": "뉴킷 고마쥬 클렌징 필링밤 45g",
-      "m": "이유몰",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
-      "disc": "94%",
-      "p_sale": "2,999원",
-      "p_org": "48,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=4d9b1&url=https%3A%2F%2Fwww.eyoumall.co.kr%2Fshop%2Fgoods%2Fitem_view.php%3Fno%3D663724",
-      "img": "https://eyoumall.godohosting.com/pages/asu/261214/b/12.jpg"
-    },
-    {
-      "n": "[인테로] 캐나다 100억 생유산균 프로바이오틱스 밸런스 60캡슐 (2개월분) 신바이오틱스 장건강",
-      "m": "11번가",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
-      "disc": "20%",
-      "p_sale": "19,200원",
-      "p_org": "24,000원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F2708174713",
-      "img": "https://cdn.011st.com/11dims/resize/300/11src/product/2708174713/B.webp?258219983"
-    },
-    {
-      "n": "[무료배송]비비고 왕교자 1.05kg, 3개+315g (총4개)",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "21%",
-      "p_sale": "32,721원",
-      "p_org": "41,420원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223080",
-      "img": "https://img.cjthemarket.com/images/file/product/591/20260428112652193.jpg"
-    },
-    {
-      "n": "[UPCYCLE]햇반 윤기가득쌀밥 210g, 36개",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "46%",
-      "p_sale": "40,824원",
-      "p_org": "75,600원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fpc%2Fprod%2FprodDetail%3FprdCd%3D40213293",
-      "img": "https://img.cjthemarket.com/images/file/product/987/20260318155658787.jpg"
-    },
-    {
-      "n": "[전성분 EWG 그린등급]리벤스 시그니처 그린 에디션 엠보싱 고평량 아기 물티슈 70매*20팩",
-      "m": "11번가",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
-      "disc": "15%",
-      "p_sale": "19,900원",
-      "p_org": "23,410원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=http%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F8012433228",
-      "img": "https://cdn.011st.com/11dims/resize/300/11src/dl/v2/4/3/3/2/2/8/avBBJ/8012433228_245182995.webp"
-    },
-    {
-      "n": "[무료배송]햇반 닭갈비 440g, 2개+차돌깍두기 410g, 2개+스팸김치볶음밥 440g, 2개 (총6개)",
-      "m": "CJ 더 마켓",
-      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
-      "disc": "33%",
-      "p_sale": "29,104원",
-      "p_org": "43,440원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40223105",
-      "img": "https://img.cjthemarket.com/images/file/product/010/20260914185018905.jpg"
-    },
-    {
       "n": "아이앤어스 유로-아메리칸 온도 감응 스크럽 수세미 3종",
       "m": "이유몰",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/da58a26d5b1747201322.png",
@@ -546,14 +486,34 @@
       "img": "https://eyoumall.godohosting.com/pages/asu/261218/b/23.jpg"
     },
     {
-      "n": "[무료배송]고메 샤오롱바오 141g, 3개+고메 새우하가우 135g, 3개 (총6개)",
+      "n": "피죤 섬유유연제 리필 핑크로즈 2.3L, 6개",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
+      "disc": "20%",
+      "p_sale": "19,900원",
+      "p_org": "24,900원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F4000463846%3FtrTypeCd%3D42",
+      "img": "https://cdn.011st.com/11dims/resize/300/11src/product/4000463846/B.jpg?514221313"
+    },
+    {
+      "n": "다담 양념 골라담기",
       "m": "CJ 더 마켓",
       "icon": "https://d4jzqlmz11rgq.cloudfront.net/2026/8b5deaedc31789708692.png",
+      "disc": "특가",
+      "p_sale": "2,550원",
+      "p_org": "",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3DS0002552%26ctgrId%3D%26plnId%3D300001%26giftSetEvntId%3D%26areaNum%3D35",
+      "img": "https://img.cjthemarket.com/images/file/product/336/20260318112213539.jpg"
+    },
+    {
+      "n": "[코카콜라] 조지아 크래프트 스위트블랙 470ml, 24개",
+      "m": "11번가",
+      "icon": "https://d4jzqlmz11rgq.cloudfront.net/2025/9e30c0bcf11747201163.png",
       "disc": "51%",
-      "p_sale": "27,361원",
-      "p_org": "55,840원",
-      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=f5ff7&url=https%3A%2F%2Fwww.cjthemarket.com%2Fthe%2Fproduct%2Fproduct-main%3FprdCd%3D40227864",
-      "img": "https://img.cjthemarket.com/images/file/product/665/20261008103936151.png"
+      "p_sale": "23,900원",
+      "p_org": "48,300원",
+      "u": "https://adpick.co.kr/apis/goshopping.php?affid=9dc2f7&offer=c16a2&url=https%3A%2F%2Fwww.11st.co.kr%2Fproducts%2F9047690235%3FtrTypeCd%3D42",
+      "img": "https://cdn.011st.com/11dims/resize/600x600/quality/75/11src/product/9047690235/B.jpg?582860687"
     }
   ],
   "adpick_baby": [
@@ -565,7 +525,7 @@
       "p_sale": "10,890원",
       "p_org": "",
       "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=188227098&itemId=537550763&vendorItemId=4403776090&traceid=V0-113-91fd29a018dd6edb&pt=0&slot=1",
-      "img": "https://img3a.coupangcdn.com/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg"
+      "img": "https://img2a.coupangcdn.com/image/retail/images/44344613265746-312dd5ae-8844-4536-80c8-4110a24dd8c8.jpg"
     },
     {
       "n": "블루나 본 퓨어 저자극 물티슈 캡형",
@@ -575,7 +535,27 @@
       "p_sale": "7,080원",
       "p_org": "",
       "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9320256369&itemId=27623848954&vendorItemId=94586776590&traceid=V0-113-f229860d401386f6&pt=0&slot=2",
-      "img": "https://image4.coupangcdn.com/image/retail/images/2147625288740083-e84f1ec9-b27b-44a7-80f3-505294b79453.jpg"
+      "img": "https://image13.coupangcdn.com/image/retail/images/2147625288740083-e84f1ec9-b27b-44a7-80f3-505294b79453.jpg"
+    },
+    {
+      "n": "베베숲 오리진 유아물티슈 캡형",
+      "m": "쿠팡 출산·유아동",
+      "icon": "",
+      "disc": "로켓특가",
+      "p_sale": "13,400원",
+      "p_org": "",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=7455919074&itemId=24108242235&vendorItemId=85984112985&traceid=V0-113-31420e7ffc684935&pt=0&slot=3",
+      "img": "https://image2.coupangcdn.com/image/1025_amir_coupang_oct_80k/ca12/9b88a0325a006bc9b76a6d37ced4db41f68d8e9a785b938f18ec4e261202.jpg"
+    },
+    {
+      "n": "블루나 본 프리미엄 고평량 엠보싱 물티슈 캡형",
+      "m": "쿠팡 출산·유아동",
+      "icon": "",
+      "disc": "로켓특가",
+      "p_sale": "12,900원",
+      "p_org": "",
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9349360026&itemId=27734853488&vendorItemId=94696076591&traceid=V0-113-e042d557eb177401&pt=0&slot=4",
+      "img": "https://img3c.coupangcdn.com/image/retail/images/2026/02/02/10/0/3e7c0e88-9a84-4305-a302-4384671d3760.jpg"
     },
     {
       "n": "블루나 본 시그니처 도톰한 아기 물티슈 엠보싱 캡형",
@@ -584,8 +564,8 @@
       "disc": "로켓특가",
       "p_sale": "11,070원",
       "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9597427089&itemId=28650600903&vendorItemId=95593067149&traceid=V0-113-7530fccb03a2ca35&pt=0&slot=3",
-      "img": "https://image4.coupangcdn.com/image/retail/images/2026/06/11/11/4/1514ea10-ee4d-4029-9908-e72479f366bf.jpg"
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9597427089&itemId=28650600903&vendorItemId=95593067149&traceid=V0-113-7530fccb03a2ca35&pt=0&slot=5",
+      "img": "https://img4a.coupangcdn.com/image/retail/images/2026/06/11/11/4/1514ea10-ee4d-4029-9908-e72479f366bf.jpg"
     },
     {
       "n": "리벤스 퓨어워터 아기물티슈 엠보싱 캡형",
@@ -594,18 +574,8 @@
       "disc": "로켓특가",
       "p_sale": "10,080원",
       "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8466035425&itemId=24495587313&vendorItemId=91508759661&traceid=V0-113-a609ecee5f48273c&pt=0&slot=4",
-      "img": "https://image1.coupangcdn.com/image/retail/images/4868156716353-8693828b-d4f6-4b46-a2e5-107859899c05.jpg"
-    },
-    {
-      "n": "리벤스 스페셜 민트 유아물티슈 캡형",
-      "m": "쿠팡 출산·유아동",
-      "icon": "",
-      "disc": "로켓특가",
-      "p_sale": "7,120원",
-      "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8466035436&itemId=24495587357&vendorItemId=91508759715&traceid=V0-113-8a7557ea3fee4f11&pt=0&slot=5",
-      "img": "https://image1.coupangcdn.com/image/retail/images/57981005599190-5c554438-02cf-4676-adf1-2918762f1c76.png"
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8466035425&itemId=24495587313&vendorItemId=91508759661&traceid=V0-113-a609ecee5f48273c&pt=0&slot=6",
+      "img": "https://image10.coupangcdn.com/image/retail/images/4868156716353-8693828b-d4f6-4b46-a2e5-107859899c05.jpg"
     },
     {
       "n": "닥터노아 미세플라스틱 안심 대나무 유아 아기 칫솔 1단계",
@@ -614,8 +584,8 @@
       "disc": "로켓특가",
       "p_sale": "19,800원",
       "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8538107600&itemId=24717772417&vendorItemId=95175668557&traceid=V0-113-88710b657ba1a377&pt=0&slot=6",
-      "img": "https://image11.coupangcdn.com/image/vendor_inventory/image_audit/advertiser/1795568650710/f800fb92-82a9-4442-9161-bbaf811325cf.jpg"
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8538107600&itemId=24717772417&vendorItemId=95175668557&traceid=V0-113-88710b657ba1a377&pt=0&slot=7",
+      "img": "https://image13.coupangcdn.com/image/vendor_inventory/image_audit/advertiser/1795568650710/f800fb92-82a9-4442-9161-bbaf811325cf.jpg"
     },
     {
       "n": "라노아 프리미엄 골드 아기 물티슈 캡형",
@@ -624,18 +594,8 @@
       "disc": "로켓특가",
       "p_sale": "10,400원",
       "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9624432354&itemId=28741926176&vendorItemId=95681268660&traceid=V0-113-0ae1ce2dd87076ee&pt=0&slot=7",
-      "img": "https://img5a.coupangcdn.com/image/retail/images/2026/06/29/9/1/fcf02668-5184-499d-b2a9-2fd537cd8760.jpg"
-    },
-    {
-      "n": "세타필 베이비 젠틀 바디워시 앤 샴푸",
-      "m": "쿠팡 출산·유아동",
-      "icon": "",
-      "disc": "로켓특가",
-      "p_sale": "10,400원",
-      "p_org": "",
-      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=8057228086&itemId=22619334086&vendorItemId=89660894270&traceid=V0-113-91d88cd5680bcfa4&pt=0&slot=8",
-      "img": "https://image3.coupangcdn.com/image/retail/images/290348615014765-cec6df75-8c57-4937-9b93-55ad5d71a4dc.jpg"
+      "u": "https://link.coupang.com/re/AFFSDP?lptag=AF1785445&pageKey=9624432354&itemId=28741926176&vendorItemId=95681268660&traceid=V0-113-0ae1ce2dd87076ee&pt=0&slot=8",
+      "img": "https://image13.coupangcdn.com/image/retail/images/2026/06/29/9/1/fcf02668-5184-499d-b2a9-2fd537cd8760.jpg"
     }
   ]
 }
