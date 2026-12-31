@@ -42,6 +42,15 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .kk-notice b{color:var(--teal-dk);font-weight:800}
 .kk-notice .dot{margin:0 3px;color:#CBD5E1}
 
+/* ── 1-1) 카톡 오픈톡방 (2026-12-31) ── */
+.kk-talk{display:flex;align-items:center;gap:7px;min-height:36px;margin:0 0 6px;padding:0 10px;border-radius:11px;background:var(--teal-soft);border:1px solid var(--teal-line);color:var(--teal-dk);font-size:12.5px;font-weight:800;letter-spacing:-.02em;-webkit-tap-highlight-color:transparent}
+.kk-talk:active{transform:scale(.99)}
+.kk-talk-badge{flex:none;display:inline-flex;align-items:center;height:20px;padding:0 6px;border-radius:6px;background:#FEE500;color:#3C1E1E;font-size:10.5px;font-weight:900;letter-spacing:0}
+.kk-talk-t{flex:1;min-width:0;display:flex;align-items:baseline;gap:6px;white-space:nowrap;overflow:hidden}
+.kk-talk-sub{color:#0F766E;font-size:11px;font-weight:700;overflow:hidden;text-overflow:ellipsis}
+.kk-talk-go{flex:none;font-weight:900}
+@media (max-width:400px){.kk-talk-sub{display:none}}
+
 /* ── 2) 3탭 (핫딜 | 백화점 | 맘스랩) ── */
 .kk-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:0 0 6px}
 .kk-tab{display:flex;align-items:center;justify-content:center;gap:4px;height:34px;border-radius:11px;background:#F1F5F9;border:1px solid var(--line);color:var(--ink2);font-size:12.5px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;-webkit-tap-highlight-color:transparent}
@@ -149,6 +158,11 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
 <header class="top">
   <div class="top-in">
     <p class="kk-notice">꾸리딜은 쿠팡 파트너스·애드픽·링크프라이스 등 <b>제휴 링크</b>와 <b>토스쇼핑 쉐어링크</b> 활동으로 일정액의 수수료를 제공받습니다.</p>
+    <a class="kk-talk" href="https://open.kakao.com/o/gRSLnU3i" target="_blank" rel="noopener noreferrer" aria-label="카톡 오픈톡방 입장 — 매일 아침 특가 받기">
+      <span class="kk-talk-badge">TALK</span>
+      <span class="kk-talk-t"><span>카톡 오픈톡방 입장</span><span class="kk-talk-sub">매일 아침 특가 받기</span></span>
+      <span class="kk-talk-go" aria-hidden="true">→</span>
+    </a>
     <nav class="kk-tabs" aria-label="꾸리딜 3탭 바로가기">
       <span class="kk-tab is-active" aria-current="page"><i aria-hidden="true">🔥</i>핫딜</span>
       <a class="kk-tab" href="https://eunhee-log.github.io/eunhee-pay-calc/kkurideal/dept/"><i aria-hidden="true">🏬</i>백화점</a>
