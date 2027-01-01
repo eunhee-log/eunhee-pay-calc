@@ -2,8 +2,8 @@
  "brand": "꾸리딜",
  "title": "꾸리딜 핫딜",
  "updated": "2027-01-01",
- "updated_at": "2027-01-01 07:10 KST",
- "disclosure": "꾸리딜은 쿠팡 파트너스, 무신사, 올리브영, 마이리얼트립, 네이버 쇼핑커넥트, 카카오 선물하기, 링크프라이스, 애드픽(이유몰·CJ더마켓·11번가·보리보리·SSG) 등 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다.",
+ "updated_at": "2027-01-01 15:04 KST",
+ "disclosure": "꾸리딜은 쿠팡 파트너스, 무신사, 올리브영, 마이리얼트립, 네이버 쇼핑커넥트, 카카오 선물하기, 링크프라이스, 애드픽(이유몰·CJ더마켓·11번가·보리보리·SSG), 화해 뷰티 편집샵 등 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다. 이 포스팅은 화해 편집샵 활동으로, 제휴 링크에서 상품을 구매할 경우 수익 일부를 제공받습니다.",
  "categories": [
   "전체",
   "장보기·생필품",
@@ -27,16 +27,20 @@
   {
    "name": "더모아 백화점 제휴 몰(무신사·올리브영·마이리얼트립·네이버·카카오 선물하기·링크프라이스)",
    "date": "2027-01-01"
+  },
+  {
+   "name": "화해 뷰티 편집샵(화해only)",
+   "date": "2027-01-01"
   }
  ],
  "counts": {
-  "total": 124,
+  "total": 129,
   "장보기·생필품": 47,
-  "뷰티·패션": 33,
+  "뷰티·패션": 38,
   "살림·가전": 23,
   "육아·아이": 9,
   "여행·나들이": 12,
-  "오늘 마감·초특가": 124
+  "오늘 마감·초특가": 129
  },
  "mall_counts": {
   "이유몰": 23,
@@ -47,6 +51,7 @@
   "마이리얼트립": 12,
   "11번가": 6,
   "카카오 선물하기": 6,
+  "화해": 5,
   "올리브영": 3,
   "아이허브": 1,
   "이마트몰": 1,
@@ -71,9 +76,9 @@
   "여행·나들이"
  ],
  "chip_counts": {
-  "전체": 124,
+  "전체": 129,
   "장보기·생필품": 47,
-  "뷰티·패션": 33,
+  "뷰티·패션": 38,
   "살림·가전": 23,
   "육아·아이": 9,
   "여행·나들이": 12
@@ -3968,6 +3973,161 @@
    "unit_label": "",
    "chips": [
     "장보기·생필품"
+   ]
+  },
+  {
+   "id": "hw-56989",
+   "name": "닥터오라클 [only화해] 화이트 미백 레시피 마스크팩 25ml(25매입/1box)",
+   "mall": "화해",
+   "cat": "뷰티·패션",
+   "price": 14750,
+   "orig": 75000,
+   "rate": 80,
+   "img": "https://img.hwahae.co.kr/commerce/goods/20261216_144605_56989_composed-represent.png?format=webp&size=600x600&fit=inside",
+   "url": "https://www.hwahae.co.kr/goods-view?no=56989&afcd=uUuEVNp3aWcY4jk4ZnOhA",
+   "badge": "화해only",
+   "note": "화해 뷰티 편집샵 제휴 링크 · 구매 시 수수료 지급 (수수료 10%)",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "hwahae",
+   "checked": "2027-01-01",
+   "today_end": true,
+   "price_prev": null,
+   "price_diff": null,
+   "price_dir": "",
+   "price_change": "",
+   "seq": 124,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "뷰티·패션"
+   ]
+  },
+  {
+   "id": "hw-7130",
+   "name": "에스네이처 [only화해] 아쿠아 콜라겐 펩타이드 젤에센스 50ml 더블(+토너12ml+크림10ml)",
+   "mall": "화해",
+   "cat": "뷰티·패션",
+   "price": 23900,
+   "orig": 86000,
+   "rate": 72,
+   "img": "https://img.hwahae.co.kr/commerce/goods/20261217_090909_composed-represent.png?format=webp&size=600x600&fit=inside",
+   "url": "https://www.hwahae.co.kr/goods-view?no=7130&afcd=r22cKEK5DBs1PwagLrSL3",
+   "badge": "화해only",
+   "note": "화해 뷰티 편집샵 제휴 링크 · 구매 시 수수료 지급 (수수료 10%)",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "hwahae",
+   "checked": "2027-01-01",
+   "today_end": true,
+   "price_prev": null,
+   "price_diff": null,
+   "price_dir": "",
+   "price_change": "",
+   "seq": 125,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "뷰티·패션"
+   ]
+  },
+  {
+   "id": "hw-60385",
+   "name": "백아율 [only화해] 모이스처 밸런싱 마스크 15매+2매 기획세트",
+   "mall": "화해",
+   "cat": "뷰티·패션",
+   "price": 16900,
+   "orig": 51000,
+   "rate": 66,
+   "img": "https://img.hwahae.co.kr/commerce/goods/20261216_145254_60385_composed-represent.png?format=webp&size=600x600&fit=inside",
+   "url": "https://www.hwahae.co.kr/goods-view?no=60385&afcd=xbSrvSJcMKmWvtXvtwY10",
+   "badge": "화해only",
+   "note": "화해 뷰티 편집샵 제휴 링크 · 구매 시 수수료 지급 (수수료 10%)",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "hwahae",
+   "checked": "2027-01-01",
+   "today_end": true,
+   "price_prev": null,
+   "price_diff": null,
+   "price_dir": "",
+   "price_change": "",
+   "seq": 126,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "뷰티·패션"
+   ]
+  },
+  {
+   "id": "hw-26143",
+   "name": "에스네이처 [only화해] 아쿠아 오아시스 토너 300ml 더블 기획 (+화장솜)",
+   "mall": "화해",
+   "cat": "뷰티·패션",
+   "price": 18500,
+   "orig": 53000,
+   "rate": 65,
+   "img": "https://img.hwahae.co.kr/commerce/goods/20261217_165953_composed-represent.png?format=webp&size=600x600&fit=inside",
+   "url": "https://www.hwahae.co.kr/goods-view?no=26143&afcd=IZcGDvGty4XjBG2KaQBtF",
+   "badge": "화해only",
+   "note": "화해 뷰티 편집샵 제휴 링크 · 구매 시 수수료 지급 (수수료 10%)",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "hwahae",
+   "checked": "2027-01-01",
+   "today_end": true,
+   "price_prev": null,
+   "price_diff": null,
+   "price_dir": "",
+   "price_change": "",
+   "seq": 127,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "뷰티·패션"
+   ]
+  },
+  {
+   "id": "hw-45194",
+   "name": "에스네이처 [only화해] 아쿠아 스쿠알란 수분크림 80ml 더블+세럼 10ml 세트",
+   "mall": "화해",
+   "cat": "뷰티·패션",
+   "price": 27900,
+   "orig": 75000,
+   "rate": 62,
+   "img": "https://img.hwahae.co.kr/commerce/goods/20261216_144946_45194_composed-represent.png?format=webp&size=600x600&fit=inside",
+   "url": "https://www.hwahae.co.kr/goods-view?no=45194&afcd=X_-3YdjKELFJI0UWzJJZd",
+   "badge": "화해only",
+   "note": "화해 뷰티 편집샵 제휴 링크 · 구매 시 수수료 지급 (수수료 10%)",
+   "period": "",
+   "price_label": "",
+   "deal": true,
+   "src": "hwahae",
+   "checked": "2027-01-01",
+   "today_end": true,
+   "price_prev": null,
+   "price_diff": null,
+   "price_dir": "",
+   "price_change": "",
+   "seq": 128,
+   "unit_price": null,
+   "unit_qty": null,
+   "unit_kind": "",
+   "unit_label": "",
+   "chips": [
+    "뷰티·패션"
    ]
   }
  ]
