@@ -4,9 +4,7 @@
     "title": "무신사 스탠다드 26 겨울 시즌오프",
     "period": "12/17 ~ 1/10",
     "headline": "최대 60% + 시즌오프 쿠폰(~30%)",
-    "allUrl": "https://www.musinsa.com/campaign/mssp_26seasonoff/0",
-    "boostNote": "12월 무탠다드 수수료 부스트 기획전 상품으로 구성",
-    "note": "5% 할인 표기 상품(5215538)은 제외하고 13종으로 구성"
+    "allUrl": "https://www.musinsa.com/campaign/mssp_26seasonoff/0"
   },
   "products": [
     {
@@ -211,9 +209,9 @@
       "id": 5215594,
       "brand": "무신사 스탠다드",
       "name": "[빅토리아 울] 미니멀 리브드 크루 넥 니트 [블랙]",
-      "price": 33990,
+      "price": 51890,
       "orig": 59900,
-      "rate": 43,
+      "rate": 13,
       "rating": 4.8,
       "reviews": "755",
       "category": "니트",
@@ -222,7 +220,8 @@
       ],
       "badge": "울 니트",
       "img": "https://image.msscdn.net/thumbnails/images/goods_img/20250701/5215594/5215594_17872900004453_500.jpg",
-      "url": "https://www.musinsa.com/curator/goods/rsljHJ1N"
+      "url": "https://www.musinsa.com/curator/goods/rsljHJ1N",
+      "checked": "2027-01-01"
     }
   ]
 }

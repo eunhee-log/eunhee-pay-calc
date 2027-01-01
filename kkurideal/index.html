@@ -235,7 +235,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
   <section class="t10" id="top10" aria-labelledby="top10Title" hidden>
     <div class="t10-head">
       <h2 class="t10-title" id="top10Title">검증된 오늘의 특가 <em>TOP 10</em></h2>
-      <p class="t10-sub">가격·정가·할인율(30% 이상)이 모두 확인된 상품만 · 확인 시각 기준</p>
+      <p class="t10-sub">가격·정가·할인율(30% 이상)이 모두 확인된 상품만 · <b>한 몰 최대 2개</b> 골고루 · 90%↑ 과장 표기 제외 · 할인율은 판매처 표시 정가 기준</p>
     </div>
     <ol class="t10-list" id="top10List"></ol>
   </section>
@@ -286,7 +286,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
       <p id="disclosure">꾸리딜은 쿠팡 파트너스·애드픽·링크프라이스 등 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다. 토스쇼핑 쉐어링크 활동으로도 일정액의 수수료를 제공받습니다.</p>
       <p class="fine" id="priorNotice"></p>
       <ul class="sources" id="sources"></ul>
-      <p class="fine">이 페이지의 가격·할인율은 지금 이 순간의 시세가 아니라 <b>수집 시점 기준</b> 값이에요. 재고·쿠폰 조건은 바뀔 수 있으니 결제 전 판매처 페이지에서 꼭 다시 확인해 주세요.</p>
+      <p class="fine">이 페이지의 가격·할인율은 지금 이 순간의 시세가 아니라 <b>수집 시점 기준</b> 값이에요. 할인율은 판매처가 표시한 정가 기준이라 실제 체감 할인과 다를 수 있어요. 재고·쿠폰 조건은 바뀔 수 있으니 결제 전 판매처 페이지에서 꼭 다시 확인해 주세요.</p>
     </div>
     <p class="foot-links">
       <a href="https://eunhee-log.github.io/eunhee-pay-calc/kkurideal/dept/">🏬 꾸리딜 백화점</a><span>·</span>
@@ -317,7 +317,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
                     '짠테크':'전체','오늘 마감·초특가':'전체'};
   var PAGE_SIZE = 24;
 
-  var state = { all: [], cat: '전체', sort: 'rate', q: '', shownVer: PAGE_SIZE, shownNeed: PAGE_SIZE, chips: CHIPS };
+  var state = { all: [], cat: '전체', sort: 'rate', q: '', shownVer: PAGE_SIZE, shownNeed: PAGE_SIZE, chips: CHIPS, topIds: [] };
   var $ = function(id){ return document.getElementById(id); };
   var catTabs = $('catTabs'), sortChips = $('sortChips'), grid = $('grid'), empty = $('empty');
   var qInput = $('q'), qClear = $('qclear'), resultLine = $('resultLine'), toastEl = $('toast');
@@ -345,7 +345,12 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
     if (m) return m[2] + '-' + m[3] + ' ' + m[4] + ' 확인';
     m = s.match(/(\d{4})-(\d{2})-(\d{2})/);
     if (m) return m[2] + '-' + m[3] + ' 확인';
-    return '오늘 확인';
+    return '';   /* 2027-01-01: 확인일이 없는 항목에 '오늘 확인'이라고 쓰지 않는다 */
+  }
+  function timeHTML(it, cls){
+    var t = checkedLabel(it);
+    if (!t) return '';
+    return '<span class="sep">·</span><span class="' + cls + '">' + esc(t) + '</span>';
   }
   /* 검증 기준 (2026-12-31): 가격·할인율이 모두 있고 할인율 30% 이상 → '검증된 특가'
      TOP 10은 여기에 정가(orig) > 할인가까지 확인된 상품만 */
@@ -354,6 +359,17 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
   }
   function isTop10(it){
     return it.price != null && it.orig != null && it.orig > it.price && it.rate != null && it.rate >= 30;
+  }
+  /* 2027-01-01 TOP 10 개편: 90%↑ 과장 표기는 빼고, 한 몰당 최대 2개(라운드로빈)로 몰을 골고루 — 할인율은 65%에서 상한 */
+  var TOP10_MAX_MALL = 2, TOP10_RATE_CAP = 65, TOP10_EXCLUDE_RATE = 90;
+  function top10Eligible(it){
+    return isTop10(it) && it.rate < TOP10_EXCLUDE_RATE;
+  }
+  function top10Score(it){
+    var s = Math.min(it.rate, TOP10_RATE_CAP);
+    if (hasImg(it)) s += 8;
+    if (it.price >= 5000 && it.price <= 50000) s += 4;
+    return s;
   }
   function resetShown(){ state.shownVer = PAGE_SIZE; state.shownNeed = PAGE_SIZE; }
 
@@ -418,7 +434,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
           '<div class="thumb' + (ok ? '' : ' noimg') + '">' + imgHTML + fallback + '</div>' +
           '<div class="info">' +
             '<p class="mall"><span class="dot" style="background:' + esc(mallColor) + '"></span>' + esc(it.mall) +
-              '<span class="sep">·</span><span class="time">' + esc(checkedLabel(it)) + '</span></p>' +
+              timeHTML(it, 'time') + '</p>' +
             '<h3 class="name">' + esc(it.name) + '</h3>' +
             '<div class="price-row">' + priceHTML + '</div>' +
             '<div class="card-foot"><span class="pills">' + pills + '</span><span class="go">' + (isVerified(it) ? '특가 →' : '판매처 보기 →') + '</span></div>' +
@@ -429,15 +445,45 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
 
   /* ── 검증된 오늘의 특가 TOP 10 ── */
   function top10Pick(){
-    var arr = state.all.filter(isTop10);
+    var eligible = state.all.filter(top10Eligible);
+    /* data.json 의 top10(빌더가 몰 분산 규칙으로 계산)을 우선 사용 — 없으면 같은 규칙을 여기서 계산 */
+    if (state.topIds && state.topIds.length) {
+      var byId = {};
+      eligible.forEach(function(it){ byId[it.id] = it; });
+      var pre = [];
+      state.topIds.forEach(function(id){ if (byId[id] && pre.indexOf(byId[id]) === -1) pre.push(byId[id]); });
+      if (pre.length >= 5) return pre.slice(0, 10);
+    }
+    var arr = eligible.slice();
     arr.sort(function(a, b){
+      var sa = top10Score(a), sb = top10Score(b);
+      if (sb !== sa) return sb - sa;
       if (b.rate !== a.rate) return b.rate - a.rate;
       var ia = hasImg(a) ? 0 : 1, ib = hasImg(b) ? 0 : 1;
       if (ia !== ib) return ia - ib;
       if (a.price !== b.price) return a.price - b.price;
       return (a.seq || 0) - (b.seq || 0);
     });
-    return arr.slice(0, 10);
+    var byMall = {}, order = [];
+    arr.forEach(function(it){
+      var m = it.mall || '';
+      if (!byMall[m]) { byMall[m] = []; order.push(m); }
+      byMall[m].push(it);
+    });
+    var picks = [];
+    for (var r = 0; r < TOP10_MAX_MALL; r++) {
+      for (var i = 0; i < order.length && picks.length < 10; i++) {
+        var g = byMall[order[i]];
+        if (g.length > r) picks.push(g[r]);
+      }
+    }
+    if (picks.length < 10) {
+      for (var j = 0; j < order.length && picks.length < 10; j++) {
+        var g2 = byMall[order[j]];
+        if (g2.length > TOP10_MAX_MALL && picks.indexOf(g2[TOP10_MAX_MALL]) === -1) picks.push(g2[TOP10_MAX_MALL]);
+      }
+    }
+    return picks.slice(0, 10);
   }
 
   function top10HTML(it, i){
@@ -453,9 +499,9 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
           '<span class="t10-rank" aria-hidden="true">' + (i + 1) + '</span>' +
           '<div class="thumb t10-thumb' + (ok ? '' : ' noimg') + '">' + imgHTML + fallback + '</div>' +
           '<div class="t10-body">' +
-            '<p class="t10-meta"><span class="t10-mall">' + esc(it.mall) + '</span><span class="sep">·</span><span class="t10-time">' + esc(checkedLabel(it)) + '</span></p>' +
+            '<p class="t10-meta"><span class="t10-mall">' + esc(it.mall) + '</span>' + timeHTML(it, 't10-time') + '</p>' +
             '<h3 class="t10-name">' + esc(it.name) + '</h3>' +
-            '<p class="t10-price"><b class="t10-now">' + won(it.price) + '</b><s class="t10-orig">' + won(it.orig) + '</s><span class="t10-off">' + esc(it.rate) + '% 할인</span></p>' +
+            '<p class="t10-price"><b class="t10-now">' + won(it.price) + '</b><s class="t10-orig" title="판매처 표시 정가 기준">' + won(it.orig) + '</s><span class="t10-off" title="판매처 표시 정가 기준">' + esc(it.rate) + '% 할인</span></p>' +
             unit +
           '</div>' +
         '</a>' +
@@ -501,7 +547,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
     for (var i = 0; i < list.length; i++) { (isVerified(list[i]) ? ver : need).push(list[i]); }
     resultLine.innerHTML = '핫딜 <b>' + total + '</b>개' + (state.q.trim() ? ' · “' + esc(state.q.trim()) + '”' : '');
     var html = '';
-    if (ver.length) html += groupHTML('verified', '검증된 특가', '가격·할인율 30% 이상 확인된 상품', ver, state.shownVer);
+    if (ver.length) html += groupHTML('verified', '검증된 특가', '가격·할인율 30% 이상 확인된 상품 · 할인율은 판매처 표시 정가 기준', ver, state.shownVer);
     if (need.length) html += groupHTML('need', '가격·할인율 확인 필요 · 기획전', '가격이 아직 확인되지 않았거나 판매처가 정가·할인율을 표시하지 않은 항목이에요. 구매 전 판매처에서 최신 가격을 확인해 주세요.', need, state.shownNeed);
     grid.innerHTML = html;
     empty.hidden = total !== 0;
@@ -563,6 +609,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
   function init(data){
     state.all = (data.items || []).map(function(it, i){ if (it.seq == null) it.seq = i; return it; });
     state.chips = (data.chip_list && data.chip_list.length) ? data.chip_list : CHIPS;
+    state.topIds = (data.top10 && data.top10.length) ? data.top10 : [];
     $('disclosure').textContent = data.disclosure || $('disclosure').textContent;
     $('priorNotice').textContent = data.prior_notice || '';
     var src = data.sources || [];
