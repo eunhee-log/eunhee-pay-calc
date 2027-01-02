@@ -239,7 +239,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
 
 <header class="top">
   <div class="top-in">
-    <p class="kk-notice">꾸리딜은 쿠팡 파트너스·애드픽·링크프라이스 등 <b>제휴 링크</b>와 <b>토스쇼핑 쉐어링크</b> 활동으로 일정액의 수수료를 제공받습니다.</p>
+    <p class="kk-notice">꾸리딜은 네이버 쇼핑커넥트·쿠팡 파트너스·애드픽·링크프라이스·세시간전(모먼트스튜디오)·화해 편집샵·토스쇼핑 쉐어링크·마이리얼트립 파트너스·무신사·올리브영·카카오 선물하기·오늘의집 등 <b>제휴 링크</b> 활동으로 일정액의 수수료를 제공받습니다.</p>
     <a class="kk-talk" href="https://open.kakao.com/o/gRSLnU3i" target="_blank" rel="noopener noreferrer" aria-label="카톡 오픈톡방 입장 — 매일 아침 특가 받기">
       <span class="kk-talk-badge">TALK</span>
       <span class="kk-talk-t"><span>카톡 오픈톡방 입장</span><span class="kk-talk-sub">매일 아침 특가 받기</span></span>
@@ -336,7 +336,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
   <footer class="foot page-foot">
     <div class="notice">
       <h2>제휴 수익 고지</h2>
-      <p id="disclosure">꾸리딜은 쿠팡 파트너스·애드픽·링크프라이스 등 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다. 토스쇼핑 쉐어링크 활동으로도 일정액의 수수료를 제공받습니다.</p>
+      <p id="disclosure">꾸리딜은 네이버 쇼핑커넥트·쿠팡 파트너스·애드픽·링크프라이스·세시간전(모먼트스튜디오)·화해 편집샵·마이리얼트립 파트너스·무신사·올리브영·카카오 선물하기·오늘의집 등 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다. 토스쇼핑 쉐어링크 활동으로도 일정액의 수수료를 제공받습니다.</p>
       <p class="fine" id="priorNotice"></p>
       <ul class="sources" id="sources"></ul>
       <p class="fine">이 페이지의 가격·할인율은 지금 이 순간의 시세가 아니라 <b>수집 시점 기준</b> 값이에요. 할인율은 판매처가 표시한 정가 기준이라 실제 체감 할인과 다를 수 있어요. 재고·쿠폰 조건은 바뀔 수 있으니 결제 전 판매처 페이지에서 꼭 다시 확인해 주세요.</p>
@@ -789,7 +789,6 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
     state.chips = (data.chip_list && data.chip_list.length) ? data.chip_list : CHIPS;
     state.topIds = (data.top10 && data.top10.length) ? data.top10 : [];
     state.events = Array.isArray(data.events) ? data.events : [];
-    $('disclosure').textContent = data.disclosure || $('disclosure').textContent;
     $('priorNotice').textContent = data.prior_notice || '';
     var src = data.sources || [];
     $('sources').innerHTML = src.map(function(s){
