@@ -229,6 +229,12 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
 .foot-links a{text-decoration:underline;text-underline-offset:2px}
 .foot-links span{color:#CBD5E1}
 .foot-copy{margin:0;text-align:center;font-size:9.5px;letter-spacing:.18em;color:#94A3B8}
+.cp-pick{margin:0 0 10px;padding:12px;border:1px solid var(--line,#E2E8F0);border-radius:14px;background:var(--card,#fff)}
+.cp-pick-t{margin:0;font-size:15px;font-weight:900}
+.cp-pick-sub{margin:3px 0 9px;font-size:11.5px;color:#64748B}
+.cp-pick-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.cp-pick-list a{display:flex;justify-content:space-between;gap:10px;padding:9px 11px;border:1px solid #E2E8F0;border-radius:10px;color:inherit;text-decoration:none;font-size:13px}
+.cp-pick-list b{color:#0F766E;white-space:nowrap}
 </style>
 </head>
 <body>
@@ -236,7 +242,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
 
 <header class="top">
   <div class="top-in">
-    <p class="kk-notice">꾸리딜은 애드픽·화해 편집샵·마이리얼트립 파트너스 <b>제휴 링크</b> 활동으로 일정액의 수수료를 제공받습니다.</p>
+    <p class="kk-notice">이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 애드픽·화해 편집샵·마이리얼트립 파트너스 제휴 링크 활동으로도 일정액의 수수료를 제공받습니다.</p>
     <a class="kk-talk" href="https://open.kakao.com/o/gRSLnU3i" target="_blank" rel="noopener noreferrer" aria-label="카톡 오픈톡방 입장 — 매일 아침 특가 받기">
       <span class="kk-talk-badge">TALK</span>
       <span class="kk-talk-t"><span>카톡 오픈톡방 입장</span><span class="kk-talk-sub">매일 아침 특가 받기</span></span>
@@ -247,6 +253,19 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
       <a class="kk-tab" href="https://eunhee-log.github.io/eunhee-pay-calc/kkurideal/dept/"><i aria-hidden="true">🏬</i>백화점</a>
       <a class="kk-tab" href="https://eunhee-log.github.io/eunhee-pay-calc/kkurideal/momlab/"><i aria-hidden="true">🧸</i>맘스랩</a>
     </nav>
+    
+    <section class="cp-pick" aria-label="쿠팡에서 더 싼 상품">
+      <h2 class="cp-pick-t">쿠팡에서 더 싼 상품</h2>
+      <p class="cp-pick-sub">같은 상품 가격을 비교해 쿠팡이 싼 것만 골랐어요 · 2027-01-02 확인</p>
+      <ul class="cp-pick-list">
+        <li><a href="https://link.coupang.com/a/jYsEVUPdhk" target="_blank" rel="noopener noreferrer sponsored">햇반 잡곡밥 210g 36개 <b>41,250원</b></a></li>
+        <li><a href="https://link.coupang.com/a/jYsFOW1fSS" target="_blank" rel="noopener noreferrer sponsored">햇반 100% 통곡물밥 130g 36개 <b>35,340원</b></a></li>
+        <li><a href="https://link.coupang.com/a/jYsGHt1Qqq" target="_blank" rel="noopener noreferrer sponsored">비비고 한우사골곰탕 500g 18개 <b>22,410원</b></a></li>
+        <li><a href="https://link.coupang.com/a/jYsHzoXLie" target="_blank" rel="noopener noreferrer sponsored">햇반 라이스플랜 파로통곡물밥 190g 24개 <b>41,100원</b></a></li>
+        <li><a href="https://link.coupang.com/a/jYsIuLDC6C" target="_blank" rel="noopener noreferrer sponsored">스팸 클래식 200g 12개 <b>32,460원</b></a></li>
+        <li><a href="https://link.coupang.com/a/jYsJnnfoqG" target="_blank" rel="noopener noreferrer sponsored">맥스봉 숯불구이맛 핫바 70g 10개</a></li>
+      </ul>
+    </section>
     <label class="search" for="q">
       <span class="search-ico" aria-hidden="true">🔎</span>
       <input id="q" type="search" placeholder="상품명·쇼핑몰 검색" autocomplete="off">
@@ -324,7 +343,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
   <footer class="foot page-foot">
     <div class="notice">
       <h2>제휴 수익 고지</h2>
-      <p id="disclosure">꾸리딜은 애드픽·화해 편집샵·마이리얼트립 파트너스 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p id="disclosure">꾸리딜은 쿠팡 파트너스·애드픽·화해 편집샵·마이리얼트립 파트너스 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다.</p>
       <p class="fine" id="priorNotice"></p>
       <ul class="sources" id="sources"></ul>
       <p class="fine">이 페이지의 가격·할인율은 지금 이 순간의 시세가 아니라 <b>수집 시점 기준</b> 값이에요. 할인율은 판매처가 표시한 정가 기준이라 실제 체감 할인과 다를 수 있어요. 재고·쿠폰 조건은 바뀔 수 있으니 결제 전 판매처 페이지에서 꼭 다시 확인해 주세요.</p>
