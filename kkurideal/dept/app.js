@@ -2141,6 +2141,8 @@
     if (cnt) cnt.textContent = codeCnt + '종';
     var bc = $('cpBarCodes');
     if (bc) bc.textContent = codeList.join(' · ');
+    /* 2027-01-02: 끝난 할인코드를 내리면 0종일 때 빈 '할인코드' 바를 숨긴다 */
+    if (!DATA.coupons.length) { var cw = $('cpWrap'); if (cw) cw.style.display = 'none'; }
   }
 
   var toastTimer = null;
