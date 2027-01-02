@@ -58,10 +58,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .kk-tab.is-active{background:var(--teal);border-color:var(--teal);color:#fff;box-shadow:0 6px 12px -8px rgba(15,118,110,.6)}
 .kk-tab:not(.is-active):active{transform:scale(.97)}
 
-/* ── 3) 컴팩트 토스쇼핑 4버튼 ── */
-.toss-bar{display:flex;align-items:center;gap:5px;margin:0 0 7px;padding:4px 5px;border-radius:12px;background:#F5F8FF;border:1px solid #C9D8FF}
-.toss-lab{flex:none;display:inline-flex;align-items:center;gap:2px;font-size:10px;font-weight:900;letter-spacing:-.02em;color:#2F55C9;padding:0 3px;white-space:nowrap}
-.toss-chips{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;min-width:0}
+
 .toss-chip{display:flex;align-items:center;justify-content:center;height:28px;padding:0 2px;border-radius:8px;background:#FFFFFF;border:1px solid #C9D8FF;color:#2F55C9;font-size:clamp(10px,2.9vw,11.5px);font-weight:900;letter-spacing:-.03em;white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .toss-chip:active{transform:scale(.97)}
 @media (max-width:350px){.toss-lab{display:none}}
@@ -239,7 +236,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
 
 <header class="top">
   <div class="top-in">
-    <p class="kk-notice">꾸리딜은 네이버 쇼핑커넥트·쿠팡 파트너스·애드픽·링크프라이스·세시간전(모먼트스튜디오)·화해 편집샵·토스쇼핑 쉐어링크·마이리얼트립 파트너스·무신사·올리브영·카카오 선물하기·오늘의집 등 <b>제휴 링크</b> 활동으로 일정액의 수수료를 제공받습니다.</p>
+    <p class="kk-notice">꾸리딜은 애드픽·화해 편집샵·마이리얼트립 파트너스 <b>제휴 링크</b> 활동으로 일정액의 수수료를 제공받습니다.</p>
     <a class="kk-talk" href="https://open.kakao.com/o/gRSLnU3i" target="_blank" rel="noopener noreferrer" aria-label="카톡 오픈톡방 입장 — 매일 아침 특가 받기">
       <span class="kk-talk-badge">TALK</span>
       <span class="kk-talk-t"><span>카톡 오픈톡방 입장</span><span class="kk-talk-sub">매일 아침 특가 받기</span></span>
@@ -249,15 +246,6 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
       <span class="kk-tab is-active" aria-current="page"><i aria-hidden="true">🔥</i>핫딜</span>
       <a class="kk-tab" href="https://eunhee-log.github.io/eunhee-pay-calc/kkurideal/dept/"><i aria-hidden="true">🏬</i>백화점</a>
       <a class="kk-tab" href="https://eunhee-log.github.io/eunhee-pay-calc/kkurideal/momlab/"><i aria-hidden="true">🧸</i>맘스랩</a>
-    </nav>
-    <nav class="toss-bar" aria-label="토스쇼핑 바로가기">
-      <span class="toss-lab">🛍️ 토스쇼핑</span>
-      <div class="toss-chips">
-        <a class="toss-chip" href="https://toss.shopping/_m/TJ0PdFmu" target="_blank" rel="noopener noreferrer sponsored" aria-label="토스쇼핑 최저가 보상">최저가 보상</a>
-        <a class="toss-chip" href="https://toss.shopping/_m/vG4SeBHv" target="_blank" rel="noopener noreferrer sponsored" aria-label="토스쇼핑 오아시스">오아시스</a>
-        <a class="toss-chip" href="https://toss.shopping/_m/PBFnvn6y" target="_blank" rel="noopener noreferrer sponsored" aria-label="토스쇼핑 선착순 특가">선착순 특가</a>
-        <a class="toss-chip" href="https://toss.shopping/_m/n7rr8Pmk" target="_blank" rel="noopener noreferrer sponsored" aria-label="토스쇼핑 뷰티">뷰티</a>
-      </div>
     </nav>
     <label class="search" for="q">
       <span class="search-ico" aria-hidden="true">🔎</span>
@@ -336,7 +324,7 @@ main{max-width:1080px;margin:0 auto;padding:10px 12px 30px}
   <footer class="foot page-foot">
     <div class="notice">
       <h2>제휴 수익 고지</h2>
-      <p id="disclosure">꾸리딜은 네이버 쇼핑커넥트·쿠팡 파트너스·애드픽·링크프라이스·세시간전(모먼트스튜디오)·화해 편집샵·마이리얼트립 파트너스·무신사·올리브영·카카오 선물하기·오늘의집 등 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다. 토스쇼핑 쉐어링크 활동으로도 일정액의 수수료를 제공받습니다.</p>
+      <p id="disclosure">꾸리딜은 애드픽·화해 편집샵·마이리얼트립 파트너스 제휴 링크를 통해 구매가 이루어지면 이에 따른 일정액의 수수료를 제공받습니다.</p>
       <p class="fine" id="priorNotice"></p>
       <ul class="sources" id="sources"></ul>
       <p class="fine">이 페이지의 가격·할인율은 지금 이 순간의 시세가 아니라 <b>수집 시점 기준</b> 값이에요. 할인율은 판매처가 표시한 정가 기준이라 실제 체감 할인과 다를 수 있어요. 재고·쿠폰 조건은 바뀔 수 있으니 결제 전 판매처 페이지에서 꼭 다시 확인해 주세요.</p>
